@@ -35,6 +35,55 @@ Do not commit real `.env` values.
 
 Use a Node or Docker service, not a static site.
 
+### Beginner path: GitHub + Render
+
+A ZIP cannot be deployed directly to Render. Put the project in GitHub first.
+
+1. Create a GitHub account and an **empty** repository named
+   `ScarletTide-Wiki` (no README, no `.gitignore`).
+2. In Termux, from the project folder:
+   ```bash
+   cd ~/ScarletTide-Wiki
+   git remote add origin https://github.com/<your-username>/ScarletTide-Wiki.git
+   git push -u origin main
+   ```
+   GitHub does not accept your account password for Git. Create a
+   **Personal Access Token** (classic, `repo` scope) and paste it when Git asks
+   for a password. Keep the token private.
+3. Sign in to Render with GitHub, choose **New → Web Service**, and connect the
+   repository.
+4. Use:
+   - Runtime: **Node**
+   - Build command: `npm ci && npm run data:build && npm run build`
+   - Start command: `node build`
+   - Plan: **Free**
+5. Add environment variables:
+   ```env
+   NODE_VERSION=24
+   BODY_SIZE_LIMIT=8M
+   ORIGIN=https://<your-service>.onrender.com
+   ADMIN_PASSWORD_HASH=<generated hash>
+   ADMIN_SESSION_SECRET=<random secret>
+   ```
+   `ORIGIN` must exactly match the public Render URL, with `https://` and no
+   trailing slash. If forms return a cross-site POST error, this value is wrong.
+6. Deploy and open the `*.onrender.com` URL.
+
+Render's free web service sleeps after inactivity, so the first visit after a
+pause can take several seconds. Paid plans stay warm. A custom domain is
+optional; the free `onrender.com` subdomain is enough.
+
+Generate admin values locally:
+
+```bash
+ADMIN_PASSWORD='your long password' npm run admin:hash
+node -e "console.log(require('crypto').randomBytes(32).toString('base64url'))"
+```
+
+The second command prints `ADMIN_SESSION_SECRET`.
+
+### General platform steps
+
 1. Push the project to a Git repository.
 2. Create a **Web Service** (Render/Railway) or an app (Fly.io).
 3. Build command:

@@ -200,7 +200,7 @@ The UI states these limitations explicitly. Do not deploy the admin route public
 - No formal JSON Schemas exist for all 156 tables; the validator checks the normalized read model and inventory, not every source field.
 - Admin sessions are stateless: a copied cookie stays valid until expiry, and logout cannot revoke it server-side.
 - Admin login throttling is in-memory, resets on restart, and is not shared between server processes.
-- The project has not been initialized as a Git repository.
+- A local Git repository is initialized, but no remote has been configured and nothing has been pushed.
 
 ## Verification
 

@@ -141,6 +141,7 @@ Completed:
 - added 4 pagination/query tests (28 tests total)
 - extended the HTTP smoke test to 31 checks (including raw API ETag/304)
 - added `docs/DEPLOYMENT.md` covering Render/Railway/Fly.io, VPS + Docker + Caddy, manual Node hosting, environment variables, HTTPS, and the boundary between a live site and a real-time CMS
+- initialized a local Git repository and committed the verified project state (`7c07206`); no remote has been configured
 
 ## Verification log
 
@@ -216,5 +217,4 @@ Recommended next phase:
 2. Add table-specific JSON Schemas for the most important source tables.
 3. Add screenshot/media mapping only after an authoritative manifest exists.
 4. Expand Vietnamese coverage only from human-reviewed sources, never by silent machine translation.
-5. Initialize Git and commit the verified project state.
-6. Add browser-level end-to-end tests for locale switching, filters, pagination, and search.
+5. Add browser-level end-to-end tests for locale switching, filters, pagination, and search.
