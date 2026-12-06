@@ -5,6 +5,7 @@
   import JsonBlock from '#lib/components/JsonBlock.svelte';
   import EmptyState from '#lib/components/EmptyState.svelte';
   import Icon from '#lib/components/Icon.svelte';
+  import SplashArt from '#lib/components/SplashArt.svelte';
   import RangeControl from '#lib/components/RangeControl.svelte';
   import StatChips from '#lib/components/StatChips.svelte';
   import SkillPanel from '#lib/components/SkillPanel.svelte';
@@ -40,9 +41,7 @@
 <section class="panel overflow-hidden">
   <div class="relative border-b border-ink-700/60 bg-gradient-to-r from-ember-500/10 via-ink-900 to-ink-900 p-5">
     <div class="flex flex-col gap-4 sm:flex-row sm:items-start">
-      <div class="grid h-24 w-24 shrink-0 place-items-center rounded-xl border border-ember-500/30 bg-ink-950/60 text-4xl font-semibold text-ember-200 shadow-inner">
-        {(name.text ?? '?').slice(0, 1)}
-      </div>
+      <SplashArt assets={character.assets} kind="hero" title={name.text ?? ''} {locale} className="h-44 w-32 shrink-0 sm:h-56 sm:w-40" />
       <div class="min-w-0 flex-1">
         <div class="flex flex-wrap items-center gap-2">
           <h1 class="text-2xl font-semibold text-ink-100">{name.text ?? `Hero #${character.id}`}</h1>
@@ -230,7 +229,11 @@
             {#each character.subcards as card}
               {@const cardName = display(card.name, locale)}
               <a href={card.path} class="panel-flat flex items-center gap-3 p-3 transition hover:border-gold-500/40">
-                <span class="grid h-9 w-9 place-items-center rounded-md border border-ink-600 bg-ink-800 text-gold-300"><Icon name="layers" size={15} /></span>
+                {#if card.thumbSrc}
+                  <img src={card.thumbSrc} alt="" loading="lazy" class="h-11 w-11 shrink-0 rounded-md border border-ink-600 object-cover object-top" />
+                {:else}
+                  <span class="grid h-9 w-9 place-items-center rounded-md border border-ink-600 bg-ink-800 text-gold-300"><Icon name="layers" size={15} /></span>
+                {/if}
                 <div class="min-w-0">
                   <p class="truncate text-[13px] text-ink-100">{cardName.text ?? `SubCard #${card.id}`}</p>
                   <p class="text-[10px] text-ink-500">ID {card.id} · {card.rareLevel ?? '—'}★ · Lv {card.levelRange?.min ?? '—'}–{card.levelRange?.max ?? '—'}</p>

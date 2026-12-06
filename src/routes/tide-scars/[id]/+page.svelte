@@ -5,6 +5,7 @@
   import JsonBlock from '#lib/components/JsonBlock.svelte';
   import EmptyState from '#lib/components/EmptyState.svelte';
   import Icon from '#lib/components/Icon.svelte';
+  import SplashArt from '#lib/components/SplashArt.svelte';
   import RangeControl from '#lib/components/RangeControl.svelte';
   import StatChips from '#lib/components/StatChips.svelte';
   import TideTalent from '#lib/components/TideTalent.svelte';
@@ -48,9 +49,7 @@
 <section class="panel overflow-hidden">
   <div class="border-b border-ink-700/60 bg-gradient-to-r from-gold-500/10 via-ink-900 to-ink-900 p-5">
     <div class="flex flex-col gap-4 sm:flex-row sm:items-start">
-      <div class="grid h-20 w-20 shrink-0 place-items-center rounded-xl border border-gold-500/30 bg-ink-950/60 text-3xl font-semibold text-gold-300 shadow-inner">
-        {(name.text ?? '?').slice(0, 1)}
-      </div>
+      <SplashArt assets={card.assets} kind="tidemark" title={name.text ?? ''} {locale} className="h-36 w-36 shrink-0 sm:h-44 sm:w-44" />
       <div class="min-w-0 flex-1">
         <div class="flex flex-wrap items-center gap-2">
           <h1 class="text-2xl font-semibold text-ink-100">{name.text ?? `Tidemark #${card.id}`}</h1>

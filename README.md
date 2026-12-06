@@ -201,7 +201,8 @@ The UI states these limitations explicitly. Do not deploy the admin route public
 
 - No official English game localization exists. English is limited to `Hero.NameEng` plus clearly-labelled secondary item fields.
 - No complete canonical Vietnamese master exists. Crowdin alone covers a small fraction of TextMap keys.
-- No verified image/entity/slot/hash manifest exists. Media is placeholder-only; `verifiedAssets` is `0`.
+- Hero and Tidemark pages show splash art from `static/assets/splash/` by naming convention (`{Base}_idle.webp`, `{Base}_FullArt-T.png`, `{Base}Sub1_idle.webp`, `{Base}Sub1_FullArt-T.png`, where `{Base}` is the linked hero DataName without `_Data`). Missing files automatically fall back to a placeholder panel.
+- No verified image/entity/slot/hash manifest exists beyond this naming convention. Characters and Tidemarks without a matching file remain placeholder-only.
 - Five source tables are empty: `Activity`, `Blueprint`, `EquipLevelUP`, `SkinVoice`, `VoiceFestival`.
 - Nine `Stage.MonsterPreview` references do not resolve to `Monster` records and are marked unresolved.
 - Item IDs are not globally unique; item identity is `(id, type)`, and source-item identity is `(table, id)`.
@@ -219,7 +220,7 @@ Latest local checks:
 | `npm run data:build` | passed; 16 files, 13.48 MB |
 | `npm run data:validate` | passed; 2 warnings |
 | `npm run check` | 0 errors, 0 warnings |
-| `npm test` | 29 tests passed |
+| `npm test` | 30 tests passed |
 | `npm run build` | passed |
 | `npm run test:e2e` | 33 HTTP checks passed against the built adapter-node server |
 | `npm run test:auth` | 9 auth checks passed: redirect, login, wrong password, session, dry-run access, denial, logout |

@@ -177,6 +177,16 @@ Completed:
 - kept semantic jade/gold accents for verified/warning status but retuned them to the new palette
 - re-ran data validation, type checks, unit tests, production build, HTTP smoke test, and auth smoke test
 
+## Phase 8 — Splash art integration ✅
+
+Completed:
+
+- copied 30 splash files from Downloads into `static/assets/splash/` (9 heroes with animated + still art; 8 Tidemarks with still Sub1 art; 4 Tidemarks with animated Sub1 art)
+- resized still PNG artwork to at most 1400 px on the longest side where readable; animated WebP files are kept as supplied
+- embedded an asset manifest into normalized character/Tidemark records during `npm run data:build` (hero base from `DataName`, Tidemark assets keyed by linked hero)
+- added `SplashArt` component: animated WebP → still PNG → placeholder panel, with a mode badge and broken-image fallback
+- added splash art to character and Tidemark detail headers plus Tidemark thumbnails on character pages
+
 ## Verification log
 
 Commands run from the project root:
@@ -197,7 +207,7 @@ npm run check
   0 errors, 0 warnings
 
 npm test
-  29 passed, 0 failed
+  30 passed, 0 failed
 
 npm run build
   passed — adapter-node production build

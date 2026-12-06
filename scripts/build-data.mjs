@@ -6,6 +6,7 @@ const ROOT = process.cwd();
 const SOURCE_DIR = path.join(ROOT, 'data', 'source');
 const SECONDARY_DIR = path.join(ROOT, 'data', 'secondary');
 const TABLES_DIR = path.join(SOURCE_DIR, 'game-tables', 'ScarletTide-ZeroEra-GameTables');
+const SPLASH_DIR = path.join(ROOT, 'static', 'assets', 'splash');
 const OUT_DIR = path.join(ROOT, 'data', 'normalized');
 
 const TABLES = [
@@ -519,6 +520,34 @@ function main() {
   }
   const skillById = new Map(skillRows.map((skill) => [skill.ID, skill]));
 
+  // Splash art naming convention (files live in static/assets/splash):
+  //   {Base}_idle.webp          animated hero splash
+  //   {Base}_FullArt-T.png      still hero splash
+  //   {Base}Sub1_idle.webp      animated Tidemark splash
+  //   {Base}Sub1_FullArt-T.png  still Tidemark splash
+  // {Base} is the hero DataName without the _Data suffix (e.g. Serval_Data -> Serval).
+  // Tidemark assets are keyed by the linked hero base, not the SubCard DataName.
+  const splashFiles = new Set(fs.existsSync(SPLASH_DIR) ? fs.readdirSync(SPLASH_DIR) : []);
+  function splashBase(dataName) {
+    return String(dataName || '').replace(/_Data$/i, '') || null;
+  }
+  function splashForBase(base) {
+    if (!base) {
+      return { base: null, animatedSrc: null, staticSrc: null, subAnimatedSrc: null, subStaticSrc: null };
+    }
+    const animated = `${base}_idle.webp`;
+    const still = `${base}_FullArt-T.png`;
+    const subAnimated = `${base}Sub1_idle.webp`;
+    const subStill = `${base}Sub1_FullArt-T.png`;
+    return {
+      base,
+      animatedSrc: splashFiles.has(animated) ? `/assets/splash/${animated}` : null,
+      staticSrc: splashFiles.has(still) ? `/assets/splash/${still}` : null,
+      subAnimatedSrc: splashFiles.has(subAnimated) ? `/assets/splash/${subAnimated}` : null,
+      subStaticSrc: splashFiles.has(subStill) ? `/assets/splash/${subStill}` : null
+    };
+  }
+
   const talentLevelsByGroup = new Map();
   for (const row of heroTalentLevelRows) {
     if (!talentLevelsByGroup.has(row.LevelGroup)) talentLevelsByGroup.set(row.LevelGroup, []);
@@ -605,6 +634,7 @@ function main() {
       hero: hero
         ? { id: hero.ID, path: entityPath('characters', hero.ID), name: heroName.get(hero.ID) }
         : null,
+      assets: splashForBase(splashBase(hero?.DataName)),
       equipDesc,
       equipBuff: card.EquipBuff || [],
       unlockTalentPools: poolIds,
@@ -791,6 +821,7 @@ function main() {
       .map((card) => ({
         id: card.id,
         path: card.path,
+        thumbSrc: card.assets?.subStaticSrc ?? null,
         name: card.name,
         rareLevel: card.rareLevel,
         levelRange: card.levelRange,
@@ -880,6 +911,7 @@ function main() {
       rareLevel: hero.RareLevel ?? null,
       power: hero.Power ?? null,
       unitId: hero.UnitID ?? null,
+      assets: splashForBase(splashBase(hero.DataName)),
       skillUnlocks: skillEntries,
       skills: [...uniqueSkills.values()],
       skillGroups,
@@ -1735,7 +1767,8 @@ function main() {
       compose: composeEntities.length,
       story: storyEntries.length,
       stages: stages.length,
-      searchDocs: searchDocs.length
+      searchDocs: searchDocs.length,
+      splashFiles: splashFiles.size
     },
     localization: {
       zhRawKeys: zhRawKeyCount,
@@ -1773,7 +1806,7 @@ function main() {
       `${xliff.stats.contextKeys} XLIFF context keys not present in TextMap were quarantined.`,
       `${xliff.stats.conflicts} conflicting TextMap keys were excluded from VI import.`,
       `${zhMap.size - new Set([...zhMap.keys()].map((key) => key.trim())).size} TextMap keys collide after whitespace trimming.`,
-      'No game asset has a verified entity/slot mapping. Media is placeholder-only.',
+      `${splashFiles.size} splash files are mapped by naming convention in static/assets/splash; missing assets fall back to a placeholder.`,
       `${emptyTables.length} source tables are empty: ${emptyTables.join(', ')}.`
     ],
     modules: [

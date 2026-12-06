@@ -49,6 +49,22 @@ test('module counts match metadata', () => {
   assert.equal(meta.counts.stages, stages.length);
 });
 
+test('splash assets are mapped by naming convention with placeholder fallback data', () => {
+  assert.equal(meta.counts.splashFiles, 30);
+  const serval = characters.find((row) => row.id === 4001);
+  assert.equal(serval.assets.animatedSrc, '/assets/splash/Serval_idle.webp');
+  assert.equal(serval.assets.staticSrc, '/assets/splash/Serval_FullArt-T.png');
+  const rydon = characters.find((row) => row.id === 3001);
+  assert.equal(rydon.assets.animatedSrc, null);
+  assert.equal(rydon.assets.staticSrc, null);
+  const andoniTide = tideScars.find((row) => row.id === 300301);
+  assert.equal(andoniTide.assets.subStaticSrc, '/assets/splash/AndoniSub1_FullArt-T.png');
+  assert.equal(andoniTide.assets.subAnimatedSrc, null);
+  const odayTide = tideScars.find((row) => row.id === 400301);
+  assert.equal(odayTide.assets.subAnimatedSrc, '/assets/splash/OdaySub1_idle.webp');
+  assert.equal(odayTide.assets.subStaticSrc, '/assets/splash/OdaySub1_FullArt-T.png');
+});
+
 test('entity identities are unique', () => {
   assert.equal(new Set(items.map((row) => `${row.id}|${row.type}`)).size, items.length);
   assert.equal(new Set(sourceItems.map((row) => `${row.sourceTable}|${row.sourceId}`)).size, sourceItems.length);
