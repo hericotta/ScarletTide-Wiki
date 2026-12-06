@@ -1,0 +1,113 @@
+[
+	{
+		"Comment": "登录游戏",
+		"FinishEvent": {
+			"EventType": 30,
+			"Num": 1
+		},
+		"ID": 1,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 100,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_110001",
+		"TaskTitle": "TaskTitle_110001"
+	},
+	{
+		"Comment": "和任意1个伙伴聊天",
+		"FinishEvent": {
+			"EventType": 29,
+			"Num": 1
+		},
+		"ID": 2,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 100,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_110002",
+		"TaskTitle": "TaskTitle_110002",
+		"URL": "FavorabilityView"
+	},
+	{
+		"Comment": "任意花费10000金币",
+		"Cond": "B_Shop==true",
+		"FinishEvent": {
+			"Cond1": 5,
+			"EventType": 31,
+			"Num": 10000
+		},
+		"ID": 3,
+		"InvalidKey": "ShopLocked",
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 100,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_110003",
+		"TaskTitle": "TaskTitle_110003",
+		"URL": "ShopWindow?id=3"
+	},
+	{
+		"Comment": "消耗60精神力",
+		"FinishEvent": {
+			"Cond1": 8,
+			"EventType": 31,
+			"Num": 60
+		},
+		"ID": 4,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 100,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_110004",
+		"TaskTitle": "TaskTitle_110004",
+		"URL": "StageSelectionWindow"
+	},
+	{
+		"Comment": "访问舱内实况1次",
+		"FinishEvent": {
+			"EventType": 1031,
+			"Num": 1
+		},
+		"ID": 5,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 100,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_110005",
+		"TaskTitle": "TaskTitle_110005",
+		"URL": "@Dormitory"
+	},
+	{
+		"Comment": "通关任意关卡共计3次",
+		"FinishEvent": {
+			"EventType": 1017,
+			"Num": 3
+		},
+		"ID": 6,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 100,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_110006",
+		"TaskTitle": "TaskTitle_110006",
+		"URL": "StageWindow"
+	}
+]

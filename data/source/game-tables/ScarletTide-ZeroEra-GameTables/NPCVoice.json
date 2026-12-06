@@ -1,0 +1,65 @@
+[
+	{
+		"Comment": "商店进入打招呼1",
+		"FileName": "(NPCVoices)Mikololo_Shop_Welcome_01",
+		"ID": 101,
+		"VoiceDes": "VoiceDes.101",
+		"VoiceName": "VoiceName.101"
+	},
+	{
+		"Comment": "商店进入打招呼2",
+		"FileName": "(NPCVoices)Mikololo_Shop_Welcome_02",
+		"ID": 102,
+		"VoiceDes": "VoiceDes.102",
+		"VoiceName": "VoiceName.102"
+	},
+	{
+		"Comment": "商店进入打招呼3",
+		"FileName": "(NPCVoices)Mikololo_Shop_Welcome_03",
+		"ID": 103,
+		"VoiceDes": "VoiceDes.103",
+		"VoiceName": "VoiceName.103"
+	},
+	{
+		"Comment": "商店购买感谢1",
+		"FileName": "(NPCVoices)Mikololo_Shop_Thanks_01",
+		"ID": 111,
+		"VoiceDes": "VoiceDes.111",
+		"VoiceName": "VoiceName.111"
+	},
+	{
+		"Comment": "商店购买感谢2",
+		"FileName": "(NPCVoices)Mikololo_Shop_Thanks_02",
+		"ID": 112,
+		"VoiceDes": "VoiceDes.112",
+		"VoiceName": "VoiceName.112"
+	},
+	{
+		"Comment": "商店购买感谢3",
+		"FileName": "(NPCVoices)Mikololo_Shop_Thanks_03",
+		"ID": 113,
+		"VoiceDes": "VoiceDes.113",
+		"VoiceName": "VoiceName.113"
+	},
+	{
+		"Comment": "商店界面交互1",
+		"FileName": "(NPCVoices)Mikololo_Shop_Interaction_01",
+		"ID": 121,
+		"VoiceDes": "VoiceDes.121",
+		"VoiceName": "VoiceName.121"
+	},
+	{
+		"Comment": "商店界面交互2",
+		"FileName": "(NPCVoices)Mikololo_Shop_Interaction_02",
+		"ID": 122,
+		"VoiceDes": "VoiceDes.122",
+		"VoiceName": "VoiceName.122"
+	},
+	{
+		"Comment": "商店界面交互3",
+		"FileName": "(NPCVoices)Mikololo_Shop_Interaction_03",
+		"ID": 123,
+		"VoiceDes": "VoiceDes.123",
+		"VoiceName": "VoiceName.123"
+	}
+]

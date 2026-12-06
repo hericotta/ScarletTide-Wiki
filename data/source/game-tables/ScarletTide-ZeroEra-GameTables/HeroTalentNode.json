@@ -1,0 +1,6428 @@
+[
+	{
+		"Comment": "瑞冬 普攻「木杖」（核心；瑞冬专属等级组 7177，谭晓峰 11-19 飞书第 340–345 行）",
+		"HeroID": 3001,
+		"ID": 3001101,
+		"LevelGroup": 7177,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 1,
+		"Slot": 1
+	},
+	{
+		"Comment": "瑞冬 小技能「葡萄藤」（核心；瑞冬专属等级组 7178，谭晓峰 11-19 飞书第 346–351 行：立即治疗 150→200% 走主倍率，每秒治疗 25→50% 走次要倍率）",
+		"HeroID": 3001,
+		"ID": 3001102,
+		"LevelGroup": 7178,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 2,
+		"Slot": 2
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "瑞冬 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 3001,
+		"ID": 3001111,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 11,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "瑞冬 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 3001,
+		"ID": 3001112,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3001115
+		],
+		"Slot": 12,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 10
+			}
+		],
+		"Comment": "瑞冬 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 3001,
+		"ID": 3001113,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3001112
+		],
+		"Slot": 13,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "瑞冬 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 3001,
+		"ID": 3001114,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3001112
+		],
+		"Slot": 14,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8131_Talent_RydonFruit",
+		"Comment": "瑞冬 大天赋一「结果」（谭晓峰 11-19 飞书第 352 行：葡萄藤结束时给目标周围 3 码内生命百分比最低的另一名友方恢复攻击力 80%）",
+		"Des": "HeroTalentDes.3001115",
+		"HeroID": 3001,
+		"ID": 3001115,
+		"Icon": "Trait_Icon_TianLin_1",
+		"LevelGroup": 7313,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.3001115",
+		"NodeType": 3,
+		"Slot": 15,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "瑞冬 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 3001112）",
+		"HeroID": 3001,
+		"ID": 3001116,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3001111
+		],
+		"Slot": 16,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 30
+			}
+		],
+		"Comment": "瑞冬 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 3001,
+		"ID": 3001121,
+		"LevelGroup": 7223,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3001111
+		],
+		"Slot": 21,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 30
+			}
+		],
+		"Comment": "瑞冬 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 3001,
+		"ID": 3001122,
+		"LevelGroup": 7223,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3001125
+		],
+		"Slot": 22,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "瑞冬 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 3001,
+		"ID": 3001123,
+		"LevelGroup": 7223,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3001122
+		],
+		"Slot": 23,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 40
+			}
+		],
+		"Comment": "瑞冬 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 3001,
+		"ID": 3001124,
+		"LevelGroup": 7223,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3001122
+		],
+		"Slot": 24,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8132_Talent_RydonSecondLook",
+		"Comment": "瑞冬 大天赋二「多看一眼」（谭晓峰 11-19 飞书第 353 行：目标生命低于 30% 时，葡萄藤的立即治疗量提高 50%）",
+		"Des": "HeroTalentDes.3001125",
+		"HeroID": 3001,
+		"ID": 3001125,
+		"Icon": "Trait_Icon_KanTou_1",
+		"LevelGroup": 7323,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.3001125",
+		"NodeType": 3,
+		"Slot": 25,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "瑞冬 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 3001111）",
+		"HeroID": 3001,
+		"ID": 3001126,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 26,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "伊格那 普攻「黛默之雾」（核心；伊格那专属等级组 7179，谭晓峰 11-19 飞书第 366–371 行）",
+		"HeroID": 3002,
+		"ID": 3002101,
+		"LevelGroup": 7179,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 1,
+		"Slot": 1
+	},
+	{
+		"Comment": "伊格那 小技能「恶作剧陷阱」（核心；伊格那专属等级组 7180，谭晓峰 11-19 飞书第 372–377 行）",
+		"HeroID": 3002,
+		"ID": 3002102,
+		"LevelGroup": 7180,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 2,
+		"Slot": 2
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "伊格那 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 3002,
+		"ID": 3002111,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 11,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 8
+			}
+		],
+		"Comment": "伊格那 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 3002,
+		"ID": 3002112,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3002115
+		],
+		"Slot": 12,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 10
+			}
+		],
+		"Comment": "伊格那 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 3002,
+		"ID": 3002113,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3002112
+		],
+		"Slot": 13,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "伊格那 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 3002,
+		"ID": 3002114,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3002112
+		],
+		"Slot": 14,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8133_Talent_IgnaDoubleTrap",
+		"Comment": "伊格那 大天赋一「双份陷阱」（谭晓峰 11-19 飞书第 378 行：同时在第二密集处再埋一个陷阱，效果一样）",
+		"Des": "HeroTalentDes.3002115",
+		"HeroID": 3002,
+		"ID": 3002115,
+		"Icon": "Trait_Icon_JiaZhu_2",
+		"LevelGroup": 7312,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.3002115",
+		"NodeType": 3,
+		"Slot": 15,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 8
+			}
+		],
+		"Comment": "伊格那 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 3002112）",
+		"HeroID": 3002,
+		"ID": 3002116,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3002111
+		],
+		"Slot": 16,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "伊格那 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 3002,
+		"ID": 3002121,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3002111
+		],
+		"Slot": 21,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 12
+			}
+		],
+		"Comment": "伊格那 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 3002,
+		"ID": 3002122,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3002125
+		],
+		"Slot": 22,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 40
+			}
+		],
+		"Comment": "伊格那 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 3002,
+		"ID": 3002123,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3002122
+		],
+		"Slot": 23,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 40
+			}
+		],
+		"Comment": "伊格那 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 3002,
+		"ID": 3002124,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3002122
+		],
+		"Slot": 24,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8134_Talent_IgnaStruggle",
+		"Comment": "伊格那 大天赋二「越挣扎越糟」（谭晓峰 11-19 飞书第 379 行：被陷阱减防的敌人 6 秒内每挨一次友方攻击防御再降 1%，最多再降 10%）",
+		"Des": "HeroTalentDes.3002125",
+		"HeroID": 3002,
+		"ID": 3002125,
+		"Icon": "Trait_Icon_QinShi_1",
+		"LevelGroup": 7322,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.3002125",
+		"NodeType": 3,
+		"Slot": 25,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "伊格那 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 3002111）",
+		"HeroID": 3002,
+		"ID": 3002126,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 26,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "皮皮 普攻「猫猫拳」（核心；皮皮专属等级组 7181，谭晓峰 11-19 飞书第 392–397 行）",
+		"HeroID": 3003,
+		"ID": 3003101,
+		"LevelGroup": 7181,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 1,
+		"Slot": 1
+	},
+	{
+		"Comment": "皮皮 小技能「彩色小球」（核心；11-19 新建小技能，皮皮专属等级组 7182，谭晓峰 11-19 飞书第 398–403 行）",
+		"HeroID": 3003,
+		"ID": 3003102,
+		"LevelGroup": 7182,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 2,
+		"Slot": 2
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "皮皮 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 3003,
+		"ID": 3003111,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 11,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 8
+			}
+		],
+		"Comment": "皮皮 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 3003,
+		"ID": 3003112,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3003115
+		],
+		"Slot": 12,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 10
+			}
+		],
+		"Comment": "皮皮 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 3003,
+		"ID": 3003113,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3003112
+		],
+		"Slot": 13,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "皮皮 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 3003,
+		"ID": 3003114,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3003112
+		],
+		"Slot": 14,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8135_Talent_PieceOneMore",
+		"Comment": "皮皮 大天赋一「再来一个」（谭晓峰 11-19 飞书第 404 行：彩色小球的增伤额外 +5%）",
+		"Des": "HeroTalentDes.3003115",
+		"HeroID": 3003,
+		"ID": 3003115,
+		"Icon": "Trait_Icon_JiaZhu_1",
+		"LevelGroup": 7312,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.3003115",
+		"NodeType": 3,
+		"Slot": 15,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 8
+			}
+		],
+		"Comment": "皮皮 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 3003112）",
+		"HeroID": 3003,
+		"ID": 3003116,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3003111
+		],
+		"Slot": 16,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "皮皮 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 3003,
+		"ID": 3003121,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3003111
+		],
+		"Slot": 21,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 12
+			}
+		],
+		"Comment": "皮皮 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 3003,
+		"ID": 3003122,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3003125
+		],
+		"Slot": 22,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 40
+			}
+		],
+		"Comment": "皮皮 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 3003,
+		"ID": 3003123,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3003122
+		],
+		"Slot": 23,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 40
+			}
+		],
+		"Comment": "皮皮 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 3003,
+		"ID": 3003124,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3003122
+		],
+		"Slot": 24,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8136_Talent_PieceOnCall",
+		"Comment": "皮皮 大天赋二「随叫随到」（谭晓峰 11-19 飞书第 405 行：彩色小球冷却 10→8 秒）",
+		"Des": "HeroTalentDes.3003125",
+		"HeroID": 3003,
+		"ID": 3003125,
+		"Icon": "Trait_Icon_ShanXing_1",
+		"LevelGroup": 7322,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.3003125",
+		"NodeType": 3,
+		"Slot": 25,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "皮皮 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 3003111）",
+		"HeroID": 3003,
+		"ID": 3003126,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 26,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "医疗5号 普攻「扫描针」（核心；医疗5号专属等级组 7183，谭晓峰 11-19 飞书第 418–423 行）",
+		"HeroID": 3004,
+		"ID": 3004101,
+		"LevelGroup": 7183,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 1,
+		"Slot": 1
+	},
+	{
+		"Comment": "医疗5号 小技能「身体扫描」（核心；11-19 新建小技能，医疗5号专属等级组 7184，谭晓峰 11-19 飞书第 424–429 行）",
+		"HeroID": 3004,
+		"ID": 3004102,
+		"LevelGroup": 7184,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 2,
+		"Slot": 2
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "急救5号 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 3004,
+		"ID": 3004111,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 11,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 20
+			}
+		],
+		"Comment": "急救5号 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 3004,
+		"ID": 3004112,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3004115
+		],
+		"Slot": 12,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 8,
+				"Val": 10
+			}
+		],
+		"Comment": "急救5号 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 3004,
+		"ID": 3004113,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3004112
+		],
+		"Slot": 13,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 30
+			}
+		],
+		"Comment": "急救5号 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 3004,
+		"ID": 3004114,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3004112
+		],
+		"Slot": 14,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8137_Talent_RtwDeepScan",
+		"Comment": "医疗5号 大天赋一「深度扫描」（谭晓峰 11-19 飞书第 430 行：身体扫描治疗量 +20%）",
+		"Des": "HeroTalentDes.3004115",
+		"HeroID": 3004,
+		"ID": 3004115,
+		"Icon": "Trait_Icon_KanTou_2",
+		"LevelGroup": 7311,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.3004115",
+		"NodeType": 3,
+		"Slot": 15,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 20
+			}
+		],
+		"Comment": "急救5号 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 3004112）",
+		"HeroID": 3004,
+		"ID": 3004116,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3004111
+		],
+		"Slot": 16,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 30
+			}
+		],
+		"Comment": "急救5号 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 3004,
+		"ID": 3004121,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3004111
+		],
+		"Slot": 21,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 30
+			}
+		],
+		"Comment": "急救5号 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 3004,
+		"ID": 3004122,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3004125
+		],
+		"Slot": 22,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 40
+			}
+		],
+		"Comment": "急救5号 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 3004,
+		"ID": 3004123,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3004122
+		],
+		"Slot": 23,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 40
+			}
+		],
+		"Comment": "急救5号 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 3004,
+		"ID": 3004124,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3004122
+		],
+		"Slot": 24,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8138_Talent_RtwOvertime",
+		"Comment": "医疗5号 大天赋二「加班巡诊」（谭晓峰 11-19 飞书第 431 行：身体扫描冷却 9→7 秒）",
+		"Des": "HeroTalentDes.3004125",
+		"HeroID": 3004,
+		"ID": 3004125,
+		"Icon": "Trait_Icon_YuHui_3",
+		"LevelGroup": 7321,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.3004125",
+		"NodeType": 3,
+		"Slot": 25,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "急救5号 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 3004111）",
+		"HeroID": 3004,
+		"ID": 3004126,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 26,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "防卫3号 普攻「重拳」（核心；防卫3号专属等级组 7185，谭晓峰 11-19 飞书第 444–449 行）",
+		"HeroID": 3005,
+		"ID": 3005101,
+		"LevelGroup": 7185,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 1,
+		"Slot": 1
+	},
+	{
+		"Comment": "防卫3号 小技能「防卫姿态」（核心；11-19 新建小技能，防卫3号专属等级组 7186，谭晓峰 11-19 飞书第 450–455 行）",
+		"HeroID": 3005,
+		"ID": 3005102,
+		"LevelGroup": 7186,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 2,
+		"Slot": 2
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "主战3号 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 3005,
+		"ID": 3005111,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 11,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 20
+			}
+		],
+		"Comment": "主战3号 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 3005,
+		"ID": 3005112,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3005115
+		],
+		"Slot": 12,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 8,
+				"Val": 10
+			}
+		],
+		"Comment": "主战3号 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 3005,
+		"ID": 3005113,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3005112
+		],
+		"Slot": 13,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 30
+			}
+		],
+		"Comment": "主战3号 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 3005,
+		"ID": 3005114,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3005112
+		],
+		"Slot": 14,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8139_Talent_KpwThickArmor",
+		"Comment": "防卫3号 大天赋一「加厚装甲」（谭晓峰 11-19 飞书第 456 行：护盾额外 +5 个百分点最大生命）",
+		"Des": "HeroTalentDes.3005115",
+		"HeroID": 3005,
+		"ID": 3005115,
+		"Icon": "Trait_Icon_JianRen_1",
+		"LevelGroup": 7311,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.3005115",
+		"NodeType": 3,
+		"Slot": 15,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 20
+			}
+		],
+		"Comment": "主战3号 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 3005112）",
+		"HeroID": 3005,
+		"ID": 3005116,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3005111
+		],
+		"Slot": 16,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 30
+			}
+		],
+		"Comment": "主战3号 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 3005,
+		"ID": 3005121,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3005111
+		],
+		"Slot": 21,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 30
+			}
+		],
+		"Comment": "主战3号 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 3005,
+		"ID": 3005122,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3005125
+		],
+		"Slot": 22,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 40
+			}
+		],
+		"Comment": "主战3号 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 3005,
+		"ID": 3005123,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3005122
+		],
+		"Slot": 23,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 40
+			}
+		],
+		"Comment": "主战3号 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 3005,
+		"ID": 3005124,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3005122
+		],
+		"Slot": 24,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8140_Talent_KpwQuickDeploy",
+		"Comment": "防卫3号 大天赋二「快速部署」（谭晓峰 11-19 飞书第 457 行：防卫姿态冷却 9→7 秒）",
+		"Des": "HeroTalentDes.3005125",
+		"HeroID": 3005,
+		"ID": 3005125,
+		"Icon": "Trait_Icon_FengLei_2",
+		"LevelGroup": 7321,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.3005125",
+		"NodeType": 3,
+		"Slot": 25,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "主战3号 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 3005111）",
+		"HeroID": 3005,
+		"ID": 3005126,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 26,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "安多尼 普攻「顺手一刀」（核心；安多尼专属等级组 7173，谭晓峰 11-19 飞书第 288–293 行）",
+		"HeroID": 3006,
+		"ID": 3006101,
+		"LevelGroup": 7173,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 1,
+		"Slot": 1
+	},
+	{
+		"Comment": "安多尼 小技能「万能包」（核心；安多尼专属等级组 7174，谭晓峰 11-19 飞书第 294–299 行：治疗 / 烟雾弹 / 降命中走主倍率，冰锥走次要倍率）",
+		"HeroID": 3006,
+		"ID": 3006102,
+		"LevelGroup": 7174,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 2,
+		"Slot": 2
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "安多尼 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 3006,
+		"ID": 3006111,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 11,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 20
+			}
+		],
+		"Comment": "安多尼 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 3006,
+		"ID": 3006112,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3006115
+		],
+		"Slot": 12,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 8,
+				"Val": 10
+			}
+		],
+		"Comment": "安多尼 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 3006,
+		"ID": 3006113,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3006112
+		],
+		"Slot": 13,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 30
+			}
+		],
+		"Comment": "安多尼 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 3006,
+		"ID": 3006114,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3006112
+		],
+		"Slot": 14,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8127_Talent_AndoniBogo",
+		"Comment": "安多尼 大天赋一「买一送一」（谭晓峰 11-19 飞书第 300 行：每次按顺序再多掏一样，效果 50%）",
+		"Des": "HeroTalentDes.3006115",
+		"HeroID": 3006,
+		"ID": 3006115,
+		"Icon": "Trait_Icon_JiaZhu_3",
+		"LevelGroup": 7311,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.3006115",
+		"NodeType": 3,
+		"Slot": 15,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 20
+			}
+		],
+		"Comment": "安多尼 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 3006112）",
+		"HeroID": 3006,
+		"ID": 3006116,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3006111
+		],
+		"Slot": 16,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 30
+			}
+		],
+		"Comment": "安多尼 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 3006,
+		"ID": 3006121,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3006111
+		],
+		"Slot": 21,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 30
+			}
+		],
+		"Comment": "安多尼 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 3006,
+		"ID": 3006122,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3006125
+		],
+		"Slot": 22,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 40
+			}
+		],
+		"Comment": "安多尼 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 3006,
+		"ID": 3006123,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3006122
+		],
+		"Slot": 23,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 40
+			}
+		],
+		"Comment": "安多尼 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 3006,
+		"ID": 3006124,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3006122
+		],
+		"Slot": 24,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8128_Talent_AndoniAfterSale",
+		"Comment": "安多尼 大天赋二「售后保障」（谭晓峰 11-19 飞书第 301 行：每次用万能包，安多尼获得攻击力 100% 的护盾，持续 4 秒）",
+		"Des": "HeroTalentDes.3006125",
+		"HeroID": 3006,
+		"ID": 3006125,
+		"Icon": "Trait_Icon_JianRen_2",
+		"LevelGroup": 7321,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.3006125",
+		"NodeType": 3,
+		"Slot": 25,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "安多尼 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 3006111）",
+		"HeroID": 3006,
+		"ID": 3006126,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 26,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "咏昼 普攻「秒针」（核心；咏昼专属等级组 7175，谭晓峰 11-19 飞书第 314–319 行）",
+		"HeroID": 3007,
+		"ID": 3007101,
+		"LevelGroup": 7175,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 1,
+		"Slot": 1
+	},
+	{
+		"Comment": "咏昼 小技能「拨快时针」（核心；咏昼专属等级组 7176，谭晓峰 11-19 飞书第 320–325 行：减冷却 1.5→3 秒走主倍率，回能 5→15 点走次要倍率）",
+		"HeroID": 3007,
+		"ID": 3007102,
+		"LevelGroup": 7176,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 2,
+		"Slot": 2
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "咏昼 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 3007,
+		"ID": 3007111,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 11,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "咏昼 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 3007,
+		"ID": 3007112,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3007115
+		],
+		"Slot": 12,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 10
+			}
+		],
+		"Comment": "咏昼 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 3007,
+		"ID": 3007113,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3007112
+		],
+		"Slot": 13,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "咏昼 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 3007,
+		"ID": 3007114,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3007112
+		],
+		"Slot": 14,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8129_Talent_OdayExtra",
+		"Comment": "咏昼 大天赋一「多拨一格」（谭晓峰 11-19 飞书第 326 行：再选一名友方，效果减半）",
+		"Des": "HeroTalentDes.3007115",
+		"HeroID": 3007,
+		"ID": 3007115,
+		"Icon": "Trait_Icon_ShanXing_3",
+		"LevelGroup": 7313,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.3007115",
+		"NodeType": 3,
+		"Slot": 15,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "咏昼 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 3007112）",
+		"HeroID": 3007,
+		"ID": 3007116,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3007111
+		],
+		"Slot": 16,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 30
+			}
+		],
+		"Comment": "咏昼 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 3007,
+		"ID": 3007121,
+		"LevelGroup": 7223,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3007111
+		],
+		"Slot": 21,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 30
+			}
+		],
+		"Comment": "咏昼 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 3007,
+		"ID": 3007122,
+		"LevelGroup": 7223,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3007125
+		],
+		"Slot": 22,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "咏昼 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 3007,
+		"ID": 3007123,
+		"LevelGroup": 7223,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3007122
+		],
+		"Slot": 23,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 40
+			}
+		],
+		"Comment": "咏昼 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 3007,
+		"ID": 3007124,
+		"LevelGroup": 7223,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			3007122
+		],
+		"Slot": 24,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8130_Talent_OdayOvertime",
+		"Comment": "咏昼 大天赋二「加班」（谭晓峰 11-19 飞书第 327 行：被拨快的友方 5 秒内靠攻击获得的能量提高 30%）",
+		"Des": "HeroTalentDes.3007125",
+		"HeroID": 3007,
+		"ID": 3007125,
+		"Icon": "Trait_Icon_FengLei_1",
+		"LevelGroup": 7323,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.3007125",
+		"NodeType": 3,
+		"Slot": 25,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "咏昼 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 3007111）",
+		"HeroID": 3007,
+		"ID": 3007126,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 26,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "瑟瓦尔 普攻「短刺」（核心；瑟瓦尔专属等级组 7171，谭晓峰 11-18 飞书第 262–267 行）",
+		"HeroID": 4001,
+		"ID": 4001101,
+		"LevelGroup": 7171,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 1,
+		"Slot": 1
+	},
+	{
+		"Comment": "瑟瓦尔 小技能「扑杀」（核心；瑟瓦尔专属等级组 7172，谭晓峰 11-18 飞书第 268–273 行）",
+		"HeroID": 4001,
+		"ID": 4001102,
+		"LevelGroup": 7172,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 2,
+		"Slot": 2
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "瑟瓦尔 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 4001,
+		"ID": 4001111,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 11,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 8
+			}
+		],
+		"Comment": "瑟瓦尔 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 4001,
+		"ID": 4001112,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4001115
+		],
+		"Slot": 12,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 10
+			}
+		],
+		"Comment": "瑟瓦尔 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 4001,
+		"ID": 4001113,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4001112
+		],
+		"Slot": 13,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "瑟瓦尔 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 4001,
+		"ID": 4001114,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4001112
+		],
+		"Slot": 14,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8125_Talent_ServalFinish",
+		"Comment": "瑟瓦尔 大天赋一「补刀」（谭晓峰 11-18 飞书第 274 行：扑杀时目标生命低于 30%，这一击伤害提高 50%）",
+		"Des": "HeroTalentDes.4001115",
+		"HeroID": 4001,
+		"ID": 4001115,
+		"Icon": "Trait_Icon_TongGui_3",
+		"LevelGroup": 7312,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.4001115",
+		"NodeType": 3,
+		"Slot": 15,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 8
+			}
+		],
+		"Comment": "瑟瓦尔 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 4001112）",
+		"HeroID": 4001,
+		"ID": 4001116,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4001111
+		],
+		"Slot": 16,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "瑟瓦尔 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 4001,
+		"ID": 4001121,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4001111
+		],
+		"Slot": 21,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 12
+			}
+		],
+		"Comment": "瑟瓦尔 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 4001,
+		"ID": 4001122,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4001125
+		],
+		"Slot": 22,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 40
+			}
+		],
+		"Comment": "瑟瓦尔 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 4001,
+		"ID": 4001123,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4001122
+		],
+		"Slot": 23,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 40
+			}
+		],
+		"Comment": "瑟瓦尔 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 4001,
+		"ID": 4001124,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4001122
+		],
+		"Slot": 24,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8126_Talent_ServalNext",
+		"Comment": "瑟瓦尔 大天赋二「下一个」（谭晓峰 11-18 飞书第 275 行：猎物死亡时，扑杀的剩余冷却立即减半）",
+		"Des": "HeroTalentDes.4001125",
+		"HeroID": 4001,
+		"ID": 4001125,
+		"Icon": "Trait_Icon_JinYu",
+		"LevelGroup": 7322,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.4001125",
+		"NodeType": 3,
+		"Slot": 25,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "瑟瓦尔 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 4001111）",
+		"HeroID": 4001,
+		"ID": 4001126,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 26,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "奥普雷 普攻「喊话」（核心；奥普雷专属等级组 7163，谭晓峰 11-18 飞书第 158–163 行）",
+		"HeroID": 4002,
+		"ID": 4002101,
+		"LevelGroup": 7163,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 1,
+		"Slot": 1
+	},
+	{
+		"Comment": "奥普雷 小技能「战术通讯」（核心；奥普雷专属等级组 7164，谭晓峰 11-18 飞书第 164–169 行）",
+		"HeroID": 4002,
+		"ID": 4002102,
+		"LevelGroup": 7164,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 2,
+		"Slot": 2
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "奥普雷 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 4002,
+		"ID": 4002111,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 11,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "奥普雷 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 4002,
+		"ID": 4002112,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4002115
+		],
+		"Slot": 12,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 10
+			}
+		],
+		"Comment": "奥普雷 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 4002,
+		"ID": 4002113,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4002112
+		],
+		"Slot": 13,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "奥普雷 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 4002,
+		"ID": 4002114,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4002112
+		],
+		"Slot": 14,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8117_Talent_OprayConference",
+		"Comment": "奥普雷 大天赋一「多方通话」（谭晓峰 11-18 飞书第 170 行：连线人数从 2 人增加到 3 人）",
+		"Des": "HeroTalentDes.4002115",
+		"HeroID": 4002,
+		"ID": 4002115,
+		"Icon": "Trait_Icon_WanSheng_2",
+		"LevelGroup": 7313,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.4002115",
+		"NodeType": 3,
+		"Slot": 15,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "奥普雷 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 4002112）",
+		"HeroID": 4002,
+		"ID": 4002116,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4002111
+		],
+		"Slot": 16,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 30
+			}
+		],
+		"Comment": "奥普雷 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 4002,
+		"ID": 4002121,
+		"LevelGroup": 7223,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4002111
+		],
+		"Slot": 21,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 30
+			}
+		],
+		"Comment": "奥普雷 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 4002,
+		"ID": 4002122,
+		"LevelGroup": 7223,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4002125
+		],
+		"Slot": 22,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "奥普雷 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 4002,
+		"ID": 4002123,
+		"LevelGroup": 7223,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4002122
+		],
+		"Slot": 23,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 40
+			}
+		],
+		"Comment": "奥普雷 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 4002,
+		"ID": 4002124,
+		"LevelGroup": 7223,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4002122
+		],
+		"Slot": 24,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8118_Talent_OprayIntel",
+		"Comment": "奥普雷 大天赋二「精准情报」（谭晓峰 11-18 飞书第 171 行：被连线的友方暴击率也提高 15%）",
+		"Des": "HeroTalentDes.4002125",
+		"HeroID": 4002,
+		"ID": 4002125,
+		"Icon": "Trait_Icon_KanTou_3",
+		"LevelGroup": 7323,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.4002125",
+		"NodeType": 3,
+		"Slot": 25,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "奥普雷 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 4002111）",
+		"HeroID": 4002,
+		"ID": 4002126,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 26,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "海冥 普攻「麻醉针」（核心；海冥专属等级组 7165，谭晓峰 11-18 飞书第 184–189 行）",
+		"HeroID": 4003,
+		"ID": 4003101,
+		"LevelGroup": 7165,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 1,
+		"Slot": 1
+	},
+	{
+		"Comment": "海冥 小技能「急救包」（核心；海冥专属等级组 7166，谭晓峰 11-18 飞书第 190–195 行）",
+		"HeroID": 4003,
+		"ID": 4003102,
+		"LevelGroup": 7166,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 2,
+		"Slot": 2
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "海冥 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 4003,
+		"ID": 4003111,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 11,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 20
+			}
+		],
+		"Comment": "海冥 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 4003,
+		"ID": 4003112,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4003115
+		],
+		"Slot": 12,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 8,
+				"Val": 10
+			}
+		],
+		"Comment": "海冥 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 4003,
+		"ID": 4003113,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4003112
+		],
+		"Slot": 13,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 30
+			}
+		],
+		"Comment": "海冥 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 4003,
+		"ID": 4003114,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4003112
+		],
+		"Slot": 14,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8119_Talent_HemingUrgent",
+		"Comment": "海冥 大天赋一「加急处理」（谭晓峰 11-18 飞书第 196 行：同时给生命第二低的友方也丢一个急救包）",
+		"Des": "HeroTalentDes.4003115",
+		"HeroID": 4003,
+		"ID": 4003115,
+		"Icon": "Trait_Icon_TianLin_2",
+		"LevelGroup": 7311,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.4003115",
+		"NodeType": 3,
+		"Slot": 15,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 20
+			}
+		],
+		"Comment": "海冥 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 4003112）",
+		"HeroID": 4003,
+		"ID": 4003116,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4003111
+		],
+		"Slot": 16,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 30
+			}
+		],
+		"Comment": "海冥 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 4003,
+		"ID": 4003121,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4003111
+		],
+		"Slot": 21,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 30
+			}
+		],
+		"Comment": "海冥 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 4003,
+		"ID": 4003122,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4003125
+		],
+		"Slot": 22,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 40
+			}
+		],
+		"Comment": "海冥 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 4003,
+		"ID": 4003123,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4003122
+		],
+		"Slot": 23,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 40
+			}
+		],
+		"Comment": "海冥 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 4003,
+		"ID": 4003124,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4003122
+		],
+		"Slot": 24,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8120_Talent_HemingPostOp",
+		"Comment": "海冥 大天赋二「术后保护」（谭晓峰 11-18 飞书第 197 行：被急救包奶到的友方获得攻击力 100% 的护盾，持续 5 秒）",
+		"Des": "HeroTalentDes.4003125",
+		"HeroID": 4003,
+		"ID": 4003125,
+		"Icon": "Trait_Icon_JianRen_3",
+		"LevelGroup": 7321,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.4003125",
+		"NodeType": 3,
+		"Slot": 25,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "海冥 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 4003111）",
+		"HeroID": 4003,
+		"ID": 4003126,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 26,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "流烽 普攻「双拳」（核心；流烽专属等级组 7161，谭晓峰 11-18 飞书第 132–137 行）",
+		"HeroID": 4004,
+		"ID": 4004101,
+		"LevelGroup": 7161,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 1,
+		"Slot": 1
+	},
+	{
+		"Comment": "流烽 小技能「龙跃」（核心；流烽专属等级组 7162，谭晓峰 11-18 飞书第 138–143 行）",
+		"HeroID": 4004,
+		"ID": 4004102,
+		"LevelGroup": 7162,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 2,
+		"Slot": 2
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "流烽 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 4004,
+		"ID": 4004111,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 11,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 20
+			}
+		],
+		"Comment": "流烽 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 4004,
+		"ID": 4004112,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4004115
+		],
+		"Slot": 12,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 8,
+				"Val": 10
+			}
+		],
+		"Comment": "流烽 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 4004,
+		"ID": 4004113,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4004112
+		],
+		"Slot": 13,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 30
+			}
+		],
+		"Comment": "流烽 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 4004,
+		"ID": 4004114,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4004112
+		],
+		"Slot": 14,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8115_Talent_LiufengHeavySlam",
+		"Comment": "流烽 大天赋一「烈焰重砸」（谭晓峰 11-18 飞书第 144 行：龙跃加的灼烧从 1 层变成 2 层）",
+		"Des": "HeroTalentDes.4004115",
+		"HeroID": 4004,
+		"ID": 4004115,
+		"Icon": "Trait_Icon_ZhuoRe_2",
+		"LevelGroup": 7311,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.4004115",
+		"NodeType": 3,
+		"Slot": 15,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 20
+			}
+		],
+		"Comment": "流烽 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 4004112）",
+		"HeroID": 4004,
+		"ID": 4004116,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4004111
+		],
+		"Slot": 16,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 30
+			}
+		],
+		"Comment": "流烽 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 4004,
+		"ID": 4004121,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4004111
+		],
+		"Slot": 21,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 30
+			}
+		],
+		"Comment": "流烽 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 4004,
+		"ID": 4004122,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4004125
+		],
+		"Slot": 22,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 40
+			}
+		],
+		"Comment": "流烽 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 4004,
+		"ID": 4004123,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4004122
+		],
+		"Slot": 23,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 40
+			}
+		],
+		"Comment": "流烽 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 4004,
+		"ID": 4004124,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4004122
+		],
+		"Slot": 24,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8116_Talent_LiufengLoot",
+		"Comment": "流烽 大天赋二「趁火打劫」（谭晓峰 11-18 飞书第 145 行：对灼烧目标造成伤害提高 20%；飞书名字空，主会话补名待确认）",
+		"Des": "HeroTalentDes.4004125",
+		"HeroID": 4004,
+		"ID": 4004125,
+		"Icon": "Trait_Icon_DmgUp",
+		"LevelGroup": 7321,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.4004125",
+		"NodeType": 3,
+		"Slot": 25,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "流烽 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 4004111）",
+		"HeroID": 4004,
+		"ID": 4004126,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 26,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "莱蒙 普攻「批注」（核心；莱蒙专属等级组 7167，谭晓峰 11-18 飞书第 210–215 行）",
+		"HeroID": 4005,
+		"ID": 4005101,
+		"LevelGroup": 7167,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 1,
+		"Slot": 1
+	},
+	{
+		"Comment": "莱蒙 小技能「一片柠檬」（核心；莱蒙专属等级组 7168，谭晓峰 11-18 飞书第 216–221 行：增伤 10→20% 走次要倍率）",
+		"HeroID": 4005,
+		"ID": 4005102,
+		"LevelGroup": 7168,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 2,
+		"Slot": 2
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "莱蒙 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 4005,
+		"ID": 4005111,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 11,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 20
+			}
+		],
+		"Comment": "莱蒙 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 4005,
+		"ID": 4005112,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4005115
+		],
+		"Slot": 12,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 8,
+				"Val": 10
+			}
+		],
+		"Comment": "莱蒙 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 4005,
+		"ID": 4005113,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4005112
+		],
+		"Slot": 13,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 30
+			}
+		],
+		"Comment": "莱蒙 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 4005,
+		"ID": 4005114,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4005112
+		],
+		"Slot": 14,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8121_Talent_LaimontDouble",
+		"Comment": "莱蒙 大天赋一「双份柠檬」（谭晓峰 11-18 飞书第 222 行：一片柠檬每次最多驱散 2 个）",
+		"Des": "HeroTalentDes.4005115",
+		"HeroID": 4005,
+		"ID": 4005115,
+		"Icon": "Trait_Icon_NiePan_1",
+		"LevelGroup": 7311,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.4005115",
+		"NodeType": 3,
+		"Slot": 15,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 20
+			}
+		],
+		"Comment": "莱蒙 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 4005112）",
+		"HeroID": 4005,
+		"ID": 4005116,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4005111
+		],
+		"Slot": 16,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 30
+			}
+		],
+		"Comment": "莱蒙 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 4005,
+		"ID": 4005121,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4005111
+		],
+		"Slot": 21,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 30
+			}
+		],
+		"Comment": "莱蒙 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 4005,
+		"ID": 4005122,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4005125
+		],
+		"Slot": 22,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 40
+			}
+		],
+		"Comment": "莱蒙 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 4005,
+		"ID": 4005123,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4005122
+		],
+		"Slot": 23,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 40
+			}
+		],
+		"Comment": "莱蒙 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 4005,
+		"ID": 4005124,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4005122
+		],
+		"Slot": 24,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8122_Talent_LaimontRefresh",
+		"Comment": "莱蒙 大天赋二「酸味提神」（谭晓峰 11-18 飞书第 223 行：驱散到控制类效果时，目标的小技能冷却立即减少 2 秒）",
+		"Des": "HeroTalentDes.4005125",
+		"HeroID": 4005,
+		"ID": 4005125,
+		"Icon": "Trait_Icon_ChaoYi_1",
+		"LevelGroup": 7321,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.4005125",
+		"NodeType": 3,
+		"Slot": 25,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "莱蒙 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 4005111）",
+		"HeroID": 4005,
+		"ID": 4005126,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 26,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "约书亚 普攻「玻璃珠」（核心；约书亚专属等级组 7169，谭晓峰 11-18 飞书第 236–241 行）",
+		"HeroID": 4006,
+		"ID": 4006101,
+		"LevelGroup": 7169,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 1,
+		"Slot": 1
+	},
+	{
+		"Comment": "约书亚 小技能「水炸弹」（核心；约书亚专属等级组 7170，谭晓峰 11-18 飞书第 242–247 行）",
+		"HeroID": 4006,
+		"ID": 4006102,
+		"LevelGroup": 7170,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 2,
+		"Slot": 2
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "约书亚 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 4006,
+		"ID": 4006111,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 11,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 8
+			}
+		],
+		"Comment": "约书亚 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 4006,
+		"ID": 4006112,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4006115
+		],
+		"Slot": 12,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 10
+			}
+		],
+		"Comment": "约书亚 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 4006,
+		"ID": 4006113,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4006112
+		],
+		"Slot": 13,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "约书亚 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 4006,
+		"ID": 4006114,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4006112
+		],
+		"Slot": 14,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8123_Talent_JoshuaNote",
+		"Comment": "约书亚 大天赋一「顺便记一下」（谭晓峰 11-18 飞书第 248 行：水炸弹每颗命中附加的「备忘」从 1 层变成 2 层）",
+		"Des": "HeroTalentDes.4006115",
+		"HeroID": 4006,
+		"ID": 4006115,
+		"Icon": "Trait_Icon_ChaoYi_3",
+		"LevelGroup": 7312,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.4006115",
+		"NodeType": 3,
+		"Slot": 15,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 8
+			}
+		],
+		"Comment": "约书亚 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 4006112）",
+		"HeroID": 4006,
+		"ID": 4006116,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4006111
+		],
+		"Slot": 16,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "约书亚 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 4006,
+		"ID": 4006121,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4006111
+		],
+		"Slot": 21,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 12
+			}
+		],
+		"Comment": "约书亚 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 4006,
+		"ID": 4006122,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4006125
+		],
+		"Slot": 22,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 40
+			}
+		],
+		"Comment": "约书亚 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 4006,
+		"ID": 4006123,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4006122
+		],
+		"Slot": 23,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 40
+			}
+		],
+		"Comment": "约书亚 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 4006,
+		"ID": 4006124,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			4006122
+		],
+		"Slot": 24,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8124_Talent_JoshuaBlast",
+		"Comment": "约书亚 大天赋二「一起炸上天」（谭晓峰 11-18 飞书第 249 行：被水炸弹击杀的敌人原地再爆一次，半径 2.5 码攻击力 50%，不连锁）",
+		"Des": "HeroTalentDes.4006125",
+		"HeroID": 4006,
+		"ID": 4006125,
+		"Icon": "Trait_Icon_TongGui_1",
+		"LevelGroup": 7322,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.4006125",
+		"NodeType": 3,
+		"Slot": 25,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "约书亚 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 4006111）",
+		"HeroID": 4006,
+		"ID": 4006126,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 26,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "零 普攻（核心）",
+		"HeroID": 5001,
+		"ID": 5001101,
+		"LevelGroup": 7151,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 1,
+		"Slot": 1
+	},
+	{
+		"Comment": "零 小技能（核心）",
+		"HeroID": 5001,
+		"ID": 5001102,
+		"LevelGroup": 7152,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 2,
+		"Slot": 2
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "零 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5001,
+		"ID": 5001111,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 11,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 8
+			}
+		],
+		"Comment": "零 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5001,
+		"ID": 5001112,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5001115
+		],
+		"Slot": 12,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 10
+			}
+		],
+		"Comment": "零 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5001,
+		"ID": 5001113,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5001112
+		],
+		"Slot": 13,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "零 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5001,
+		"ID": 5001114,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5001112
+		],
+		"Slot": 14,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8105_Talent_ZeroCrystalMark",
+		"Comment": "零 大天赋一「赤晶印记」（谭晓峰 11-17 设计表：小技能每次命中给敌人 1 层印记，最多 3 层、8 秒；大招对带印记敌人每层伤害 +10%）",
+		"Des": "HeroTalentDes.5001115",
+		"HeroID": 5001,
+		"ID": 5001115,
+		"Icon": "Trait_Icon_QinShi_2",
+		"LevelGroup": 7312,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.5001115",
+		"NodeType": 3,
+		"Slot": 15,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 8
+			}
+		],
+		"Comment": "零 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 5001112）",
+		"HeroID": 5001,
+		"ID": 5001116,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5001111
+		],
+		"Slot": 16,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "零 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5001,
+		"ID": 5001121,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5001111
+		],
+		"Slot": 21,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 12
+			}
+		],
+		"Comment": "零 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5001,
+		"ID": 5001122,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5001125
+		],
+		"Slot": 22,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 40
+			}
+		],
+		"Comment": "零 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5001,
+		"ID": 5001123,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5001122
+		],
+		"Slot": 23,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 40
+			}
+		],
+		"Comment": "零 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5001,
+		"ID": 5001124,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5001122
+		],
+		"Slot": 24,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8106_Talent_ZeroResonanceCharge",
+		"Comment": "零 大天赋二「共鸣充能」（谭晓峰 11-17 设计表：小技能每命中 1 个敌人回 2 点大招能量，每次施放最多 6 点）",
+		"Des": "HeroTalentDes.5001125",
+		"HeroID": 5001,
+		"ID": 5001125,
+		"Icon": "Trait_Icon_WanSheng_3",
+		"LevelGroup": 7322,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.5001125",
+		"NodeType": 3,
+		"Slot": 25,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "零 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 5001111）",
+		"HeroID": 5001,
+		"ID": 5001126,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 26,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "利齿 普攻「亮爪」（核心；利齿专属等级组 7155，谭晓峰 11-18 飞书第 54–59 行：自身防御 100%→150%）",
+		"HeroID": 5002,
+		"ID": 5002101,
+		"LevelGroup": 7155,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 1,
+		"Slot": 1
+	},
+	{
+		"Comment": "利齿 小技能「连痕断迹」（核心；利齿专属等级组 7156，谭晓峰 11-18 飞书第 60–65 行：4 段 × 自身防御 45%→75%）",
+		"HeroID": 5002,
+		"ID": 5002102,
+		"LevelGroup": 7156,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 2,
+		"Slot": 2
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "利齿 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 5002,
+		"ID": 5002111,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 11,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 20
+			}
+		],
+		"Comment": "利齿 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 5002,
+		"ID": 5002112,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5002115
+		],
+		"Slot": 12,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 8,
+				"Val": 10
+			}
+		],
+		"Comment": "利齿 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 5002,
+		"ID": 5002113,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5002112
+		],
+		"Slot": 13,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 30
+			}
+		],
+		"Comment": "利齿 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 5002,
+		"ID": 5002114,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5002112
+		],
+		"Slot": 14,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8109_Talent_FangHunt",
+		"Comment": "利齿 大天赋一「围猎」（谭晓峰 11-18 飞书第 66 行：连痕断迹最后一击震开地面，同时嘲讽目标周围 3 码内所有敌人 4 秒）",
+		"Des": "HeroTalentDes.5002115",
+		"HeroID": 5002,
+		"ID": 5002115,
+		"Icon": "Trait_Icon_NiePan_3",
+		"LevelGroup": 7311,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.5002115",
+		"NodeType": 3,
+		"Slot": 15,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 20
+			}
+		],
+		"Comment": "利齿 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 5002112）",
+		"HeroID": 5002,
+		"ID": 5002116,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5002111
+		],
+		"Slot": 16,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 30
+			}
+		],
+		"Comment": "利齿 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 5002,
+		"ID": 5002121,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5002111
+		],
+		"Slot": 21,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 30
+			}
+		],
+		"Comment": "利齿 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 5002,
+		"ID": 5002122,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5002125
+		],
+		"Slot": 22,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 40
+			}
+		],
+		"Comment": "利齿 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 5002,
+		"ID": 5002123,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5002122
+		],
+		"Slot": 23,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 40
+			}
+		],
+		"Comment": "利齿 小天赋（形状 B；待数值策划填写）",
+		"HeroID": 5002,
+		"ID": 5002124,
+		"LevelGroup": 7221,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5002122
+		],
+		"Slot": 24,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8110_Talent_FangBloodMark",
+		"Comment": "利齿 大天赋二「噬血印记」（谭晓峰 11-18 飞书第 67 行：被利齿嘲讽的敌人，造成伤害的 20% 转为治疗利齿）",
+		"Des": "HeroTalentDes.5002125",
+		"HeroID": 5002,
+		"ID": 5002125,
+		"Icon": "Trait_Icon_ShaXue_2",
+		"LevelGroup": 7321,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.5002125",
+		"NodeType": 3,
+		"Slot": 25,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "利齿 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 5002111）",
+		"HeroID": 5002,
+		"ID": 5002126,
+		"LevelGroup": 7211,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 26,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "萨卡多 普攻「光弹」（核心；萨卡多专属等级组 7153，谭晓峰 11-17 设计表：75%→125%）",
+		"HeroID": 5003,
+		"ID": 5003101,
+		"LevelGroup": 7153,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 1,
+		"Slot": 1
+	},
+	{
+		"Comment": "萨卡多 小技能「临床处方」（核心；萨卡多专属等级组 7154，谭晓峰 11-17 设计表：治疗 70%→120%）",
+		"HeroID": 5003,
+		"ID": 5003102,
+		"LevelGroup": 7154,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 2,
+		"Slot": 2
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "萨卡多 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 5003,
+		"ID": 5003111,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 11,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "萨卡多 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 5003,
+		"ID": 5003112,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5003115
+		],
+		"Slot": 12,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 10
+			}
+		],
+		"Comment": "萨卡多 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 5003,
+		"ID": 5003113,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5003112
+		],
+		"Slot": 13,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "萨卡多 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 5003,
+		"ID": 5003114,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5003112
+		],
+		"Slot": 14,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8107_Talent_SacadorDoseUp",
+		"Comment": "萨卡多 大天赋一「加大剂量」（谭晓峰 11-17 设计表 / 飞书第 40 行：临床处方的治疗量提高 20%）",
+		"Des": "HeroTalentDes.5003115",
+		"HeroID": 5003,
+		"ID": 5003115,
+		"Icon": "Trait_Icon_Heal",
+		"LevelGroup": 7313,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.5003115",
+		"NodeType": 3,
+		"Slot": 15,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "萨卡多 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 5003112）",
+		"HeroID": 5003,
+		"ID": 5003116,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5003111
+		],
+		"Slot": 16,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 30
+			}
+		],
+		"Comment": "萨卡多 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 5003,
+		"ID": 5003121,
+		"LevelGroup": 7223,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5003111
+		],
+		"Slot": 21,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 30
+			}
+		],
+		"Comment": "萨卡多 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 5003,
+		"ID": 5003122,
+		"LevelGroup": 7223,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5003125
+		],
+		"Slot": 22,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "萨卡多 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 5003,
+		"ID": 5003123,
+		"LevelGroup": 7223,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5003122
+		],
+		"Slot": 23,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 40
+			}
+		],
+		"Comment": "萨卡多 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 5003,
+		"ID": 5003124,
+		"LevelGroup": 7223,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5003122
+		],
+		"Slot": 24,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8108_Talent_SacadorCourse",
+		"Comment": "萨卡多 大天赋二「疗程」（谭晓峰 11-17 设计表 / 飞书第 41 行：被临床处方治疗的友方 5 秒内每秒再恢复攻击力 10% 的生命）",
+		"Des": "HeroTalentDes.5003125",
+		"HeroID": 5003,
+		"ID": 5003125,
+		"Icon": "Trait_Icon_YuHui_1",
+		"LevelGroup": 7323,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.5003125",
+		"NodeType": 3,
+		"Slot": 25,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "萨卡多 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 5003111）",
+		"HeroID": 5003,
+		"ID": 5003126,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 26,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "西维林 普攻「应召」（核心；二测版，专属等级组 7191，谭晓峰 11-19 飞书第 549–554 行）",
+		"HeroID": 5004,
+		"ID": 5004101,
+		"LevelGroup": 7191,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 1,
+		"Slot": 1
+	},
+	{
+		"Comment": "西维林 小技能「绯色迷局」（核心；二测版，专属等级组 7192，谭晓峰 11-19 飞书第 555–560 行：血弹走主倍率，血爆走次要倍率）",
+		"HeroID": 5004,
+		"ID": 5004102,
+		"LevelGroup": 7192,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 2,
+		"Slot": 2
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "西维林 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 5004,
+		"ID": 5004111,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 11,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "西维林 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 5004,
+		"ID": 5004112,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5004115
+		],
+		"Slot": 12,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 10
+			}
+		],
+		"Comment": "西维林 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 5004,
+		"ID": 5004113,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5004112
+		],
+		"Slot": 13,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "西维林 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 5004,
+		"ID": 5004114,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5004112
+		],
+		"Slot": 14,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8145_Talent_SevStarBurst",
+		"Comment": "西维林 大天赋一「绯色迷局·焰」（谭晓峰 11-19 飞书第 561 行：血爆 3→4 码，星形大爆炸）",
+		"Des": "HeroTalentDes.5004115",
+		"HeroID": 5004,
+		"ID": 5004115,
+		"Icon": "Trait_Icon_KuangXiang_3",
+		"LevelGroup": 7313,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.5004115",
+		"NodeType": 3,
+		"Slot": 15,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "西维林 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 5004112）",
+		"HeroID": 5004,
+		"ID": 5004116,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5004111
+		],
+		"Slot": 16,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 30
+			}
+		],
+		"Comment": "西维林 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 5004,
+		"ID": 5004121,
+		"LevelGroup": 7223,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5004111
+		],
+		"Slot": 21,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 30
+			}
+		],
+		"Comment": "西维林 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 5004,
+		"ID": 5004122,
+		"LevelGroup": 7223,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5004125
+		],
+		"Slot": 22,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "西维林 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 5004,
+		"ID": 5004123,
+		"LevelGroup": 7223,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5004122
+		],
+		"Slot": 23,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 40
+			}
+		],
+		"Comment": "西维林 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 5004,
+		"ID": 5004124,
+		"LevelGroup": 7223,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5004122
+		],
+		"Slot": 24,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8146_Talent_SevQuick",
+		"Comment": "西维林 大天赋二「绯色迷局·焱」（谭晓峰 11-19 飞书第 562 行：施法 4.4→2.7 秒，每次点燃 2 层血焰）",
+		"Des": "HeroTalentDes.5004125",
+		"HeroID": 5004,
+		"ID": 5004125,
+		"Icon": "Trait_Icon_ZhuoRe_3",
+		"LevelGroup": 7323,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.5004125",
+		"NodeType": 3,
+		"Slot": 25,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "西维林 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 5004111）",
+		"HeroID": 5004,
+		"ID": 5004126,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 26,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "蝎 普攻「尾针」（核心；蝎专属等级组 7159，谭晓峰 11-18 飞书第 80–85 行：攻击力 75%→125%）",
+		"HeroID": 5005,
+		"ID": 5005101,
+		"LevelGroup": 7159,
+		"MaxLevel": 6,
+		"NameEn": "HeroTalentNameEn.5005101",
+		"NodeType": 1,
+		"SkillSlot": 1,
+		"Slot": 1
+	},
+	{
+		"Comment": "蝎 小技能「毒幕迷离」（核心；蝎专属等级组 7160，谭晓峰 11-18 飞书第 86–91 行：攻击力 100%→150%）",
+		"HeroID": 5005,
+		"ID": 5005102,
+		"LevelGroup": 7160,
+		"MaxLevel": 6,
+		"NameEn": "HeroTalentNameEn.5005102",
+		"NodeType": 1,
+		"SkillSlot": 2,
+		"Slot": 2
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "蝎 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5005,
+		"ID": 5005111,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 11,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 8
+			}
+		],
+		"Comment": "蝎 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5005,
+		"ID": 5005112,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5005115
+		],
+		"Slot": 12,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 10
+			}
+		],
+		"Comment": "蝎 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5005,
+		"ID": 5005113,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5005112
+		],
+		"Slot": 13,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "蝎 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5005,
+		"ID": 5005114,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5005112
+		],
+		"Slot": 14,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8113_Talent_ScorpionConcentrate",
+		"Comment": "蝎 大天赋一「浓缩配方」（谭晓峰 11-18 飞书第 92 行：中毒最多叠 3 层，每次施加叠 1 层并刷新持续时间）",
+		"Des": "HeroTalentDes.5005115",
+		"HeroID": 5005,
+		"ID": 5005115,
+		"Icon": "Trait_Icon_ChaoYi_2",
+		"LevelGroup": 7312,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.5005115",
+		"NodeType": 3,
+		"Slot": 15,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 8
+			}
+		],
+		"Comment": "蝎 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 5005112）",
+		"HeroID": 5005,
+		"ID": 5005116,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5005111
+		],
+		"Slot": 16,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "蝎 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5005,
+		"ID": 5005121,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5005111
+		],
+		"Slot": 21,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 12
+			}
+		],
+		"Comment": "蝎 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5005,
+		"ID": 5005122,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5005125
+		],
+		"Slot": 22,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 40
+			}
+		],
+		"Comment": "蝎 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5005,
+		"ID": 5005123,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5005122
+		],
+		"Slot": 23,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 40
+			}
+		],
+		"Comment": "蝎 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5005,
+		"ID": 5005124,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5005122
+		],
+		"Slot": 24,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8114_Talent_ScorpionMarrow",
+		"Comment": "蝎 大天赋二「毒入骨髓」（谭晓峰 11-18 飞书第 93 行：对中毒目标造成伤害提高 20%；飞书名字空，主会话补名待确认）",
+		"Des": "HeroTalentDes.5005125",
+		"HeroID": 5005,
+		"ID": 5005125,
+		"Icon": "Trait_Icon_QinShi_3",
+		"LevelGroup": 7322,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.5005125",
+		"NodeType": 3,
+		"Slot": 25,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "蝎 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 5005111）",
+		"HeroID": 5005,
+		"ID": 5005126,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 26,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "AXE 普攻「战斧劈砍」（核心；AXE 专属等级组 7187，谭晓峰 11-19 飞书第 479–484 行：伤害走主倍率，扫弦走次要倍率）",
+		"HeroID": 5006,
+		"ID": 5006101,
+		"LevelGroup": 7187,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 1,
+		"Slot": 1
+	},
+	{
+		"Comment": "AXE 小技能「英雄登场」（核心；AXE 专属等级组 7188，谭晓峰 11-19 飞书第 485–490 行）",
+		"HeroID": 5006,
+		"ID": 5006102,
+		"LevelGroup": 7188,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 2,
+		"Slot": 2
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "AXE 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5006,
+		"ID": 5006111,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 11,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 8
+			}
+		],
+		"Comment": "AXE 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5006,
+		"ID": 5006112,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5006115
+		],
+		"Slot": 12,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 10
+			}
+		],
+		"Comment": "AXE 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5006,
+		"ID": 5006113,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5006112
+		],
+		"Slot": 13,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "AXE 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5006,
+		"ID": 5006114,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5006112
+		],
+		"Slot": 14,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8141_Talent_AxeCatchphrase",
+		"Comment": "AXE 大天赋一「招牌台词」（谭晓峰 11-19 飞书第 491 行：嘲讽期间自身受到伤害 -20%）",
+		"Des": "HeroTalentDes.5006115",
+		"HeroID": 5006,
+		"ID": 5006115,
+		"Icon": "Trait_Icon_DmgTakenDown",
+		"LevelGroup": 7312,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.5006115",
+		"NodeType": 3,
+		"Slot": 15,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 8
+			}
+		],
+		"Comment": "AXE 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 5006112）",
+		"HeroID": 5006,
+		"ID": 5006116,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5006111
+		],
+		"Slot": 16,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "AXE 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5006,
+		"ID": 5006121,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5006111
+		],
+		"Slot": 21,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 12
+			}
+		],
+		"Comment": "AXE 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5006,
+		"ID": 5006122,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5006125
+		],
+		"Slot": 22,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 40
+			}
+		],
+		"Comment": "AXE 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5006,
+		"ID": 5006123,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5006122
+		],
+		"Slot": 23,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 40
+			}
+		],
+		"Comment": "AXE 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5006,
+		"ID": 5006124,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5006122
+		],
+		"Slot": 24,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8142_Talent_AxeBlueCounter",
+		"Comment": "AXE 大天赋二「电蓝反击」（谭晓峰 11-19 飞书第 492 行：嘲讽期间每挨 1 次打，反弹自身最大生命 5%）",
+		"Des": "HeroTalentDes.5006125",
+		"HeroID": 5006,
+		"ID": 5006125,
+		"Icon": "Trait_Icon_FengLei_3",
+		"LevelGroup": 7322,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.5006125",
+		"NodeType": 3,
+		"Slot": 25,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "AXE 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 5006111）",
+		"HeroID": 5006,
+		"ID": 5006126,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 26,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "弹痕 普攻「教训」（核心；弹痕专属等级组 7157，谭晓峰 11-18 飞书第 101–106 行：攻击力 75%→125%）",
+		"HeroID": 5007,
+		"ID": 5007101,
+		"LevelGroup": 7157,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 1,
+		"Slot": 1
+	},
+	{
+		"Comment": "弹痕 小技能「不良的忠告」（核心；弹痕专属等级组 7158，谭晓峰 11-18 飞书第 107–112 行：攻击力 100%→150%）",
+		"HeroID": 5007,
+		"ID": 5007102,
+		"LevelGroup": 7158,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 2,
+		"Slot": 2
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "弹痕 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5007,
+		"ID": 5007111,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 11,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 8
+			}
+		],
+		"Comment": "弹痕 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5007,
+		"ID": 5007112,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5007115
+		],
+		"Slot": 12,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 10
+			}
+		],
+		"Comment": "弹痕 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5007,
+		"ID": 5007113,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5007112
+		],
+		"Slot": 13,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "弹痕 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5007,
+		"ID": 5007114,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5007112
+		],
+		"Slot": 14,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8111_Talent_RicochetGangUp",
+		"Comment": "弹痕 大天赋一「围殴」（谭晓峰 11-18 飞书第 113 行：弹痕对被嘲讽的敌人造成的伤害提高 25%）",
+		"Des": "HeroTalentDes.5007115",
+		"HeroID": 5007,
+		"ID": 5007115,
+		"Icon": "Trait_Icon_KuangXiang_2",
+		"LevelGroup": 7312,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.5007115",
+		"NodeType": 3,
+		"Slot": 15,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 8
+			}
+		],
+		"Comment": "弹痕 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 5007112）",
+		"HeroID": 5007,
+		"ID": 5007116,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5007111
+		],
+		"Slot": 16,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "弹痕 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5007,
+		"ID": 5007121,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5007111
+		],
+		"Slot": 21,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 12
+			}
+		],
+		"Comment": "弹痕 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5007,
+		"ID": 5007122,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5007125
+		],
+		"Slot": 22,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 40
+			}
+		],
+		"Comment": "弹痕 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5007,
+		"ID": 5007123,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5007122
+		],
+		"Slot": 23,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 40
+			}
+		],
+		"Comment": "弹痕 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5007,
+		"ID": 5007124,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5007122
+		],
+		"Slot": 24,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8112_Talent_RicochetBeatdown",
+		"Comment": "弹痕 大天赋二「往死里揍」（谭晓峰 11-18 飞书第 114 行：「不良的忠告」命中被嘲讽的敌人时额外造成攻击力 60% 的物理伤害，并把该敌人身上的嘲讽延长 2 秒）",
+		"Des": "HeroTalentDes.5007125",
+		"HeroID": 5007,
+		"ID": 5007125,
+		"Icon": "Trait_Icon_JuFu",
+		"LevelGroup": 7322,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.5007125",
+		"NodeType": 3,
+		"Slot": 25,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "弹痕 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 5007111）",
+		"HeroID": 5007,
+		"ID": 5007126,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 26,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "科维耶洛 普攻「银球」（核心；专属等级组 7189，谭晓峰 11-19 飞书第 514–519 行）",
+		"HeroID": 5010,
+		"ID": 5010101,
+		"LevelGroup": 7189,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 1,
+		"Slot": 1
+	},
+	{
+		"Comment": "科维耶洛 小技能「狂欢杂耍」（核心；专属等级组 7190，谭晓峰 11-19 飞书第 520–525 行：落地 / 爆弹走主倍率，杂技团员走次要倍率）",
+		"HeroID": 5010,
+		"ID": 5010102,
+		"LevelGroup": 7190,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 2,
+		"Slot": 2
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "科维耶洛 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5010,
+		"ID": 5010111,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 11,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 8
+			}
+		],
+		"Comment": "科维耶洛 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5010,
+		"ID": 5010112,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5010115
+		],
+		"Slot": 12,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 10
+			}
+		],
+		"Comment": "科维耶洛 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5010,
+		"ID": 5010113,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5010112
+		],
+		"Slot": 13,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "科维耶洛 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5010,
+		"ID": 5010114,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5010112
+		],
+		"Slot": 14,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8143_Talent_CovielloEncore",
+		"Comment": "科维耶洛 大天赋一「加演」（谭晓峰 11-19 飞书第 526 行：每次召出 2 只爆弹人偶）",
+		"Des": "HeroTalentDes.5010115",
+		"HeroID": 5010,
+		"ID": 5010115,
+		"Icon": "Trait_Icon_TiWang",
+		"LevelGroup": 7312,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.5010115",
+		"NodeType": 3,
+		"Slot": 15,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 8
+			}
+		],
+		"Comment": "科维耶洛 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 5010112）",
+		"HeroID": 5010,
+		"ID": 5010116,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5010111
+		],
+		"Slot": 16,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "科维耶洛 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5010,
+		"ID": 5010121,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5010111
+		],
+		"Slot": 21,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 12
+			}
+		],
+		"Comment": "科维耶洛 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5010,
+		"ID": 5010122,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5010125
+		],
+		"Slot": 22,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 40
+			}
+		],
+		"Comment": "科维耶洛 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5010,
+		"ID": 5010123,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5010122
+		],
+		"Slot": 23,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 40
+			}
+		],
+		"Comment": "科维耶洛 小天赋（形状 C；待数值策划填写）",
+		"HeroID": 5010,
+		"ID": 5010124,
+		"LevelGroup": 7222,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5010122
+		],
+		"Slot": 24,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8144_Talent_CovielloAllOnStage",
+		"Comment": "科维耶洛 大天赋二「全员登台」（谭晓峰 11-19 飞书第 527 行：场上每有 1 名团员伤害 +6%，最多 30%）",
+		"Des": "HeroTalentDes.5010125",
+		"HeroID": 5010,
+		"ID": 5010125,
+		"Icon": "Trait_Icon_WanSheng_1",
+		"LevelGroup": 7322,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.5010125",
+		"NodeType": 3,
+		"Slot": 25,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "科维耶洛 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 5010111）",
+		"HeroID": 5010,
+		"ID": 5010126,
+		"LevelGroup": 7212,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 26,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "米可洛洛 普攻「清扫」（核心；二测版，专属等级组 7193，谭晓峰 11-19 飞书第 575–580 行）",
+		"HeroID": 5011,
+		"ID": 5011101,
+		"LevelGroup": 7193,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 1,
+		"Slot": 1
+	},
+	{
+		"Comment": "米可洛洛 小技能「后勤补给」（核心；二测版，专属等级组 7194，谭晓峰 11-19 飞书第 581–586 行）",
+		"HeroID": 5011,
+		"ID": 5011102,
+		"LevelGroup": 7194,
+		"MaxLevel": 6,
+		"NodeType": 1,
+		"SkillSlot": 2,
+		"Slot": 2
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "米可洛洛 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 5011,
+		"ID": 5011111,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 11,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "米可洛洛 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 5011,
+		"ID": 5011112,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5011115
+		],
+		"Slot": 12,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 10
+			}
+		],
+		"Comment": "米可洛洛 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 5011,
+		"ID": 5011113,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5011112
+		],
+		"Slot": 13,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "米可洛洛 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 5011,
+		"ID": 5011114,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5011112
+		],
+		"Slot": 14,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8147_Talent_MikoExtra",
+		"Comment": "米可洛洛 大天赋一「加量供应」（谭晓峰 11-19 飞书第 587 行：同时给生命第二低的友方也挂补给）",
+		"Des": "HeroTalentDes.5011115",
+		"HeroID": 5011,
+		"ID": 5011115,
+		"Icon": "Trait_Icon_ShaXue_1",
+		"LevelGroup": 7313,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.5011115",
+		"NodeType": 3,
+		"Slot": 15,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 20
+			}
+		],
+		"Comment": "米可洛洛 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 5011112）",
+		"HeroID": 5011,
+		"ID": 5011116,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5011111
+		],
+		"Slot": 16,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 30
+			}
+		],
+		"Comment": "米可洛洛 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 5011,
+		"ID": 5011121,
+		"LevelGroup": 7223,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5011111
+		],
+		"Slot": 21,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 17,
+				"Val": 30
+			}
+		],
+		"Comment": "米可洛洛 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 5011,
+		"ID": 5011122,
+		"LevelGroup": 7223,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5011125
+		],
+		"Slot": 22,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 30
+			}
+		],
+		"Comment": "米可洛洛 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 5011,
+		"ID": 5011123,
+		"LevelGroup": 7223,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5011122
+		],
+		"Slot": 23,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 18,
+				"Val": 40
+			}
+		],
+		"Comment": "米可洛洛 小天赋（形状 A；待数值策划填写）",
+		"HeroID": 5011,
+		"ID": 5011124,
+		"LevelGroup": 7223,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"PreNodes": [
+			5011122
+		],
+		"Slot": 24,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"BuffName": "HeroTalent/8148_Talent_MikoDessert",
+		"Comment": "米可洛洛 大天赋二「甜点时间」（谭晓峰 11-19 飞书第 588 行：带补给的友方攻击 +10%）",
+		"Des": "HeroTalentDes.5011125",
+		"HeroID": 5011,
+		"ID": 5011125,
+		"Icon": "Trait_Icon_KuangXiang_1",
+		"LevelGroup": 7323,
+		"MaxLevel": 1,
+		"Name": "HeroTalentName.5011125",
+		"NodeType": 3,
+		"Slot": 25,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 16,
+				"Val": 20
+			}
+		],
+		"Comment": "米可洛洛 小天赋（11-20 去专属天赋后新增，数值 / 等级组 / 开放条件同 5011111）",
+		"HeroID": 5011,
+		"ID": 5011126,
+		"LevelGroup": 7213,
+		"MaxLevel": 1,
+		"NodeType": 2,
+		"Slot": 26,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	}
+]

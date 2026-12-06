@@ -1,0 +1,83 @@
+[
+	{
+		"Comment": "UI.SDeck.Preset.DefClassic",
+		"ID": 1,
+		"IsDefault": 1,
+		"NameKey": "UI.SDeck.Preset.DefClassic",
+		"Side": 1,
+		"Units": "101,102,103,105,106,107,104,114,113",
+		"Weight": 100
+	},
+	{
+		"Comment": "UI.SDeck.Preset.DefAmbush",
+		"ID": 2,
+		"IsDefault": 0,
+		"NameKey": "UI.SDeck.Preset.DefAmbush",
+		"Side": 1,
+		"Units": "101,102,103,110,107,114,113,106,111",
+		"Weight": 100
+	},
+	{
+		"Comment": "UI.SDeck.Preset.DefMedic",
+		"ID": 3,
+		"IsDefault": 0,
+		"NameKey": "UI.SDeck.Preset.DefMedic",
+		"Side": 1,
+		"Units": "101,102,103,112,109,114,115,110,107",
+		"Weight": 100
+	},
+	{
+		"Comment": "UI.SDeck.Preset.DefAoe",
+		"ID": 4,
+		"IsDefault": 0,
+		"NameKey": "UI.SDeck.Preset.DefAoe",
+		"Side": 1,
+		"Units": "101,102,103,116,117,115,111,114,109",
+		"Weight": 100
+	},
+	{
+		"Comment": "UI.SDeck.Preset.AtkClassic",
+		"ID": 11,
+		"IsDefault": 1,
+		"NameKey": "UI.SDeck.Preset.AtkClassic",
+		"Side": 2,
+		"Units": "201,207,205,218,203,204,217,208,214",
+		"Weight": 100
+	},
+	{
+		"Comment": "UI.SDeck.Preset.AtkRaid",
+		"ID": 12,
+		"IsDefault": 0,
+		"NameKey": "UI.SDeck.Preset.AtkRaid",
+		"Side": 2,
+		"Units": "201,215,225,214,219,218,209,204,203",
+		"Weight": 100
+	},
+	{
+		"Comment": "UI.SDeck.Preset.AtkHeavy",
+		"ID": 13,
+		"IsDefault": 0,
+		"NameKey": "UI.SDeck.Preset.AtkHeavy",
+		"Side": 2,
+		"Units": "201,205,217,208,213,226,215,227,203",
+		"Weight": 100
+	},
+	{
+		"Comment": "UI.SDeck.Preset.AtkSplit",
+		"ID": 14,
+		"IsDefault": 0,
+		"NameKey": "UI.SDeck.Preset.AtkSplit",
+		"Side": 2,
+		"Units": "218,220,223,209,204,217,206,205,207",
+		"Weight": 100
+	},
+	{
+		"Comment": "UI.SDeck.Preset.AtkAntiShot",
+		"ID": 15,
+		"IsDefault": 0,
+		"NameKey": "UI.SDeck.Preset.AtkAntiShot",
+		"Side": 2,
+		"Units": "205,217,201,204,225,224,213,209,202",
+		"Weight": 100
+	}
+]

@@ -1,0 +1,2294 @@
+[
+  {
+    "id": "200001",
+    "name": "基础铜源",
+    "description": "默默无闻地努力着，其实，在许多角落都有它的身影。",
+    "type": "Material"
+  },
+  {
+    "id": "200002",
+    "name": "不锈齿轮",
+    "description": "转动过一千次、一万次，伤痕累累，也不会停下。",
+    "type": "Material"
+  },
+  {
+    "id": "200003",
+    "name": "冷焰磁石",
+    "description": "寒冷的炽热，与充满吸引力的坚硬，哪个更值得探究?",
+    "type": "Material"
+  },
+  {
+    "id": "200004",
+    "name": "灾祸芯核",
+    "description": "危险却美丽的东西，来自于最不可知的秘密深处。",
+    "type": "Material"
+  },
+  {
+    "id": "200005",
+    "name": "坚固铁源",
+    "description": "坚硬的质地不容置疑，足以负担想要承受的一切。",
+    "type": "Material"
+  },
+  {
+    "id": "200006",
+    "name": "高档麂皮绒",
+    "description": "质地柔软，触感细腻，不仅能保暖，还能充当坚韧的衬布。",
+    "type": "Material"
+  },
+  {
+    "id": "200007",
+    "name": "赫金飘旗",
+    "description": "荣誉、地位、势力的象征，得到这样一份殊荣，可不容易。",
+    "type": "Material"
+  },
+  {
+    "id": "200008",
+    "name": "黑曜螺钉",
+    "description": "骤冷的沸腾，凝固成层叠逼近，回旋的紧密。",
+    "type": "Material"
+  },
+  {
+    "id": "200009",
+    "name": "黑曜鸦羽",
+    "description": "散发着宝石般纯黑光辉的羽毛，随轻但质地奢华。",
+    "type": "Material"
+  },
+  {
+    "id": "200010",
+    "name": "月影石",
+    "description": "沐月所成，循月往复。",
+    "type": "Material"
+  },
+  {
+    "id": "200011",
+    "name": "破损机芯",
+    "description": "老旧的外表并不影响经典强悍的性能，这是它的骄傲。",
+    "type": "Material"
+  },
+  {
+    "id": "200012",
+    "name": "超导银源",
+    "description": "除去低调优雅的外表，其内心似乎也极为敏锐。",
+    "type": "Material"
+  },
+  {
+    "id": "200013",
+    "name": "复合骨骼",
+    "description": "算自然生长，或是人为造物？不必计较，它已有最好的用处。",
+    "type": "Material"
+  },
+  {
+    "id": "200014",
+    "name": "狮王剑齿",
+    "description": "尖利的齿牙，但已余留下战斗的痕迹。",
+    "type": "Material"
+  },
+  {
+    "id": "200015",
+    "name": "咒铸龙心",
+    "description": "繁复咒文环抱着它的心脏，镌刻着呢喃、悲伤与旧日的往昔。",
+    "type": "Material"
+  },
+  {
+    "id": "200016",
+    "name": "黄金鬃毛",
+    "description": "纵使不在日光下，也灿如金阳。",
+    "type": "Material"
+  },
+  {
+    "id": "200017",
+    "name": "日影石",
+    "description": "向日而生，逐日不息。",
+    "type": "Material"
+  },
+  {
+    "id": "200018",
+    "name": "猩红玛瑙",
+    "description": "危险的，不仅是赤红如血的颜色，还有灼烈的温度。",
+    "type": "Material"
+  },
+  {
+    "id": "200019",
+    "name": "瘟疫之心",
+    "description": "传说中象征不祥的战利品，散发着不容忽视的神秘能量。",
+    "type": "Material"
+  },
+  {
+    "id": "200020",
+    "name": "混沌石",
+    "description": "生于何处，归与何处？不知，不知，只是迷蒙。",
+    "type": "Material"
+  },
+  {
+    "id": "200021",
+    "name": "魔能黑晶",
+    "description": "缭绕着黑色魔雾，蕴藏不安的能量波动。",
+    "type": "Material"
+  },
+  {
+    "id": "201001",
+    "name": "玻璃石",
+    "description": "一种拥有良好透明度与强度的固态物质，兼具有机物和岩石特质。",
+    "type": "Material"
+  },
+  {
+    "id": "201002",
+    "name": "再生合金",
+    "description": "一种性能相当优异的固态物质，兼具有机物和金属特质。",
+    "type": "Material"
+  },
+  {
+    "id": "201003",
+    "name": "异兽精华",
+    "description": "从灾祸体内萃取出的红色精华，其上隐隐有能量流动。",
+    "type": "Material"
+  },
+  {
+    "id": "213001",
+    "name": "瑞冬的手札",
+    "description": "用于提升瑞冬的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "213002",
+    "name": "伊格那的手札",
+    "description": "用于提升伊格那的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "213003",
+    "name": "皮皮的手札",
+    "description": "用于提升皮皮的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "213004",
+    "name": "医疗5号的手札",
+    "description": "用于提升医疗5号的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "213005",
+    "name": "防卫3号的手札",
+    "description": "用于提升防卫3号的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "213006",
+    "name": "安多尼的手札",
+    "description": "用于提升安多尼的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "213007",
+    "name": "咏昼的手札",
+    "description": "用于提升咏昼的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "214001",
+    "name": "瑟瓦尔的手札",
+    "description": "用于提升瑟瓦尔的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "214002",
+    "name": "奥普雷的手札",
+    "description": "用于提升奥普雷的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "214003",
+    "name": "海冥的手札",
+    "description": "用于提升海冥的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "214004",
+    "name": "流烽的手札",
+    "description": "用于提升流烽的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "214005",
+    "name": "莱蒙的手札",
+    "description": "用于提升莱蒙的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "214006",
+    "name": "约书亚的手札",
+    "description": "用于提升约书亚的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "214007",
+    "name": "空苏的手札",
+    "description": "用于提升空苏的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "214008",
+    "name": "伊尔米特的手札",
+    "description": "用于提升伊尔米特的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "215001",
+    "name": "零的手札",
+    "description": "用于提升零的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "215002",
+    "name": "利齿的手札",
+    "description": "用于提升利齿的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "215003",
+    "name": "萨卡多的手札",
+    "description": "用于提升萨卡多的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "215004",
+    "name": "西维林的手札",
+    "description": "用于提升西维林的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "215005",
+    "name": "蝎的手札",
+    "description": "用于提升蝎的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "215006",
+    "name": "AXE的手札",
+    "description": "用于提升AXE的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "215007",
+    "name": "弹痕的手札",
+    "description": "用于提升弹痕的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "215008",
+    "name": "沧契的手札",
+    "description": "用于提升沧契的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "215009",
+    "name": "陆无愿的手札",
+    "description": "用于提升陆无愿的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "215010",
+    "name": "科维耶洛的手札",
+    "description": "用于提升科维耶洛的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "215011",
+    "name": "米可洛洛的手札",
+    "description": "用于提升米可洛洛的共鸣等级。",
+    "type": "Material"
+  },
+  {
+    "id": "220001",
+    "name": "初级坚壁证章",
+    "description": "难以摧毁的壁垒，坚毅防卫的证明。",
+    "type": "Material"
+  },
+  {
+    "id": "220002",
+    "name": "盔甲抛光剂",
+    "description": "能使所有金属焕然一新，整洁的外观有益于塑造良好的心态，是战斗中必不可少的工具之一。",
+    "type": "Material"
+  },
+  {
+    "id": "220003",
+    "name": "精炼圣铁锭",
+    "description": "精细研磨而成的铁锭，重若千斤，是不可侵占的象征。",
+    "type": "Material"
+  },
+  {
+    "id": "220004",
+    "name": "高级坚壁证章",
+    "description": "无法销磨分毫的坚壁，无懈可击的防御圣章。",
+    "type": "Material"
+  },
+  {
+    "id": "220005",
+    "name": "稀有青铜甲片",
+    "description": "浸染历史的青芒，依旧不失刚硬坚实。",
+    "type": "Material"
+  },
+  {
+    "id": "220006",
+    "name": "永恒壁垒的残片",
+    "description": "残余的是不屈之精魂，不灭的是无缺之坚防。",
+    "type": "Material"
+  },
+  {
+    "id": "220007",
+    "name": "初级利刃证章",
+    "description": "难掩锋芒之利刃，骁勇战力之证明。",
+    "type": "Material"
+  },
+  {
+    "id": "220008",
+    "name": "锋刃碎片",
+    "description": "最锋利的刃，就算碎成千万片，依旧可屠千万敌。",
+    "type": "Material"
+  },
+  {
+    "id": "220009",
+    "name": "纯净元素余烬",
+    "description": "至纯燃素，残余不减热度，依旧可灭万物，无烬可存。",
+    "type": "Material"
+  },
+  {
+    "id": "220010",
+    "name": "高级利刃证章",
+    "description": "无可抵抗的锋刃，刺裂一切坚防的荣章。",
+    "type": "Material"
+  },
+  {
+    "id": "220011",
+    "name": "重弹引芯",
+    "description": "强力弹药的引芯，小小的火苗亦可燃起爆裂重击，是极其危险的武械部件之一。",
+    "type": "Material"
+  },
+  {
+    "id": "220012",
+    "name": "无序震颤的残影",
+    "description": "无法预测，亦难以捕捉，却可联颤共振，震碎所有敌防。",
+    "type": "Material"
+  },
+  {
+    "id": "220013",
+    "name": "初级协助证章",
+    "description": "每一份力量都不可小觑，协助之人尤艰尤强，协力攻敌的证明。",
+    "type": "Material"
+  },
+  {
+    "id": "220014",
+    "name": "琉璃骨片",
+    "description": "虽是骨制，却剔透晶莹，虽为琉璃，却锋利趁手。",
+    "type": "Material"
+  },
+  {
+    "id": "220015",
+    "name": "赎罪者泪滴",
+    "description": "所赎何罪，所悔何过？流下的悲伤，化作了新的力量。",
+    "type": "Material"
+  },
+  {
+    "id": "220016",
+    "name": "高级协助证章",
+    "description": "不占先锋，不留余力，不退方寸，最强协助的和谐圣章。",
+    "type": "Material"
+  },
+  {
+    "id": "220017",
+    "name": "守望者之眼",
+    "description": "附着上了难以想象的坚毅与隐忍，是绝佳的增益道具。",
+    "type": "Material"
+  },
+  {
+    "id": "220018",
+    "name": "失传魔法的残迹",
+    "description": "一点残章，难以窥见原本形貌，不过仍然能辨认其中字符。",
+    "type": "Material"
+  },
+  {
+    "id": "220019",
+    "name": "初级治愈证章",
+    "description": "散发着微弱温暖的热意，调治疗愈的证明。",
+    "type": "Material"
+  },
+  {
+    "id": "220020",
+    "name": "世界树枝",
+    "description": "纵然离枝，翠绿的叶片也依旧彰显着旺盛的生命力。",
+    "type": "Material"
+  },
+  {
+    "id": "220021",
+    "name": "无暇赤晶簇",
+    "description": "聚集一处的赤晶集合体，通透干净，毫无瑕疵。",
+    "type": "Material"
+  },
+  {
+    "id": "220022",
+    "name": "高级治愈证章",
+    "description": "触感温热，令人神清气爽，妙手回春的治愈圣章。",
+    "type": "Material"
+  },
+  {
+    "id": "220023",
+    "name": "潮汐母贝壳",
+    "description": "被海水洗净，散发着温润珠光般的色泽。",
+    "type": "Material"
+  },
+  {
+    "id": "220024",
+    "name": "济世净水的残滴",
+    "description": "虽只是残滴，其中纯粹干净的力量，却足以化腐朽为神奇。",
+    "type": "Material"
+  },
+  {
+    "id": "220025",
+    "name": "中级坚壁证章",
+    "description": "历经多次守护任务后颁发的证章，证明持有者已能独当一面。",
+    "type": "Material"
+  },
+  {
+    "id": "220026",
+    "name": "镀层护甲板",
+    "description": "表面镀有防蚀涂层的护甲板，能承受更猛烈的冲击。",
+    "type": "Material"
+  },
+  {
+    "id": "220027",
+    "name": "磐石之心的碎晶",
+    "description": "坚不可摧之物剥落的碎晶，握在手中能感到沉稳的力量。",
+    "type": "Material"
+  },
+  {
+    "id": "220028",
+    "name": "中级利刃证章",
+    "description": "在多次突击中立下战功者获颁的证章，锋芒初露。",
+    "type": "Material"
+  },
+  {
+    "id": "220029",
+    "name": "淬火刃坯",
+    "description": "经过反复淬火的刃坯，只差最后的打磨便能出鞘。",
+    "type": "Material"
+  },
+  {
+    "id": "220030",
+    "name": "炽热元素结晶",
+    "description": "元素余烬凝结而成的结晶，内部仍有火光流转。",
+    "type": "Material"
+  },
+  {
+    "id": "220031",
+    "name": "中级协助证章",
+    "description": "表彰在后方默默支援同伴者的证章。",
+    "type": "Material"
+  },
+  {
+    "id": "220032",
+    "name": "共鸣音叉",
+    "description": "敲击后能发出安抚人心的清音，常被用来校准医疗仪器。",
+    "type": "Material"
+  },
+  {
+    "id": "220033",
+    "name": "祈愿者的羽笺",
+    "description": "写满祝福的羽毛书签，据说能把心意传达给远方的同伴。",
+    "type": "Material"
+  },
+  {
+    "id": "230025",
+    "name": "蜂蜜",
+    "description": "蜜蜂酿制的蜜糖，味道甘甜，听说在云梦还能用作药剂治病。",
+    "type": "Material"
+  },
+  {
+    "id": "230026",
+    "name": "桂花酱",
+    "description": "",
+    "type": "Material"
+  },
+  {
+    "id": "230027",
+    "name": "猪肉",
+    "description": "",
+    "type": "Material"
+  },
+  {
+    "id": "230028",
+    "name": "鲜鱼",
+    "description": "新鲜的深海鱼肉，听说可以生吃，但还是烹饪后再食用为好。",
+    "type": "Material"
+  },
+  {
+    "id": "230029",
+    "name": "牛肉",
+    "description": "高蛋白红肉，是维多利亚最常见的食用肉类，也是力量训练不可或缺的要素之一。",
+    "type": "Material"
+  },
+  {
+    "id": "230030",
+    "name": "亚麻纤维",
+    "description": "稀有天然纤维，透气抗菌，是制作创口贴的最佳材料。",
+    "type": "Material"
+  },
+  {
+    "id": "230031",
+    "name": "粗制药水",
+    "description": "并非粗制滥造，只是为了提高效率，魔法效果打了点小小的折扣。",
+    "type": "Material"
+  },
+  {
+    "id": "230032",
+    "name": "精炼药水",
+    "description": "凝练了高纯度魔法的药水，注意用量，过犹不及。",
+    "type": "Material"
+  },
+  {
+    "id": "230033",
+    "name": "破碎布料",
+    "description": "",
+    "type": "Material"
+  },
+  {
+    "id": "230034",
+    "name": "东方草药",
+    "description": "",
+    "type": "Material"
+  },
+  {
+    "id": "250001",
+    "name": "恒光密钥",
+    "description": "用于联络的道具，在仪器上扫寻过后，可寻觅到附近的同伴。",
+    "type": "Material"
+  },
+  {
+    "id": "250002",
+    "name": "溯光密钥",
+    "description": "用于联络的道具，在仪器上扫寻过后，有机会寻觅到更强大的同伴。",
+    "type": "Material"
+  },
+  {
+    "id": "250003",
+    "name": "琉光火树",
+    "description": "如火焰燃烧般颜色艳丽的珊瑚，收集起来或许有别的用途。",
+    "type": "Material"
+  },
+  {
+    "id": "250004",
+    "name": "幻海水晶",
+    "description": "散发着绮丽光芒的水晶体，收集起来或许有别的用途。",
+    "type": "Material"
+  },
+  {
+    "id": "250005",
+    "name": "汐痕普通招募道具",
+    "description": "汐痕普通招募道具",
+    "type": "Material"
+  },
+  {
+    "id": "250006",
+    "name": "汐痕限时招募道具",
+    "description": "汐痕限定招募道具",
+    "type": "Material"
+  },
+  {
+    "id": "250007",
+    "name": "启航纪念币",
+    "description": "纪念「西西弗斯号」启航的限定纪念币，可在商城「启航兑换」中兑换物资。11月28日5:00到期，到期后自动清除。",
+    "type": "Material"
+  },
+  {
+    "id": "250008",
+    "name": "联络积分",
+    "description": "每次联络都会获得的积分，可用于兑换（兑换功能待开放）。",
+    "type": "Material"
+  },
+  {
+    "id": "250009",
+    "name": "联络珍藏积分",
+    "description": "联络到高星角色或汐痕时额外获得的积分（兑换功能待开放）。",
+    "type": "Material"
+  },
+  {
+    "id": "263001",
+    "name": "弹痕汐痕的回念",
+    "description": "用于提升弹痕汐痕的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "263002",
+    "name": "玩闹逃逸的回念",
+    "description": "用于提升玩闹逃逸的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "263003",
+    "name": "有求必应的回念",
+    "description": "用于提升有求必应的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "263004",
+    "name": "医疗5号汐痕的回念",
+    "description": "用于提升医疗5号汐痕的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "263005",
+    "name": "防卫3号汐痕的回念",
+    "description": "用于提升防卫3号汐痕的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "263006",
+    "name": "深度思考的回念",
+    "description": "用于提升深度思考的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "263007",
+    "name": "皮皮汐痕的回念",
+    "description": "用于提升皮皮汐痕的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "264001",
+    "name": "悠扬午后的回念",
+    "description": "用于提升悠扬午后的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "264002",
+    "name": "猩色夜境的回念",
+    "description": "用于提升猩色夜境的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "264003",
+    "name": "未停者的回念",
+    "description": "用于提升未停者的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "264004",
+    "name": "天际会的回念",
+    "description": "用于提升天际会的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "264005",
+    "name": "松软周日的回念",
+    "description": "用于提升松软周日的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "264006",
+    "name": "健身时刻的回念",
+    "description": "用于提升健身时刻的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "264007",
+    "name": "苍白曲的回念",
+    "description": "用于提升苍白曲的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "264008",
+    "name": "汐痕同卡道具的回念",
+    "description": "用于提升汐痕同卡道具的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "265001",
+    "name": "零汐痕的回念",
+    "description": "用于提升零汐痕的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "265002",
+    "name": "孤鸣时的回念",
+    "description": "用于提升孤鸣时的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "265003",
+    "name": "白鸽翩飞夜的回念",
+    "description": "用于提升白鸽翩飞夜的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "265004",
+    "name": "西维林汐痕的回念",
+    "description": "用于提升西维林汐痕的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "265005",
+    "name": "奥普雷高级汐痕的回念",
+    "description": "用于提升奥普雷高级汐痕的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "265006",
+    "name": "AXE汐痕的回念",
+    "description": "用于提升AXE汐痕的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "265007",
+    "name": "科维耶洛汐痕的回念",
+    "description": "用于提升科维耶洛汐痕的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "265008",
+    "name": "汐痕同卡道具的回念",
+    "description": "用于提升汐痕同卡道具的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "265009",
+    "name": "汐痕同卡道具的回念",
+    "description": "用于提升汐痕同卡道具的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "265010",
+    "name": "汐痕同卡道具的回念",
+    "description": "用于提升汐痕同卡道具的突破等级。",
+    "type": "Material"
+  },
+  {
+    "id": "310011",
+    "name": "坚壁手记·初级",
+    "description": "记录守护职业作战心得的手记，用于守护职业角色的能力升级。",
+    "type": "Material"
+  },
+  {
+    "id": "310012",
+    "name": "坚壁手记·中级",
+    "description": "记录守护职业作战心得的手记，用于守护职业角色的能力升级。",
+    "type": "Material"
+  },
+  {
+    "id": "310013",
+    "name": "坚壁手记·高级",
+    "description": "记录守护职业作战心得的手记，用于守护职业角色的能力升级。",
+    "type": "Material"
+  },
+  {
+    "id": "310021",
+    "name": "利刃手记·初级",
+    "description": "记录输出职业作战心得的手记，用于输出职业角色的能力升级。",
+    "type": "Material"
+  },
+  {
+    "id": "310022",
+    "name": "利刃手记·中级",
+    "description": "记录输出职业作战心得的手记，用于输出职业角色的能力升级。",
+    "type": "Material"
+  },
+  {
+    "id": "310023",
+    "name": "利刃手记·高级",
+    "description": "记录输出职业作战心得的手记，用于输出职业角色的能力升级。",
+    "type": "Material"
+  },
+  {
+    "id": "310031",
+    "name": "协助手记·初级",
+    "description": "记录辅助职业作战心得的手记，用于辅助职业角色的能力升级。",
+    "type": "Material"
+  },
+  {
+    "id": "310032",
+    "name": "协助手记·中级",
+    "description": "记录辅助职业作战心得的手记，用于辅助职业角色的能力升级。",
+    "type": "Material"
+  },
+  {
+    "id": "310033",
+    "name": "协助手记·高级",
+    "description": "记录辅助职业作战心得的手记，用于辅助职业角色的能力升级。",
+    "type": "Material"
+  },
+  {
+    "id": "310041",
+    "name": "治愈手记·三级",
+    "description": "能力升级材料（占位道具，名称、图标、产出待策划定）。",
+    "type": "Material"
+  },
+  {
+    "id": "310042",
+    "name": "治愈手记·二级",
+    "description": "能力升级材料（占位道具，名称、图标、产出待策划定）。",
+    "type": "Material"
+  },
+  {
+    "id": "310043",
+    "name": "治愈手记·一级",
+    "description": "能力升级材料（占位道具，名称、图标、产出待策划定）。",
+    "type": "Material"
+  },
+  {
+    "id": "310101",
+    "name": "能力稀有材料",
+    "description": "能力升级材料（占位道具，名称、图标、产出待策划定）。",
+    "type": "Material"
+  },
+  {
+    "id": "390001",
+    "name": "探索部-环球远征队·蝎解锁凭证",
+    "description": "在「探索部-环球远征队」活动里解锁强力帮手「蝎」的凭证。",
+    "type": "Material"
+  },
+  {
+    "id": "500001",
+    "name": "神殿制式树杖",
+    "description": "往神明处蹒跚，往智识处褪去蒙昧。",
+    "type": "EquipName"
+  },
+  {
+    "id": "500002",
+    "name": "神殿制式雷杖",
+    "description": "埋藏其下的灵知，终有一日你将成金。",
+    "type": "EquipName"
+  },
+  {
+    "id": "500003",
+    "name": "扫地机器人「王座」",
+    "description": "众生万物，凡喵子民。",
+    "type": "EquipName"
+  },
+  {
+    "id": "500004",
+    "name": "伍叁式治疗枪",
+    "description": "请站至我身前。",
+    "type": "EquipName"
+  },
+  {
+    "id": "500005",
+    "name": "肆柒式防盾",
+    "description": "请站至我身后。",
+    "type": "EquipName"
+  },
+  {
+    "id": "500006",
+    "name": "诡月双形",
+    "description": "风会转述气息，月会指引方向。",
+    "type": "EquipName"
+  },
+  {
+    "id": "500007",
+    "name": "烈音回响",
+    "description": "要正确的声音回响，要弱小的不甘大声呼唤。",
+    "type": "EquipName"
+  },
+  {
+    "id": "500008",
+    "name": "音愈",
+    "description": "若我聆听无迹低律，可否寻到心中乐乡。",
+    "type": "EquipName"
+  },
+  {
+    "id": "500009",
+    "name": "重焰",
+    "description": "你想用它守护什么？灼热的心脏还是炽烈的真情。",
+    "type": "EquipName"
+  },
+  {
+    "id": "500010",
+    "name": "远野手记",
+    "description": "向原野询问，向天真开怀，向全知谦卑。",
+    "type": "EquipName"
+  },
+  {
+    "id": "500011",
+    "name": "影障",
+    "description": "凝视深渊，影子在被吞没，为什么痛的会是……我。",
+    "type": "EquipName"
+  },
+  {
+    "id": "500014",
+    "name": "奇迹权能",
+    "description": "只要心在一起……就能创造奇迹！",
+    "type": "EquipName"
+  },
+  {
+    "id": "500015",
+    "name": "荒芜骨",
+    "description": "睁眼看看，这荒朽的涸原，这严酷的真实。",
+    "type": "EquipName"
+  },
+  {
+    "id": "500016",
+    "name": "万能包",
+    "description": "生存……还是死亡，可怜之人接受，勇敢之人选择。",
+    "type": "EquipName"
+  },
+  {
+    "id": "500017",
+    "name": "双链圣愈杖",
+    "description": "无意知意，无心之心，无悯至悯。",
+    "type": "EquipName"
+  },
+  {
+    "id": "500018",
+    "name": "时律权杖",
+    "description": "不要探寻秘密，不要纵容时间……不要听……",
+    "type": "EquipName"
+  },
+  {
+    "id": "500019",
+    "name": "狂毒蝎尾",
+    "description": "巴别塔啊巴别塔，可怜重建坍塌，可怜再难生花。",
+    "type": "EquipName"
+  },
+  {
+    "id": "500020",
+    "name": "闪靛战斧",
+    "description": "摇滚不灭，英雄不死。",
+    "type": "EquipName"
+  },
+  {
+    "id": "500021",
+    "name": "疾火",
+    "description": "鲜血……炼化恐惧，光明，于黑暗中发芽。",
+    "type": "EquipName"
+  },
+  {
+    "id": "511121",
+    "name": "初级远航水手帽",
+    "description": "海风的气息，远洋的毅力，它是最好的见证。",
+    "type": "EquipName"
+  },
+  {
+    "id": "511131",
+    "name": "中级远航水手帽",
+    "description": "海风的气息，远洋的毅力，它是最好的见证。",
+    "type": "EquipName"
+  },
+  {
+    "id": "511141",
+    "name": "高级远航水手帽",
+    "description": "海风的气息，远洋的毅力，它是最好的见证。",
+    "type": "EquipName"
+  },
+  {
+    "id": "511221",
+    "name": "初级雾霭礼帽",
+    "description": "恍惚、朦胧、神秘，浓黑的披风下藏有玄机。",
+    "type": "EquipName"
+  },
+  {
+    "id": "511231",
+    "name": "中级雾霭礼帽",
+    "description": "恍惚、朦胧、神秘，浓黑的披风下藏有玄机。",
+    "type": "EquipName"
+  },
+  {
+    "id": "511241",
+    "name": "高级雾霭礼帽",
+    "description": "恍惚、朦胧、神秘，浓黑的披风下藏有玄机。",
+    "type": "EquipName"
+  },
+  {
+    "id": "512121",
+    "name": "初级远航夹克",
+    "description": "海风的气息，远洋的毅力，包裹于结实的衣料之中。",
+    "type": "EquipName"
+  },
+  {
+    "id": "512131",
+    "name": "中级远航夹克",
+    "description": "海风的气息，远洋的毅力，包裹于结实的衣料之中。",
+    "type": "EquipName"
+  },
+  {
+    "id": "512141",
+    "name": "高级远航夹克",
+    "description": "海风的气息，远洋的毅力，包裹于结实的衣料之中。",
+    "type": "EquipName"
+  },
+  {
+    "id": "512221",
+    "name": "初级雾霭披风",
+    "description": "恍惚、朦胧、神秘，浓黑的披风下藏有玄机。",
+    "type": "EquipName"
+  },
+  {
+    "id": "512231",
+    "name": "中级雾霭披风",
+    "description": "恍惚、朦胧、神秘，浓黑的披风下藏有玄机。",
+    "type": "EquipName"
+  },
+  {
+    "id": "512241",
+    "name": "高级雾霭披风",
+    "description": "恍惚、朦胧、神秘，浓黑的披风下藏有玄机。",
+    "type": "EquipName"
+  },
+  {
+    "id": "513121",
+    "name": "初级远航漫履",
+    "description": "海风的气息，远洋的毅力，每一步它都记忆犹新。",
+    "type": "EquipName"
+  },
+  {
+    "id": "513131",
+    "name": "中级远航漫履",
+    "description": "海风的气息，远洋的毅力，每一步它都记忆犹新。",
+    "type": "EquipName"
+  },
+  {
+    "id": "513141",
+    "name": "高级远航漫履",
+    "description": "海风的气息，远洋的毅力，每一步它都记忆犹新。",
+    "type": "EquipName"
+  },
+  {
+    "id": "513221",
+    "name": "初级雾霭皮鞋",
+    "description": "恍惚、朦胧、神秘，也从未舍下优雅的气质。",
+    "type": "EquipName"
+  },
+  {
+    "id": "513231",
+    "name": "中级雾霭皮鞋",
+    "description": "恍惚、朦胧、神秘，也从未舍下优雅的气质。",
+    "type": "EquipName"
+  },
+  {
+    "id": "513241",
+    "name": "高级雾霭皮鞋",
+    "description": "恍惚、朦胧、神秘，也从未舍下优雅的气质。",
+    "type": "EquipName"
+  },
+  {
+    "id": "514221",
+    "name": "初级雾霭假面",
+    "description": "恍惚、朦胧、神秘，面具之下，焉知真相。",
+    "type": "EquipName"
+  },
+  {
+    "id": "514231",
+    "name": "中级雾霭假面",
+    "description": "恍惚、朦胧、神秘，面具之下，焉知真相。",
+    "type": "EquipName"
+  },
+  {
+    "id": "514241",
+    "name": "高级雾霭假面",
+    "description": "恍惚、朦胧、神秘，面具之下，焉知真相。",
+    "type": "EquipName"
+  },
+  {
+    "id": "515221",
+    "name": "初级雾霭锁链",
+    "description": "恍惚、朦胧、神秘，贯彻了精致的准则。",
+    "type": "EquipName"
+  },
+  {
+    "id": "515231",
+    "name": "中级雾霭锁链",
+    "description": "恍惚、朦胧、神秘，贯彻了精致的准则。",
+    "type": "EquipName"
+  },
+  {
+    "id": "515241",
+    "name": "高级雾霭锁链",
+    "description": "恍惚、朦胧、神秘，贯彻了精致的准则。",
+    "type": "EquipName"
+  },
+  {
+    "id": "521321",
+    "name": "初级黑桃礼帽",
+    "description": "经典而不失设计的款式，贵族不二之选。",
+    "type": "EquipName"
+  },
+  {
+    "id": "521331",
+    "name": "中级黑桃礼帽",
+    "description": "经典而不失设计的款式，贵族不二之选。",
+    "type": "EquipName"
+  },
+  {
+    "id": "521341",
+    "name": "高级黑桃礼帽",
+    "description": "经典而不失设计的款式，贵族不二之选。",
+    "type": "EquipName"
+  },
+  {
+    "id": "522321",
+    "name": "初级黑桃礼服",
+    "description": "经典而不失设计的款式，华丽却不失轻便。",
+    "type": "EquipName"
+  },
+  {
+    "id": "522331",
+    "name": "中级黑桃礼服",
+    "description": "经典而不失设计的款式，华丽却不失轻便。",
+    "type": "EquipName"
+  },
+  {
+    "id": "522341",
+    "name": "高级黑桃礼服",
+    "description": "经典而不失设计的款式，华丽却不失轻便。",
+    "type": "EquipName"
+  },
+  {
+    "id": "523321",
+    "name": "初级黑桃礼靴",
+    "description": "经典而不失设计的款式，复古优雅的上佳作品。",
+    "type": "EquipName"
+  },
+  {
+    "id": "523331",
+    "name": "中级黑桃礼靴",
+    "description": "经典而不失设计的款式，复古优雅的上佳作品。",
+    "type": "EquipName"
+  },
+  {
+    "id": "523341",
+    "name": "高级黑桃礼靴",
+    "description": "经典而不失设计的款式，复古优雅的上佳作品。",
+    "type": "EquipName"
+  },
+  {
+    "id": "524321",
+    "name": "初级黑桃徽记",
+    "description": "经典而不失设计的款式，中央的红宝石乃是点睛之笔。",
+    "type": "EquipName"
+  },
+  {
+    "id": "524331",
+    "name": "中级黑桃徽记",
+    "description": "经典而不失设计的款式，中央的红宝石乃是点睛之笔。",
+    "type": "EquipName"
+  },
+  {
+    "id": "524341",
+    "name": "高级黑桃徽记",
+    "description": "经典而不失设计的款式，中央的红宝石乃是点睛之笔。",
+    "type": "EquipName"
+  },
+  {
+    "id": "525321",
+    "name": "初级黑桃怀表",
+    "description": "经典而不失设计的款式，准时是上流人士的必修课。",
+    "type": "EquipName"
+  },
+  {
+    "id": "525331",
+    "name": "中级黑桃怀表",
+    "description": "经典而不失设计的款式，准时是上流人士的必修课。",
+    "type": "EquipName"
+  },
+  {
+    "id": "525341",
+    "name": "高级黑桃怀表",
+    "description": "经典而不失设计的款式，准时是上流人士的必修课。",
+    "type": "EquipName"
+  },
+  {
+    "id": "6101",
+    "name": "黄金桂冠",
+    "description": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6102",
+    "name": "荣光项链",
+    "description": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6103",
+    "name": "誓约礼服",
+    "description": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6104",
+    "name": "誓约长裤",
+    "description": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6105",
+    "name": "荣光护腿",
+    "description": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6106",
+    "name": "誓约战靴",
+    "description": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6201",
+    "name": "晨星发卡",
+    "description": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6202",
+    "name": "褪色围巾",
+    "description": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6203",
+    "name": "迅影夹克",
+    "description": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6204",
+    "name": "疾风短裤",
+    "description": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6205",
+    "name": "疾风绑腿",
+    "description": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6206",
+    "name": "迅影跑鞋",
+    "description": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6301",
+    "name": "守望头盔",
+    "description": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6302",
+    "name": "铁壁项圈",
+    "description": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6303",
+    "name": "守望重甲",
+    "description": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6304",
+    "name": "铁壁护裤",
+    "description": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6305",
+    "name": "守望护膝",
+    "description": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6306",
+    "name": "铁壁重靴",
+    "description": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "30001",
+    "name": "初级远航水手帽蓝图",
+    "description": "可制作装备：初级远航水手帽。蓝图可反复使用",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30002",
+    "name": "初级远航夹克蓝图",
+    "description": "可制作装备：初级远航夹克。蓝图可反复使用",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30003",
+    "name": "初级远航漫履蓝图",
+    "description": "可制作装备：初级远航漫履。蓝图可反复使用",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30004",
+    "name": "中级远航水手帽蓝图",
+    "description": "可制作装备：中级远航水手帽。蓝图可反复使用",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30005",
+    "name": "中级远航夹克蓝图",
+    "description": "可制作装备：中级远航夹克。蓝图可反复使用",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30006",
+    "name": "中级远航漫履蓝图",
+    "description": "可制作装备：中级远航漫履。蓝图可反复使用",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30007",
+    "name": "高级远航水手帽蓝图",
+    "description": "可制作装备：高级远航水手帽。蓝图可反复使用",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30008",
+    "name": "高级远航夹克蓝图",
+    "description": "可制作装备：高级远航夹克。蓝图可反复使用",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30009",
+    "name": "高级远航漫履蓝图",
+    "description": "可制作装备：高级远航漫履。蓝图可反复使用",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30010",
+    "name": "初级雾霭礼帽蓝图",
+    "description": "可制作装备：初级雾霭礼帽。蓝图可反复使用",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30011",
+    "name": "初级雾霭披风蓝图",
+    "description": "可制作装备：初级雾霭披风。蓝图可反复使用",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30012",
+    "name": "初级雾霭皮鞋蓝图",
+    "description": "可制作装备：初级雾霭皮鞋。蓝图可反复使用",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30013",
+    "name": "初级雾霭假面蓝图",
+    "description": "可制作装备：初级雾霭假面。蓝图可反复使用",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30014",
+    "name": "初级雾霭锁链蓝图",
+    "description": "可制作装备：初级雾霭锁链。蓝图可反复使用",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30015",
+    "name": "中级雾霭礼帽蓝图",
+    "description": "可制作装备：中级雾霭礼帽。蓝图可反复使用",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30016",
+    "name": "中级雾霭披风蓝图",
+    "description": "可制作装备：中级雾霭披风。蓝图可反复使用",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30017",
+    "name": "中级雾霭皮鞋蓝图",
+    "description": "可制作装备：中级雾霭皮鞋。蓝图可反复使用",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30018",
+    "name": "中级雾霭假面蓝图",
+    "description": "可制作装备：中级雾霭假面。蓝图可反复使用",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30019",
+    "name": "中级雾霭锁链蓝图",
+    "description": "可制作装备：中级雾霭锁链。蓝图可反复使用",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30020",
+    "name": "高级雾霭礼帽蓝图",
+    "description": "可制作装备：高级雾霭礼帽。蓝图可反复使用",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30021",
+    "name": "高级雾霭披风蓝图",
+    "description": "可制作装备：高级雾霭披风。蓝图可反复使用",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30022",
+    "name": "高级雾霭皮鞋蓝图",
+    "description": "可制作装备：高级雾霭皮鞋。蓝图可反复使用",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30023",
+    "name": "高级雾霭假面蓝图",
+    "description": "可制作装备：高级雾霭假面。蓝图可反复使用",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30024",
+    "name": "高级雾霭锁链蓝图",
+    "description": "可制作装备：高级雾霭锁链。蓝图可反复使用",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31001",
+    "name": "初级黑桃礼帽蓝图",
+    "description": "可制作稀有装备：初级黑桃礼帽。蓝图使用后消失",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31002",
+    "name": "初级黑桃礼服蓝图",
+    "description": "可制作稀有装备：初级黑桃礼服。蓝图使用后消失",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31003",
+    "name": "初级黑桃礼靴蓝图",
+    "description": "可制作稀有装备：初级黑桃礼靴。蓝图使用后消失",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31004",
+    "name": "初级黑桃徽记蓝图",
+    "description": "可制作稀有装备：初级黑桃徽记。蓝图使用后消失",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31005",
+    "name": "初级黑桃怀表蓝图",
+    "description": "可制作稀有装备：初级黑桃怀表。蓝图使用后消失",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31006",
+    "name": "中级黑桃礼帽蓝图",
+    "description": "可制作稀有装备：中级黑桃礼帽。蓝图使用后消失",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31007",
+    "name": "中级黑桃礼服蓝图",
+    "description": "可制作稀有装备：中级黑桃礼服。蓝图使用后消失",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31008",
+    "name": "中级黑桃礼靴蓝图",
+    "description": "可制作稀有装备：中级黑桃礼靴。蓝图使用后消失",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31009",
+    "name": "中级黑桃徽记蓝图",
+    "description": "可制作稀有装备：中级黑桃徽记。蓝图使用后消失",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31010",
+    "name": "中级黑桃怀表蓝图",
+    "description": "可制作稀有装备：中级黑桃怀表。蓝图使用后消失",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31011",
+    "name": "高级黑桃礼帽蓝图",
+    "description": "可制作稀有装备：高级黑桃礼帽。蓝图使用后消失",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31012",
+    "name": "高级黑桃礼服蓝图",
+    "description": "可制作稀有装备：高级黑桃礼服。蓝图使用后消失",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31013",
+    "name": "高级黑桃礼靴蓝图",
+    "description": "可制作稀有装备：高级黑桃礼靴。蓝图使用后消失",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31014",
+    "name": "高级黑桃徽记蓝图",
+    "description": "可制作稀有装备：高级黑桃徽记。蓝图使用后消失",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31015",
+    "name": "高级黑桃怀表蓝图",
+    "description": "可制作稀有装备：高级黑桃怀表。蓝图使用后消失",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "300001",
+    "name": "馆藏档案·三级",
+    "description": "西西弗斯号博物馆馆藏档案，记录人间世情冷暖。\n",
+    "type": "Expitem"
+  },
+  {
+    "id": "300002",
+    "name": "馆藏档案·二级",
+    "description": "西西弗斯号博物馆馆藏档案，记录航海经历成长。\n",
+    "type": "Expitem"
+  },
+  {
+    "id": "300003",
+    "name": "馆藏档案·一级",
+    "description": "西西弗斯号博物馆馆藏档案，记录前文明遗产。\n",
+    "type": "Expitem"
+  },
+  {
+    "id": "300004",
+    "name": "角色经验",
+    "description": "表示角色已拥有的经验值，用于数值统计和奖励展示，不能直接使用。",
+    "type": "Expitem"
+  },
+  {
+    "id": "400001",
+    "name": "强化石·神殿制式树杖",
+    "description": "神殿制式树杖的强化石，能激发武器自身的潜力",
+    "type": "Expitem"
+  },
+  {
+    "id": "400002",
+    "name": "强化石·神殿制式雷杖",
+    "description": "神殿制式雷杖的强化石，能激发武器自身的潜力",
+    "type": "Expitem"
+  },
+  {
+    "id": "400003",
+    "name": "强化石·扫地机器人「王座」",
+    "description": "扫地机器人「王座」的强化石，能激发武器自身的潜力",
+    "type": "Expitem"
+  },
+  {
+    "id": "400004",
+    "name": "强化石·伍叁式治疗枪",
+    "description": "伍叁式治疗枪的强化石，能激发武器自身的潜力",
+    "type": "Expitem"
+  },
+  {
+    "id": "400005",
+    "name": "强化石·诡月双形",
+    "description": "诡月双形的强化石，能激发武器自身的潜力",
+    "type": "Expitem"
+  },
+  {
+    "id": "400006",
+    "name": "强化石·诡月双形",
+    "description": "诡月双形的强化石，能激发武器自身的潜力",
+    "type": "Expitem"
+  },
+  {
+    "id": "400007",
+    "name": "强化石·烈音回响",
+    "description": "烈音回响的强化石，能激发武器自身的潜力",
+    "type": "Expitem"
+  },
+  {
+    "id": "400008",
+    "name": "强化石·音愈",
+    "description": "音愈的强化石，能激发武器自身的潜力",
+    "type": "Expitem"
+  },
+  {
+    "id": "400009",
+    "name": "强化石·重焰",
+    "description": "重焰的强化石，能激发武器自身的潜力",
+    "type": "Expitem"
+  },
+  {
+    "id": "400010",
+    "name": "强化石·远野手记",
+    "description": "远野手记的强化石，能激发武器自身的潜力",
+    "type": "Expitem"
+  },
+  {
+    "id": "400011",
+    "name": "强化石·影障",
+    "description": "影障的强化石，能激发武器自身的潜力",
+    "type": "Expitem"
+  },
+  {
+    "id": "400014",
+    "name": "强化石·奇迹权能",
+    "description": "奇迹权能的强化石，能激发武器自身的潜力",
+    "type": "Expitem"
+  },
+  {
+    "id": "400015",
+    "name": "强化石·荒芜骨",
+    "description": "荒芜骨的强化石，能激发武器自身的潜力",
+    "type": "Expitem"
+  },
+  {
+    "id": "400016",
+    "name": "强化石·万能包",
+    "description": "万能包的强化石，能激发武器自身的潜力",
+    "type": "Expitem"
+  },
+  {
+    "id": "400017",
+    "name": "强化石·双链圣愈杖",
+    "description": "双链圣愈杖的强化石，能激发武器自身的潜力",
+    "type": "Expitem"
+  },
+  {
+    "id": "400018",
+    "name": "强化石·时律权杖",
+    "description": "时律权杖的强化石，能激发武器自身的潜力",
+    "type": "Expitem"
+  },
+  {
+    "id": "400019",
+    "name": "强化石·狂毒蝎尾",
+    "description": "狂毒蝎尾的强化石，能激发武器自身的潜力",
+    "type": "Expitem"
+  },
+  {
+    "id": "400020",
+    "name": "强化石·闪靛战斧",
+    "description": "闪靛战斧的强化石，能激发武器自身的潜力",
+    "type": "Expitem"
+  },
+  {
+    "id": "400021",
+    "name": "强化石·疾火",
+    "description": "疾火的强化石，能激发武器自身的潜力",
+    "type": "Expitem"
+  },
+  {
+    "id": "410001",
+    "name": "基础强化匣",
+    "description": "能让装备变得更坚实耐用，效果不敢保证，但总比没有的好。",
+    "type": "Expitem"
+  },
+  {
+    "id": "410002",
+    "name": "进阶锻造箱",
+    "description": "能让装备质量仿如脱胎换骨，资深锻造师的集大成之作。",
+    "type": "Expitem"
+  },
+  {
+    "id": "410003",
+    "name": "高级熔铸套组",
+    "description": "使装备千锤百炼，无可摧磨，最顶尖的器械也不过如此。",
+    "type": "Expitem"
+  },
+  {
+    "id": "420001",
+    "name": "初级希望之种",
+    "description": "以信心浇灌的种子，一定能驱除灾厄。",
+    "type": "Expitem"
+  },
+  {
+    "id": "420002",
+    "name": "高级希望之种",
+    "description": "以希望浇灌的种子，一定能带来丰收。",
+    "type": "Expitem"
+  },
+  {
+    "id": "420003",
+    "name": "初级天赋拓片",
+    "description": "这是什么感觉？",
+    "type": "Expitem"
+  },
+  {
+    "id": "420004",
+    "name": "高级天赋拓片",
+    "description": "我已觉醒。",
+    "type": "Expitem"
+  },
+  {
+    "id": "420005",
+    "name": "万象棱镜",
+    "description": "从中可窥见另一种人生的可能。",
+    "type": "Expitem"
+  },
+  {
+    "id": "420006",
+    "name": "萌芽希望之种",
+    "description": "刚冒出新芽的种子，能为汐痕提供少量经验。",
+    "type": "Expitem"
+  },
+  {
+    "id": "420007",
+    "name": "汐痕经验",
+    "description": "表示汐痕已拥有的经验值，用于数值统计和奖励展示，不能直接使用。",
+    "type": "Expitem"
+  },
+  {
+    "id": "420010",
+    "name": "万象棱镜",
+    "description": "从中可窥见另一种人生的可能。",
+    "type": "Expitem"
+  },
+  {
+    "id": "300101",
+    "name": "出街邀请",
+    "description": "咻——什么东西过去了？",
+    "type": "SubCardName"
+  },
+  {
+    "id": "300201",
+    "name": "玩闹逃逸",
+    "description": "诶！什么叫它没我调皮？",
+    "type": "SubCardName"
+  },
+  {
+    "id": "300301",
+    "name": "有求必应",
+    "description": "钱到事消，有求必应，欢迎下次惠顾！",
+    "type": "SubCardName"
+  },
+  {
+    "id": "300401",
+    "name": "及时支援",
+    "description": "您好，即将开启治疗服务。",
+    "type": "SubCardName"
+  },
+  {
+    "id": "300501",
+    "name": "时刻戒备",
+    "description": "保持时刻戒备是我的职责。",
+    "type": "SubCardName"
+  },
+  {
+    "id": "300601",
+    "name": "深度思考",
+    "description": "……活、不活、活……好吧，那就这样做",
+    "type": "SubCardName"
+  },
+  {
+    "id": "300701",
+    "name": "皮皮汐痕",
+    "description": "皮皮汐痕描述",
+    "type": "SubCardName"
+  },
+  {
+    "id": "400101",
+    "name": "悠扬午后",
+    "description": "最幸福的时刻就是，享受阳光！",
+    "type": "SubCardName"
+  },
+  {
+    "id": "400201",
+    "name": "猩色夜境",
+    "description": "想要窥探秘密，需要付出代价。",
+    "type": "SubCardName"
+  },
+  {
+    "id": "400301",
+    "name": "未停者",
+    "description": "从不停歇，追逐的脚步。",
+    "type": "SubCardName"
+  },
+  {
+    "id": "400401",
+    "name": "天际会",
+    "description": "往天边送去，我的祝福。",
+    "type": "SubCardName"
+  },
+  {
+    "id": "400501",
+    "name": "松软周日",
+    "description": "美好的一天从美味早餐开始~",
+    "type": "SubCardName"
+  },
+  {
+    "id": "400601",
+    "name": "健身时刻",
+    "description": "就是你，来加入我吧！",
+    "type": "SubCardName"
+  },
+  {
+    "id": "400701",
+    "name": "苍白曲",
+    "description": "在此地，听风中叹息……",
+    "type": "SubCardName"
+  },
+  {
+    "id": "400801",
+    "name": "小猫服务",
+    "description": "喵？喵喵！",
+    "type": "SubCardName"
+  },
+  {
+    "id": "500101",
+    "name": "公仔意外",
+    "description": "诶？！领航者，请……请帮帮我！",
+    "type": "SubCardName"
+  },
+  {
+    "id": "500201",
+    "name": "孤鸣时",
+    "description": "你……想看到什么？",
+    "type": "SubCardName"
+  },
+  {
+    "id": "500301",
+    "name": "白鸽翩飞夜",
+    "description": "和你一起，很开心……",
+    "type": "SubCardName"
+  },
+  {
+    "id": "500401",
+    "name": "迷夜危缚",
+    "description": "不许看我现在的样子……",
+    "type": "SubCardName"
+  },
+  {
+    "id": "500501",
+    "name": "童心夜",
+    "description": "今晚，也要睡得安心哦。",
+    "type": "SubCardName"
+  },
+  {
+    "id": "500601",
+    "name": "黏糊糊作战",
+    "description": "哇——好像——使不上力了？！",
+    "type": "SubCardName"
+  },
+  {
+    "id": "500701",
+    "name": "科维耶洛汐痕",
+    "description": "科维耶洛汐痕描述",
+    "type": "SubCardName"
+  },
+  {
+    "id": "500801",
+    "name": "影中藏色",
+    "description": "最绚烂的颜色，藏在阴影里。",
+    "type": "SubCardName"
+  },
+  {
+    "id": "500901",
+    "name": "分你一半",
+    "description": "攒了好久的点心钱，换来最甜的一口。",
+    "type": "SubCardName"
+  },
+  {
+    "id": "501001",
+    "name": "大团圆草稿",
+    "description": "新戏的结局只有一个要求：所有人都要笑着谢幕。",
+    "type": "SubCardName"
+  },
+  {
+    "id": "1001",
+    "name": "防腐木",
+    "description": "建筑用木材",
+    "type": "Resource"
+  },
+  {
+    "id": "1002",
+    "name": "无",
+    "description": "高级木材的描述",
+    "type": "Resource"
+  },
+  {
+    "id": "1003",
+    "name": "无",
+    "description": "石头的描述",
+    "type": "Resource"
+  },
+  {
+    "id": "1004",
+    "name": "无",
+    "description": "高级石头的描述",
+    "type": "Resource"
+  },
+  {
+    "id": "1005",
+    "name": "贝里",
+    "description": "金质基础货币，全世界范围通用。",
+    "type": "Resource"
+  },
+  {
+    "id": "1006",
+    "name": "绯萃晶核",
+    "description": "稀有的高纯度晶体核心，有市无价。",
+    "type": "Resource"
+  },
+  {
+    "id": "1007",
+    "name": "赤晶",
+    "description": "闪烁着红色光芒的珍稀晶体，可用于兑换某些珍贵道具。",
+    "type": "Resource"
+  },
+  {
+    "id": "1008",
+    "name": "元气值",
+    "description": "啊……总得有元气，才能打起精神做事呢……",
+    "type": "Resource"
+  },
+  {
+    "id": "1009",
+    "name": "经验",
+    "description": "经验的描述",
+    "type": "Resource"
+  },
+  {
+    "id": "1010",
+    "name": "家园币",
+    "description": "家园中流通的货币，可在家具商店购买家具。",
+    "type": "Resource"
+  },
+  {
+    "id": "1011",
+    "name": "皮肤券",
+    "description": "可在时装商店兑换时装。",
+    "type": "Resource"
+  },
+  {
+    "id": "800024",
+    "name": "肉",
+    "description": "新鲜出产的肉类，出海航行时不可多得的烹饪佳品。\n",
+    "type": "Resource"
+  },
+  {
+    "id": "800025",
+    "name": "蛋",
+    "description": "新鲜出产的蛋类，请轻拿轻放。\n",
+    "type": "Resource"
+  },
+  {
+    "id": "800026",
+    "name": "奶",
+    "description": "新鲜出产的奶类，对保存条件有着比较严格的要求。\n",
+    "type": "Resource"
+  },
+  {
+    "id": "801001",
+    "name": "蓝莓",
+    "description": "多汁的小浆果，具有丰富的营养。\n",
+    "type": "Resource"
+  },
+  {
+    "id": "801002",
+    "name": "草莓",
+    "description": "酸甜美味，只可惜不耐储存。\n",
+    "type": "Resource"
+  },
+  {
+    "id": "801003",
+    "name": "蘑菇",
+    "description": "生态船员上岗前都必须学习：蘑菇不是植物。\n",
+    "type": "Resource"
+  },
+  {
+    "id": "801004",
+    "name": "蔓越莓",
+    "description": "极酸，食用前必须加工。\n",
+    "type": "Resource"
+  },
+  {
+    "id": "801005",
+    "name": "赤棘果",
+    "description": "对赤潮环境很敏感的水果，因难以培育而显得珍贵。\n",
+    "type": "Resource"
+  },
+  {
+    "id": "801006",
+    "name": "上古果实",
+    "description": "千百年前从各个档案馆抢救而来的植株果实。\n",
+    "type": "Resource"
+  },
+  {
+    "id": "803001",
+    "name": "蜗牛",
+    "description": "一开始作为生态监测“晴雨表”被引入船上……但厨房很快发现了其他用途。\n",
+    "type": "Resource"
+  },
+  {
+    "id": "803002",
+    "name": "爬爬虾",
+    "description": "它挖洞的速度比大部分人的反应速度都要快。\n",
+    "type": "Resource"
+  },
+  {
+    "id": "803003",
+    "name": "蜻蜓",
+    "description": "相对原始的昆虫，需要洁净的水域才能生长。\n",
+    "type": "Resource"
+  },
+  {
+    "id": "803004",
+    "name": "萤火虫",
+    "description": "夏夜的小精灵，可惜大多数只存在于档案中。\n",
+    "type": "Resource"
+  },
+  {
+    "id": "803005",
+    "name": "螃蟹",
+    "description": "在长期自然选择中演化出了红色外壳，绝对不是已经熟了。\n",
+    "type": "Resource"
+  },
+  {
+    "id": "803006",
+    "name": "蝴蝶",
+    "description": "阳光下的美丽舞者，身披虹彩的光芒，用短暂的一生为这个世界增添无数色彩。\n",
+    "type": "Resource"
+  },
+  {
+    "id": "804001",
+    "name": "马铃薯",
+    "description": "灾后重建的关键作物，易成活、营养高。\n",
+    "type": "Resource"
+  },
+  {
+    "id": "804002",
+    "name": "玉米",
+    "description": "如果它不缺乏某几种氨基酸就好了……\n",
+    "type": "Resource"
+  },
+  {
+    "id": "804003",
+    "name": "谷物",
+    "description": "它的历史比西西弗斯计划更悠久。\n",
+    "type": "Resource"
+  },
+  {
+    "id": "804004",
+    "name": "番茄",
+    "description": "蔬菜中的水果，水果中的蔬菜。\n",
+    "type": "Resource"
+  },
+  {
+    "id": "804005",
+    "name": "青菜",
+    "description": "很多船员讨厌它，但为了补充营养，不得不吃……\n",
+    "type": "Resource"
+  },
+  {
+    "id": "804006",
+    "name": "胡萝卜",
+    "description": "味道鲜甜的根茎作物。其实，它的幼苗也可以食用。\n",
+    "type": "Resource"
+  },
+  {
+    "id": "804007",
+    "name": "咖啡豆",
+    "description": "须经烘焙、磨制、冲调后方可饮用，有提神醒脑的功效。\n",
+    "type": "Resource"
+  },
+  {
+    "id": "804008",
+    "name": "茶叶",
+    "description": "一种受到各地欢迎的饮品植物。\n",
+    "type": "Resource"
+  },
+  {
+    "id": "804009",
+    "name": "香辛叶",
+    "description": "改造后的香料作物，仅需一点就能让食物大为增色。\n",
+    "type": "Resource"
+  },
+  {
+    "id": "805111",
+    "name": "暴食虫",
+    "description": "没人知道它如何能吞掉比自身大得多的食物。也许是基因工程的力量。\n",
+    "type": "Resource"
+  },
+  {
+    "id": "100001",
+    "name": "精神力恢复试剂",
+    "description": "恢复试剂虽好，但也不要贪杯哦。",
+    "type": "Useable"
+  },
+  {
+    "id": "110001",
+    "name": "手信",
+    "description": "领航者亲笔书写的信件。能在聊天中为伙伴恢复10精力。",
+    "type": "Useable"
+  },
+  {
+    "id": "110002",
+    "name": "话题骰子",
+    "description": "不知道聊什么？摇一下，自动生成3个话题。",
+    "type": "Useable"
+  },
+  {
+    "id": "110003",
+    "name": "读心镜",
+    "description": "看见{0}此刻内心在想什么。",
+    "type": "Useable"
+  },
+  {
+    "id": "110004",
+    "name": "心迹",
+    "description": "{0}会把今天和你聊天的感想写成一条只有你能看到的朋友圈。",
+    "type": "Useable"
+  },
+  {
+    "id": "110005",
+    "name": "日程提醒卡",
+    "description": "告诉{0}一件事和一个时间，到点时{0}会用自己的话提醒你，并推送到系统通知。",
+    "type": "Useable"
+  },
+  {
+    "id": "110006",
+    "name": "邀请函",
+    "description": "用来约{0}出来：一起去一个地方约会。出发前可以写下你对这次约会的期待。",
+    "type": "Useable"
+  },
+  {
+    "id": "600001",
+    "name": "创可贴",
+    "description": "专为轻微外伤所备的医疗器械，受伤后请及时使用，不然伤口就要愈合了。",
+    "type": "Medic"
+  },
+  {
+    "id": "600002",
+    "name": "护理绷带",
+    "description": "适用于身体任何部位的护理，听说还加了点小魔法在里头，痊愈速度会有小小的提升。",
+    "type": "Medic"
+  },
+  {
+    "id": "600003",
+    "name": "止痛喷剂",
+    "description": "随便一喷就能止痛的「神药」，痊愈速度也堪称奇迹，还一度被无良医生视作死敌。",
+    "type": "Medic"
+  },
+  {
+    "id": "600004",
+    "name": "医疗包",
+    "description": "",
+    "type": "Medic"
+  },
+  {
+    "id": "600005",
+    "name": "急救套组",
+    "description": "",
+    "type": "Medic"
+  },
+  {
+    "id": "610001",
+    "name": "基础急救箱",
+    "description": "能够长期储存的基础急救箱，能够应付一些简单的伤情。\n",
+    "type": "Medic"
+  },
+  {
+    "id": "610002",
+    "name": "标准急救箱",
+    "description": "能够长期储存的标准急救箱，值得探险时随身携带。\n",
+    "type": "Medic"
+  },
+  {
+    "id": "610003",
+    "name": "高级急救箱",
+    "description": "能够长期储存的高级急救箱，简直就是一座移动医疗站。\n",
+    "type": "Medic"
+  },
+  {
+    "id": "700001",
+    "name": "咔滋蜂蜜球",
+    "description": "香甜酥脆的口感广受孩子们的喜爱，又因方便携带，成了诺瓦帝国随处可见的特色零食之一。",
+    "type": "Food"
+  },
+  {
+    "id": "700002",
+    "name": "桂花绿豆糕",
+    "description": "",
+    "type": "Food"
+  },
+  {
+    "id": "700003",
+    "name": "鲜肉锅盔",
+    "description": "",
+    "type": "Food"
+  },
+  {
+    "id": "700004",
+    "name": "炸鱼薯条",
+    "description": "维多利亚特色小吃，香脆可口，在观赏体育竞赛时来上一份一定是无上享受。",
+    "type": "Food"
+  },
+  {
+    "id": "700005",
+    "name": "烤香肠布丁",
+    "description": "维多利亚特色小吃，香肠焦香酥脆，面皮蓬松柔软，经常出现在维多利亚家庭的周末餐桌上。\n",
+    "type": "Food"
+  },
+  {
+    "id": "710001",
+    "name": "压缩麦片",
+    "description": "冲泡极其快捷的混合麦片，但味道异常糟糕。\n",
+    "type": "Food"
+  },
+  {
+    "id": "710002",
+    "name": "储备罐头",
+    "description": "用罐头技术保存的菜肴，在海底也能长期保存。\n",
+    "type": "Food"
+  },
+  {
+    "id": "710003",
+    "name": "营养合剂",
+    "description": "西西弗斯号的最新研究成果，几乎能够替代一日三餐。\n",
+    "type": "Food"
+  },
+  {
+    "id": "201",
+    "name": "初级自选宝箱",
+    "description": "初级自选宝箱的描述",
+    "type": "Box"
+  },
+  {
+    "id": "202",
+    "name": "中级自选宝箱",
+    "description": "中级自选宝箱的描述",
+    "type": "Box"
+  },
+  {
+    "id": "203",
+    "name": "高级自选宝箱",
+    "description": "高级自选宝箱的描述",
+    "type": "Box"
+  },
+  {
+    "id": "1001",
+    "name": "采集",
+    "description": "采集经验",
+    "type": "Exp"
+  },
+  {
+    "id": "1002",
+    "name": "种植",
+    "description": "种植经验",
+    "type": "Exp"
+  },
+  {
+    "id": "1003",
+    "name": "烹饪",
+    "description": "烹饪经验",
+    "type": "Exp"
+  },
+  {
+    "id": "1004",
+    "name": "制造",
+    "description": "制造经验",
+    "type": "Exp"
+  },
+  {
+    "id": "1005",
+    "name": "捕鱼",
+    "description": "捕鱼经验",
+    "type": "Exp"
+  }
+]

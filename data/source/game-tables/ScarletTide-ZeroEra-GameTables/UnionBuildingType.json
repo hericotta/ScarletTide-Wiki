@@ -1,0 +1,20 @@
+[
+	{
+		"Comment": "星群导航中心",
+		"Description": "GuildBuildingDes_1001",
+		"ID": 1,
+		"Name": "GuildBuildingName_1001"
+	},
+	{
+		"Comment": "共鸣科技",
+		"Description": "GuildBuildingDes_2001",
+		"ID": 2,
+		"Name": "GuildBuildingName_2001"
+	},
+	{
+		"Comment": "漂流收集所",
+		"Description": "GuildBuildingDes_3001",
+		"ID": 3,
+		"Name": "GuildBuildingName_3001"
+	}
+]

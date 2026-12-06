@@ -1,0 +1,101 @@
+[
+	{
+		"CoinPerMin": 100,
+		"Comment": "大厅等级0",
+		"FarmAmount": 0,
+		"ID": 0,
+		"MaxCoin": 100,
+		"MaxMonster": 900,
+		"RaidAmount": 0
+	},
+	{
+		"CoinPerMin": 20,
+		"Comment": "大厅等级1",
+		"FarmAmount": 6,
+		"ID": 1,
+		"MaxCoin": 144000,
+		"MaxMonster": 1000,
+		"RaidAmount": 5
+	},
+	{
+		"CoinPerMin": 20,
+		"Comment": "大厅等级2",
+		"FarmAmount": 6,
+		"ID": 2,
+		"MaxCoin": 144000,
+		"MaxMonster": 1050,
+		"RaidAmount": 6
+	},
+	{
+		"CoinPerMin": 22,
+		"Comment": "大厅等级3",
+		"FarmAmount": 6,
+		"ID": 3,
+		"MaxCoin": 144000,
+		"MaxMonster": 1100,
+		"RaidAmount": 6
+	},
+	{
+		"CoinPerMin": 25,
+		"Comment": "大厅等级4",
+		"FarmAmount": 6,
+		"ID": 4,
+		"MaxCoin": 288000,
+		"MaxMonster": 1150,
+		"RaidAmount": 6
+	},
+	{
+		"CoinPerMin": 25,
+		"Comment": "大厅等级5",
+		"FarmAmount": 7,
+		"ID": 5,
+		"MaxCoin": 288000,
+		"MaxMonster": 1200,
+		"RaidAmount": 7
+	},
+	{
+		"CoinPerMin": 30,
+		"Comment": "大厅等级6",
+		"FarmAmount": 7,
+		"ID": 6,
+		"MaxCoin": 288000,
+		"MaxMonster": 1250,
+		"RaidAmount": 7
+	},
+	{
+		"CoinPerMin": 60,
+		"Comment": "大厅等级7",
+		"FarmAmount": 10,
+		"ID": 7,
+		"MaxCoin": 432000,
+		"MaxMonster": 1350,
+		"RaidAmount": 10
+	},
+	{
+		"CoinPerMin": 65,
+		"Comment": "大厅等级8",
+		"FarmAmount": 10,
+		"ID": 8,
+		"MaxCoin": 432000,
+		"MaxMonster": 1240,
+		"RaidAmount": 10
+	},
+	{
+		"CoinPerMin": 70,
+		"Comment": "大厅等级9",
+		"FarmAmount": 10,
+		"ID": 9,
+		"MaxCoin": 432000,
+		"MaxMonster": 1280,
+		"RaidAmount": 10
+	},
+	{
+		"CoinPerMin": 75,
+		"Comment": "大厅等级10",
+		"FarmAmount": 10,
+		"ID": 10,
+		"MaxCoin": 576000,
+		"MaxMonster": 1320,
+		"RaidAmount": 10
+	}
+]

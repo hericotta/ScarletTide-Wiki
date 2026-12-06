@@ -1,0 +1,32 @@
+[
+	{
+		"Comment": "床铺",
+		"ID": 1,
+		"Name": "UI.Dorm.Cat1",
+		"Sort": 10
+	},
+	{
+		"Comment": "桌椅",
+		"ID": 2,
+		"Name": "UI.Dorm.Cat2",
+		"Sort": 20
+	},
+	{
+		"Comment": "柜架",
+		"ID": 3,
+		"Name": "UI.Dorm.Cat3",
+		"Sort": 30
+	},
+	{
+		"Comment": "装饰",
+		"ID": 4,
+		"Name": "UI.Dorm.Cat4",
+		"Sort": 40
+	},
+	{
+		"Comment": "墙饰",
+		"ID": 5,
+		"Name": "UI.Dorm.Cat5",
+		"Sort": 50
+	}
+]

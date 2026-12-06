@@ -1,0 +1,1317 @@
+[
+	{
+		"Comment": "Day1 任务1：通关主线0-9（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 1009,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 111,
+		"RewardList": [
+			{
+				"ID": 100001,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210101",
+		"TaskTitle": "TaskTitle_210101",
+		"URL": "StageWindow",
+		"UnlockDate": 1
+	},
+	{
+		"Comment": "Day1 任务2：和任意1名伙伴聊天（11-24 任务表）",
+		"FinishEvent": {
+			"EventType": 29,
+			"Num": 1
+		},
+		"ID": 112,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210102",
+		"TaskTitle": "TaskTitle_210102",
+		"URL": "FavorabilityView",
+		"UnlockDate": 1
+	},
+	{
+		"Comment": "Day1 任务3：任意升级1次伙伴（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 2,
+			"EventType": 12,
+			"Num": 1
+		},
+		"ID": 113,
+		"RewardList": [
+			{
+				"ID": 220001,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 220007,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 220013,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210103",
+		"TaskTitle": "TaskTitle_210103",
+		"URL": "HeroListWindow",
+		"UnlockDate": 1
+	},
+	{
+		"Comment": "Day1 任务4：任意升级1次汐痕（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 2,
+			"EventType": 1033,
+			"Num": 1
+		},
+		"ID": 114,
+		"RewardList": [
+			{
+				"ID": 310011,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 310021,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 310031,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210104",
+		"TaskTitle": "TaskTitle_210104",
+		"URL": "SubCardWindow",
+		"UnlockDate": 1
+	},
+	{
+		"Comment": "Day1 任务5：任意升级1次天赋（11-24 任务表）",
+		"FinishEvent": {
+			"EventType": 1034,
+			"Num": 1
+		},
+		"ID": 115,
+		"RewardList": [
+			{
+				"ID": 420006,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210105",
+		"TaskTitle": "TaskTitle_210105",
+		"URL": "HeroListWindow",
+		"UnlockDate": 1
+	},
+	{
+		"Comment": "Day1 任务6：任意穿戴1件装备（11-24 任务表）",
+		"FinishEvent": {
+			"EventType": 1037,
+			"Num": 1
+		},
+		"ID": 116,
+		"RewardList": [
+			{
+				"ID": 410001,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210106",
+		"TaskTitle": "TaskTitle_210106",
+		"URL": "HeroListWindow",
+		"UnlockDate": 1
+	},
+	{
+		"Comment": "Day1 任务7：商店任意购买1次道具（11-24 任务表）",
+		"Cond": "B_Shop==true",
+		"FinishEvent": {
+			"Cond1": 0,
+			"EventType": 28,
+			"Num": 1
+		},
+		"ID": 117,
+		"InvalidKey": "ShopLocked",
+		"RewardList": [
+			{
+				"ID": 250001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"TaskDes": "TaskDes_210107",
+		"TaskTitle": "TaskTitle_210107",
+		"URL": "ShopWindow?id=3",
+		"UnlockDate": 1
+	},
+	{
+		"Comment": "Day2 任务1：领航者领阶达到10（11-24 任务表）",
+		"FinishEvent": {
+			"EventType": 1,
+			"Num": 10
+		},
+		"ID": 211,
+		"RewardList": [
+			{
+				"ID": 100001,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210201",
+		"TaskTitle": "TaskTitle_210201",
+		"URL": "StageWindow",
+		"UnlockDate": 2
+	},
+	{
+		"Comment": "Day2 任务2：通关主线1-7（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 2007,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 212,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210202",
+		"TaskTitle": "TaskTitle_210202",
+		"URL": "StageWindow",
+		"UnlockDate": 2
+	},
+	{
+		"Comment": "Day2 任务3：通关1次金币副本（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 2001,
+			"EventType": 1043,
+			"Num": 1
+		},
+		"ID": 213,
+		"RewardList": [
+			{
+				"ID": 220001,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 220007,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 220013,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210203",
+		"TaskTitle": "TaskTitle_210203",
+		"URL": "@ResDungeon",
+		"UnlockDate": 2
+	},
+	{
+		"Comment": "Day2 任务4：在舱内实况探班1次（11-24 任务表）",
+		"FinishEvent": {
+			"EventType": 1031,
+			"Num": 1
+		},
+		"ID": 214,
+		"RewardList": [
+			{
+				"ID": 310011,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 310021,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 310031,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210204",
+		"TaskTitle": "TaskTitle_210204",
+		"URL": "@Dormitory",
+		"UnlockDate": 2
+	},
+	{
+		"Comment": "Day2 任务5：任意伙伴达到30级（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 30,
+			"EventType": 12,
+			"Num": 1
+		},
+		"ID": 215,
+		"RewardList": [
+			{
+				"ID": 420006,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210205",
+		"TaskTitle": "TaskTitle_210205",
+		"URL": "HeroListWindow",
+		"UnlockDate": 2
+	},
+	{
+		"Comment": "Day2 任务6：任意强化1次装备（11-24 任务表）",
+		"FinishEvent": {
+			"EventType": 1038,
+			"Num": 1
+		},
+		"ID": 216,
+		"RewardList": [
+			{
+				"ID": 410001,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210206",
+		"TaskTitle": "TaskTitle_210206",
+		"URL": "HeroListWindow",
+		"UnlockDate": 2
+	},
+	{
+		"Comment": "Day2 任务7：游玩任意活动玩法1次（11-24 任务表）",
+		"FinishEvent": {
+			"EventType": 1041,
+			"Num": 1
+		},
+		"ID": 217,
+		"RewardList": [
+			{
+				"ID": 250001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"TaskDes": "TaskDes_210207",
+		"TaskTitle": "TaskTitle_210207",
+		"URL": "ActivityWindow",
+		"UnlockDate": 2
+	},
+	{
+		"Comment": "Day3 任务1：通关主线1-10（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 2010,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 311,
+		"RewardList": [
+			{
+				"ID": 100001,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210301",
+		"TaskTitle": "TaskTitle_210301",
+		"URL": "StageWindow",
+		"UnlockDate": 3
+	},
+	{
+		"Comment": "Day3 任务2：通关1次升级材料副本（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 2002,
+			"EventType": 1043,
+			"Num": 1
+		},
+		"ID": 312,
+		"RewardList": [
+			{
+				"ID": 300002,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210302",
+		"TaskTitle": "TaskTitle_210302",
+		"URL": "@ResDungeon",
+		"UnlockDate": 3
+	},
+	{
+		"Comment": "Day3 任务3：通关深渊秘境-浅层探测01（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 100101,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 313,
+		"RewardList": [
+			{
+				"ID": 220001,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 220007,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 220013,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210303",
+		"TaskTitle": "TaskTitle_210303",
+		"URL": "AbyssTowerSelectWindow",
+		"UnlockDate": 3
+	},
+	{
+		"Comment": "Day3 任务4：和任意1名伙伴约会（11-24 任务表）",
+		"FinishEvent": {
+			"EventType": 1022,
+			"Num": 1
+		},
+		"ID": 314,
+		"RewardList": [
+			{
+				"ID": 310012,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 310022,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 310032,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210304",
+		"TaskTitle": "TaskTitle_210304",
+		"URL": "FavorabilityView",
+		"UnlockDate": 3
+	},
+	{
+		"Comment": "Day3 任务5：任意伙伴完成1次超序（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 2,
+			"EventType": 14,
+			"Num": 1
+		},
+		"ID": 315,
+		"RewardList": [
+			{
+				"ID": 420001,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210305",
+		"TaskTitle": "TaskTitle_210305",
+		"URL": "HeroListWindow",
+		"UnlockDate": 3
+	},
+	{
+		"Comment": "Day3 任务6：任意汐痕达到30级（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 30,
+			"EventType": 1033,
+			"Num": 1
+		},
+		"ID": 316,
+		"RewardList": [
+			{
+				"ID": 410002,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210306",
+		"TaskTitle": "TaskTitle_210306",
+		"URL": "SubCardWindow",
+		"UnlockDate": 3
+	},
+	{
+		"Comment": "Day3 任务7：任意装备升至5级（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 5,
+			"EventType": 1039,
+			"Num": 1
+		},
+		"ID": 317,
+		"RewardList": [
+			{
+				"ID": 250001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"TaskDes": "TaskDes_210307",
+		"TaskTitle": "TaskTitle_210307",
+		"URL": "HeroListWindow",
+		"UnlockDate": 3
+	},
+	{
+		"Comment": "Day4 任务1：领航者领阶达到15（11-24 任务表）",
+		"FinishEvent": {
+			"EventType": 1,
+			"Num": 15
+		},
+		"ID": 411,
+		"RewardList": [
+			{
+				"ID": 100001,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210401",
+		"TaskTitle": "TaskTitle_210401",
+		"URL": "StageWindow",
+		"UnlockDate": 4
+	},
+	{
+		"Comment": "Day4 任务2：通关主线1-13（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 2013,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 412,
+		"RewardList": [
+			{
+				"ID": 300002,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210402",
+		"TaskTitle": "TaskTitle_210402",
+		"URL": "StageWindow",
+		"UnlockDate": 4
+	},
+	{
+		"Comment": "Day4 任务3：通关1次天赋材料副本（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 2004,
+			"EventType": 1043,
+			"Num": 1
+		},
+		"ID": 413,
+		"RewardList": [
+			{
+				"ID": 220004,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 220010,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 220016,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210403",
+		"TaskTitle": "TaskTitle_210403",
+		"URL": "@ResDungeon",
+		"UnlockDate": 4
+	},
+	{
+		"Comment": "Day4 任务4：和任意1名伙伴达到好感3级（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 3,
+			"EventType": 26,
+			"Num": 1
+		},
+		"ID": 414,
+		"RewardList": [
+			{
+				"ID": 310012,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 310022,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 310032,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210404",
+		"TaskTitle": "TaskTitle_210404",
+		"URL": "HeroListWindow",
+		"UnlockDate": 4
+	},
+	{
+		"Comment": "Day4 任务5：任意伙伴达到40级（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 40,
+			"EventType": 12,
+			"Num": 1
+		},
+		"ID": 415,
+		"RewardList": [
+			{
+				"ID": 420001,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210405",
+		"TaskTitle": "TaskTitle_210405",
+		"URL": "HeroListWindow",
+		"UnlockDate": 4
+	},
+	{
+		"Comment": "Day4 任务6：任意天赋达到4级（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 4,
+			"EventType": 1035,
+			"Num": 1
+		},
+		"ID": 416,
+		"RewardList": [
+			{
+				"ID": 410002,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210406",
+		"TaskTitle": "TaskTitle_210406",
+		"URL": "HeroListWindow",
+		"UnlockDate": 4
+	},
+	{
+		"Comment": "Day4 任务7：获得1个套装（11-24 任务表）",
+		"FinishEvent": {
+			"EventType": 1040,
+			"Num": 1
+		},
+		"ID": 417,
+		"RewardList": [
+			{
+				"ID": 250001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"TaskDes": "TaskDes_210407",
+		"TaskTitle": "TaskTitle_210407",
+		"URL": "HeroListWindow",
+		"UnlockDate": 4
+	},
+	{
+		"Comment": "Day5 任务1：通关主线2-7（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 3007,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 511,
+		"RewardList": [
+			{
+				"ID": 100001,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210501",
+		"TaskTitle": "TaskTitle_210501",
+		"URL": "StageWindow",
+		"UnlockDate": 5
+	},
+	{
+		"Comment": "Day5 任务2：通关深渊秘境-浅层探测05（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 100105,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 512,
+		"RewardList": [
+			{
+				"ID": 300002,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210502",
+		"TaskTitle": "TaskTitle_210502",
+		"URL": "AbyssTowerSelectWindow",
+		"UnlockDate": 5
+	},
+	{
+		"Comment": "Day5 任务3：累计送出10个礼物（11-24 任务表）",
+		"FinishEvent": {
+			"EventType": 1021,
+			"Num": 10
+		},
+		"ID": 513,
+		"RewardList": [
+			{
+				"ID": 220004,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 220010,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 220016,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210503",
+		"TaskTitle": "TaskTitle_210503",
+		"URL": "HeroListWindow",
+		"UnlockDate": 5
+	},
+	{
+		"Comment": "Day5 任务4：任意汐痕达到40级（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 40,
+			"EventType": 1033,
+			"Num": 1
+		},
+		"ID": 514,
+		"RewardList": [
+			{
+				"ID": 310012,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 310022,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 310032,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210504",
+		"TaskTitle": "TaskTitle_210504",
+		"URL": "SubCardWindow",
+		"UnlockDate": 5
+	},
+	{
+		"Comment": "Day5 任务5：任意天赋达到5级（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 5,
+			"EventType": 1035,
+			"Num": 1
+		},
+		"ID": 515,
+		"RewardList": [
+			{
+				"ID": 420001,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210505",
+		"TaskTitle": "TaskTitle_210505",
+		"URL": "HeroListWindow",
+		"UnlockDate": 5
+	},
+	{
+		"Comment": "Day5 任务6：任意装备升至10级（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 10,
+			"EventType": 1039,
+			"Num": 1
+		},
+		"ID": 516,
+		"RewardList": [
+			{
+				"ID": 410002,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210506",
+		"TaskTitle": "TaskTitle_210506",
+		"URL": "HeroListWindow",
+		"UnlockDate": 5
+	},
+	{
+		"Comment": "Day5 任务7：领取一次成就奖励（11-24 任务表）",
+		"FinishEvent": {
+			"EventType": 1049,
+			"Num": 1
+		},
+		"ID": 517,
+		"RewardList": [
+			{
+				"ID": 250001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"TaskDes": "TaskDes_210507",
+		"TaskTitle": "TaskTitle_210507",
+		"URL": "AchievementWindow",
+		"UnlockDate": 5
+	},
+	{
+		"Comment": "Day6 任务1：领航者领阶达到20（11-24 任务表）",
+		"FinishEvent": {
+			"EventType": 1,
+			"Num": 20
+		},
+		"ID": 611,
+		"RewardList": [
+			{
+				"ID": 100001,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210601",
+		"TaskTitle": "TaskTitle_210601",
+		"URL": "StageWindow",
+		"UnlockDate": 6
+	},
+	{
+		"Comment": "Day6 任务2：通关主线2-12（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 3012,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 612,
+		"RewardList": [
+			{
+				"ID": 300003,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210602",
+		"TaskTitle": "TaskTitle_210602",
+		"URL": "StageWindow",
+		"UnlockDate": 6
+	},
+	{
+		"Comment": "Day6 任务3：累计使用10个聊天道具（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 10,
+			"EventType": 1024,
+			"Num": 10
+		},
+		"ID": 613,
+		"RewardList": [
+			{
+				"ID": 220004,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 220010,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 220016,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210603",
+		"TaskTitle": "TaskTitle_210603",
+		"URL": "FavorabilityView",
+		"UnlockDate": 6
+	},
+	{
+		"Comment": "Day6 任务4：任意伙伴完成2次超序（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 3,
+			"EventType": 14,
+			"Num": 1
+		},
+		"ID": 614,
+		"RewardList": [
+			{
+				"ID": 310013,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 310023,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 310033,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210604",
+		"TaskTitle": "TaskTitle_210604",
+		"URL": "HeroListWindow",
+		"UnlockDate": 6
+	},
+	{
+		"Comment": "Day6 任务5：1名伙伴点亮所有天赋（11-24 任务表）",
+		"FinishEvent": {
+			"EventType": 1036,
+			"Num": 1
+		},
+		"ID": 615,
+		"RewardList": [
+			{
+				"ID": 420002,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210605",
+		"TaskTitle": "TaskTitle_210605",
+		"URL": "HeroListWindow",
+		"UnlockDate": 6
+	},
+	{
+		"Comment": "Day6 任务6：任意装备升至15级（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 15,
+			"EventType": 1039,
+			"Num": 1
+		},
+		"ID": 616,
+		"RewardList": [
+			{
+				"ID": 410003,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210606",
+		"TaskTitle": "TaskTitle_210606",
+		"URL": "HeroListWindow",
+		"UnlockDate": 6
+	},
+	{
+		"Comment": "Day6 任务7：累计联络50次（11-24 任务表）",
+		"FinishEvent": {
+			"EventType": 1019,
+			"Num": 50
+		},
+		"ID": 617,
+		"RewardList": [
+			{
+				"ID": 250001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"TaskDes": "TaskDes_210607",
+		"TaskTitle": "TaskTitle_210607",
+		"URL": "GachaWindow",
+		"UnlockDate": 6
+	},
+	{
+		"Comment": "Day7 任务1：通关主线2-16（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 3016,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 711,
+		"RewardList": [
+			{
+				"ID": 100001,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210701",
+		"TaskTitle": "TaskTitle_210701",
+		"URL": "StageWindow",
+		"UnlockDate": 7
+	},
+	{
+		"Comment": "Day7 任务2：通关深渊秘境-浅层探测10（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 100110,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 712,
+		"RewardList": [
+			{
+				"ID": 300003,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210702",
+		"TaskTitle": "TaskTitle_210702",
+		"URL": "AbyssTowerSelectWindow",
+		"UnlockDate": 7
+	},
+	{
+		"Comment": "Day7 任务3：和任意一名伙伴满好感（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 7,
+			"EventType": 26,
+			"Num": 1
+		},
+		"ID": 713,
+		"RewardList": [
+			{
+				"ID": 220004,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 220010,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 220016,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210703",
+		"TaskTitle": "TaskTitle_210703",
+		"URL": "HeroListWindow",
+		"UnlockDate": 7
+	},
+	{
+		"Comment": "Day7 任务4：任意伙伴达到50级（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 50,
+			"EventType": 12,
+			"Num": 1
+		},
+		"ID": 714,
+		"RewardList": [
+			{
+				"ID": 310013,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 310023,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 310033,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210704",
+		"TaskTitle": "TaskTitle_210704",
+		"URL": "HeroListWindow",
+		"UnlockDate": 7
+	},
+	{
+		"Comment": "Day7 任务5：任意汐痕达到50级（11-24 任务表）",
+		"FinishEvent": {
+			"Cond1": 50,
+			"EventType": 1033,
+			"Num": 1
+		},
+		"ID": 715,
+		"RewardList": [
+			{
+				"ID": 420002,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210705",
+		"TaskTitle": "TaskTitle_210705",
+		"URL": "SubCardWindow",
+		"UnlockDate": 7
+	},
+	{
+		"Comment": "Day7 任务6：1名伙伴天赋满级（11-24 任务表）",
+		"FinishEvent": {
+			"EventType": 1025,
+			"Num": 1
+		},
+		"ID": 716,
+		"RewardList": [
+			{
+				"ID": 410003,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_210706",
+		"TaskTitle": "TaskTitle_210706",
+		"URL": "HeroListWindow",
+		"UnlockDate": 7
+	},
+	{
+		"Comment": "Day7 任务7：获得1个满级套装（11-24 任务表）",
+		"FinishEvent": {
+			"EventType": 1028,
+			"Num": 1
+		},
+		"ID": 717,
+		"RewardList": [
+			{
+				"ID": 250001,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"TaskDes": "TaskDes_210707",
+		"TaskTitle": "TaskTitle_210707",
+		"URL": "HeroListWindow",
+		"UnlockDate": 7
+	}
+]

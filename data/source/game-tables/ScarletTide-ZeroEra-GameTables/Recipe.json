@@ -1,0 +1,1314 @@
+[
+	{
+		"AutoConsume": 1,
+		"Building": 11,
+		"CoinCost": 50,
+		"Comment": "咔滋蜂蜜球",
+		"DesStringID": "FoodDes.700001",
+		"Exp": 10,
+		"ID": 70001,
+		"Icon": "crunchy_honey_balls",
+		"LifeSkillType": 3,
+		"RareLevel": 1,
+		"RecipeOrdinal": 1,
+		"RewardList": [
+			{
+				"ID": 3,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Food.700001",
+		"Timecost": 5,
+		"UnlockList": [
+			{
+				"Cond1": 3,
+				"EventType": 21,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"AutoConsume": 0,
+		"Building": 11,
+		"CoinCost": 50,
+		"Comment": "面包",
+		"DesStringID": "CraftDes.810002",
+		"Exp": 10,
+		"ID": 80201,
+		"Icon": "cook_bread",
+		"LifeSkillType": 3,
+		"RareLevel": 1,
+		"RecipeOrdinal": 2,
+		"RewardList": [
+			{
+				"ID": 3,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.810002",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 3,
+				"EventType": 21,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"AutoConsume": 0,
+		"Building": 11,
+		"CoinCost": 50,
+		"Comment": "玉米饼",
+		"DesStringID": "CraftDes.810003",
+		"Exp": 10,
+		"ID": 80202,
+		"Icon": "cook_corn_pancake",
+		"LifeSkillType": 3,
+		"RareLevel": 1,
+		"RecipeOrdinal": 3,
+		"RewardList": [
+			{
+				"ID": 3,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.810003",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 3,
+				"EventType": 21,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"AutoConsume": 0,
+		"Building": 11,
+		"CoinCost": 50,
+		"Comment": "果酱派",
+		"DesStringID": "CraftDes.810005",
+		"Exp": 10,
+		"ID": 80501,
+		"Icon": "cook_fruitpie",
+		"LifeSkillType": 3,
+		"RareLevel": 1,
+		"RecipeOrdinal": 5,
+		"RewardList": [
+			{
+				"ID": 3,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.810005",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 3,
+				"EventType": 21,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"AutoConsume": 0,
+		"Building": 11,
+		"CoinCost": 60,
+		"Comment": "田园炖菜",
+		"DesStringID": "CraftDes.810006",
+		"Exp": 15,
+		"ID": 80601,
+		"Icon": "cook_ratatouille",
+		"LifeSkillType": 3,
+		"RareLevel": 2,
+		"RecipeOrdinal": 7,
+		"RewardList": [
+			{
+				"ID": 3,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.810006",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 3,
+				"EventType": 21,
+				"Num": 2
+			}
+		]
+	},
+	{
+		"AutoConsume": 0,
+		"Building": 11,
+		"CoinCost": 60,
+		"Comment": "小麦汁",
+		"DesStringID": "CraftDes.810008",
+		"Exp": 15,
+		"ID": 80801,
+		"Icon": "cook_wheat_juice",
+		"LifeSkillType": 3,
+		"RareLevel": 2,
+		"RecipeOrdinal": 8,
+		"RewardList": [
+			{
+				"ID": 3,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.810008",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 3,
+				"EventType": 21,
+				"Num": 2
+			}
+		]
+	},
+	{
+		"AutoConsume": 0,
+		"Building": 11,
+		"CoinCost": 60,
+		"Comment": "果汁",
+		"DesStringID": "CraftDes.810009",
+		"Exp": 15,
+		"ID": 80901,
+		"Icon": "cook_juice",
+		"LifeSkillType": 3,
+		"RareLevel": 2,
+		"RecipeOrdinal": 9,
+		"RewardList": [
+			{
+				"ID": 3,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.810009",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 3,
+				"EventType": 21,
+				"Num": 2
+			}
+		]
+	},
+	{
+		"AutoConsume": 0,
+		"Building": 11,
+		"CoinCost": 60,
+		"Comment": "玉米浓汤",
+		"DesStringID": "CraftDes.810010",
+		"Exp": 15,
+		"ID": 81001,
+		"Icon": "cook_corn_chowder",
+		"LifeSkillType": 3,
+		"RareLevel": 2,
+		"RecipeOrdinal": 10,
+		"RewardList": [
+			{
+				"ID": 3,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.810010",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 3,
+				"EventType": 21,
+				"Num": 2
+			}
+		]
+	},
+	{
+		"AutoConsume": 0,
+		"Building": 11,
+		"CoinCost": 60,
+		"Comment": "蛋糕",
+		"DesStringID": "CraftDes.810012",
+		"Exp": 15,
+		"ID": 81201,
+		"Icon": "cook_cake",
+		"LifeSkillType": 3,
+		"RareLevel": 2,
+		"RecipeOrdinal": 12,
+		"RewardList": [
+			{
+				"ID": 3,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.810012",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 3,
+				"EventType": 21,
+				"Num": 2
+			}
+		]
+	},
+	{
+		"AutoConsume": 0,
+		"Building": 11,
+		"CoinCost": 70,
+		"Comment": "罐焖肉",
+		"DesStringID": "CraftDes.810015",
+		"Exp": 20,
+		"ID": 81501,
+		"Icon": "cook_pot_roast",
+		"LifeSkillType": 3,
+		"RareLevel": 3,
+		"RecipeOrdinal": 15,
+		"RewardList": [
+			{
+				"ID": 3,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.810015",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 3,
+				"EventType": 21,
+				"Num": 3
+			}
+		]
+	},
+	{
+		"AutoConsume": 0,
+		"Building": 11,
+		"CoinCost": 70,
+		"Comment": "奶油蘑菇汤",
+		"DesStringID": "CraftDes.810016",
+		"Exp": 20,
+		"ID": 81601,
+		"Icon": "cook_cream_of_mushroom_soup",
+		"LifeSkillType": 3,
+		"RareLevel": 3,
+		"RecipeOrdinal": 16,
+		"RewardList": [
+			{
+				"ID": 3,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.810016",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 3,
+				"EventType": 21,
+				"Num": 3
+			}
+		]
+	},
+	{
+		"AutoConsume": 0,
+		"Building": 11,
+		"CoinCost": 70,
+		"Comment": "三明治",
+		"DesStringID": "CraftDes.810017",
+		"Exp": 20,
+		"ID": 81701,
+		"Icon": "cook_sandwich",
+		"LifeSkillType": 3,
+		"RareLevel": 3,
+		"RecipeOrdinal": 17,
+		"RewardList": [
+			{
+				"ID": 3,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.810017",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 3,
+				"EventType": 21,
+				"Num": 3
+			}
+		]
+	},
+	{
+		"AutoConsume": 0,
+		"Building": 11,
+		"CoinCost": 70,
+		"Comment": "玉米蔬菜沙拉",
+		"DesStringID": "CraftDes.810018",
+		"Exp": 20,
+		"ID": 81801,
+		"Icon": "cook_vegetarians_salad",
+		"LifeSkillType": 3,
+		"RareLevel": 3,
+		"RecipeOrdinal": 18,
+		"RewardList": [
+			{
+				"ID": 3,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.810018",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 3,
+				"EventType": 21,
+				"Num": 3
+			}
+		]
+	},
+	{
+		"AutoConsume": 0,
+		"Building": 11,
+		"CoinCost": 70,
+		"Comment": "水果奶冻",
+		"DesStringID": "CraftDes.810020",
+		"Exp": 20,
+		"ID": 82001,
+		"Icon": "cook_fruit_panna_cotta",
+		"LifeSkillType": 3,
+		"RareLevel": 3,
+		"RecipeOrdinal": 20,
+		"RewardList": [
+			{
+				"ID": 3,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.810020",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 3,
+				"EventType": 21,
+				"Num": 3
+			}
+		]
+	},
+	{
+		"AutoConsume": 0,
+		"Building": 11,
+		"CoinCost": 80,
+		"Comment": "茶",
+		"DesStringID": "CraftDes.810023",
+		"Exp": 25,
+		"ID": 82301,
+		"Icon": "cook_tea",
+		"LifeSkillType": 3,
+		"RareLevel": 4,
+		"RecipeOrdinal": 23,
+		"RewardList": [
+			{
+				"ID": 3,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.810023",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 3,
+				"EventType": 21,
+				"Num": 4
+			}
+		]
+	},
+	{
+		"AutoConsume": 0,
+		"Building": 11,
+		"CoinCost": 80,
+		"Comment": "奶茶",
+		"DesStringID": "CraftDes.810024",
+		"Exp": 25,
+		"ID": 82401,
+		"Icon": "cook_milk_tea",
+		"LifeSkillType": 3,
+		"RareLevel": 4,
+		"RecipeOrdinal": 24,
+		"RewardList": [
+			{
+				"ID": 3,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.810024",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 3,
+				"EventType": 21,
+				"Num": 4
+			}
+		]
+	},
+	{
+		"AutoConsume": 0,
+		"Building": 11,
+		"CoinCost": 80,
+		"Comment": "咖啡",
+		"DesStringID": "CraftDes.810025",
+		"Exp": 25,
+		"ID": 82501,
+		"Icon": "cook_coffee",
+		"LifeSkillType": 3,
+		"RareLevel": 4,
+		"RecipeOrdinal": 25,
+		"RewardList": [
+			{
+				"ID": 3,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.810025",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 3,
+				"EventType": 21,
+				"Num": 4
+			}
+		]
+	},
+	{
+		"AutoConsume": 0,
+		"Building": 11,
+		"CoinCost": 80,
+		"Comment": "拿铁咖啡",
+		"DesStringID": "CraftDes.810026",
+		"Exp": 25,
+		"ID": 82601,
+		"Icon": "cook_cafe_latte",
+		"LifeSkillType": 3,
+		"RareLevel": 4,
+		"RecipeOrdinal": 26,
+		"RewardList": [
+			{
+				"ID": 3,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.810026",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 3,
+				"EventType": 21,
+				"Num": 4
+			}
+		]
+	},
+	{
+		"AutoConsume": 0,
+		"Building": 11,
+		"CoinCost": 80,
+		"Comment": "精制小麦汁",
+		"DesStringID": "CraftDes.810027",
+		"Exp": 25,
+		"ID": 82701,
+		"Icon": "cook_refined_wheat_juice",
+		"LifeSkillType": 3,
+		"RareLevel": 4,
+		"RecipeOrdinal": 27,
+		"RewardList": [
+			{
+				"ID": 3,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.810027",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 3,
+				"EventType": 21,
+				"Num": 4
+			}
+		]
+	},
+	{
+		"AutoConsume": 0,
+		"Building": 11,
+		"CoinCost": 80,
+		"Comment": "精制果汁",
+		"DesStringID": "CraftDes.810028",
+		"Exp": 25,
+		"ID": 82801,
+		"Icon": "cook_refined_juice",
+		"LifeSkillType": 3,
+		"RareLevel": 4,
+		"RecipeOrdinal": 28,
+		"RewardList": [
+			{
+				"ID": 3,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.810028",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 3,
+				"EventType": 21,
+				"Num": 4
+			}
+		]
+	},
+	{
+		"AutoConsume": 0,
+		"Building": 11,
+		"CoinCost": 100,
+		"Comment": "香煎牛排（佐蔬菜）",
+		"DesStringID": "CraftDes.810029",
+		"Exp": 30,
+		"ID": 82901,
+		"Icon": "cook_steak_with_vegetables",
+		"LifeSkillType": 3,
+		"RareLevel": 5,
+		"RecipeOrdinal": 30,
+		"RewardList": [
+			{
+				"ID": 3,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.810029",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 3,
+				"EventType": 21,
+				"Num": 5
+			}
+		]
+	},
+	{
+		"AutoConsume": 0,
+		"Building": 11,
+		"CoinCost": 100,
+		"Comment": "香煎口蘑",
+		"DesStringID": "CraftDes.810031",
+		"Exp": 30,
+		"ID": 83101,
+		"Icon": "cook_panfried_mushrooms",
+		"LifeSkillType": 3,
+		"RareLevel": 5,
+		"RecipeOrdinal": 31,
+		"RewardList": [
+			{
+				"ID": 3,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.810031",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 3,
+				"EventType": 21,
+				"Num": 5
+			}
+		]
+	},
+	{
+		"Building": 12,
+		"CoinCost": 100,
+		"Comment": "朴素像章",
+		"DesStringID": "CraftDes.820001",
+		"Exp": 10,
+		"ID": 83901,
+		"Icon": "craft_ring",
+		"LifeSkillType": 4,
+		"RareLevel": 1,
+		"RecipeOrdinal": 41,
+		"RewardList": [
+			{
+				"ID": 820001,
+				"Num": 1,
+				"Type": 2
+			},
+			{
+				"ID": 4,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.820001",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 4,
+				"EventType": 21,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"Building": 12,
+		"CoinCost": 100,
+		"Comment": "机械指南针",
+		"DesStringID": "CraftDes.820002",
+		"Exp": 10,
+		"ID": 84001,
+		"Icon": "craft_small_sculpture",
+		"LifeSkillType": 4,
+		"RareLevel": 1,
+		"RecipeOrdinal": 42,
+		"RewardList": [
+			{
+				"ID": 820002,
+				"Num": 1,
+				"Type": 2
+			},
+			{
+				"ID": 4,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.820002",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 4,
+				"EventType": 21,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"Building": 12,
+		"CoinCost": 100,
+		"Comment": "坚固像章",
+		"DesStringID": "CraftDes.820003",
+		"Exp": 10,
+		"ID": 84101,
+		"Icon": "craft_bracelet",
+		"LifeSkillType": 4,
+		"RareLevel": 2,
+		"RecipeOrdinal": 43,
+		"RewardList": [
+			{
+				"ID": 820003,
+				"Num": 1,
+				"Type": 2
+			},
+			{
+				"ID": 4,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.820003",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 4,
+				"EventType": 21,
+				"Num": 2
+			}
+		]
+	},
+	{
+		"Building": 12,
+		"CoinCost": 100,
+		"Comment": "机械床头灯",
+		"DesStringID": "CraftDes.820004",
+		"Exp": 10,
+		"ID": 84201,
+		"Icon": "craft_large_sculpture",
+		"LifeSkillType": 4,
+		"RareLevel": 2,
+		"RecipeOrdinal": 44,
+		"RewardList": [
+			{
+				"ID": 820004,
+				"Num": 1,
+				"Type": 2
+			},
+			{
+				"ID": 4,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.820004",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 4,
+				"EventType": 21,
+				"Num": 2
+			}
+		]
+	},
+	{
+		"Building": 12,
+		"CoinCost": 100,
+		"Comment": "珍贵像章",
+		"DesStringID": "CraftDes.820005",
+		"Exp": 10,
+		"ID": 84301,
+		"Icon": "craft_necklace",
+		"LifeSkillType": 4,
+		"RareLevel": 3,
+		"RecipeOrdinal": 45,
+		"RewardList": [
+			{
+				"ID": 820005,
+				"Num": 1,
+				"Type": 2
+			},
+			{
+				"ID": 4,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.820005",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 4,
+				"EventType": 21,
+				"Num": 3
+			}
+		]
+	},
+	{
+		"Building": 12,
+		"CoinCost": 100,
+		"Comment": "机械手杖",
+		"DesStringID": "CraftDes.820006",
+		"Exp": 10,
+		"ID": 84401,
+		"Icon": "craft_compass",
+		"LifeSkillType": 4,
+		"RareLevel": 3,
+		"RecipeOrdinal": 46,
+		"RewardList": [
+			{
+				"ID": 820006,
+				"Num": 1,
+				"Type": 2
+			},
+			{
+				"ID": 4,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.820006",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 4,
+				"EventType": 21,
+				"Num": 3
+			}
+		]
+	},
+	{
+		"Building": 12,
+		"CoinCost": 100,
+		"Comment": "华丽像章",
+		"DesStringID": "CraftDes.820007",
+		"Exp": 10,
+		"ID": 84501,
+		"Icon": "craft_belt",
+		"LifeSkillType": 4,
+		"RareLevel": 4,
+		"RecipeOrdinal": 47,
+		"RewardList": [
+			{
+				"ID": 820007,
+				"Num": 1,
+				"Type": 2
+			},
+			{
+				"ID": 4,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.820007",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 4,
+				"EventType": 21,
+				"Num": 4
+			}
+		]
+	},
+	{
+		"Building": 12,
+		"CoinCost": 100,
+		"Comment": "机械黄金鸟",
+		"DesStringID": "CraftDes.820008",
+		"Exp": 10,
+		"ID": 84601,
+		"Icon": "craft_walking_cane",
+		"LifeSkillType": 4,
+		"RareLevel": 4,
+		"RecipeOrdinal": 48,
+		"RewardList": [
+			{
+				"ID": 820008,
+				"Num": 1,
+				"Type": 2
+			},
+			{
+				"ID": 4,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.820008",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 4,
+				"EventType": 21,
+				"Num": 4
+			}
+		]
+	},
+	{
+		"Building": 12,
+		"CoinCost": 100,
+		"Comment": "辉光像章",
+		"DesStringID": "CraftDes.820009",
+		"Exp": 10,
+		"ID": 84701,
+		"Icon": "craft_protective_charm",
+		"LifeSkillType": 4,
+		"RareLevel": 5,
+		"RecipeOrdinal": 49,
+		"RewardList": [
+			{
+				"ID": 820009,
+				"Num": 1,
+				"Type": 2
+			},
+			{
+				"ID": 4,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.820009",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 4,
+				"EventType": 21,
+				"Num": 5
+			}
+		]
+	},
+	{
+		"Building": 12,
+		"CoinCost": 100,
+		"Comment": "机械晶球",
+		"DesStringID": "CraftDes.820010",
+		"Exp": 10,
+		"ID": 84801,
+		"Icon": "craft_miniature_machinery",
+		"LifeSkillType": 4,
+		"RareLevel": 5,
+		"RecipeOrdinal": 50,
+		"RewardList": [
+			{
+				"ID": 820010,
+				"Num": 1,
+				"Type": 2
+			},
+			{
+				"ID": 4,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.820010",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 4,
+				"EventType": 21,
+				"Num": 5
+			}
+		]
+	},
+	{
+		"Building": 12,
+		"CoinCost": 100,
+		"Comment": "馆藏档案·三级",
+		"DesStringID": "ExpitemDes.300001",
+		"Exp": 10,
+		"ID": 84901,
+		"Icon": "archives_tier3",
+		"LifeSkillType": 4,
+		"RareLevel": 2,
+		"RecipeOrdinal": 51,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			},
+			{
+				"ID": 4,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Expitem.300001",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 4,
+				"EventType": 21,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"Building": 12,
+		"CoinCost": 10,
+		"Comment": "高级坚壁证章",
+		"DeductList": [
+			{
+				"ID": 220001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"DesStringID": "MaterialDes.220004",
+		"Exp": 10,
+		"ID": 85101,
+		"Icon": "advanced_defender_badge",
+		"LifeSkillType": 4,
+		"RareLevel": 4,
+		"RecipeOrdinal": 52,
+		"RewardList": [
+			{
+				"ID": 220004,
+				"Num": 1,
+				"Type": 2
+			},
+			{
+				"ID": 4,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Material.220004",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 12,
+				"EventType": 2,
+				"Num": 2
+			}
+		]
+	},
+	{
+		"Building": 12,
+		"CoinCost": 10,
+		"Comment": "高级利刃证章",
+		"DeductList": [
+			{
+				"ID": 220007,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"DesStringID": "MaterialDes.220010",
+		"Exp": 10,
+		"ID": 85201,
+		"Icon": "advanced_attacker_badge",
+		"LifeSkillType": 4,
+		"RareLevel": 4,
+		"RecipeOrdinal": 53,
+		"RewardList": [
+			{
+				"ID": 220010,
+				"Num": 1,
+				"Type": 2
+			},
+			{
+				"ID": 4,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Material.220010",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 12,
+				"EventType": 2,
+				"Num": 2
+			}
+		]
+	},
+	{
+		"Building": 12,
+		"CoinCost": 10,
+		"Comment": "高级协助证章",
+		"DeductList": [
+			{
+				"ID": 220013,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"DesStringID": "MaterialDes.220016",
+		"Exp": 10,
+		"ID": 85301,
+		"Icon": "advanced_supporter_badge",
+		"LifeSkillType": 4,
+		"RareLevel": 4,
+		"RecipeOrdinal": 54,
+		"RewardList": [
+			{
+				"ID": 220016,
+				"Num": 1,
+				"Type": 2
+			},
+			{
+				"ID": 4,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Material.220016",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 12,
+				"EventType": 2,
+				"Num": 2
+			}
+		]
+	},
+	{
+		"Building": 12,
+		"CoinCost": 10,
+		"Comment": "高级治愈证章",
+		"DeductList": [
+			{
+				"ID": 220019,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"DesStringID": "MaterialDes.220022",
+		"Exp": 10,
+		"ID": 85401,
+		"Icon": "advanced_healer_badge",
+		"LifeSkillType": 4,
+		"RareLevel": 4,
+		"RecipeOrdinal": 55,
+		"RewardList": [
+			{
+				"ID": 220022,
+				"Num": 1,
+				"Type": 2
+			},
+			{
+				"ID": 4,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Material.220022",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 12,
+				"EventType": 2,
+				"Num": 2
+			}
+		]
+	},
+	{
+		"Building": 12,
+		"CoinCost": 10,
+		"Comment": "木炭",
+		"DesStringID": "CraftDes.820011",
+		"Exp": 10,
+		"ID": 85501,
+		"Icon": "craft_Charcoal",
+		"LifeSkillType": 4,
+		"RareLevel": 3,
+		"RecipeOrdinal": 56,
+		"RewardList": [
+			{
+				"ID": 4,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.820011",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 4,
+				"EventType": 21,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"Building": 12,
+		"CoinCost": 10,
+		"Comment": "活性炭",
+		"DesStringID": "CraftDes.820012",
+		"Exp": 10,
+		"ID": 85601,
+		"Icon": "craft_Charcoal",
+		"LifeSkillType": 4,
+		"RareLevel": 4,
+		"RecipeOrdinal": 57,
+		"RewardList": [
+			{
+				"ID": 4,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Craft.820012",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 4,
+				"EventType": 21,
+				"Num": 3
+			}
+		]
+	},
+	{
+		"Building": 12,
+		"CoinCost": 160,
+		"Comment": "馆藏档案·二级",
+		"DesStringID": "ExpitemDes.300002",
+		"Exp": 10,
+		"ID": 85701,
+		"Icon": "archives_tier2",
+		"LifeSkillType": 4,
+		"RareLevel": 3,
+		"RecipeOrdinal": 58,
+		"RewardList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			},
+			{
+				"ID": 4,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Expitem.300002",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 4,
+				"EventType": 21,
+				"Num": 3
+			}
+		]
+	},
+	{
+		"Building": 12,
+		"CoinCost": 160,
+		"Comment": "馆藏档案·一级",
+		"DesStringID": "ExpitemDes.300003",
+		"Exp": 10,
+		"ID": 85801,
+		"Icon": "archives_tier1",
+		"LifeSkillType": 4,
+		"RareLevel": 4,
+		"RecipeOrdinal": 59,
+		"RewardList": [
+			{
+				"ID": 300003,
+				"Num": 1,
+				"Type": 2
+			},
+			{
+				"ID": 4,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Expitem.300003",
+		"Timecost": 10,
+		"UnlockList": [
+			{
+				"Cond1": 4,
+				"EventType": 21,
+				"Num": 5
+			}
+		]
+	},
+	{
+		"Building": 6,
+		"CoinCost": 40,
+		"Comment": "创可贴",
+		"DesStringID": "MedicDes.600001",
+		"Exp": 10,
+		"GroupLevel": 1,
+		"ID": 60001,
+		"Icon": "band-aid",
+		"LifeSkillType": 5,
+		"RareLevel": 1,
+		"RecipeOrdinal": 90,
+		"RewardList": [
+			{
+				"ID": 4,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StringID": "Medic.600001",
+		"Timecost": 5,
+		"UnlockList": [
+			{
+				"Cond1": 4,
+				"EventType": 21,
+				"Num": 1
+			}
+		]
+	}
+]

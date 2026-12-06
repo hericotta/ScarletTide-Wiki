@@ -1,0 +1,422 @@
+[
+	{
+		"Amount": 1,
+		"BuildingID": 1,
+		"Comment": "主城数量1",
+		"ID": 1001,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"Amount": 1,
+		"BuildingID": 2,
+		"Comment": "伐木场数量1",
+		"ID": 2001,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"Amount": 2,
+		"BuildingID": 2,
+		"Comment": "伐木场数量2",
+		"ID": 2002,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 3
+			}
+		]
+	},
+	{
+		"Amount": 1,
+		"BuildingID": 3,
+		"Comment": "防具店数量1",
+		"ID": 3001,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 2
+			}
+		]
+	},
+	{
+		"Amount": 2,
+		"BuildingID": 3,
+		"Comment": "防具店数量2",
+		"ID": 3002,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 5
+			}
+		]
+	},
+	{
+		"Amount": 3,
+		"BuildingID": 3,
+		"Comment": "防具店数量3",
+		"ID": 3003,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 7
+			}
+		]
+	},
+	{
+		"Amount": 1,
+		"BuildingID": 6,
+		"Comment": "医院数量1",
+		"ID": 6001,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"Amount": 2,
+		"BuildingID": 6,
+		"Comment": "医院数量2",
+		"ID": 6002,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 3
+			}
+		]
+	},
+	{
+		"Amount": 3,
+		"BuildingID": 6,
+		"Comment": "医院数量3",
+		"ID": 6003,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 5
+			}
+		]
+	},
+	{
+		"Amount": 1,
+		"BuildingID": 8,
+		"Comment": "饰品店数量1",
+		"ID": 8001,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 6
+			}
+		]
+	},
+	{
+		"Amount": 2,
+		"BuildingID": 8,
+		"Comment": "饰品店数量2",
+		"ID": 8002,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 7
+			}
+		]
+	},
+	{
+		"Amount": 3,
+		"BuildingID": 8,
+		"Comment": "饰品店数量3",
+		"ID": 8003,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 8
+			}
+		]
+	},
+	{
+		"Amount": 1,
+		"BuildingID": 9,
+		"Comment": "强化所数量1",
+		"ID": 9001,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"Amount": 1,
+		"BuildingID": 10,
+		"Comment": "农田数量1",
+		"ID": 10001,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"Amount": 2,
+		"BuildingID": 10,
+		"Comment": "农田数量2",
+		"ID": 10002,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 4
+			}
+		]
+	},
+	{
+		"Amount": 3,
+		"BuildingID": 10,
+		"Comment": "农田数量3",
+		"ID": 10003,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 8
+			}
+		]
+	},
+	{
+		"Amount": 4,
+		"BuildingID": 10,
+		"Comment": "农田数量4",
+		"ID": 10004,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 8
+			}
+		]
+	},
+	{
+		"Amount": 1,
+		"BuildingID": 11,
+		"Comment": "烹饪台数量1",
+		"ID": 11001,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"Amount": 2,
+		"BuildingID": 11,
+		"Comment": "烹饪台数量2",
+		"ID": 11002,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 3
+			}
+		]
+	},
+	{
+		"Amount": 3,
+		"BuildingID": 11,
+		"Comment": "烹饪台数量3",
+		"ID": 11003,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 5
+			}
+		]
+	},
+	{
+		"Amount": 4,
+		"BuildingID": 11,
+		"Comment": "烹饪台数量4",
+		"ID": 11004,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 7
+			}
+		]
+	},
+	{
+		"Amount": 1,
+		"BuildingID": 12,
+		"Comment": "制造台数量1",
+		"ID": 12001,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"Amount": 2,
+		"BuildingID": 12,
+		"Comment": "制造台数量2",
+		"ID": 12002,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 4
+			}
+		]
+	},
+	{
+		"Amount": 3,
+		"BuildingID": 12,
+		"Comment": "制造台数量3",
+		"ID": 12003,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 6
+			}
+		]
+	},
+	{
+		"Amount": 4,
+		"BuildingID": 12,
+		"Comment": "制造台数量4",
+		"ID": 12004,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 8
+			}
+		]
+	}
+]

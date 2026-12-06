@@ -1,0 +1,26 @@
+[
+	{
+		"Comment": "金属",
+		"Des": "GuildGoodsDes_1",
+		"ID": 1,
+		"Icon": "psyche_recovery_reagent",
+		"Name": "GuildGoodsName_1",
+		"RareLevel": 1
+	},
+	{
+		"Comment": "能源",
+		"Des": "GuildGoodsDes_2",
+		"ID": 2,
+		"Icon": "psyche_recovery_reagent",
+		"Name": "GuildGoodsName_2",
+		"RareLevel": 1
+	},
+	{
+		"Comment": "电解液",
+		"Des": "GuildGoodsDes_3",
+		"ID": 3,
+		"Icon": "psyche_recovery_reagent",
+		"Name": "GuildGoodsName_3",
+		"RareLevel": 1
+	}
+]

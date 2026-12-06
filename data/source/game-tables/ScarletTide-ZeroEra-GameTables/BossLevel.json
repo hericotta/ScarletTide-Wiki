@@ -1,0 +1,401 @@
+[
+	{
+		"DeductList": [
+			{
+				"ID": 8,
+				"Num": 40,
+				"Type": 1
+			}
+		],
+		"Dialogs": [
+			"Dialog.Sawmillfull1",
+			"Dialog.Sawmillfull2",
+			"Dialog.Sawmillfull3"
+		],
+		"ID": 1,
+		"MonsterID": 6011,
+		"MonsterLevel": 1,
+		"RewardRatioPreview": [
+			{
+				"ID": 220002,
+				"Num": 1,
+				"Ratio": 28,
+				"Type": 2
+			},
+			{
+				"ID": 220008,
+				"Num": 1,
+				"Ratio": 28,
+				"Type": 2
+			},
+			{
+				"ID": 220014,
+				"Num": 1,
+				"Ratio": 28,
+				"Type": 2
+			},
+			{
+				"ID": 220020,
+				"Num": 1,
+				"Ratio": 28,
+				"Type": 2
+			},
+			{
+				"ID": 420001,
+				"Num": 2,
+				"Ratio": 300,
+				"Type": 2
+			},
+			{
+				"ID": 300001,
+				"Num": 17,
+				"Ratio": 700,
+				"Type": 2
+			}
+		],
+		"SummonTime": 240,
+		"WaitTime": 40
+	},
+	{
+		"DeductList": [
+			{
+				"ID": 8,
+				"Num": 40,
+				"Type": 1
+			}
+		],
+		"Dialogs": [
+			"Dialog.Sawmillfull1",
+			"Dialog.Sawmillfull2",
+			"Dialog.Sawmillfull3"
+		],
+		"ID": 2,
+		"MonsterID": 6011,
+		"MonsterLevel": 2,
+		"RewardRatioPreview": [
+			{
+				"ID": 220002,
+				"Num": 1,
+				"Ratio": 40,
+				"Type": 2
+			},
+			{
+				"ID": 220008,
+				"Num": 1,
+				"Ratio": 40,
+				"Type": 2
+			},
+			{
+				"ID": 220014,
+				"Num": 1,
+				"Ratio": 40,
+				"Type": 2
+			},
+			{
+				"ID": 220020,
+				"Num": 1,
+				"Ratio": 40,
+				"Type": 2
+			},
+			{
+				"ID": 420001,
+				"Num": 3,
+				"Ratio": 300,
+				"Type": 2
+			},
+			{
+				"ID": 300001,
+				"Num": 24,
+				"Ratio": 700,
+				"Type": 2
+			}
+		],
+		"SummonTime": 240,
+		"WaitTime": 40
+	},
+	{
+		"DeductList": [
+			{
+				"ID": 8,
+				"Num": 40,
+				"Type": 1
+			}
+		],
+		"Dialogs": [
+			"Dialog.Sawmillfull1",
+			"Dialog.Sawmillfull2",
+			"Dialog.Sawmillfull3"
+		],
+		"ID": 3,
+		"MonsterID": 6011,
+		"MonsterLevel": 3,
+		"RewardRatioPreview": [
+			{
+				"ID": 220002,
+				"Num": 1,
+				"Ratio": 52,
+				"Type": 2
+			},
+			{
+				"ID": 220008,
+				"Num": 1,
+				"Ratio": 52,
+				"Type": 2
+			},
+			{
+				"ID": 220014,
+				"Num": 1,
+				"Ratio": 52,
+				"Type": 2
+			},
+			{
+				"ID": 220020,
+				"Num": 1,
+				"Ratio": 52,
+				"Type": 2
+			},
+			{
+				"ID": 420001,
+				"Num": 4,
+				"Ratio": 300,
+				"Type": 2
+			},
+			{
+				"ID": 300001,
+				"Num": 31,
+				"Ratio": 700,
+				"Type": 2
+			}
+		],
+		"SummonTime": 240,
+		"WaitTime": 40
+	},
+	{
+		"DeductList": [
+			{
+				"ID": 8,
+				"Num": 40,
+				"Type": 1
+			}
+		],
+		"Dialogs": [
+			"Dialog.Sawmillfull1",
+			"Dialog.Sawmillfull2",
+			"Dialog.Sawmillfull3"
+		],
+		"ID": 4,
+		"MonsterID": 6011,
+		"MonsterLevel": 4,
+		"RewardRatioPreview": [
+			{
+				"ID": 220002,
+				"Num": 1,
+				"Ratio": 64,
+				"Type": 2
+			},
+			{
+				"ID": 220008,
+				"Num": 1,
+				"Ratio": 64,
+				"Type": 2
+			},
+			{
+				"ID": 220014,
+				"Num": 1,
+				"Ratio": 64,
+				"Type": 2
+			},
+			{
+				"ID": 220020,
+				"Num": 1,
+				"Ratio": 64,
+				"Type": 2
+			},
+			{
+				"ID": 420001,
+				"Num": 5,
+				"Ratio": 300,
+				"Type": 2
+			},
+			{
+				"ID": 300001,
+				"Num": 38,
+				"Ratio": 700,
+				"Type": 2
+			}
+		],
+		"SummonTime": 240,
+		"WaitTime": 40
+	},
+	{
+		"DeductList": [
+			{
+				"ID": 8,
+				"Num": 40,
+				"Type": 1
+			}
+		],
+		"Dialogs": [
+			"Dialog.Sawmillfull1",
+			"Dialog.Sawmillfull2",
+			"Dialog.Sawmillfull3"
+		],
+		"ID": 5,
+		"MonsterID": 6012,
+		"MonsterLevel": 5,
+		"RewardRatioPreview": [
+			{
+				"ID": 220002,
+				"Num": 1,
+				"Ratio": 76,
+				"Type": 2
+			},
+			{
+				"ID": 220008,
+				"Num": 1,
+				"Ratio": 76,
+				"Type": 2
+			},
+			{
+				"ID": 220014,
+				"Num": 1,
+				"Ratio": 76,
+				"Type": 2
+			},
+			{
+				"ID": 220020,
+				"Num": 1,
+				"Ratio": 76,
+				"Type": 2
+			},
+			{
+				"ID": 420001,
+				"Num": 6,
+				"Ratio": 300,
+				"Type": 2
+			},
+			{
+				"ID": 300001,
+				"Num": 45,
+				"Ratio": 700,
+				"Type": 2
+			}
+		],
+		"SummonTime": 240,
+		"WaitTime": 40
+	},
+	{
+		"DeductList": [
+			{
+				"ID": 8,
+				"Num": 40,
+				"Type": 1
+			}
+		],
+		"Dialogs": [
+			"Dialog.Sawmillfull1",
+			"Dialog.Sawmillfull2",
+			"Dialog.Sawmillfull3"
+		],
+		"ID": 6,
+		"MonsterID": 6012,
+		"MonsterLevel": 6,
+		"RewardRatioPreview": [
+			{
+				"ID": 220002,
+				"Num": 1,
+				"Ratio": 88,
+				"Type": 2
+			},
+			{
+				"ID": 220008,
+				"Num": 1,
+				"Ratio": 88,
+				"Type": 2
+			},
+			{
+				"ID": 220014,
+				"Num": 1,
+				"Ratio": 88,
+				"Type": 2
+			},
+			{
+				"ID": 220020,
+				"Num": 1,
+				"Ratio": 88,
+				"Type": 2
+			},
+			{
+				"ID": 420001,
+				"Num": 7,
+				"Ratio": 300,
+				"Type": 2
+			},
+			{
+				"ID": 300001,
+				"Num": 52,
+				"Ratio": 700,
+				"Type": 2
+			}
+		],
+		"SummonTime": 240,
+		"WaitTime": 40
+	},
+	{
+		"DeductList": [
+			{
+				"ID": 8,
+				"Num": 40,
+				"Type": 1
+			}
+		],
+		"Dialogs": [
+			"Dialog.Sawmillfull1",
+			"Dialog.Sawmillfull2",
+			"Dialog.Sawmillfull3"
+		],
+		"ID": 7,
+		"MonsterID": 6012,
+		"MonsterLevel": 7,
+		"RewardRatioPreview": [
+			{
+				"ID": 220002,
+				"Num": 1,
+				"Ratio": 100,
+				"Type": 2
+			},
+			{
+				"ID": 220008,
+				"Num": 1,
+				"Ratio": 100,
+				"Type": 2
+			},
+			{
+				"ID": 220014,
+				"Num": 1,
+				"Ratio": 100,
+				"Type": 2
+			},
+			{
+				"ID": 220020,
+				"Num": 1,
+				"Ratio": 100,
+				"Type": 2
+			},
+			{
+				"ID": 420001,
+				"Num": 8,
+				"Ratio": 300,
+				"Type": 2
+			},
+			{
+				"ID": 300001,
+				"Num": 59,
+				"Ratio": 700,
+				"Type": 2
+			}
+		],
+		"SummonTime": 240,
+		"WaitTime": 40
+	}
+]

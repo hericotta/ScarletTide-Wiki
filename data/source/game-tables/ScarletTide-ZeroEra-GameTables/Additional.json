@@ -1,0 +1,530 @@
+[
+	{
+		"AttrRandList": [
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 1,
+				"Weight": 1
+			},
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 2,
+				"Weight": 2
+			},
+			{
+				"AttrType": 2,
+				"Max": 6,
+				"Min": 1,
+				"Weight": 3
+			}
+		],
+		"Comment": "属性包900001",
+		"ID": 900001
+	},
+	{
+		"AttrRandList": [
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 1,
+				"Weight": 1
+			},
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 2,
+				"Weight": 2
+			},
+			{
+				"AttrType": 2,
+				"Max": 6,
+				"Min": 1,
+				"Weight": 3
+			}
+		],
+		"Comment": "属性包900002",
+		"ID": 900002
+	},
+	{
+		"AttrRandList": [
+			{
+				"AttrType": 1,
+				"Max": 15,
+				"Min": 10,
+				"Weight": 1
+			},
+			{
+				"AttrType": 3,
+				"Max": 150,
+				"Min": 100,
+				"Weight": 2
+			},
+			{
+				"AttrType": 2,
+				"Max": 20,
+				"Min": 15,
+				"Weight": 3
+			}
+		],
+		"Comment": "属性包900003",
+		"ID": 900003
+	},
+	{
+		"AttrRandList": [
+			{
+				"AttrType": 1,
+				"Max": 15,
+				"Min": 10,
+				"Weight": 1
+			},
+			{
+				"AttrType": 3,
+				"Max": 150,
+				"Min": 100,
+				"Weight": 2
+			},
+			{
+				"AttrType": 2,
+				"Max": 20,
+				"Min": 15,
+				"Weight": 3
+			}
+		],
+		"Comment": "属性包900004",
+		"ID": 900004
+	},
+	{
+		"AttrRandList": [
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 1,
+				"Weight": 1
+			},
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 2,
+				"Weight": 2
+			},
+			{
+				"AttrType": 2,
+				"Max": 6,
+				"Min": 1,
+				"Weight": 3
+			}
+		],
+		"Comment": "属性包900005",
+		"ID": 900005
+	},
+	{
+		"AttrRandList": [
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 1,
+				"Weight": 1
+			},
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 2,
+				"Weight": 2
+			},
+			{
+				"AttrType": 2,
+				"Max": 6,
+				"Min": 1,
+				"Weight": 3
+			}
+		],
+		"Comment": "属性包900006",
+		"ID": 900006
+	},
+	{
+		"AttrRandList": [
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 1,
+				"Weight": 1
+			},
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 2,
+				"Weight": 2
+			},
+			{
+				"AttrType": 2,
+				"Max": 6,
+				"Min": 1,
+				"Weight": 3
+			}
+		],
+		"Comment": "属性包900007",
+		"ID": 900007
+	},
+	{
+		"AttrRandList": [
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 1,
+				"Weight": 1
+			},
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 2,
+				"Weight": 2
+			},
+			{
+				"AttrType": 2,
+				"Max": 6,
+				"Min": 1,
+				"Weight": 3
+			}
+		],
+		"Comment": "属性包900008",
+		"ID": 900008
+	},
+	{
+		"AttrRandList": [
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 1,
+				"Weight": 1
+			},
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 2,
+				"Weight": 2
+			},
+			{
+				"AttrType": 2,
+				"Max": 6,
+				"Min": 1,
+				"Weight": 3
+			}
+		],
+		"Comment": "属性包900009",
+		"ID": 900009
+	},
+	{
+		"AttrRandList": [
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 1,
+				"Weight": 1
+			},
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 2,
+				"Weight": 2
+			},
+			{
+				"AttrType": 2,
+				"Max": 6,
+				"Min": 1,
+				"Weight": 3
+			}
+		],
+		"Comment": "属性包900010",
+		"ID": 900010
+	},
+	{
+		"AttrRandList": [
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 1,
+				"Weight": 1
+			},
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 2,
+				"Weight": 2
+			},
+			{
+				"AttrType": 2,
+				"Max": 6,
+				"Min": 1,
+				"Weight": 3
+			}
+		],
+		"Comment": "属性包900011",
+		"ID": 900011
+	},
+	{
+		"AttrRandList": [
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 1,
+				"Weight": 1
+			},
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 2,
+				"Weight": 2
+			},
+			{
+				"AttrType": 2,
+				"Max": 6,
+				"Min": 1,
+				"Weight": 3
+			}
+		],
+		"Comment": "属性包900012",
+		"ID": 900012
+	},
+	{
+		"AttrRandList": [
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 1,
+				"Weight": 1
+			},
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 2,
+				"Weight": 2
+			},
+			{
+				"AttrType": 2,
+				"Max": 6,
+				"Min": 1,
+				"Weight": 3
+			}
+		],
+		"Comment": "属性包900013",
+		"ID": 900013
+	},
+	{
+		"AttrRandList": [
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 1,
+				"Weight": 1
+			},
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 2,
+				"Weight": 2
+			},
+			{
+				"AttrType": 2,
+				"Max": 6,
+				"Min": 1,
+				"Weight": 3
+			}
+		],
+		"Comment": "属性包900014",
+		"ID": 900014
+	},
+	{
+		"AttrRandList": [
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 1,
+				"Weight": 1
+			},
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 2,
+				"Weight": 2
+			},
+			{
+				"AttrType": 2,
+				"Max": 6,
+				"Min": 1,
+				"Weight": 3
+			}
+		],
+		"Comment": "属性包900015",
+		"ID": 900015
+	},
+	{
+		"AttrRandList": [
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 1,
+				"Weight": 1
+			},
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 2,
+				"Weight": 2
+			},
+			{
+				"AttrType": 2,
+				"Max": 6,
+				"Min": 1,
+				"Weight": 3
+			}
+		],
+		"Comment": "属性包900016",
+		"ID": 900016
+	},
+	{
+		"AttrRandList": [
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 1,
+				"Weight": 1
+			},
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 2,
+				"Weight": 2
+			},
+			{
+				"AttrType": 2,
+				"Max": 6,
+				"Min": 1,
+				"Weight": 3
+			}
+		],
+		"Comment": "属性包900017",
+		"ID": 900017
+	},
+	{
+		"AttrRandList": [
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 1,
+				"Weight": 1
+			},
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 2,
+				"Weight": 2
+			},
+			{
+				"AttrType": 2,
+				"Max": 6,
+				"Min": 1,
+				"Weight": 3
+			}
+		],
+		"Comment": "属性包900018",
+		"ID": 900018
+	},
+	{
+		"AttrRandList": [
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 1,
+				"Weight": 1
+			},
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 2,
+				"Weight": 2
+			},
+			{
+				"AttrType": 2,
+				"Max": 6,
+				"Min": 1,
+				"Weight": 3
+			}
+		],
+		"Comment": "属性包900019",
+		"ID": 900019
+	},
+	{
+		"AttrRandList": [
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 1,
+				"Weight": 1
+			},
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 2,
+				"Weight": 2
+			},
+			{
+				"AttrType": 2,
+				"Max": 6,
+				"Min": 1,
+				"Weight": 3
+			}
+		],
+		"Comment": "属性包900020",
+		"ID": 900020
+	},
+	{
+		"AttrRandList": [
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 1,
+				"Weight": 1
+			},
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 2,
+				"Weight": 2
+			},
+			{
+				"AttrType": 2,
+				"Max": 6,
+				"Min": 1,
+				"Weight": 3
+			}
+		],
+		"Comment": "属性包900021",
+		"ID": 900021
+	},
+	{
+		"AttrRandList": [
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 1,
+				"Weight": 1
+			},
+			{
+				"AttrType": 1,
+				"Max": 5,
+				"Min": 2,
+				"Weight": 2
+			},
+			{
+				"AttrType": 2,
+				"Max": 6,
+				"Min": 1,
+				"Weight": 3
+			}
+		],
+		"Comment": "属性包900022",
+		"ID": 900022
+	}
+]

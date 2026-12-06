@@ -1,0 +1,41 @@
+[
+	{
+		"ChaperIcon": "country_nova",
+		"Comment": "序章",
+		"ID": 1,
+		"StageChapterDes": "StageChapterDes_0",
+		"StageChapterName": "StageChapterName_0",
+		"StageChapterNumber": "StageChapterNumber_0",
+		"StagePrefab": "ChapterPanel_0"
+	},
+	{
+		"ChaperIcon": "country_nova",
+		"Comment": "章节1",
+		"ID": 2,
+		"StageChapterDes": "StageChapterDes_1",
+		"StageChapterName": "StageChapterName_1",
+		"StageChapterNumber": "StageChapterNumber_1",
+		"StagePrefab": "ChapterPanel_1",
+		"UnlockStage": 1009
+	},
+	{
+		"ChaperIcon": "country_ship",
+		"Comment": "章节2",
+		"ID": 3,
+		"StageChapterDes": "StageChapterDes_2",
+		"StageChapterName": "StageChapterName_2",
+		"StageChapterNumber": "StageChapterNumber_2",
+		"StagePrefab": "ChapterPanel_2",
+		"UnlockStage": 2014
+	},
+	{
+		"ChaperIcon": "country_ship",
+		"Comment": "章节3",
+		"ID": 4,
+		"StageChapterDes": "StageChapterDes_3",
+		"StageChapterName": "StageChapterName_3",
+		"StageChapterNumber": "StageChapterNumber_3",
+		"StagePrefab": "ChapterPanel_3",
+		"UnlockStage": 3017
+	}
+]

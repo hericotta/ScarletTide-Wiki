@@ -1,0 +1,314 @@
+[
+	{
+		"Comment": "进场：镜头拉近仪器台的过渡时长（毫秒）",
+		"Default": "1000",
+		"ID": 101,
+		"Key": "IntroCameraBlendMs",
+		"Stage": "分镜一",
+		"Value": "1000"
+	},
+	{
+		"Comment": "确认后：镜头拉远看 10 台 TV 的过渡时长（毫秒）",
+		"Default": "1000",
+		"ID": 102,
+		"Key": "ResultCameraBlendMs",
+		"Stage": "分镜一",
+		"Value": "1000"
+	},
+	{
+		"Comment": "拉近镜头的视野角 FOV（度，可写小数；0 = 用场景里镜头自己的值，现为 36.57）",
+		"Default": "0",
+		"ID": 103,
+		"Key": "IntroCameraFov",
+		"Stage": "分镜一",
+		"Value": "0"
+	},
+	{
+		"Comment": "拉远镜头的视野角 FOV（度，可写小数；0 = 用场景里镜头自己的值，现为 55.93）",
+		"Default": "0",
+		"ID": 104,
+		"Key": "ResultCameraFov",
+		"Stage": "分镜一",
+		"Value": "0"
+	},
+	{
+		"Comment": "镜头拉近后，卡片开始插入前的等待（毫秒）",
+		"Default": "100",
+		"ID": 105,
+		"Key": "CardInsertDelayMs",
+		"Stage": "分镜一",
+		"Value": "100"
+	},
+	{
+		"Comment": "卡片插入卡槽的时长（毫秒）",
+		"Default": "800",
+		"ID": 106,
+		"Key": "CardInsertMs",
+		"Stage": "分镜一",
+		"Value": "800"
+	},
+	{
+		"Comment": "卡片插到位后，到屏幕开始闪烁的等待（毫秒）",
+		"Default": "200",
+		"ID": 107,
+		"Key": "AfterCardInsertMs",
+		"Stage": "分镜一",
+		"Value": "200"
+	},
+	{
+		"Comment": "屏幕开机闪烁节奏（毫秒，亮;灭;亮;灭…交替，最后常亮；英文分号隔开）",
+		"Default": "60;100;50;180;80;60",
+		"ID": 108,
+		"Key": "PowerOnFlashMs",
+		"Stage": "分镜一",
+		"Value": "60;100;50;180;80;60"
+	},
+	{
+		"Comment": "屏幕开机后，到开始出字的等待（毫秒）",
+		"Default": "250",
+		"ID": 109,
+		"Key": "AfterPowerOnMs",
+		"Stage": "分镜一",
+		"Value": "250"
+	},
+	{
+		"Comment": "屏幕逐字出字的每字间隔（毫秒）",
+		"Default": "60",
+		"ID": 110,
+		"Key": "BootTextCharIntervalMs",
+		"Stage": "分镜一",
+		"Value": "60"
+	},
+	{
+		"Comment": "十连亮屏总时长（毫秒）：第 1 台立刻亮，其余 9 台在这段时间内随机时刻亮",
+		"Default": "3000",
+		"ID": 201,
+		"Key": "TenRevealTotalMs",
+		"Stage": "分镜二",
+		"Value": "3000"
+	},
+	{
+		"Comment": "亮屏全部结束后，再等多久进入结果展示（毫秒）",
+		"Default": "1000",
+		"ID": 202,
+		"Key": "RevealEndDelayMs",
+		"Stage": "分镜二",
+		"Value": "1000"
+	},
+	{
+		"Comment": "单抽时亮第几台 TV（1–10）",
+		"Default": "2",
+		"ID": 203,
+		"Key": "SingleDrawTvIndex",
+		"Stage": "分镜二",
+		"Value": "2"
+	},
+	{
+		"Comment": "1 星卡的 TV 颜色（绿 / 蓝 / 紫 / 金 / 红）",
+		"Default": "绿",
+		"ID": 211,
+		"Key": "TvColorRare1",
+		"Stage": "分镜二",
+		"Value": "绿"
+	},
+	{
+		"Comment": "2 星卡的 TV 颜色",
+		"Default": "蓝",
+		"ID": 212,
+		"Key": "TvColorRare2",
+		"Stage": "分镜二",
+		"Value": "蓝"
+	},
+	{
+		"Comment": "3 星卡的 TV 颜色",
+		"Default": "紫",
+		"ID": 213,
+		"Key": "TvColorRare3",
+		"Stage": "分镜二",
+		"Value": "紫"
+	},
+	{
+		"Comment": "4 星卡的 TV 颜色",
+		"Default": "金",
+		"ID": 214,
+		"Key": "TvColorRare4",
+		"Stage": "分镜二",
+		"Value": "金"
+	},
+	{
+		"Comment": "5 星卡的 TV 颜色",
+		"Default": "红",
+		"ID": 215,
+		"Key": "TvColorRare5",
+		"Stage": "分镜二",
+		"Value": "红"
+	},
+	{
+		"Comment": "五星过渡：剪影淡入时长（毫秒）",
+		"Default": "300",
+		"ID": 301,
+		"Key": "FiveStarSilhouetteMs",
+		"Stage": "分镜三",
+		"Value": "500"
+	},
+	{
+		"Comment": "五星过渡：星星依次出现的间隔（毫秒）",
+		"Default": "120",
+		"ID": 302,
+		"Key": "FiveStarStarIntervalMs",
+		"Stage": "分镜三",
+		"Value": "180"
+	},
+	{
+		"Comment": "五星过渡：每颗星弹出的时长（毫秒）",
+		"Default": "220",
+		"ID": 303,
+		"Key": "FiveStarStarPopMs",
+		"Stage": "分镜三",
+		"Value": "220"
+	},
+	{
+		"Comment": "五星过渡：星星出完后停顿（毫秒）",
+		"Default": "150",
+		"ID": 304,
+		"Key": "FiveStarHoldMs",
+		"Stage": "分镜三",
+		"Value": "450"
+	},
+	{
+		"Comment": "五星过渡：弱信号错位拉伸时长（毫秒）",
+		"Default": "450",
+		"ID": 305,
+		"Key": "FiveStarGlitchMs",
+		"Stage": "分镜三",
+		"Value": "450"
+	},
+	{
+		"Comment": "五星过渡：中心白光扩散时长（毫秒，白光最亮时切到结果）",
+		"Default": "250",
+		"ID": 306,
+		"Key": "FiveStarFlashExpandMs",
+		"Stage": "分镜三",
+		"Value": "250"
+	},
+	{
+		"Comment": "五星过渡：白光褪去时长（毫秒）",
+		"Default": "350",
+		"ID": 307,
+		"Key": "FiveStarFlashFadeMs",
+		"Stage": "分镜三",
+		"Value": "350"
+	},
+	{
+		"Comment": "单卡：信息渐显上滚时长（毫秒；正式动效接入后以动效时长为准）",
+		"Default": "600",
+		"ID": 311,
+		"Key": "ResultInfoMs",
+		"Stage": "分镜三",
+		"Value": "600"
+	},
+	{
+		"Comment": "单卡：立绘从左侧插入时长（毫秒；正式动效接入后以动效时长为准）",
+		"Default": "280",
+		"ID": 312,
+		"Key": "ResultArtInsertMs",
+		"Stage": "分镜三",
+		"Value": "280"
+	},
+	{
+		"Comment": "单卡：信息出现到百分之多少时立绘开始插入（0–100）",
+		"Default": "50",
+		"ID": 313,
+		"Key": "ResultArtInsertPercent",
+		"Stage": "分镜三",
+		"Value": "50"
+	},
+	{
+		"Comment": "五星剪影→星级→白光过渡：1 开 / 0 关（关 = 一测：五星也是闪耀特效后出场）；宗豪 11-15 q1115-1947-r7g 定剪影留着",
+		"Default": "1",
+		"ID": 314,
+		"Key": "FiveStarTransitionOn",
+		"Stage": "分镜三",
+		"Value": "1"
+	},
+	{
+		"Comment": "一测出场：闪耀特效播多久后角色 / 信息一起出现（毫秒，角色;汐痕）",
+		"Default": "2000;1000",
+		"ID": 315,
+		"Key": "ResultRevealDelayMs",
+		"Stage": "分镜三",
+		"Value": "2000;1000"
+	},
+	{
+		"Comment": "五星白光后是否再播一测闪耀特效再出场：1 播 / 0 白光后直接出场（宗豪 11-15 q1115-2010-hlt 定 0）",
+		"Default": "1",
+		"ID": 316,
+		"Key": "FiveStarEffectAfterFlash",
+		"Stage": "分镜三",
+		"Value": "0"
+	},
+	{
+		"Comment": "五星故障拉伸段：1 开 / 0 关（TA 故障 shader 到之前关）",
+		"Default": "0",
+		"ID": 317,
+		"Key": "FiveStarGlitchOn",
+		"Stage": "分镜三",
+		"Value": "0"
+	},
+	{
+		"Comment": "五星剪影描边光颜色 R;G;B;A（0–1）",
+		"Default": "1;0.82;0.4;0.95",
+		"ID": 318,
+		"Key": "FiveStarRimColor",
+		"Stage": "分镜三",
+		"Value": "1;0.82;0.4;0.95"
+	},
+	{
+		"Comment": "五星剪影描边光呼吸一个来回（毫秒）",
+		"Default": "900",
+		"ID": 319,
+		"Key": "FiveStarRimPulseMs",
+		"Stage": "分镜三",
+		"Value": "900"
+	},
+	{
+		"Comment": "十连时哪些卡逐张展示单卡：0 = 全部 10 张；1 = 只有五星；2 = 五星和新获得的卡",
+		"Default": "0",
+		"ID": 401,
+		"Key": "TenRevealMode",
+		"Stage": "分镜四",
+		"Value": "2"
+	},
+	{
+		"Comment": "十连汇总每行几张（从上到下，英文分号隔开，合计不足 10 张时按最大一行补行）",
+		"Default": "4;3;3",
+		"ID": 402,
+		"Key": "TenRowLayout",
+		"Stage": "分镜四",
+		"Value": "4;3;3"
+	},
+	{
+		"Comment": "十连汇总第 1 行从左边插入（1 = 左，0 = 右；之后各行左右交替）",
+		"Default": "1",
+		"ID": 403,
+		"Key": "TenRowFirstFromLeft",
+		"Stage": "分镜四",
+		"Value": "1"
+	},
+	{
+		"Comment": "十连汇总每行插入时长（毫秒）",
+		"Default": "400",
+		"ID": 404,
+		"Key": "TenRowInsertMs",
+		"Stage": "分镜四",
+		"Value": "400"
+	},
+	{
+		"Comment": "十连汇总：上一行进行到百分之多少时下一行开始（0–100）",
+		"Default": "50",
+		"ID": 405,
+		"Key": "TenRowOverlapPercent",
+		"Stage": "分镜四",
+		"Value": "50"
+	}
+]

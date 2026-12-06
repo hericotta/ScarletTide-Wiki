@@ -1,0 +1,722 @@
+[
+	{
+		"AttrType": 1,
+		"Comment": "稀有度2 属性1",
+		"ID": 201,
+		"MainBase": 11,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 2
+	},
+	{
+		"AttrType": 2,
+		"Comment": "稀有度2 属性2",
+		"ID": 202,
+		"MainBase": 16,
+		"MainGrow": 0,
+		"MainGrowMil": 30600,
+		"Rare": 2
+	},
+	{
+		"AttrType": 3,
+		"Comment": "稀有度2 属性3",
+		"ID": 203,
+		"MainBase": 207,
+		"MainGrow": 0,
+		"MainGrowMil": 391000,
+		"Rare": 2
+	},
+	{
+		"AttrType": 6,
+		"Comment": "稀有度2 属性6",
+		"ID": 206,
+		"MainBase": 7,
+		"MainGrow": 0,
+		"MainGrowMil": 13600,
+		"Rare": 2
+	},
+	{
+		"AttrType": 8,
+		"Comment": "稀有度2 属性8",
+		"ID": 208,
+		"MainBase": 11,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 2
+	},
+	{
+		"AttrType": 9,
+		"Comment": "稀有度2 属性9",
+		"ID": 209,
+		"MainBase": 11,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 2
+	},
+	{
+		"AttrType": 10,
+		"Comment": "稀有度2 属性10",
+		"ID": 210,
+		"MainBase": 14,
+		"MainGrow": 0,
+		"MainGrowMil": 27200,
+		"Rare": 2
+	},
+	{
+		"AttrType": 12,
+		"Comment": "稀有度2 属性12",
+		"ID": 212,
+		"MainBase": 11,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 2
+	},
+	{
+		"AttrType": 13,
+		"Comment": "稀有度2 属性13",
+		"ID": 213,
+		"MainBase": 11,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 2
+	},
+	{
+		"AttrType": 14,
+		"Comment": "稀有度2 属性14",
+		"ID": 214,
+		"MainBase": 11,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 2
+	},
+	{
+		"AttrType": 15,
+		"Comment": "稀有度2 属性15",
+		"ID": 215,
+		"MainBase": 11,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 2
+	},
+	{
+		"AttrType": 16,
+		"Comment": "稀有度2 属性16",
+		"ID": 216,
+		"MainBase": 11,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 2
+	},
+	{
+		"AttrType": 17,
+		"Comment": "稀有度2 属性17",
+		"ID": 217,
+		"MainBase": 13,
+		"MainGrow": 0,
+		"MainGrowMil": 23800,
+		"Rare": 2
+	},
+	{
+		"AttrType": 18,
+		"Comment": "稀有度2 属性18",
+		"ID": 218,
+		"MainBase": 13,
+		"MainGrow": 0,
+		"MainGrowMil": 23800,
+		"Rare": 2
+	},
+	{
+		"AttrType": 19,
+		"Comment": "稀有度2 属性19",
+		"ID": 219,
+		"MainBase": 9,
+		"MainGrow": 0,
+		"MainGrowMil": 17000,
+		"Rare": 2
+	},
+	{
+		"AttrType": 20,
+		"Comment": "稀有度2 属性20",
+		"ID": 220,
+		"MainBase": 13,
+		"MainGrow": 0,
+		"MainGrowMil": 23800,
+		"Rare": 2
+	},
+	{
+		"AttrType": 1,
+		"Comment": "稀有度3 属性1",
+		"ID": 301,
+		"MainBase": 16,
+		"MainGrow": 0,
+		"MainGrowMil": 15300,
+		"Rare": 3
+	},
+	{
+		"AttrType": 2,
+		"Comment": "稀有度3 属性2",
+		"ID": 302,
+		"MainBase": 24,
+		"MainGrow": 0,
+		"MainGrowMil": 22950,
+		"Rare": 3
+	},
+	{
+		"AttrType": 3,
+		"Comment": "稀有度3 属性3",
+		"ID": 303,
+		"MainBase": 310,
+		"MainGrow": 0,
+		"MainGrowMil": 293250,
+		"Rare": 3
+	},
+	{
+		"AttrType": 6,
+		"Comment": "稀有度3 属性6",
+		"ID": 306,
+		"MainBase": 11,
+		"MainGrow": 0,
+		"MainGrowMil": 10200,
+		"Rare": 3
+	},
+	{
+		"AttrType": 8,
+		"Comment": "稀有度3 属性8",
+		"ID": 308,
+		"MainBase": 16,
+		"MainGrow": 0,
+		"MainGrowMil": 15300,
+		"Rare": 3
+	},
+	{
+		"AttrType": 9,
+		"Comment": "稀有度3 属性9",
+		"ID": 309,
+		"MainBase": 16,
+		"MainGrow": 0,
+		"MainGrowMil": 15300,
+		"Rare": 3
+	},
+	{
+		"AttrType": 10,
+		"Comment": "稀有度3 属性10",
+		"ID": 310,
+		"MainBase": 22,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 3
+	},
+	{
+		"AttrType": 12,
+		"Comment": "稀有度3 属性12",
+		"ID": 312,
+		"MainBase": 16,
+		"MainGrow": 0,
+		"MainGrowMil": 15300,
+		"Rare": 3
+	},
+	{
+		"AttrType": 13,
+		"Comment": "稀有度3 属性13",
+		"ID": 313,
+		"MainBase": 16,
+		"MainGrow": 0,
+		"MainGrowMil": 15300,
+		"Rare": 3
+	},
+	{
+		"AttrType": 14,
+		"Comment": "稀有度3 属性14",
+		"ID": 314,
+		"MainBase": 16,
+		"MainGrow": 0,
+		"MainGrowMil": 15300,
+		"Rare": 3
+	},
+	{
+		"AttrType": 15,
+		"Comment": "稀有度3 属性15",
+		"ID": 315,
+		"MainBase": 16,
+		"MainGrow": 0,
+		"MainGrowMil": 15300,
+		"Rare": 3
+	},
+	{
+		"AttrType": 16,
+		"Comment": "稀有度3 属性16",
+		"ID": 316,
+		"MainBase": 16,
+		"MainGrow": 0,
+		"MainGrowMil": 15300,
+		"Rare": 3
+	},
+	{
+		"AttrType": 17,
+		"Comment": "稀有度3 属性17",
+		"ID": 317,
+		"MainBase": 19,
+		"MainGrow": 0,
+		"MainGrowMil": 17850,
+		"Rare": 3
+	},
+	{
+		"AttrType": 18,
+		"Comment": "稀有度3 属性18",
+		"ID": 318,
+		"MainBase": 19,
+		"MainGrow": 0,
+		"MainGrowMil": 17850,
+		"Rare": 3
+	},
+	{
+		"AttrType": 19,
+		"Comment": "稀有度3 属性19",
+		"ID": 319,
+		"MainBase": 13,
+		"MainGrow": 0,
+		"MainGrowMil": 12750,
+		"Rare": 3
+	},
+	{
+		"AttrType": 20,
+		"Comment": "稀有度3 属性20",
+		"ID": 320,
+		"MainBase": 19,
+		"MainGrow": 0,
+		"MainGrowMil": 17850,
+		"Rare": 3
+	},
+	{
+		"AttrType": 1,
+		"Comment": "稀有度4 属性1",
+		"ID": 401,
+		"MainBase": 30,
+		"MainGrow": 0,
+		"MainGrowMil": 18700,
+		"Rare": 4
+	},
+	{
+		"AttrType": 2,
+		"Comment": "稀有度4 属性2",
+		"ID": 402,
+		"MainBase": 45,
+		"MainGrow": 0,
+		"MainGrowMil": 28050,
+		"Rare": 4
+	},
+	{
+		"AttrType": 3,
+		"Comment": "稀有度4 属性3",
+		"ID": 403,
+		"MainBase": 569,
+		"MainGrow": 0,
+		"MainGrowMil": 358417,
+		"Rare": 4
+	},
+	{
+		"AttrType": 6,
+		"Comment": "稀有度4 属性6",
+		"ID": 406,
+		"MainBase": 20,
+		"MainGrow": 0,
+		"MainGrowMil": 12467,
+		"Rare": 4
+	},
+	{
+		"AttrType": 8,
+		"Comment": "稀有度4 属性8",
+		"ID": 408,
+		"MainBase": 30,
+		"MainGrow": 0,
+		"MainGrowMil": 18700,
+		"Rare": 4
+	},
+	{
+		"AttrType": 9,
+		"Comment": "稀有度4 属性9",
+		"ID": 409,
+		"MainBase": 30,
+		"MainGrow": 0,
+		"MainGrowMil": 18700,
+		"Rare": 4
+	},
+	{
+		"AttrType": 10,
+		"Comment": "稀有度4 属性10",
+		"ID": 410,
+		"MainBase": 40,
+		"MainGrow": 0,
+		"MainGrowMil": 24933,
+		"Rare": 4
+	},
+	{
+		"AttrType": 12,
+		"Comment": "稀有度4 属性12",
+		"ID": 412,
+		"MainBase": 30,
+		"MainGrow": 0,
+		"MainGrowMil": 18700,
+		"Rare": 4
+	},
+	{
+		"AttrType": 13,
+		"Comment": "稀有度4 属性13",
+		"ID": 413,
+		"MainBase": 30,
+		"MainGrow": 0,
+		"MainGrowMil": 18700,
+		"Rare": 4
+	},
+	{
+		"AttrType": 14,
+		"Comment": "稀有度4 属性14",
+		"ID": 414,
+		"MainBase": 30,
+		"MainGrow": 0,
+		"MainGrowMil": 18700,
+		"Rare": 4
+	},
+	{
+		"AttrType": 15,
+		"Comment": "稀有度4 属性15",
+		"ID": 415,
+		"MainBase": 30,
+		"MainGrow": 0,
+		"MainGrowMil": 18700,
+		"Rare": 4
+	},
+	{
+		"AttrType": 16,
+		"Comment": "稀有度4 属性16",
+		"ID": 416,
+		"MainBase": 30,
+		"MainGrow": 0,
+		"MainGrowMil": 18700,
+		"Rare": 4
+	},
+	{
+		"AttrType": 17,
+		"Comment": "稀有度4 属性17",
+		"ID": 417,
+		"MainBase": 35,
+		"MainGrow": 0,
+		"MainGrowMil": 21817,
+		"Rare": 4
+	},
+	{
+		"AttrType": 18,
+		"Comment": "稀有度4 属性18",
+		"ID": 418,
+		"MainBase": 35,
+		"MainGrow": 0,
+		"MainGrowMil": 21817,
+		"Rare": 4
+	},
+	{
+		"AttrType": 19,
+		"Comment": "稀有度4 属性19",
+		"ID": 419,
+		"MainBase": 25,
+		"MainGrow": 0,
+		"MainGrowMil": 15583,
+		"Rare": 4
+	},
+	{
+		"AttrType": 20,
+		"Comment": "稀有度4 属性20",
+		"ID": 420,
+		"MainBase": 35,
+		"MainGrow": 0,
+		"MainGrowMil": 21817,
+		"Rare": 4
+	},
+	{
+		"AttrType": 1,
+		"Comment": "稀有度5 属性1",
+		"ID": 501,
+		"MainBase": 43,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 5
+	},
+	{
+		"AttrType": 2,
+		"Comment": "稀有度5 属性2",
+		"ID": 502,
+		"MainBase": 65,
+		"MainGrow": 0,
+		"MainGrowMil": 30600,
+		"Rare": 5
+	},
+	{
+		"AttrType": 3,
+		"Comment": "稀有度5 属性3",
+		"ID": 503,
+		"MainBase": 828,
+		"MainGrow": 0,
+		"MainGrowMil": 391000,
+		"Rare": 5
+	},
+	{
+		"AttrType": 6,
+		"Comment": "稀有度5 属性6",
+		"ID": 506,
+		"MainBase": 29,
+		"MainGrow": 0,
+		"MainGrowMil": 13600,
+		"Rare": 5
+	},
+	{
+		"AttrType": 8,
+		"Comment": "稀有度5 属性8",
+		"ID": 508,
+		"MainBase": 43,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 5
+	},
+	{
+		"AttrType": 9,
+		"Comment": "稀有度5 属性9",
+		"ID": 509,
+		"MainBase": 43,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 5
+	},
+	{
+		"AttrType": 10,
+		"Comment": "稀有度5 属性10",
+		"ID": 510,
+		"MainBase": 58,
+		"MainGrow": 0,
+		"MainGrowMil": 27200,
+		"Rare": 5
+	},
+	{
+		"AttrType": 12,
+		"Comment": "稀有度5 属性12",
+		"ID": 512,
+		"MainBase": 43,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 5
+	},
+	{
+		"AttrType": 13,
+		"Comment": "稀有度5 属性13",
+		"ID": 513,
+		"MainBase": 43,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 5
+	},
+	{
+		"AttrType": 14,
+		"Comment": "稀有度5 属性14",
+		"ID": 514,
+		"MainBase": 43,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 5
+	},
+	{
+		"AttrType": 15,
+		"Comment": "稀有度5 属性15",
+		"ID": 515,
+		"MainBase": 43,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 5
+	},
+	{
+		"AttrType": 16,
+		"Comment": "稀有度5 属性16",
+		"ID": 516,
+		"MainBase": 43,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 5
+	},
+	{
+		"AttrType": 17,
+		"Comment": "稀有度5 属性17",
+		"ID": 517,
+		"MainBase": 50,
+		"MainGrow": 0,
+		"MainGrowMil": 23800,
+		"Rare": 5
+	},
+	{
+		"AttrType": 18,
+		"Comment": "稀有度5 属性18",
+		"ID": 518,
+		"MainBase": 50,
+		"MainGrow": 0,
+		"MainGrowMil": 23800,
+		"Rare": 5
+	},
+	{
+		"AttrType": 19,
+		"Comment": "稀有度5 属性19",
+		"ID": 519,
+		"MainBase": 36,
+		"MainGrow": 0,
+		"MainGrowMil": 17000,
+		"Rare": 5
+	},
+	{
+		"AttrType": 20,
+		"Comment": "稀有度5 属性20",
+		"ID": 520,
+		"MainBase": 50,
+		"MainGrow": 0,
+		"MainGrowMil": 23800,
+		"Rare": 5
+	},
+	{
+		"AttrType": 1,
+		"Comment": "稀有度6 属性1",
+		"ID": 601,
+		"MainBase": 54,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 6
+	},
+	{
+		"AttrType": 2,
+		"Comment": "稀有度6 属性2",
+		"ID": 602,
+		"MainBase": 81,
+		"MainGrow": 0,
+		"MainGrowMil": 30600,
+		"Rare": 6
+	},
+	{
+		"AttrType": 3,
+		"Comment": "稀有度6 属性3",
+		"ID": 603,
+		"MainBase": 1035,
+		"MainGrow": 0,
+		"MainGrowMil": 391000,
+		"Rare": 6
+	},
+	{
+		"AttrType": 6,
+		"Comment": "稀有度6 属性6",
+		"ID": 606,
+		"MainBase": 36,
+		"MainGrow": 0,
+		"MainGrowMil": 13600,
+		"Rare": 6
+	},
+	{
+		"AttrType": 8,
+		"Comment": "稀有度6 属性8",
+		"ID": 608,
+		"MainBase": 54,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 6
+	},
+	{
+		"AttrType": 9,
+		"Comment": "稀有度6 属性9",
+		"ID": 609,
+		"MainBase": 54,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 6
+	},
+	{
+		"AttrType": 10,
+		"Comment": "稀有度6 属性10",
+		"ID": 610,
+		"MainBase": 72,
+		"MainGrow": 0,
+		"MainGrowMil": 27200,
+		"Rare": 6
+	},
+	{
+		"AttrType": 12,
+		"Comment": "稀有度6 属性12",
+		"ID": 612,
+		"MainBase": 54,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 6
+	},
+	{
+		"AttrType": 13,
+		"Comment": "稀有度6 属性13",
+		"ID": 613,
+		"MainBase": 54,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 6
+	},
+	{
+		"AttrType": 14,
+		"Comment": "稀有度6 属性14",
+		"ID": 614,
+		"MainBase": 54,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 6
+	},
+	{
+		"AttrType": 15,
+		"Comment": "稀有度6 属性15",
+		"ID": 615,
+		"MainBase": 54,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 6
+	},
+	{
+		"AttrType": 16,
+		"Comment": "稀有度6 属性16",
+		"ID": 616,
+		"MainBase": 54,
+		"MainGrow": 0,
+		"MainGrowMil": 20400,
+		"Rare": 6
+	},
+	{
+		"AttrType": 17,
+		"Comment": "稀有度6 属性17",
+		"ID": 617,
+		"MainBase": 63,
+		"MainGrow": 0,
+		"MainGrowMil": 23800,
+		"Rare": 6
+	},
+	{
+		"AttrType": 18,
+		"Comment": "稀有度6 属性18",
+		"ID": 618,
+		"MainBase": 63,
+		"MainGrow": 0,
+		"MainGrowMil": 23800,
+		"Rare": 6
+	},
+	{
+		"AttrType": 19,
+		"Comment": "稀有度6 属性19",
+		"ID": 619,
+		"MainBase": 45,
+		"MainGrow": 0,
+		"MainGrowMil": 17000,
+		"Rare": 6
+	},
+	{
+		"AttrType": 20,
+		"Comment": "稀有度6 属性20",
+		"ID": 620,
+		"MainBase": 63,
+		"MainGrow": 0,
+		"MainGrowMil": 23800,
+		"Rare": 6
+	}
+]

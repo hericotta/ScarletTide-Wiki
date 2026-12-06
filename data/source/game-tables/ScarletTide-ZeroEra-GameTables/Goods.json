@@ -1,0 +1,2585 @@
+[
+	{
+		"Comment": "精神力回复试剂",
+		"GroupLevel": 1,
+		"ID": 100001,
+		"Icon": "psyche_recovery_reagent",
+		"ItemType": 1,
+		"RareLevel": 1,
+		"RestoreNum": 60,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "UseableDes.100001",
+		"StringID": "Useable.100001",
+		"UseType": 1,
+		"Useamount": 1
+	},
+	{
+		"Comment": "精神力回复试剂（元旦到期）",
+		"GroupLevel": 1,
+		"ID": 100002,
+		"Icon": "psyche_recovery_reagent",
+		"ItemType": 1,
+		"RareLevel": 1,
+		"RestoreNum": 60,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "UseableDes.100001",
+		"StringID": "Useable.100001",
+		"UseType": 1,
+		"Useamount": 1,
+		"Validity": 20270101,
+		"ValidityType": 1
+	},
+	{
+		"Comment": "精神力回复试剂（两周）",
+		"GroupLevel": 1,
+		"ID": 100003,
+		"Icon": "psyche_recovery_reagent",
+		"ItemType": 1,
+		"RareLevel": 1,
+		"RestoreNum": 60,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "UseableDes.100001",
+		"StringID": "Useable.100001",
+		"UseType": 1,
+		"Useamount": 1,
+		"Validity": 1,
+		"ValidityType": 2
+	},
+	{
+		"Comment": "聊天次数恢复道具",
+		"ConstName": "Letter",
+		"GroupLevel": 1,
+		"ID": 110001,
+		"Icon": "personal_letter",
+		"ItemType": 10,
+		"PriceCoin": 10000,
+		"RareLevel": 5,
+		"RestoreNum": 5,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopSpecial",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=4"
+			}
+		],
+		"StringDesID": "UseableDes.110001",
+		"StringID": "Useable.110001",
+		"UseType": 0,
+		"Useamount": 1
+	},
+	{
+		"Comment": "话题骰子Dice",
+		"ConstName": "Dice",
+		"GroupLevel": 1,
+		"ID": 110002,
+		"ItemType": 10,
+		"PriceCoin": 10000,
+		"RareLevel": 5,
+		"RestoreNum": 1,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "UseableDes.110002",
+		"StringID": "Useable.110002",
+		"UseType": 0,
+		"Useamount": 1
+	},
+	{
+		"Comment": "读心镜Mirror",
+		"ConstName": "Mirror",
+		"GroupLevel": 1,
+		"ID": 110003,
+		"ItemType": 10,
+		"PriceCoin": 10000,
+		"RareLevel": 5,
+		"RestoreNum": 1,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "UseableDes.110003",
+		"StringID": "Useable.110003",
+		"UseType": 0,
+		"Useamount": 1
+	},
+	{
+		"Comment": "心迹Whisper",
+		"ConstName": "Whisper",
+		"GroupLevel": 1,
+		"ID": 110004,
+		"ItemType": 10,
+		"PriceCoin": 10000,
+		"RareLevel": 5,
+		"RestoreNum": 1,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "UseableDes.110004",
+		"StringID": "Useable.110004",
+		"UseType": 0,
+		"Useamount": 1
+	},
+	{
+		"Comment": "日程提醒卡Schedule",
+		"ConstName": "Schedule",
+		"GroupLevel": 1,
+		"ID": 110005,
+		"ItemType": 10,
+		"PriceCoin": 10000,
+		"RareLevel": 5,
+		"RestoreNum": 1,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "UseableDes.110005",
+		"StringID": "Useable.110005",
+		"UseType": 0,
+		"Useamount": 1
+	},
+	{
+		"Comment": "邀请函Invitation",
+		"ConstName": "Invitation",
+		"GroupLevel": 1,
+		"ID": 110006,
+		"ItemType": 10,
+		"PriceCoin": 10000,
+		"RareLevel": 5,
+		"RestoreNum": 1,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "UseableDes.110006",
+		"StringID": "Useable.110006",
+		"UseType": 0,
+		"Useamount": 1
+	},
+	{
+		"Comment": "瑞冬的画像",
+		"GroupLevel": 0,
+		"ID": 213001,
+		"Icon": "rydons_personal_letter",
+		"ItemType": 2,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.213001",
+		"StringID": "Material.213001",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "伊格那的画像",
+		"GroupLevel": 0,
+		"ID": 213002,
+		"Icon": "ignas_personal_letter",
+		"ItemType": 2,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.213002",
+		"StringID": "Material.213002",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "皮皮的画像",
+		"GroupLevel": 0,
+		"ID": 213003,
+		"Icon": "pieces_personal_letter",
+		"ItemType": 2,
+		"RareLevel": 2,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.213003",
+		"StringID": "Material.213003",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "急救5号的画像",
+		"GroupLevel": 0,
+		"ID": 213004,
+		"Icon": "rtw-5s_personal_letter",
+		"ItemType": 2,
+		"RareLevel": 1,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.213004",
+		"StringID": "Material.213004",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "主战3号的画像",
+		"GroupLevel": 0,
+		"ID": 213005,
+		"Icon": "kpw-3s_personal_letter",
+		"ItemType": 2,
+		"RareLevel": 1,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.213005",
+		"StringID": "Material.213005",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "瑟瓦尔的画像",
+		"GroupLevel": 0,
+		"ID": 214001,
+		"Icon": "servals_personal_letter",
+		"ItemType": 2,
+		"RareLevel": 4,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.214001",
+		"StringID": "Material.214001",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "奥普雷的画像",
+		"GroupLevel": 0,
+		"ID": 214002,
+		"Icon": "oprays_personal_letter",
+		"ItemType": 2,
+		"RareLevel": 4,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.214002",
+		"StringID": "Material.214002",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "海冥的画像",
+		"GroupLevel": 0,
+		"ID": 214003,
+		"Icon": "hemings_personal_letter",
+		"ItemType": 2,
+		"RareLevel": 4,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.214003",
+		"StringID": "Material.214003",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "流烽的画像",
+		"GroupLevel": 0,
+		"ID": 214004,
+		"Icon": "liufengs_personal_letter",
+		"ItemType": 2,
+		"RareLevel": 4,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.214004",
+		"StringID": "Material.214004",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "莱蒙的画像",
+		"GroupLevel": 0,
+		"ID": 214005,
+		"Icon": "laimonts_personal_letter",
+		"ItemType": 2,
+		"RareLevel": 4,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.214005",
+		"StringID": "Material.214005",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "约书亚的画像",
+		"GroupLevel": 0,
+		"ID": 214006,
+		"Icon": "joshuas_personal_letter",
+		"ItemType": 2,
+		"RareLevel": 4,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.214006",
+		"StringID": "Material.214006",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "零的画像",
+		"GroupLevel": 0,
+		"ID": 215001,
+		"Icon": "zeros_personal_letter",
+		"ItemType": 2,
+		"RareLevel": 5,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.215001",
+		"StringID": "Material.215001",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "利齿的画像",
+		"GroupLevel": 0,
+		"ID": 215002,
+		"Icon": "fangs_personal_letter",
+		"ItemType": 2,
+		"RareLevel": 5,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.215002",
+		"StringID": "Material.215002",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "萨卡多的画像",
+		"GroupLevel": 0,
+		"ID": 215003,
+		"Icon": "sacadors_personal_letter",
+		"ItemType": 2,
+		"RareLevel": 5,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.215003",
+		"StringID": "Material.215003",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "西维林的画像",
+		"GroupLevel": 0,
+		"ID": 215004,
+		"Icon": "severins_personal_letter",
+		"ItemType": 2,
+		"RareLevel": 5,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.215004",
+		"StringID": "Material.215004",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "蝎的画像",
+		"GroupLevel": 0,
+		"ID": 215005,
+		"Icon": "scorpions_personal_letter",
+		"ItemType": 2,
+		"RareLevel": 5,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.215005",
+		"StringID": "Material.215005",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "AXE的画像",
+		"GroupLevel": 0,
+		"ID": 215006,
+		"Icon": "axes_personal_letter",
+		"ItemType": 2,
+		"RareLevel": 5,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.215006",
+		"StringID": "Material.215006",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "弹痕的画像",
+		"GroupLevel": 0,
+		"ID": 215007,
+		"Icon": "ricochets_personal_letter",
+		"ItemType": 2,
+		"RareLevel": 5,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.215007",
+		"StringID": "Material.215007",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "科维耶洛的画像",
+		"GroupLevel": 0,
+		"ID": 215010,
+		"Icon": "coverios_personal_letter",
+		"ItemType": 2,
+		"RareLevel": 5,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.215010",
+		"StringID": "Material.215010",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "初级坚壁证章",
+		"GroupLevel": 0,
+		"ID": 220001,
+		"Icon": "basic_defender_badge",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 1,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopSpecial",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=4"
+			},
+			{
+				"ButtonKey": "Go",
+				"SourceText": "SourceText.SignIn",
+				"SourceType": 1001,
+				"URL": "DailyAchieveView?value=4"
+			}
+		],
+		"StringDesID": "MaterialDes.220001",
+		"StringID": "Material.220001",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "盔甲抛光剂",
+		"GroupLevel": 0,
+		"ID": 220002,
+		"Icon": "armor_polish",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 1,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"SourceType": 2,
+				"URL": "StageWindow/StageSelectionWindow?chapterId=2\u0026stageId=2007"
+			},
+			{
+				"ButtonKey": "Go",
+				"SourceType": 2,
+				"URL": "StageWindow/StageSelectionWindow?chapterId=3\u0026stageId=3013"
+			}
+		],
+		"StringDesID": "MaterialDes.220002",
+		"StringID": "Material.220002",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "精炼圣铁锭",
+		"GroupLevel": 0,
+		"ID": 220003,
+		"Icon": "refined_holyiron_ingot",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 1,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.220003",
+		"StringID": "Material.220003",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "高级坚壁证章",
+		"GroupLevel": 0,
+		"ID": 220004,
+		"Icon": "advanced_defender_badge",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"SourceText": "SourceText.Compose",
+				"SourceType": 1001,
+				"URL": "ItemComposeWindow?id=220004\u0026mode=1"
+			},
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopGoods",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=3"
+			}
+		],
+		"StringDesID": "MaterialDes.220004",
+		"StringID": "Material.220004",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "稀有青铜甲片",
+		"GroupLevel": 0,
+		"ID": 220005,
+		"Icon": "broken_armor_piece",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"SourceText": "SourceText.Compose",
+				"SourceType": 1001,
+				"URL": "ItemComposeWindow?id=220005\u0026mode=1"
+			},
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopSpecial",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=4"
+			}
+		],
+		"StringDesID": "MaterialDes.220005",
+		"StringID": "Material.220005",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "永恒壁垒的残片",
+		"GroupLevel": 0,
+		"ID": 220006,
+		"Icon": "eternal_bulwark_shard",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"SourceText": "SourceText.Compose",
+				"SourceType": 1001,
+				"URL": "ItemComposeWindow?id=220006\u0026mode=1"
+			},
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopSpecial",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=4"
+			}
+		],
+		"StringDesID": "MaterialDes.220006",
+		"StringID": "Material.220006",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "初级利刃证章",
+		"GroupLevel": 0,
+		"ID": 220007,
+		"Icon": "basic_attacker_badge",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 1,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopSpecial",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=4"
+			},
+			{
+				"ButtonKey": "Go",
+				"SourceText": "SourceText.SignIn",
+				"SourceType": 1001,
+				"URL": "DailyAchieveView?value=4"
+			}
+		],
+		"StringDesID": "MaterialDes.220007",
+		"StringID": "Material.220007",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "锋刃碎片",
+		"GroupLevel": 0,
+		"ID": 220008,
+		"Icon": "blade_fragments",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 1,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"SourceType": 2,
+				"URL": "StageWindow/StageSelectionWindow?chapterId=2\u0026stageId=2008"
+			},
+			{
+				"ButtonKey": "Go",
+				"SourceType": 2,
+				"URL": "StageWindow/StageSelectionWindow?chapterId=3\u0026stageId=3014"
+			}
+		],
+		"StringDesID": "MaterialDes.220008",
+		"StringID": "Material.220008",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "纯净元素余烬",
+		"GroupLevel": 0,
+		"ID": 220009,
+		"Icon": "pure_elemental_ember",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 1,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.220009",
+		"StringID": "Material.220009",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "高级利刃证章",
+		"GroupLevel": 0,
+		"ID": 220010,
+		"Icon": "advanced_attacker_badge",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"SourceText": "SourceText.Compose",
+				"SourceType": 1001,
+				"URL": "ItemComposeWindow?id=220010\u0026mode=1"
+			},
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopGoods",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=3"
+			}
+		],
+		"StringDesID": "MaterialDes.220010",
+		"StringID": "Material.220010",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "重弹引芯",
+		"GroupLevel": 0,
+		"ID": 220011,
+		"Icon": "calamity_core",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"SourceText": "SourceText.Compose",
+				"SourceType": 1001,
+				"URL": "ItemComposeWindow?id=220011\u0026mode=1"
+			},
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopSpecial",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=4"
+			}
+		],
+		"StringDesID": "MaterialDes.220011",
+		"StringID": "Material.220011",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "无序震颤的残影",
+		"GroupLevel": 0,
+		"ID": 220012,
+		"Icon": "chaotic_tremor_afterimage",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"SourceText": "SourceText.Compose",
+				"SourceType": 1001,
+				"URL": "ItemComposeWindow?id=220012\u0026mode=1"
+			},
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopSpecial",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=4"
+			}
+		],
+		"StringDesID": "MaterialDes.220012",
+		"StringID": "Material.220012",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "初级协助证章",
+		"GroupLevel": 0,
+		"ID": 220013,
+		"Icon": "basic_supporter_badge",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 1,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopSpecial",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=4"
+			},
+			{
+				"ButtonKey": "Go",
+				"SourceText": "SourceText.SignIn",
+				"SourceType": 1001,
+				"URL": "DailyAchieveView?value=4"
+			}
+		],
+		"StringDesID": "MaterialDes.220013",
+		"StringID": "Material.220013",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "琉璃骨片",
+		"GroupLevel": 0,
+		"ID": 220014,
+		"Icon": "coralbone",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 1,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"SourceType": 2,
+				"URL": "StageWindow/StageSelectionWindow?chapterId=2\u0026stageId=2009"
+			},
+			{
+				"ButtonKey": "Go",
+				"SourceType": 2,
+				"URL": "StageWindow/StageSelectionWindow?chapterId=3\u0026stageId=3015"
+			}
+		],
+		"StringDesID": "MaterialDes.220014",
+		"StringID": "Material.220014",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "赎罪者泪滴",
+		"GroupLevel": 0,
+		"ID": 220015,
+		"Icon": "propitiators_teardrop",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 1,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.220015",
+		"StringID": "Material.220015",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "高级协助证章",
+		"GroupLevel": 0,
+		"ID": 220016,
+		"Icon": "advanced_supporter_badge",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"SourceText": "SourceText.Compose",
+				"SourceType": 1001,
+				"URL": "ItemComposeWindow?id=220016\u0026mode=1"
+			},
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopGoods",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=3"
+			}
+		],
+		"StringDesID": "MaterialDes.220016",
+		"StringID": "Material.220016",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "守望者之眼",
+		"GroupLevel": 0,
+		"ID": 220017,
+		"Icon": "sentinels_eye",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"SourceText": "SourceText.Compose",
+				"SourceType": 1001,
+				"URL": "ItemComposeWindow?id=220017\u0026mode=1"
+			},
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopSpecial",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=4"
+			}
+		],
+		"StringDesID": "MaterialDes.220017",
+		"StringID": "Material.220017",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "失传魔法的残迹",
+		"GroupLevel": 0,
+		"ID": 220018,
+		"Icon": "lost_spell_vestiges",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"SourceText": "SourceText.Compose",
+				"SourceType": 1001,
+				"URL": "ItemComposeWindow?id=220018\u0026mode=1"
+			},
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopSpecial",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=4"
+			}
+		],
+		"StringDesID": "MaterialDes.220018",
+		"StringID": "Material.220018",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "初级治愈证章",
+		"GroupLevel": 0,
+		"ID": 220019,
+		"Icon": "basic_healer_badge",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 1,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopSpecial",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=4"
+			},
+			{
+				"ButtonKey": "Go",
+				"SourceText": "SourceText.SignIn",
+				"SourceType": 1001,
+				"URL": "DailyAchieveView?value=4"
+			}
+		],
+		"StringDesID": "MaterialDes.220019",
+		"StringID": "Material.220019",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "世界树枝",
+		"GroupLevel": 0,
+		"ID": 220020,
+		"Icon": "world_tree_branch",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 1,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"SourceType": 2,
+				"URL": "StageWindow/StageSelectionWindow?chapterId=2\u0026stageId=2010"
+			},
+			{
+				"ButtonKey": "Go",
+				"SourceType": 2,
+				"URL": "StageWindow/StageSelectionWindow?chapterId=3\u0026stageId=3016"
+			}
+		],
+		"StringDesID": "MaterialDes.220020",
+		"StringID": "Material.220020",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "无暇赤晶簇",
+		"GroupLevel": 0,
+		"ID": 220021,
+		"Icon": "flawless_crimstal_cluster",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 1,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.220021",
+		"StringID": "Material.220021",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "高级治愈证章",
+		"GroupLevel": 0,
+		"ID": 220022,
+		"Icon": "advanced_healer_badge",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.220022",
+		"StringID": "Material.220022",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "潮汐母贝壳",
+		"GroupLevel": 0,
+		"ID": 220023,
+		"Icon": "tideborn_pearl_shell",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.220023",
+		"StringID": "Material.220023",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "济世净水的残滴",
+		"GroupLevel": 0,
+		"ID": 220024,
+		"Icon": "purifying_spring_drops",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.220024",
+		"StringID": "Material.220024",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "经典名柬",
+		"GroupLevel": 0,
+		"ID": 250001,
+		"Icon": "classic_calling_card",
+		"ItemType": 2,
+		"RareLevel": 5,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopGoods",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=3"
+			},
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopSpecial",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=4"
+			},
+			{
+				"SourceText": "SourceText.SevenDaySignIn",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.250001",
+		"StringID": "Material.250001",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "精装名柬",
+		"GroupLevel": 0,
+		"ID": 250002,
+		"Icon": "custom_calling_card",
+		"ItemType": 2,
+		"RareLevel": 5,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopGoods",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=3"
+			}
+		],
+		"StringDesID": "MaterialDes.250002",
+		"StringID": "Material.250002",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "深海化石",
+		"GroupLevel": 0,
+		"ID": 250003,
+		"Icon": "coin_conch",
+		"ItemType": 2,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.250003",
+		"StringID": "Material.250003",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "幻海水晶",
+		"GroupLevel": 0,
+		"ID": 250004,
+		"Icon": "cane_coral",
+		"ItemType": 2,
+		"RareLevel": 5,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.250004",
+		"StringID": "Material.250004",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "弹痕副卡同卡道具",
+		"GroupLevel": 0,
+		"ID": 263001,
+		"Icon": "ricochets_subcard_letter",
+		"ItemType": 2,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.263001",
+		"StringID": "Material.263001",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "伊格那副卡同卡道具",
+		"GroupLevel": 0,
+		"ID": 263002,
+		"Icon": "ignas_subcard_letter",
+		"ItemType": 2,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.263002",
+		"StringID": "Material.263002",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "安多尼副卡同卡道具",
+		"GroupLevel": 0,
+		"ID": 263003,
+		"Icon": "andonis_subcard_letter",
+		"ItemType": 2,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.263003",
+		"StringID": "Material.263003",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "急救5号副卡同卡道具",
+		"GroupLevel": 0,
+		"ID": 263004,
+		"Icon": "rtw-5s_subcard_letter",
+		"ItemType": 2,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.263004",
+		"StringID": "Material.263004",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "主战3号副卡同卡道具",
+		"GroupLevel": 0,
+		"ID": 263005,
+		"Icon": "kpw-3s_subcard_letter",
+		"ItemType": 2,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.263005",
+		"StringID": "Material.263005",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "约书亚副卡同卡道具",
+		"GroupLevel": 0,
+		"ID": 263006,
+		"Icon": "joshuas_subcard_letter",
+		"ItemType": 2,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.263006",
+		"StringID": "Material.263006",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "瑟瓦尔副卡同卡道具",
+		"GroupLevel": 0,
+		"ID": 264001,
+		"Icon": "servals_subcard_letter",
+		"ItemType": 2,
+		"RareLevel": 4,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.264001",
+		"StringID": "Material.264001",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "蝎副卡同卡道具",
+		"GroupLevel": 0,
+		"ID": 264002,
+		"Icon": "scorpions_subcard_letter",
+		"ItemType": 2,
+		"RareLevel": 4,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.264002",
+		"StringID": "Material.264002",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "咏昼副卡同卡道具",
+		"GroupLevel": 0,
+		"ID": 264003,
+		"Icon": "Odays_subcard_letter",
+		"ItemType": 2,
+		"RareLevel": 4,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.264003",
+		"StringID": "Material.264003",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "瑞冬副卡同卡道具",
+		"GroupLevel": 0,
+		"ID": 264004,
+		"Icon": "rydons_subcard_letter",
+		"ItemType": 2,
+		"RareLevel": 4,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.264004",
+		"StringID": "Material.264004",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "莱蒙副卡同卡道具",
+		"GroupLevel": 0,
+		"ID": 264005,
+		"Icon": "laimonts_subcard_letter",
+		"ItemType": 2,
+		"RareLevel": 4,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.264005",
+		"StringID": "Material.264005",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "流烽副卡同卡道具",
+		"GroupLevel": 0,
+		"ID": 264006,
+		"Icon": "liufengs_subcard_letter",
+		"ItemType": 2,
+		"RareLevel": 4,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.264006",
+		"StringID": "Material.264006",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "海冥副卡同卡道具",
+		"GroupLevel": 0,
+		"ID": 264007,
+		"Icon": "hemings_subcard_letter",
+		"ItemType": 2,
+		"RareLevel": 4,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.264007",
+		"StringID": "Material.264007",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "皮皮副卡同卡道具（11-25 图标改 pieces_subcard_letter）",
+		"GroupLevel": 0,
+		"ID": 264008,
+		"Icon": "pieces_subcard_letter",
+		"ItemType": 2,
+		"RareLevel": 4,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.264008",
+		"StringID": "Material.264008",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "零副卡同卡道具",
+		"GroupLevel": 0,
+		"ID": 265001,
+		"Icon": "zeros_subcard_letter",
+		"ItemType": 2,
+		"RareLevel": 5,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.265001",
+		"StringID": "Material.265001",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "利齿副卡同卡道具",
+		"GroupLevel": 0,
+		"ID": 265002,
+		"Icon": "fangs_subcard_letter",
+		"ItemType": 2,
+		"RareLevel": 5,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.265002",
+		"StringID": "Material.265002",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "萨卡多副卡同卡道具",
+		"GroupLevel": 0,
+		"ID": 265003,
+		"Icon": "sacadors_subcard_letter",
+		"ItemType": 2,
+		"RareLevel": 5,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.265003",
+		"StringID": "Material.265003",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "西维林副卡同卡道具",
+		"GroupLevel": 0,
+		"ID": 265004,
+		"Icon": "severins_subcard_letter",
+		"ItemType": 2,
+		"RareLevel": 5,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.265004",
+		"StringID": "Material.265004",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "奥普雷副卡同卡道具",
+		"GroupLevel": 0,
+		"ID": 265005,
+		"Icon": "oprays_subcard_letter",
+		"ItemType": 2,
+		"RareLevel": 5,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.265005",
+		"StringID": "Material.265005",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "AXE副卡同卡道具",
+		"GroupLevel": 0,
+		"ID": 265006,
+		"Icon": "axes_subcard_letter",
+		"ItemType": 2,
+		"RareLevel": 5,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.265006",
+		"StringID": "Material.265006",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "馆藏档案·三级",
+		"GroupLevel": 1,
+		"ID": 300001,
+		"Icon": "archives_tier3",
+		"ItemType": 3,
+		"RareLevel": 1,
+		"RestoreNum": 300,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopGoods",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=3"
+			},
+			{
+				"ButtonKey": "Go",
+				"SourceType": 2,
+				"URL": "StageWindow/StageSelectionWindow?chapterId=1\u0026stageId=1002"
+			},
+			{
+				"ButtonKey": "Go",
+				"SourceType": 2,
+				"URL": "StageWindow/StageSelectionWindow?chapterId=1\u0026stageId=1003"
+			},
+			{
+				"SourceText": "SourceText.TaskMain",
+				"SourceType": 6
+			}
+		],
+		"StringDesID": "ExpitemDes.300001",
+		"StringID": "Expitem.300001",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "馆藏档案·二级",
+		"GroupLevel": 2,
+		"ID": 300002,
+		"Icon": "archives_tier2",
+		"ItemType": 3,
+		"RareLevel": 2,
+		"RestoreNum": 900,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopGoods",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=3"
+			},
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Mission==true\u0026\u0026B_MainMission==true",
+				"InvalidKey": "TaskLocked",
+				"SourceText": "SourceText.TaskDaily",
+				"SourceType": 6,
+				"URL": "DailyAchieveView?value=1"
+			}
+		],
+		"StringDesID": "ExpitemDes.300002",
+		"StringID": "Expitem.300002",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "馆藏档案·一级",
+		"GroupLevel": 3,
+		"ID": 300003,
+		"Icon": "archives_tier1",
+		"ItemType": 3,
+		"RareLevel": 3,
+		"RestoreNum": 2700,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopGoods",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=3"
+			},
+			{
+				"ButtonKey": "Go",
+				"SourceText": "SourceText.SignIn",
+				"SourceType": 1001,
+				"URL": "DailyAchieveView?value=4"
+			}
+		],
+		"StringDesID": "ExpitemDes.300003",
+		"StringID": "Expitem.300003",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "基础强化匣",
+		"GroupLevel": 2,
+		"ID": 410001,
+		"Icon": "basic_enhancement_chest",
+		"ItemType": 4,
+		"PriceCoin": 100,
+		"RareLevel": 1,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "ExpitemDes.410001",
+		"StringID": "Expitem.410001",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "进阶锻造箱",
+		"GroupLevel": 2,
+		"ID": 410002,
+		"Icon": "intermediate_enhancement_chest",
+		"ItemType": 4,
+		"PriceCoin": 1000,
+		"RareLevel": 2,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "ExpitemDes.410002",
+		"StringID": "Expitem.410002",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "高级熔铸套组",
+		"GroupLevel": 2,
+		"ID": 410003,
+		"Icon": "advanced_enhancement_chest",
+		"ItemType": 4,
+		"PriceCoin": 10000,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "ExpitemDes.410003",
+		"StringID": "Expitem.410003",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "中级希望之种（汐痕经验道具，蓝，经验 540；原名初级希望之种，11-24 zw 方案 B 只换名字）",
+		"ID": 420001,
+		"Icon": "basic_seed",
+		"ItemType": 4,
+		"RareLevel": 2,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopGoods",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=3"
+			},
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopSpecial",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=4"
+			}
+		],
+		"StringDesID": "ExpitemDes.420001",
+		"StringID": "Expitem.420001"
+	},
+	{
+		"Comment": "副卡升级道具（大）",
+		"ID": 420002,
+		"Icon": "advanced_seed",
+		"ItemType": 4,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopSpecial",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=4"
+			}
+		],
+		"StringDesID": "ExpitemDes.420002",
+		"StringID": "Expitem.420002"
+	},
+	{
+		"Comment": "副卡天赋升级道具（小）",
+		"ID": 420003,
+		"Icon": "basic_rubbing",
+		"ItemType": 4,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "ExpitemDes.420003",
+		"StringID": "Expitem.420003"
+	},
+	{
+		"Comment": "副卡天赋升级道具（大）",
+		"ID": 420004,
+		"Icon": "advanced_rubbing",
+		"ItemType": 4,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "ExpitemDes.420004",
+		"StringID": "Expitem.420004"
+	},
+	{
+		"Comment": "朴素像章",
+		"GroupLevel": 1,
+		"ID": 820001,
+		"Icon": "craft_ring",
+		"ItemType": 11,
+		"PriceCoin": 100,
+		"RareLevel": 1,
+		"RestoreNum": 10,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "CraftDes.820001",
+		"StringID": "Craft.820001",
+		"UseType": 0,
+		"Useamount": 1
+	},
+	{
+		"Comment": "机械指南针",
+		"GroupLevel": 1,
+		"ID": 820002,
+		"Icon": "craft_small_sculpture",
+		"ItemType": 11,
+		"PriceCoin": 100,
+		"RareLevel": 1,
+		"RestoreNum": 10,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "CraftDes.820002",
+		"StringID": "Craft.820002",
+		"UseType": 0,
+		"Useamount": 1
+	},
+	{
+		"Comment": "坚固像章",
+		"GroupLevel": 2,
+		"ID": 820003,
+		"Icon": "craft_bracelet",
+		"ItemType": 11,
+		"PriceCoin": 100,
+		"RareLevel": 2,
+		"RestoreNum": 10,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "CraftDes.820003",
+		"StringID": "Craft.820003",
+		"UseType": 0,
+		"Useamount": 1
+	},
+	{
+		"Comment": "机械床头灯",
+		"GroupLevel": 2,
+		"ID": 820004,
+		"Icon": "craft_large_sculpture",
+		"ItemType": 11,
+		"PriceCoin": 100,
+		"RareLevel": 2,
+		"RestoreNum": 10,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "CraftDes.820004",
+		"StringID": "Craft.820004",
+		"UseType": 0,
+		"Useamount": 1
+	},
+	{
+		"Comment": "珍贵像章",
+		"GroupLevel": 3,
+		"ID": 820005,
+		"Icon": "craft_necklace",
+		"ItemType": 11,
+		"PriceCoin": 100,
+		"RareLevel": 3,
+		"RestoreNum": 10,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "CraftDes.820005",
+		"StringID": "Craft.820005",
+		"UseType": 0,
+		"Useamount": 1
+	},
+	{
+		"Comment": "机械手杖",
+		"GroupLevel": 3,
+		"ID": 820006,
+		"Icon": "craft_compass",
+		"ItemType": 11,
+		"PriceCoin": 100,
+		"RareLevel": 3,
+		"RestoreNum": 10,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "CraftDes.820006",
+		"StringID": "Craft.820006",
+		"UseType": 0,
+		"Useamount": 1
+	},
+	{
+		"Comment": "华丽像章",
+		"GroupLevel": 4,
+		"ID": 820007,
+		"Icon": "craft_belt",
+		"ItemType": 11,
+		"PriceCoin": 100,
+		"RareLevel": 4,
+		"RestoreNum": 20,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "CraftDes.820007",
+		"StringID": "Craft.820007",
+		"UseType": 0,
+		"Useamount": 1
+	},
+	{
+		"Comment": "机械黄金鸟",
+		"GroupLevel": 4,
+		"ID": 820008,
+		"Icon": "craft_walking_cane",
+		"ItemType": 11,
+		"PriceCoin": 100,
+		"RareLevel": 4,
+		"RestoreNum": 20,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "CraftDes.820008",
+		"StringID": "Craft.820008",
+		"UseType": 0,
+		"Useamount": 1
+	},
+	{
+		"Comment": "辉光像章",
+		"GroupLevel": 5,
+		"ID": 820009,
+		"Icon": "craft_protective_charm",
+		"ItemType": 11,
+		"PriceCoin": 100,
+		"RareLevel": 5,
+		"RestoreNum": 50,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "CraftDes.820009",
+		"StringID": "Craft.820009",
+		"UseType": 0,
+		"Useamount": 1
+	},
+	{
+		"Comment": "机械晶球",
+		"GroupLevel": 5,
+		"ID": 820010,
+		"Icon": "craft_miniature_machinery",
+		"ItemType": 11,
+		"PriceCoin": 100,
+		"RareLevel": 5,
+		"RestoreNum": 50,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "CraftDes.820010",
+		"StringID": "Craft.820010",
+		"UseType": 0,
+		"Useamount": 1
+	},
+	{
+		"Comment": "米可洛洛的画像（图标暂用萨卡多，待美术）",
+		"GroupLevel": 0,
+		"ID": 215011,
+		"Icon": "sacadors_personal_letter",
+		"ItemType": 2,
+		"RareLevel": 5,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.215011",
+		"StringID": "Material.215011",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "安多尼的画像（照抄瑞冬 213001 写法；图标 andonis_personal_letter 还没有图，待美术；品质随英雄表，待策划）",
+		"GroupLevel": 0,
+		"ID": 213006,
+		"Icon": "andonis_personal_letter",
+		"ItemType": 2,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.213006",
+		"StringID": "Material.213006",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "咏昼的画像（照抄莱蒙 214005 写法；图标 odays_personal_letter 还没有图，待美术；品质随英雄表：11-18 按飞书咏昼改 3 星，4→3）",
+		"GroupLevel": 0,
+		"ID": 213007,
+		"Icon": "odays_personal_letter",
+		"ItemType": 2,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.Gacha",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.213007",
+		"StringID": "Material.213007",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "抓大鹅·时间到复活凭证（抓大鹅商店 13001 买到 = 一次续时购买记录；制造道具类型 9：背包不显示、不可使用 / 出售，只增不减，无副作用）",
+		"GroupLevel": 0,
+		"ID": 390002,
+		"Icon": "craft_compass",
+		"ItemType": 9,
+		"RareLevel": 3,
+		"StringDesID": "CraftDes.390002",
+		"StringID": "Craft.390002",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "抓大鹅·满格救场凭证（抓大鹅商店 13002 买到 = 一次救场购买记录；制造道具类型 9：背包不显示、不可使用 / 出售，只增不减，无副作用）",
+		"GroupLevel": 0,
+		"ID": 390003,
+		"Icon": "craft_compass",
+		"ItemType": 9,
+		"RareLevel": 3,
+		"StringDesID": "CraftDes.390003",
+		"StringID": "Craft.390003",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "保卫红薯·蝎解锁凭证（小游戏商店 12001 买到；有它 = 蝎已解锁，不可使用 / 出售；图标暂用蝎的画像）",
+		"GroupLevel": 0,
+		"ID": 390001,
+		"Icon": "scorpions_personal_letter",
+		"ItemType": 2,
+		"RareLevel": 5,
+		"StringDesID": "MaterialDes.390001",
+		"StringID": "Material.390001",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "中级坚壁证章（中级坚壁突破证书）",
+		"GroupLevel": 0,
+		"ID": 220025,
+		"Icon": "ie_mid_220025",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 2,
+		"StringDesID": "MaterialDes.220025",
+		"StringID": "Material.220025",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "镀层护甲板（中级坚壁突破素材1）",
+		"GroupLevel": 0,
+		"ID": 220026,
+		"Icon": "ie_mid_220026",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 2,
+		"StringDesID": "MaterialDes.220026",
+		"StringID": "Material.220026",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "磐石之心的碎晶（中级坚壁突破素材2）",
+		"GroupLevel": 0,
+		"ID": 220027,
+		"Icon": "ie_mid_220027",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 2,
+		"StringDesID": "MaterialDes.220027",
+		"StringID": "Material.220027",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "中级利刃证章（中级利刃突破证书）",
+		"GroupLevel": 0,
+		"ID": 220028,
+		"Icon": "ie_mid_220028",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 2,
+		"StringDesID": "MaterialDes.220028",
+		"StringID": "Material.220028",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "淬火刃坯（中级利刃突破素材1）",
+		"GroupLevel": 0,
+		"ID": 220029,
+		"Icon": "ie_mid_220029",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 2,
+		"StringDesID": "MaterialDes.220029",
+		"StringID": "Material.220029",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "炽热元素结晶（中级利刃突破素材2）",
+		"GroupLevel": 0,
+		"ID": 220030,
+		"Icon": "ie_mid_220030",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 2,
+		"StringDesID": "MaterialDes.220030",
+		"StringID": "Material.220030",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "中级协助证章（中级协助突破证书）",
+		"GroupLevel": 0,
+		"ID": 220031,
+		"Icon": "ie_mid_220031",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 2,
+		"StringDesID": "MaterialDes.220031",
+		"StringID": "Material.220031",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "共鸣音叉（中级协助突破素材1）",
+		"GroupLevel": 0,
+		"ID": 220032,
+		"Icon": "ie_mid_220032",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 2,
+		"StringDesID": "MaterialDes.220032",
+		"StringID": "Material.220032",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "祈愿者的羽笺（中级协助突破素材2）",
+		"GroupLevel": 0,
+		"ID": 220033,
+		"Icon": "ie_mid_220033",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 2,
+		"StringDesID": "MaterialDes.220033",
+		"StringID": "Material.220033",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "初级希望之种（汐痕经验道具，绿，经验 180；原名萌芽希望之种，11-24 zw 方案 B 只换名字）",
+		"ID": 420006,
+		"Icon": "ie_seed_green",
+		"ItemType": 4,
+		"RareLevel": 1,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopGoods",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=3"
+			}
+		],
+		"StringDesID": "ExpitemDes.420006",
+		"StringID": "Expitem.420006"
+	},
+	{
+		"Comment": "汐痕经验（只记数，表示汐痕已拥有的经验值；不可使用、不是强化材料）",
+		"GroupLevel": 0,
+		"ID": 420007,
+		"Icon": "ie_seed_10k",
+		"ItemType": 2,
+		"RareLevel": 4,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "ExpitemDes.420007",
+		"StringID": "Expitem.420007",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "角色经验（只记数，表示角色已拥有的经验值；不可使用、不是升级材料）",
+		"GroupLevel": 0,
+		"ID": 300004,
+		"Icon": "ie_archives_10k",
+		"ItemType": 2,
+		"RareLevel": 4,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "ExpitemDes.300004",
+		"StringID": "Expitem.300004",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "抽卡积分（每抽返还；返还机制待做）",
+		"GroupLevel": 0,
+		"ID": 250008,
+		"Icon": "ie_gacha_point",
+		"ItemType": 2,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.250008",
+		"StringID": "Material.250008",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "抽卡出货积分（抽中高级角色/汐痕额外返还；返还机制待做）",
+		"GroupLevel": 0,
+		"ID": 250009,
+		"Icon": "ie_gacha_point_high",
+		"ItemType": 2,
+		"RareLevel": 4,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TestReward",
+				"SourceType": 1001
+			}
+		],
+		"StringDesID": "MaterialDes.250009",
+		"StringID": "Material.250009",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "坚壁手记·初级（能力升级材料，绿）",
+		"GroupLevel": 0,
+		"ID": 310011,
+		"Icon": "ie_talent_11",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 1,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopGoods",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=3"
+			}
+		],
+		"StringDesID": "MaterialDes.310011",
+		"StringID": "Material.310011",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "坚壁手记·中级（能力升级材料，蓝）",
+		"GroupLevel": 0,
+		"ID": 310012,
+		"Icon": "ie_talent_12",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 2,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"SourceText": "SourceText.Compose",
+				"SourceType": 1001,
+				"URL": "ItemComposeWindow?id=310012\u0026mode=1"
+			},
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopGoods",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=3"
+			}
+		],
+		"StringDesID": "MaterialDes.310012",
+		"StringID": "Material.310012",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "坚壁手记·高级（能力升级材料，紫）",
+		"GroupLevel": 0,
+		"ID": 310013,
+		"Icon": "ie_talent_13",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"SourceText": "SourceText.Compose",
+				"SourceType": 1001,
+				"URL": "ItemComposeWindow?id=310013\u0026mode=1"
+			}
+		],
+		"StringDesID": "MaterialDes.310013",
+		"StringID": "Material.310013",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "利刃手记·初级（能力升级材料，绿）",
+		"GroupLevel": 0,
+		"ID": 310021,
+		"Icon": "ie_talent_21",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 1,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopGoods",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=3"
+			}
+		],
+		"StringDesID": "MaterialDes.310021",
+		"StringID": "Material.310021",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "利刃手记·中级（能力升级材料，蓝）",
+		"GroupLevel": 0,
+		"ID": 310022,
+		"Icon": "ie_talent_22",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 2,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"SourceText": "SourceText.Compose",
+				"SourceType": 1001,
+				"URL": "ItemComposeWindow?id=310022\u0026mode=1"
+			},
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopGoods",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=3"
+			}
+		],
+		"StringDesID": "MaterialDes.310022",
+		"StringID": "Material.310022",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "利刃手记·高级（能力升级材料，紫）",
+		"GroupLevel": 0,
+		"ID": 310023,
+		"Icon": "ie_talent_23",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"SourceText": "SourceText.Compose",
+				"SourceType": 1001,
+				"URL": "ItemComposeWindow?id=310023\u0026mode=1"
+			}
+		],
+		"StringDesID": "MaterialDes.310023",
+		"StringID": "Material.310023",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "协助手记·初级（能力升级材料，绿）",
+		"GroupLevel": 0,
+		"ID": 310031,
+		"Icon": "ie_talent_31",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 1,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopGoods",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=3"
+			}
+		],
+		"StringDesID": "MaterialDes.310031",
+		"StringID": "Material.310031",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "协助手记·中级（能力升级材料，蓝）",
+		"GroupLevel": 0,
+		"ID": 310032,
+		"Icon": "ie_talent_32",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 2,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"SourceText": "SourceText.Compose",
+				"SourceType": 1001,
+				"URL": "ItemComposeWindow?id=310032\u0026mode=1"
+			},
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopGoods",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=3"
+			}
+		],
+		"StringDesID": "MaterialDes.310032",
+		"StringID": "Material.310032",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "协助手记·高级（能力升级材料，紫）",
+		"GroupLevel": 0,
+		"ID": 310033,
+		"Icon": "ie_talent_33",
+		"ItemType": 2,
+		"PriceCoin": 100,
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"SourceText": "SourceText.Compose",
+				"SourceType": 1001,
+				"URL": "ItemComposeWindow?id=310033\u0026mode=1"
+			}
+		],
+		"StringDesID": "MaterialDes.310033",
+		"StringID": "Material.310033",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "纪念道具「人类的幼稚结束了」（彩蛋头像 900001 的解锁凭证：持有即解锁头像；邮件发放给上一次测试的玩家；不可使用 / 出售；11-25 idea/player-avatar-recut）",
+		"GroupLevel": 0,
+		"ID": 390004,
+		"Icon": "avatar_token_flamethrower",
+		"ItemType": 2,
+		"RareLevel": 5,
+		"StringDesID": "MaterialDes.390004",
+		"StringID": "Material.390004",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "日常活跃度（显示用：日常任务奖励里按物品显示活跃度；服务端不发，已有数量 = 当前日常活跃度，每天 05:00 清零；类型 9 背包不显示；zw 11-25）",
+		"GroupLevel": 0,
+		"ID": 390101,
+		"Icon": "spade_watch",
+		"ItemType": 9,
+		"RareLevel": 5,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TaskDaily",
+				"SourceType": 6
+			}
+		],
+		"StringDesID": "CraftDes.390101",
+		"StringID": "Craft.390101",
+		"UseType": 0,
+		"Useamount": 0
+	},
+	{
+		"Comment": "周常活跃度（显示用：周常任务奖励里按物品显示活跃度；服务端不发，已有数量 = 当前周常活跃度，每周一 05:00 清零；类型 9 背包不显示；zw 11-25）",
+		"GroupLevel": 0,
+		"ID": 390102,
+		"Icon": "spade_watch",
+		"ItemType": 9,
+		"RareLevel": 5,
+		"SourceList": [
+			{
+				"SourceText": "SourceText.TaskWeekly",
+				"SourceType": 6
+			}
+		],
+		"StringDesID": "CraftDes.390102",
+		"StringID": "Craft.390102",
+		"UseType": 0,
+		"Useamount": 0
+	}
+]

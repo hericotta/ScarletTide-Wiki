@@ -1,0 +1,74 @@
+[
+	{
+		"AndroidID": "com.rechargege.android.6",
+		"China": 6,
+		"Comment": "6",
+		"ID": 6,
+		"IosID": "com.rechargege.ios.6",
+		"Other": 99
+	},
+	{
+		"AndroidID": "com.rechargege.android.18",
+		"China": 18,
+		"Comment": "18",
+		"ID": 18,
+		"IosID": "com.rechargege.ios.18",
+		"Other": 299
+	},
+	{
+		"AndroidID": "com.rechargege.android.30",
+		"China": 30,
+		"Comment": "30",
+		"ID": 30,
+		"IosID": "com.rechargege.ios.30",
+		"Other": 499
+	},
+	{
+		"AndroidID": "com.rechargege.android.68",
+		"China": 68,
+		"Comment": "68",
+		"ID": 68,
+		"IosID": "com.rechargege.ios.68",
+		"Other": 999
+	},
+	{
+		"AndroidID": "com.rechargege.android.98",
+		"China": 98,
+		"Comment": "98",
+		"ID": 98,
+		"IosID": "com.rechargege.ios.98",
+		"Other": 1499
+	},
+	{
+		"AndroidID": "com.rechargege.android.128",
+		"China": 128,
+		"Comment": "128",
+		"ID": 128,
+		"IosID": "com.rechargege.ios.128",
+		"Other": 1999
+	},
+	{
+		"AndroidID": "com.rechargege.android.198",
+		"China": 198,
+		"Comment": "198",
+		"ID": 198,
+		"IosID": "com.rechargege.ios.198",
+		"Other": 2999
+	},
+	{
+		"AndroidID": "com.rechargege.android.328",
+		"China": 328,
+		"Comment": "328",
+		"ID": 328,
+		"IosID": "com.rechargege.ios.328",
+		"Other": 4999
+	},
+	{
+		"AndroidID": "com.rechargege.android.648",
+		"China": 648,
+		"Comment": "648",
+		"ID": 648,
+		"IosID": "com.rechargege.ios.648",
+		"Other": 9999
+	}
+]

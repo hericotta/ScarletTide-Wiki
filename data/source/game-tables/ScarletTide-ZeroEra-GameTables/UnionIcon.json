@@ -1,0 +1,38 @@
+[
+	{
+		"ID": 1,
+		"Icon": "role_class_icon_healer"
+	},
+	{
+		"ID": 2,
+		"Icon": "role_class_icon_ranged"
+	},
+	{
+		"ID": 3,
+		"Icon": "role_class_icon_supplementary"
+	},
+	{
+		"ID": 4,
+		"Icon": "role_class_icon_tank"
+	},
+	{
+		"ID": 5,
+		"Icon": "role_attribute_icon_fire"
+	},
+	{
+		"ID": 6,
+		"Icon": "role_attribute_icon_ice"
+	},
+	{
+		"ID": 7,
+		"Icon": "role_attribute_icon_nature"
+	},
+	{
+		"ID": 8,
+		"Icon": "role_attribute_icon_normal"
+	},
+	{
+		"ID": 9,
+		"Icon": "role_attribute_icon_thunder"
+	}
+]

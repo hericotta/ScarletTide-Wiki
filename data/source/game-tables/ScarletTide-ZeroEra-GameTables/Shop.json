@@ -1,0 +1,158 @@
+[
+	{
+		"Comment": "赤晶商店",
+		"ConstName": "ShopSheetTypeCrimstal",
+		"FreeRefreshChance": 0,
+		"ID": 1,
+		"PaidRefreshChance": 0,
+		"RefreshCycle": 1,
+		"Reward": {
+			"ID": 7,
+			"Num": 30,
+			"Type": 1
+		}
+	},
+	{
+		"Comment": "公会商店",
+		"ConstName": "ShopSheetTypeUnion",
+		"FreeRefreshChance": 0,
+		"ID": 2,
+		"PaidRefreshChance": 0,
+		"RefreshCycle": 2,
+		"Reward": {
+			"ID": 7,
+			"Num": 30,
+			"Type": 1
+		}
+	},
+	{
+		"Comment": "道具商店",
+		"ConstName": "ShopSheetTypeGoods",
+		"FreeRefreshChance": 0,
+		"ID": 3,
+		"PaidRefreshChance": 0,
+		"RefreshCycle": 1,
+		"Reward": {
+			"ID": 7,
+			"Num": 50,
+			"Type": 1
+		}
+	},
+	{
+		"Comment": "特供商店",
+		"ConstName": "ShopSheetTypeSpecial",
+		"FreeRefreshChance": 0,
+		"ID": 4,
+		"PaidRefreshChance": 0,
+		"RefreshCycle": 2,
+		"Reward": {
+			"ID": 7,
+			"Num": 50,
+			"Type": 1
+		}
+	},
+	{
+		"Comment": "建材商店",
+		"ConstName": "ShopSheetTypeBuilding",
+		"FreeRefreshChance": 0,
+		"ID": 5,
+		"PaidRefreshChance": 0,
+		"RefreshCycle": 0,
+		"Reward": {
+			"ID": 7,
+			"Num": 30,
+			"Type": 1
+		}
+	},
+	{
+		"Comment": "订单配送",
+		"ConstName": "ShopSheetTypeOrder",
+		"FreeRefreshChance": 0,
+		"ID": 6,
+		"PaidRefreshChance": 0,
+		"RefreshCycle": 1,
+		"Reward": {
+			"ID": 7,
+			"Num": 30,
+			"Type": 1
+		}
+	},
+	{
+		"Comment": "时装商店",
+		"ConstName": "ShopSheetTypeSkin",
+		"FreeRefreshChance": 0,
+		"ID": 7,
+		"PaidRefreshChance": 0,
+		"RefreshCycle": 0,
+		"Reward": {
+			"ID": 7,
+			"Num": 30,
+			"Type": 1
+		}
+	},
+	{
+		"Comment": "物品出售",
+		"ConstName": "ShopSheetTypeSell",
+		"FreeRefreshChance": 0,
+		"ID": 8,
+		"PaidRefreshChance": 0,
+		"RefreshCycle": 0,
+		"Reward": {
+			"ID": 7,
+			"Num": 30,
+			"Type": 1
+		}
+	},
+	{
+		"Comment": "家具商店",
+		"ConstName": "ShopSheetTypeFurniture",
+		"FreeRefreshChance": 0,
+		"ID": 11,
+		"PaidRefreshChance": 0,
+		"RefreshCycle": 0,
+		"Reward": {
+			"ID": 7,
+			"Num": 30,
+			"Type": 1
+		}
+	},
+	{
+		"Comment": "抓大鹅小游戏商店（隐藏：不进商店页签，抓大鹅「时间到复活」「满格救场」各 50 贝里真扣，客户端直接发 ShopBuyREQ；不限购、每局各 1 次由客户端限制）",
+		"ConstName": "ShopSheetTypeGooseGame",
+		"FreeRefreshChance": 0,
+		"ID": 13,
+		"PaidRefreshChance": 0,
+		"RefreshCycle": 0,
+		"Reward": {
+			"ID": 7,
+			"Num": 30,
+			"Type": 1
+		}
+	},
+	{
+		"Comment": "小游戏商店（隐藏：不进商店页签，保卫红薯「蝎」礼包等小游戏真扣费用，客户端直接发 ShopBuyREQ）",
+		"ConstName": "ShopSheetTypeMiniGame",
+		"FreeRefreshChance": 0,
+		"ID": 12,
+		"PaidRefreshChance": 0,
+		"RefreshCycle": 0,
+		"Reward": {
+			"ID": 7,
+			"Num": 30,
+			"Type": 1
+		}
+	},
+	{
+		"Comment": "角色 / 汐痕兑换商店（经济表「系统产出」第 401–404 行，zw 11-25；每月 1 号刷新，货币 = 抽卡重复转化的深海化石 / 幻海水晶）",
+		"ConstName": "ShopSheetTypeExchange",
+		"FreeRefreshChance": 0,
+		"ID": 14,
+		"PaidRefreshChance": 0,
+		"RefreshCycle": 3,
+		"Reward": {
+			"ID": 7,
+			"Num": 30,
+			"Type": 1
+		}
+	}
+]

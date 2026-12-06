@@ -1,0 +1,27 @@
+[
+	{
+		"Comment": "农场等级1",
+		"ID": 1,
+		"LandNum": 4
+	},
+	{
+		"Comment": "农场等级2",
+		"ID": 2,
+		"LandNum": 6
+	},
+	{
+		"Comment": "农场等级3",
+		"ID": 3,
+		"LandNum": 8
+	},
+	{
+		"Comment": "农场等级4",
+		"ID": 4,
+		"LandNum": 10
+	},
+	{
+		"Comment": "农场等级5",
+		"ID": 5,
+		"LandNum": 12
+	}
+]

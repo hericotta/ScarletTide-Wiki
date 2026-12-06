@@ -1,0 +1,535 @@
+[
+	{
+		"BattleAreaID": 1,
+		"BattlePointNum": 8,
+		"Comment": "左区域等级1",
+		"ID": 1001,
+		"Level": 30,
+		"MonsterCd": 15,
+		"MonsterPools": [
+			{
+				"ID": 6001,
+				"Weight": 10
+			},
+			{
+				"ID": 6002,
+				"Weight": 10
+			},
+			{
+				"ID": 6003,
+				"Weight": 10
+			}
+		],
+		"Monsterlevel": 2,
+		"UnlockList": [
+			{
+				"Cond1": 1009,
+				"EventType": 3,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BattleAreaID": 1,
+		"BattlePointNum": 10,
+		"Comment": "左区域等级2",
+		"ID": 1002,
+		"Level": 50,
+		"MonsterCd": 15,
+		"MonsterPools": [
+			{
+				"ID": 6008,
+				"Weight": 10
+			},
+			{
+				"ID": 6009,
+				"Weight": 10
+			},
+			{
+				"ID": 6010,
+				"Weight": 10
+			}
+		],
+		"Monsterlevel": 4,
+		"UnlockList": [
+			{
+				"Cond1": 2007,
+				"EventType": 3,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BattleAreaID": 1,
+		"BattlePointNum": 10,
+		"Comment": "左区域等级3",
+		"ID": 1003,
+		"Level": 25,
+		"MonsterCd": 15,
+		"MonsterPools": [
+			{
+				"ID": 6008,
+				"Weight": 10
+			},
+			{
+				"ID": 6009,
+				"Weight": 10
+			},
+			{
+				"ID": 6010,
+				"Weight": 10
+			}
+		],
+		"Monsterlevel": 25,
+		"UnlockList": [
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 7
+			}
+		]
+	},
+	{
+		"BattleAreaID": 1,
+		"BattlePointNum": 10,
+		"Comment": "左区域等级4",
+		"ID": 1004,
+		"Level": 35,
+		"MonsterCd": 15,
+		"MonsterPools": [
+			{
+				"ID": 6008,
+				"Weight": 10
+			},
+			{
+				"ID": 6009,
+				"Weight": 10
+			},
+			{
+				"ID": 6010,
+				"Weight": 10
+			}
+		],
+		"Monsterlevel": 35,
+		"UnlockList": [
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 8
+			}
+		]
+	},
+	{
+		"BattleAreaID": 1,
+		"BattlePointNum": 10,
+		"Comment": "左区域等级5",
+		"ID": 1005,
+		"Level": 45,
+		"MonsterCd": 15,
+		"MonsterPools": [
+			{
+				"ID": 6008,
+				"Weight": 10
+			},
+			{
+				"ID": 6009,
+				"Weight": 10
+			},
+			{
+				"ID": 6010,
+				"Weight": 10
+			}
+		],
+		"Monsterlevel": 45,
+		"UnlockList": [
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 10
+			}
+		]
+	},
+	{
+		"BattleAreaID": 1,
+		"BattlePointNum": 10,
+		"Comment": "左区域等级6",
+		"ID": 1006,
+		"Level": 55,
+		"MonsterCd": 15,
+		"MonsterPools": [
+			{
+				"ID": 6008,
+				"Weight": 10
+			},
+			{
+				"ID": 6009,
+				"Weight": 10
+			},
+			{
+				"ID": 6010,
+				"Weight": 10
+			}
+		],
+		"Monsterlevel": 55,
+		"UnlockList": [
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 12
+			}
+		]
+	},
+	{
+		"BattleAreaID": 1,
+		"BattlePointNum": 10,
+		"Comment": "左区域等级7",
+		"ID": 1007,
+		"Level": 65,
+		"MonsterCd": 15,
+		"MonsterPools": [
+			{
+				"ID": 6008,
+				"Weight": 10
+			},
+			{
+				"ID": 6009,
+				"Weight": 10
+			},
+			{
+				"ID": 6010,
+				"Weight": 10
+			}
+		],
+		"Monsterlevel": 65,
+		"UnlockList": [
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 14
+			}
+		]
+	},
+	{
+		"BattleAreaID": 1,
+		"BattlePointNum": 10,
+		"Comment": "左区域等级8",
+		"ID": 1008,
+		"Level": 75,
+		"MonsterCd": 15,
+		"MonsterPools": [
+			{
+				"ID": 6008,
+				"Weight": 10
+			},
+			{
+				"ID": 6009,
+				"Weight": 10
+			},
+			{
+				"ID": 6010,
+				"Weight": 10
+			}
+		],
+		"Monsterlevel": 75,
+		"UnlockList": [
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 16
+			}
+		]
+	},
+	{
+		"BattleAreaID": 1,
+		"BattlePointNum": 10,
+		"Comment": "左区域等级9",
+		"ID": 1009,
+		"Level": 85,
+		"MonsterCd": 15,
+		"MonsterPools": [
+			{
+				"ID": 6008,
+				"Weight": 10
+			},
+			{
+				"ID": 6009,
+				"Weight": 10
+			},
+			{
+				"ID": 6010,
+				"Weight": 10
+			}
+		],
+		"Monsterlevel": 85,
+		"UnlockList": [
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 18
+			}
+		]
+	},
+	{
+		"BattleAreaID": 2,
+		"BattlePointNum": 8,
+		"Comment": "右区域等级1",
+		"ID": 2001,
+		"Level": 1,
+		"MonsterCd": 15,
+		"MonsterPools": [
+			{
+				"ID": 6000,
+				"Weight": 10
+			},
+			{
+				"ID": 6001,
+				"Weight": 10
+			},
+			{
+				"ID": 6002,
+				"Weight": 10
+			}
+		],
+		"Monsterlevel": 1
+	},
+	{
+		"BattleAreaID": 2,
+		"BattlePointNum": 10,
+		"Comment": "右区域等级2",
+		"ID": 2002,
+		"Level": 30,
+		"MonsterCd": 15,
+		"MonsterPools": [
+			{
+				"ID": 6005,
+				"Weight": 10
+			},
+			{
+				"ID": 6006,
+				"Weight": 10
+			},
+			{
+				"ID": 6007,
+				"Weight": 10
+			}
+		],
+		"Monsterlevel": 3,
+		"UnlockList": [
+			{
+				"Cond1": 2002,
+				"EventType": 3,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BattleAreaID": 2,
+		"BattlePointNum": 10,
+		"Comment": "右区域等级3",
+		"ID": 2003,
+		"Level": 60,
+		"MonsterCd": 15,
+		"MonsterPools": [
+			{
+				"ID": 6008,
+				"Weight": 10
+			},
+			{
+				"ID": 6009,
+				"Weight": 10
+			},
+			{
+				"ID": 6010,
+				"Weight": 10
+			}
+		],
+		"Monsterlevel": 5,
+		"UnlockList": [
+			{
+				"Cond1": 2011,
+				"EventType": 3,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BattleAreaID": 2,
+		"BattlePointNum": 10,
+		"Comment": "右区域等级4",
+		"ID": 2004,
+		"Level": 30,
+		"MonsterCd": 15,
+		"MonsterPools": [
+			{
+				"ID": 6008,
+				"Weight": 10
+			},
+			{
+				"ID": 6009,
+				"Weight": 10
+			},
+			{
+				"ID": 6010,
+				"Weight": 10
+			}
+		],
+		"Monsterlevel": 30,
+		"UnlockList": [
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 7
+			}
+		]
+	},
+	{
+		"BattleAreaID": 2,
+		"BattlePointNum": 10,
+		"Comment": "右区域等级5",
+		"ID": 2005,
+		"Level": 40,
+		"MonsterCd": 15,
+		"MonsterPools": [
+			{
+				"ID": 6008,
+				"Weight": 10
+			},
+			{
+				"ID": 6009,
+				"Weight": 10
+			},
+			{
+				"ID": 6010,
+				"Weight": 10
+			}
+		],
+		"Monsterlevel": 40,
+		"UnlockList": [
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 9
+			}
+		]
+	},
+	{
+		"BattleAreaID": 2,
+		"BattlePointNum": 10,
+		"Comment": "右区域等级6",
+		"ID": 2006,
+		"Level": 50,
+		"MonsterCd": 15,
+		"MonsterPools": [
+			{
+				"ID": 6008,
+				"Weight": 10
+			},
+			{
+				"ID": 6009,
+				"Weight": 10
+			},
+			{
+				"ID": 6010,
+				"Weight": 10
+			}
+		],
+		"Monsterlevel": 50,
+		"UnlockList": [
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 11
+			}
+		]
+	},
+	{
+		"BattleAreaID": 2,
+		"BattlePointNum": 10,
+		"Comment": "右区域等级7",
+		"ID": 2007,
+		"Level": 60,
+		"MonsterCd": 15,
+		"MonsterPools": [
+			{
+				"ID": 6008,
+				"Weight": 10
+			},
+			{
+				"ID": 6009,
+				"Weight": 10
+			},
+			{
+				"ID": 6010,
+				"Weight": 10
+			}
+		],
+		"Monsterlevel": 60,
+		"UnlockList": [
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 13
+			}
+		]
+	},
+	{
+		"BattleAreaID": 2,
+		"BattlePointNum": 10,
+		"Comment": "右区域等级8",
+		"ID": 2008,
+		"Level": 70,
+		"MonsterCd": 15,
+		"MonsterPools": [
+			{
+				"ID": 6008,
+				"Weight": 10
+			},
+			{
+				"ID": 6009,
+				"Weight": 10
+			},
+			{
+				"ID": 6010,
+				"Weight": 10
+			}
+		],
+		"Monsterlevel": 70,
+		"UnlockList": [
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 15
+			}
+		]
+	},
+	{
+		"BattleAreaID": 2,
+		"BattlePointNum": 10,
+		"Comment": "右区域等级9",
+		"ID": 2009,
+		"Level": 80,
+		"MonsterCd": 15,
+		"MonsterPools": [
+			{
+				"ID": 6008,
+				"Weight": 10
+			},
+			{
+				"ID": 6009,
+				"Weight": 10
+			},
+			{
+				"ID": 6010,
+				"Weight": 10
+			}
+		],
+		"Monsterlevel": 80,
+		"UnlockList": [
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 17
+			}
+		]
+	}
+]

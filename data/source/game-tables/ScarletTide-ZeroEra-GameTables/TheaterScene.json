@@ -1,0 +1,60 @@
+[
+	{
+		"Cabin": 4,
+		"Comment": "餐厅（默认场景）",
+		"DescKey": "TheaterScene.Desc.9001",
+		"ID": 9001,
+		"NameKey": "TheaterScene.Name.9001",
+		"NightBg": "DiningRoomNight",
+		"NightThumb": "DiningRoomNight"
+	},
+	{
+		"Cabin": 1,
+		"Comment": "中控室（默认场景）",
+		"DescKey": "TheaterScene.Desc.9002",
+		"ID": 9002,
+		"NameKey": "TheaterScene.Name.9002"
+	},
+	{
+		"Cabin": 3,
+		"Comment": "观景休息室（默认场景）",
+		"DescKey": "TheaterScene.Desc.9003",
+		"ID": 9003,
+		"NameKey": "TheaterScene.Name.9003"
+	},
+	{
+		"Cabin": 5,
+		"Comment": "娱乐室（默认场景）",
+		"DescKey": "TheaterScene.Desc.9004",
+		"ID": 9004,
+		"NameKey": "TheaterScene.Name.9004"
+	},
+	{
+		"Cabin": 0,
+		"Comment": "中央大街（默认场景）",
+		"DescKey": "TheaterScene.Desc.9005",
+		"ID": 9005,
+		"NameKey": "TheaterScene.Name.9005"
+	},
+	{
+		"Cabin": 2,
+		"Comment": "甲板（默认场景；原「海边」，舱内实况改成西西弗斯号的甲板海滩）",
+		"DescKey": "TheaterScene.Desc.9006",
+		"ID": 9006,
+		"NameKey": "TheaterScene.Name.9006"
+	},
+	{
+		"Cabin": 0,
+		"Comment": "温室花房（默认场景）",
+		"DescKey": "TheaterScene.Desc.9007",
+		"ID": 9007,
+		"NameKey": "TheaterScene.Name.9007"
+	},
+	{
+		"Cabin": 0,
+		"Comment": "街角小店（默认场景）",
+		"DescKey": "TheaterScene.Desc.9008",
+		"ID": 9008,
+		"NameKey": "TheaterScene.Name.9008"
+	}
+]

@@ -1,0 +1,42 @@
+[
+	{
+		"AcceptIn": 1,
+		"Comment": "会长",
+		"Expel": 1,
+		"ID": 1,
+		"InfoChange": 1,
+		"JobChange2": 1,
+		"JobChange3": 1,
+		"UpBuilding": 1
+	},
+	{
+		"AcceptIn": 1,
+		"Comment": "副会长",
+		"Expel": 1,
+		"ID": 2,
+		"InfoChange": 1,
+		"JobChange2": 0,
+		"JobChange3": 1,
+		"UpBuilding": 1
+	},
+	{
+		"AcceptIn": 1,
+		"Comment": "管理",
+		"Expel": 1,
+		"ID": 3,
+		"InfoChange": 0,
+		"JobChange2": 0,
+		"JobChange3": 0,
+		"UpBuilding": 0
+	},
+	{
+		"AcceptIn": 0,
+		"Comment": "成员",
+		"Expel": 0,
+		"ID": 4,
+		"InfoChange": 0,
+		"JobChange2": 0,
+		"JobChange3": 0,
+		"UpBuilding": 0
+	}
+]

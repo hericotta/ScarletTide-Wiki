@@ -1,0 +1,26 @@
+[
+	{
+		"Comment": "关卡进度（包装名：史上最伟大航行记录）",
+		"ID": 1,
+		"Name": "UI.Achievement.Type.1",
+		"Sort": 1
+	},
+	{
+		"Comment": "卡池收集（无包装名，用类别名）",
+		"ID": 2,
+		"Name": "UI.Achievement.Type.2",
+		"Sort": 2
+	},
+	{
+		"Comment": "角色好感（无包装名，用类别名）",
+		"ID": 3,
+		"Name": "UI.Achievement.Type.3",
+		"Sort": 3
+	},
+	{
+		"Comment": "角色强化（无包装名，用类别名）",
+		"ID": 4,
+		"Name": "UI.Achievement.Type.4",
+		"Sort": 4
+	}
+]

@@ -1,0 +1,60 @@
+[
+	{
+		"AttrType": 1,
+		"Comment": "守护4星：全队血量上限+1%（测试值）",
+		"ID": 1001,
+		"Occupation": 1,
+		"RareLevel": 4,
+		"Value": 100
+	},
+	{
+		"AttrType": 1,
+		"Comment": "守护5星：全队血量上限+2%（测试值）",
+		"ID": 1002,
+		"Occupation": 1,
+		"RareLevel": 5,
+		"Value": 200
+	},
+	{
+		"AttrType": 2,
+		"Comment": "输出4星：全队基础攻击+0.1%（测试值）",
+		"ID": 1003,
+		"Occupation": 2,
+		"RareLevel": 4,
+		"Value": 10
+	},
+	{
+		"AttrType": 2,
+		"Comment": "输出5星：全队基础攻击+0.15%（测试值）",
+		"ID": 1004,
+		"Occupation": 2,
+		"RareLevel": 5,
+		"Value": 15
+	},
+	{
+		"AttrType": 3,
+		"Comment": "辅助4星：全队能量回复速率（待策划配）",
+		"ID": 1005,
+		"Occupation": 3,
+		"RareLevel": 4
+	},
+	{
+		"AttrType": 3,
+		"Comment": "辅助5星：全队能量回复速率（待策划配）",
+		"ID": 1006,
+		"Occupation": 3,
+		"RareLevel": 5
+	},
+	{
+		"Comment": "治疗4星（待策划配）",
+		"ID": 1007,
+		"Occupation": 4,
+		"RareLevel": 4
+	},
+	{
+		"Comment": "治疗5星（待策划配）",
+		"ID": 1008,
+		"Occupation": 4,
+		"RareLevel": 5
+	}
+]

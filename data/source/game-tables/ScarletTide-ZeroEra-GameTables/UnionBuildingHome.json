@@ -1,0 +1,52 @@
+[
+	{
+		"Comment": "星群导航中心1级",
+		"ID": 1001,
+		"MaxCount": 20
+	},
+	{
+		"Comment": "星群导航中心2级",
+		"ID": 1002,
+		"MaxCount": 21
+	},
+	{
+		"Comment": "星群导航中心3级",
+		"ID": 1003,
+		"MaxCount": 22
+	},
+	{
+		"Comment": "星群导航中心4级",
+		"ID": 1004,
+		"MaxCount": 23
+	},
+	{
+		"Comment": "星群导航中心5级",
+		"ID": 1005,
+		"MaxCount": 24
+	},
+	{
+		"Comment": "星群导航中心6级",
+		"ID": 1006,
+		"MaxCount": 25
+	},
+	{
+		"Comment": "星群导航中心7级",
+		"ID": 1007,
+		"MaxCount": 26
+	},
+	{
+		"Comment": "星群导航中心8级",
+		"ID": 1008,
+		"MaxCount": 27
+	},
+	{
+		"Comment": "星群导航中心9级",
+		"ID": 1009,
+		"MaxCount": 28
+	},
+	{
+		"Comment": "星群导航中心10级",
+		"ID": 1010,
+		"MaxCount": 30
+	}
+]

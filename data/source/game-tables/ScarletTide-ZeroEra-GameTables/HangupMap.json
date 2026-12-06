@@ -1,0 +1,57 @@
+[
+	{
+		"BaseEventList": [
+			{
+				"EventType": 3
+			}
+		],
+		"Comment": "挂机地图1",
+		"E1deathspeed": 200,
+		"E2deathspeed": 200,
+		"E3deathspeed": 200,
+		"E4deathspeed": 200,
+		"Enemy1": 6001,
+		"Enemy2": 6002,
+		"Enemy3": 6003,
+		"Enemy4": 6004,
+		"ID": 1
+	},
+	{
+		"BaseEventList": [
+			{
+				"Cond1": 2001,
+				"EventType": 3,
+				"Num": 1
+			}
+		],
+		"Comment": "挂机地图2",
+		"E1deathspeed": 200,
+		"E2deathspeed": 200,
+		"E3deathspeed": 200,
+		"E4deathspeed": 200,
+		"Enemy1": 6005,
+		"Enemy2": 6006,
+		"Enemy3": 6007,
+		"Enemy4": 6008,
+		"ID": 2
+	},
+	{
+		"BaseEventList": [
+			{
+				"Cond1": 2011,
+				"EventType": 3,
+				"Num": 1
+			}
+		],
+		"Comment": "挂机地图3",
+		"E1deathspeed": 300,
+		"E2deathspeed": 300,
+		"E3deathspeed": 300,
+		"E4deathspeed": 300,
+		"Enemy1": 6009,
+		"Enemy2": 6010,
+		"Enemy3": 6011,
+		"Enemy4": 6012,
+		"ID": 3
+	}
+]

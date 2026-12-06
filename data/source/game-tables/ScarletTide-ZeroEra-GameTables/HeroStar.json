@@ -1,0 +1,1960 @@
+[
+	{
+		"Comment": "瑞冬0",
+		"DeductList": [
+			{
+				"ID": 213001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3001,
+		"ID": 3001000,
+		"SkillID1": "Rydon_Attack_1",
+		"SkillID2": "Rydon_Attack_2",
+		"SkillID3": "Rydon_Ultimate",
+		"StarLevel": 0
+	},
+	{
+		"Comment": "瑞冬1",
+		"DeductList": [
+			{
+				"ID": 213001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3001,
+		"ID": 3001001,
+		"SkillID1": "Rydon_Attack_1",
+		"SkillID2": "Rydon_Attack_2",
+		"SkillID3": "Rydon_Ultimate_1",
+		"StarLevel": 1
+	},
+	{
+		"Comment": "瑞冬2",
+		"DeductList": [
+			{
+				"ID": 213001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3001,
+		"ID": 3001002,
+		"SkillID1": "Rydon_Attack_1",
+		"SkillID2": "Rydon_Attack_2",
+		"SkillID3": "Rydon_Ultimate_2",
+		"StarLevel": 2
+	},
+	{
+		"Comment": "瑞冬3",
+		"DeductList": [
+			{
+				"ID": 213001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3001,
+		"ID": 3001003,
+		"SkillID1": "Rydon_Attack_1",
+		"SkillID2": "Rydon_Attack_2",
+		"SkillID3": "Rydon_Ultimate_3",
+		"StarLevel": 3
+	},
+	{
+		"Comment": "瑞冬4",
+		"DeductList": [
+			{
+				"ID": 213001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3001,
+		"ID": 3001004,
+		"SkillID1": "Rydon_Attack_1",
+		"SkillID2": "Rydon_Attack_2",
+		"SkillID3": "Rydon_Ultimate_4",
+		"StarLevel": 4
+	},
+	{
+		"Comment": "瑞冬5",
+		"HeroID": 3001,
+		"ID": 3001005,
+		"SkillID1": "Rydon_Attack_1",
+		"SkillID2": "Rydon_Attack_2",
+		"SkillID3": "Rydon_Ultimate_5",
+		"StarLevel": 5
+	},
+	{
+		"Comment": "伊格那0",
+		"DeductList": [
+			{
+				"ID": 213002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3002,
+		"ID": 3002000,
+		"SkillID1": "Igna_Attack_1",
+		"SkillID2": "Igna_Attack_2",
+		"SkillID3": "Igna_Ultimate",
+		"StarLevel": 0
+	},
+	{
+		"Comment": "伊格那1",
+		"DeductList": [
+			{
+				"ID": 213002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3002,
+		"ID": 3002001,
+		"SkillID1": "Igna_Attack_1",
+		"SkillID2": "Igna_Attack_2",
+		"SkillID3": "Igna_Ultimate_1",
+		"StarLevel": 1
+	},
+	{
+		"Comment": "伊格那2",
+		"DeductList": [
+			{
+				"ID": 213002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3002,
+		"ID": 3002002,
+		"SkillID1": "Igna_Attack_1",
+		"SkillID2": "Igna_Attack_2",
+		"SkillID3": "Igna_Ultimate_2",
+		"StarLevel": 2
+	},
+	{
+		"Comment": "伊格那3",
+		"DeductList": [
+			{
+				"ID": 213002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3002,
+		"ID": 3002003,
+		"SkillID1": "Igna_Attack_1",
+		"SkillID2": "Igna_Attack_2",
+		"SkillID3": "Igna_Ultimate_3",
+		"StarLevel": 3
+	},
+	{
+		"Comment": "伊格那4",
+		"DeductList": [
+			{
+				"ID": 213002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3002,
+		"ID": 3002004,
+		"SkillID1": "Igna_Attack_1",
+		"SkillID2": "Igna_Attack_2",
+		"SkillID3": "Igna_Ultimate_4",
+		"StarLevel": 4
+	},
+	{
+		"Comment": "伊格那5",
+		"HeroID": 3002,
+		"ID": 3002005,
+		"SkillID1": "Igna_Attack_1",
+		"SkillID2": "Igna_Attack_2",
+		"SkillID3": "Igna_Ultimate_5",
+		"StarLevel": 5
+	},
+	{
+		"Comment": "皮皮0",
+		"DeductList": [
+			{
+				"ID": 213003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3003,
+		"ID": 3003000,
+		"SkillID1": "Piece_Attack_1",
+		"SkillID2": "Piece_Attack_2",
+		"SkillID3": "Piece_Ultimate",
+		"StarLevel": 0
+	},
+	{
+		"Comment": "皮皮1",
+		"DeductList": [
+			{
+				"ID": 213003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3003,
+		"ID": 3003001,
+		"SkillID1": "Piece_Attack_1",
+		"SkillID2": "Piece_Attack_2",
+		"SkillID3": "Piece_Ultimate_1",
+		"StarLevel": 1
+	},
+	{
+		"Comment": "皮皮2",
+		"DeductList": [
+			{
+				"ID": 213003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3003,
+		"ID": 3003002,
+		"SkillID1": "Piece_Attack_1",
+		"SkillID2": "Piece_Attack_2",
+		"SkillID3": "Piece_Ultimate_2",
+		"StarLevel": 2
+	},
+	{
+		"Comment": "皮皮3",
+		"DeductList": [
+			{
+				"ID": 213003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3003,
+		"ID": 3003003,
+		"SkillID1": "Piece_Attack_1",
+		"SkillID2": "Piece_Attack_2",
+		"SkillID3": "Piece_Ultimate_3",
+		"StarLevel": 3
+	},
+	{
+		"Comment": "皮皮4",
+		"DeductList": [
+			{
+				"ID": 213003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3003,
+		"ID": 3003004,
+		"SkillID1": "Piece_Attack_1",
+		"SkillID2": "Piece_Attack_2",
+		"SkillID3": "Piece_Ultimate_4",
+		"StarLevel": 4
+	},
+	{
+		"Comment": "皮皮5",
+		"HeroID": 3003,
+		"ID": 3003005,
+		"SkillID1": "Piece_Attack_1",
+		"SkillID2": "Piece_Attack_2",
+		"SkillID3": "Piece_Ultimate_5",
+		"StarLevel": 5
+	},
+	{
+		"Comment": "RTW-50",
+		"DeductList": [
+			{
+				"ID": 213004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3004,
+		"ID": 3004000,
+		"SkillID1": "RTW-5_Attack_1",
+		"SkillID2": "RTW-5_Attack_2",
+		"SkillID3": "RTW-5_Ultimate",
+		"StarLevel": 0
+	},
+	{
+		"Comment": "RTW-51",
+		"DeductList": [
+			{
+				"ID": 213004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3004,
+		"ID": 3004001,
+		"SkillID1": "RTW-5_Attack_1",
+		"SkillID2": "RTW-5_Attack_2",
+		"SkillID3": "RTW-5_Ultimate_1",
+		"StarLevel": 1
+	},
+	{
+		"Comment": "RTW-52",
+		"DeductList": [
+			{
+				"ID": 213004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3004,
+		"ID": 3004002,
+		"SkillID1": "RTW-5_Attack_1",
+		"SkillID2": "RTW-5_Attack_2",
+		"SkillID3": "RTW-5_Ultimate_2",
+		"StarLevel": 2
+	},
+	{
+		"Comment": "RTW-53",
+		"DeductList": [
+			{
+				"ID": 213004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3004,
+		"ID": 3004003,
+		"SkillID1": "RTW-5_Attack_1",
+		"SkillID2": "RTW-5_Attack_2",
+		"SkillID3": "RTW-5_Ultimate_3",
+		"StarLevel": 3
+	},
+	{
+		"Comment": "RTW-54",
+		"DeductList": [
+			{
+				"ID": 213004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3004,
+		"ID": 3004004,
+		"SkillID1": "RTW-5_Attack_1",
+		"SkillID2": "RTW-5_Attack_2",
+		"SkillID3": "RTW-5_Ultimate_4",
+		"StarLevel": 4
+	},
+	{
+		"Comment": "RTW-55",
+		"HeroID": 3004,
+		"ID": 3004005,
+		"SkillID1": "RTW-5_Attack_1",
+		"SkillID2": "RTW-5_Attack_2",
+		"SkillID3": "RTW-5_Ultimate_5",
+		"StarLevel": 5
+	},
+	{
+		"Comment": "KPW-30",
+		"DeductList": [
+			{
+				"ID": 213005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3005,
+		"ID": 3005000,
+		"SkillID1": "KPW-3_Attack_1",
+		"SkillID2": "KPW-3_Attack_2",
+		"SkillID3": "KPW-3_Ultimate",
+		"StarLevel": 0
+	},
+	{
+		"Comment": "KPW-31",
+		"DeductList": [
+			{
+				"ID": 213005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3005,
+		"ID": 3005001,
+		"SkillID1": "KPW-3_Attack_1",
+		"SkillID2": "KPW-3_Attack_2",
+		"SkillID3": "KPW-3_Ultimate_1",
+		"StarLevel": 1
+	},
+	{
+		"Comment": "KPW-32",
+		"DeductList": [
+			{
+				"ID": 213005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3005,
+		"ID": 3005002,
+		"SkillID1": "KPW-3_Attack_1",
+		"SkillID2": "KPW-3_Attack_2",
+		"SkillID3": "KPW-3_Ultimate_2",
+		"StarLevel": 2
+	},
+	{
+		"Comment": "KPW-33",
+		"DeductList": [
+			{
+				"ID": 213005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3005,
+		"ID": 3005003,
+		"SkillID1": "KPW-3_Attack_1",
+		"SkillID2": "KPW-3_Attack_2",
+		"SkillID3": "KPW-3_Ultimate_3",
+		"StarLevel": 3
+	},
+	{
+		"Comment": "KPW-34",
+		"DeductList": [
+			{
+				"ID": 213005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3005,
+		"ID": 3005004,
+		"SkillID1": "KPW-3_Attack_1",
+		"SkillID2": "KPW-3_Attack_2",
+		"SkillID3": "KPW-3_Ultimate_4",
+		"StarLevel": 4
+	},
+	{
+		"Comment": "KPW-35",
+		"HeroID": 3005,
+		"ID": 3005005,
+		"SkillID1": "KPW-3_Attack_1",
+		"SkillID2": "KPW-3_Attack_2",
+		"SkillID3": "KPW-3_Ultimate_5",
+		"StarLevel": 5
+	},
+	{
+		"Comment": "瑟瓦尔0（谭晓峰 11-18 飞书第 276 行：1 星大招）",
+		"DeductList": [
+			{
+				"ID": 214001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4001,
+		"ID": 4001000,
+		"SkillID1": "Serval_Attack_1",
+		"SkillID2": "Serval_Attack_2",
+		"SkillID3": "Serval_Ultimate",
+		"StarLevel": 0
+	},
+	{
+		"Comment": "瑟瓦尔1（谭晓峰 11-18 飞书第 277 行：2 星大招）",
+		"DeductList": [
+			{
+				"ID": 214001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4001,
+		"ID": 4001001,
+		"SkillID1": "Serval_Attack_1",
+		"SkillID2": "Serval_Attack_2",
+		"SkillID3": "Serval_Ultimate_1",
+		"StarLevel": 1
+	},
+	{
+		"Comment": "瑟瓦尔2（谭晓峰 11-18 飞书第 278 行：3 星大招）",
+		"DeductList": [
+			{
+				"ID": 214001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4001,
+		"ID": 4001002,
+		"SkillID1": "Serval_Attack_1",
+		"SkillID2": "Serval_Attack_2",
+		"SkillID3": "Serval_Ultimate_2",
+		"StarLevel": 2
+	},
+	{
+		"Comment": "瑟瓦尔3（谭晓峰 11-18 飞书第 279 行：4 星大招）",
+		"DeductList": [
+			{
+				"ID": 214001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4001,
+		"ID": 4001003,
+		"SkillID1": "Serval_Attack_1",
+		"SkillID2": "Serval_Attack_2",
+		"SkillID3": "Serval_Ultimate_3",
+		"StarLevel": 3
+	},
+	{
+		"Comment": "瑟瓦尔4（谭晓峰 11-18 飞书第 280 行：5 星大招）",
+		"DeductList": [
+			{
+				"ID": 214001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4001,
+		"ID": 4001004,
+		"SkillID1": "Serval_Attack_1",
+		"SkillID2": "Serval_Attack_2",
+		"SkillID3": "Serval_Ultimate_4",
+		"StarLevel": 4
+	},
+	{
+		"Comment": "瑟瓦尔5（谭晓峰 11-18 飞书第 281 行：6 星大招）",
+		"HeroID": 4001,
+		"ID": 4001005,
+		"SkillID1": "Serval_Attack_1",
+		"SkillID2": "Serval_Attack_2",
+		"SkillID3": "Serval_Ultimate_5",
+		"StarLevel": 5
+	},
+	{
+		"Comment": "奥普雷0",
+		"DeductList": [
+			{
+				"ID": 214002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4002,
+		"ID": 4002000,
+		"SkillID1": "Opray_Attack_1",
+		"SkillID2": "Opray_Attack_2",
+		"SkillID3": "Opray_Ultimate",
+		"StarLevel": 0
+	},
+	{
+		"Comment": "奥普雷1",
+		"DeductList": [
+			{
+				"ID": 214002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4002,
+		"ID": 4002001,
+		"SkillID1": "Opray_Attack_1",
+		"SkillID2": "Opray_Attack_2",
+		"SkillID3": "Opray_Ultimate_1",
+		"StarLevel": 1
+	},
+	{
+		"Comment": "奥普雷2",
+		"DeductList": [
+			{
+				"ID": 214002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4002,
+		"ID": 4002002,
+		"SkillID1": "Opray_Attack_1",
+		"SkillID2": "Opray_Attack_2",
+		"SkillID3": "Opray_Ultimate_2",
+		"StarLevel": 2
+	},
+	{
+		"Comment": "奥普雷3",
+		"DeductList": [
+			{
+				"ID": 214002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4002,
+		"ID": 4002003,
+		"SkillID1": "Opray_Attack_1",
+		"SkillID2": "Opray_Attack_2",
+		"SkillID3": "Opray_Ultimate_3",
+		"StarLevel": 3
+	},
+	{
+		"Comment": "奥普雷4",
+		"DeductList": [
+			{
+				"ID": 214002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4002,
+		"ID": 4002004,
+		"SkillID1": "Opray_Attack_1",
+		"SkillID2": "Opray_Attack_2",
+		"SkillID3": "Opray_Ultimate_4",
+		"StarLevel": 4
+	},
+	{
+		"Comment": "奥普雷5",
+		"HeroID": 4002,
+		"ID": 4002005,
+		"SkillID1": "Opray_Attack_1",
+		"SkillID2": "Opray_Attack_2",
+		"SkillID3": "Opray_Ultimate_5",
+		"StarLevel": 5
+	},
+	{
+		"Comment": "海冥0",
+		"DeductList": [
+			{
+				"ID": 214003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4003,
+		"ID": 4003000,
+		"SkillID1": "Heming_Attack_1",
+		"SkillID2": "Heming_Attack_2",
+		"SkillID3": "Heming_Ultimate",
+		"StarLevel": 0
+	},
+	{
+		"Comment": "海冥1",
+		"DeductList": [
+			{
+				"ID": 214003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4003,
+		"ID": 4003001,
+		"SkillID1": "Heming_Attack_1",
+		"SkillID2": "Heming_Attack_2",
+		"SkillID3": "Heming_Ultimate_1",
+		"StarLevel": 1
+	},
+	{
+		"Comment": "海冥2",
+		"DeductList": [
+			{
+				"ID": 214003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4003,
+		"ID": 4003002,
+		"SkillID1": "Heming_Attack_1",
+		"SkillID2": "Heming_Attack_2",
+		"SkillID3": "Heming_Ultimate_2",
+		"StarLevel": 2
+	},
+	{
+		"Comment": "海冥3",
+		"DeductList": [
+			{
+				"ID": 214003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4003,
+		"ID": 4003003,
+		"SkillID1": "Heming_Attack_1",
+		"SkillID2": "Heming_Attack_2",
+		"SkillID3": "Heming_Ultimate_3",
+		"StarLevel": 3
+	},
+	{
+		"Comment": "海冥4",
+		"DeductList": [
+			{
+				"ID": 214003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4003,
+		"ID": 4003004,
+		"SkillID1": "Heming_Attack_1",
+		"SkillID2": "Heming_Attack_2",
+		"SkillID3": "Heming_Ultimate_4",
+		"StarLevel": 4
+	},
+	{
+		"Comment": "海冥5",
+		"HeroID": 4003,
+		"ID": 4003005,
+		"SkillID1": "Heming_Attack_1",
+		"SkillID2": "Heming_Attack_2",
+		"SkillID3": "Heming_Ultimate_5",
+		"StarLevel": 5
+	},
+	{
+		"Comment": "流烽0",
+		"DeductList": [
+			{
+				"ID": 214004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4004,
+		"ID": 4004000,
+		"SkillID1": "Liufeng_Attack_1",
+		"SkillID2": "Liufeng_Attack_2",
+		"SkillID3": "Liufeng_Ultimate",
+		"StarLevel": 0
+	},
+	{
+		"Comment": "流烽1",
+		"DeductList": [
+			{
+				"ID": 214004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4004,
+		"ID": 4004001,
+		"SkillID1": "Liufeng_Attack_1",
+		"SkillID2": "Liufeng_Attack_2",
+		"SkillID3": "Liufeng_Ultimate_1",
+		"StarLevel": 1
+	},
+	{
+		"Comment": "流烽2",
+		"DeductList": [
+			{
+				"ID": 214004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4004,
+		"ID": 4004002,
+		"SkillID1": "Liufeng_Attack_1",
+		"SkillID2": "Liufeng_Attack_2",
+		"SkillID3": "Liufeng_Ultimate_2",
+		"StarLevel": 2
+	},
+	{
+		"Comment": "流烽3",
+		"DeductList": [
+			{
+				"ID": 214004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4004,
+		"ID": 4004003,
+		"SkillID1": "Liufeng_Attack_1",
+		"SkillID2": "Liufeng_Attack_2",
+		"SkillID3": "Liufeng_Ultimate_3",
+		"StarLevel": 3
+	},
+	{
+		"Comment": "流烽4",
+		"DeductList": [
+			{
+				"ID": 214004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4004,
+		"ID": 4004004,
+		"SkillID1": "Liufeng_Attack_1",
+		"SkillID2": "Liufeng_Attack_2",
+		"SkillID3": "Liufeng_Ultimate_4",
+		"StarLevel": 4
+	},
+	{
+		"Comment": "流烽5",
+		"HeroID": 4004,
+		"ID": 4004005,
+		"SkillID1": "Liufeng_Attack_1",
+		"SkillID2": "Liufeng_Attack_2",
+		"SkillID3": "Liufeng_Ultimate_5",
+		"StarLevel": 5
+	},
+	{
+		"Comment": "莱蒙0（谭晓峰 11-18 飞书第 224 行：1 星大招）",
+		"DeductList": [
+			{
+				"ID": 214005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4005,
+		"ID": 4005000,
+		"SkillID1": "Laimont_Attack_1",
+		"SkillID2": "Laimont_Attack_2",
+		"SkillID3": "Laimont_Ultimate",
+		"StarLevel": 0
+	},
+	{
+		"Comment": "莱蒙1（谭晓峰 11-18 飞书第 225 行：2 星大招）",
+		"DeductList": [
+			{
+				"ID": 214005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4005,
+		"ID": 4005001,
+		"SkillID1": "Laimont_Attack_1",
+		"SkillID2": "Laimont_Attack_2",
+		"SkillID3": "Laimont_Ultimate_1",
+		"StarLevel": 1
+	},
+	{
+		"Comment": "莱蒙2（谭晓峰 11-18 飞书第 226 行：3 星大招）",
+		"DeductList": [
+			{
+				"ID": 214005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4005,
+		"ID": 4005002,
+		"SkillID1": "Laimont_Attack_1",
+		"SkillID2": "Laimont_Attack_2",
+		"SkillID3": "Laimont_Ultimate_2",
+		"StarLevel": 2
+	},
+	{
+		"Comment": "莱蒙3（谭晓峰 11-18 飞书第 227 行：4 星大招）",
+		"DeductList": [
+			{
+				"ID": 214005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4005,
+		"ID": 4005003,
+		"SkillID1": "Laimont_Attack_1",
+		"SkillID2": "Laimont_Attack_2",
+		"SkillID3": "Laimont_Ultimate_3",
+		"StarLevel": 3
+	},
+	{
+		"Comment": "莱蒙4（谭晓峰 11-18 飞书第 228 行：5 星大招）",
+		"DeductList": [
+			{
+				"ID": 214005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4005,
+		"ID": 4005004,
+		"SkillID1": "Laimont_Attack_1",
+		"SkillID2": "Laimont_Attack_2",
+		"SkillID3": "Laimont_Ultimate_4",
+		"StarLevel": 4
+	},
+	{
+		"Comment": "莱蒙5（谭晓峰 11-18 飞书第 229 行：6 星大招）",
+		"HeroID": 4005,
+		"ID": 4005005,
+		"SkillID1": "Laimont_Attack_1",
+		"SkillID2": "Laimont_Attack_2",
+		"SkillID3": "Laimont_Ultimate_5",
+		"StarLevel": 5
+	},
+	{
+		"Comment": "约书亚0（谭晓峰 11-18 飞书第 250 行：1 星大招）",
+		"DeductList": [
+			{
+				"ID": 214006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4006,
+		"ID": 4006000,
+		"SkillID1": "Joshua_Attack_1",
+		"SkillID2": "Joshua_Attack_2",
+		"SkillID3": "Joshua_Ultimate",
+		"StarLevel": 0
+	},
+	{
+		"Comment": "约书亚1（谭晓峰 11-18 飞书第 251 行：2 星大招）",
+		"DeductList": [
+			{
+				"ID": 214006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4006,
+		"ID": 4006001,
+		"SkillID1": "Joshua_Attack_1",
+		"SkillID2": "Joshua_Attack_2",
+		"SkillID3": "Joshua_Ultimate_1",
+		"StarLevel": 1
+	},
+	{
+		"Comment": "约书亚2（谭晓峰 11-18 飞书第 252 行：3 星大招）",
+		"DeductList": [
+			{
+				"ID": 214006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4006,
+		"ID": 4006002,
+		"SkillID1": "Joshua_Attack_1",
+		"SkillID2": "Joshua_Attack_2",
+		"SkillID3": "Joshua_Ultimate_2",
+		"StarLevel": 2
+	},
+	{
+		"Comment": "约书亚3（谭晓峰 11-18 飞书第 253 行：4 星大招）",
+		"DeductList": [
+			{
+				"ID": 214006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4006,
+		"ID": 4006003,
+		"SkillID1": "Joshua_Attack_1",
+		"SkillID2": "Joshua_Attack_2",
+		"SkillID3": "Joshua_Ultimate_3",
+		"StarLevel": 3
+	},
+	{
+		"Comment": "约书亚4（谭晓峰 11-18 飞书第 254 行：5 星大招）",
+		"DeductList": [
+			{
+				"ID": 214006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 4006,
+		"ID": 4006004,
+		"SkillID1": "Joshua_Attack_1",
+		"SkillID2": "Joshua_Attack_2",
+		"SkillID3": "Joshua_Ultimate_4",
+		"StarLevel": 4
+	},
+	{
+		"Comment": "约书亚5（谭晓峰 11-18 飞书第 255 行：6 星大招）",
+		"HeroID": 4006,
+		"ID": 4006005,
+		"SkillID1": "Joshua_Attack_1",
+		"SkillID2": "Joshua_Attack_2",
+		"SkillID3": "Joshua_Ultimate_5",
+		"StarLevel": 5
+	},
+	{
+		"Comment": "零0",
+		"DeductList": [
+			{
+				"ID": 215001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5001,
+		"ID": 5001000,
+		"SkillID1": "Zero_Attack_1",
+		"SkillID2": "Zero_Attack_2",
+		"SkillID3": "Zero_Ultimate",
+		"StarLevel": 0
+	},
+	{
+		"Comment": "零1",
+		"DeductList": [
+			{
+				"ID": 215001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5001,
+		"ID": 5001001,
+		"SkillID1": "Zero_Attack_1",
+		"SkillID2": "Zero_Attack_2",
+		"SkillID3": "Zero_Ultimate_1",
+		"StarLevel": 1
+	},
+	{
+		"Comment": "零2",
+		"DeductList": [
+			{
+				"ID": 215001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5001,
+		"ID": 5001002,
+		"SkillID1": "Zero_Attack_1",
+		"SkillID2": "Zero_Attack_2",
+		"SkillID3": "Zero_Ultimate_2",
+		"StarLevel": 2
+	},
+	{
+		"Comment": "零3",
+		"DeductList": [
+			{
+				"ID": 215001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5001,
+		"ID": 5001003,
+		"SkillID1": "Zero_Attack_1",
+		"SkillID2": "Zero_Attack_2",
+		"SkillID3": "Zero_Ultimate_3",
+		"StarLevel": 3
+	},
+	{
+		"Comment": "零4",
+		"DeductList": [
+			{
+				"ID": 215001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5001,
+		"ID": 5001004,
+		"SkillID1": "Zero_Attack_1",
+		"SkillID2": "Zero_Attack_2",
+		"SkillID3": "Zero_Ultimate_4",
+		"StarLevel": 4
+	},
+	{
+		"Comment": "零5",
+		"HeroID": 5001,
+		"ID": 5001005,
+		"SkillID1": "Zero_Attack_1",
+		"SkillID2": "Zero_Attack_2",
+		"SkillID3": "Zero_Ultimate_5",
+		"StarLevel": 5
+	},
+	{
+		"Comment": "利齿0",
+		"DeductList": [
+			{
+				"ID": 215002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5002,
+		"ID": 5002000,
+		"SkillID1": "Fang_Attack_1",
+		"SkillID2": "Fang_Attack_2",
+		"SkillID3": "Fang_Ultimate",
+		"StarLevel": 0
+	},
+	{
+		"Comment": "利齿1",
+		"DeductList": [
+			{
+				"ID": 215002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5002,
+		"ID": 5002001,
+		"SkillID1": "Fang_Attack_1",
+		"SkillID2": "Fang_Attack_2",
+		"SkillID3": "Fang_Ultimate_1",
+		"StarLevel": 1
+	},
+	{
+		"Comment": "利齿2",
+		"DeductList": [
+			{
+				"ID": 215002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5002,
+		"ID": 5002002,
+		"SkillID1": "Fang_Attack_1",
+		"SkillID2": "Fang_Attack_2",
+		"SkillID3": "Fang_Ultimate_2",
+		"StarLevel": 2
+	},
+	{
+		"Comment": "利齿3",
+		"DeductList": [
+			{
+				"ID": 215002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5002,
+		"ID": 5002003,
+		"SkillID1": "Fang_Attack_1",
+		"SkillID2": "Fang_Attack_2",
+		"SkillID3": "Fang_Ultimate_3",
+		"StarLevel": 3
+	},
+	{
+		"Comment": "利齿4",
+		"DeductList": [
+			{
+				"ID": 215002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5002,
+		"ID": 5002004,
+		"SkillID1": "Fang_Attack_1",
+		"SkillID2": "Fang_Attack_2",
+		"SkillID3": "Fang_Ultimate_4",
+		"StarLevel": 4
+	},
+	{
+		"Comment": "利齿5",
+		"HeroID": 5002,
+		"ID": 5002005,
+		"SkillID1": "Fang_Attack_1",
+		"SkillID2": "Fang_Attack_2",
+		"SkillID3": "Fang_Ultimate_5",
+		"StarLevel": 5
+	},
+	{
+		"Comment": "萨卡多0",
+		"DeductList": [
+			{
+				"ID": 215003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5003,
+		"ID": 5003000,
+		"SkillID1": "Sacador_Attack_1",
+		"SkillID2": "Sacador_Attack_2",
+		"SkillID3": "Sacador_Ultimate",
+		"StarLevel": 0
+	},
+	{
+		"Comment": "萨卡多1",
+		"DeductList": [
+			{
+				"ID": 215003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5003,
+		"ID": 5003001,
+		"SkillID1": "Sacador_Attack_1",
+		"SkillID2": "Sacador_Attack_2",
+		"SkillID3": "Sacador_Ultimate_1",
+		"StarLevel": 1
+	},
+	{
+		"Comment": "萨卡多2",
+		"DeductList": [
+			{
+				"ID": 215003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5003,
+		"ID": 5003002,
+		"SkillID1": "Sacador_Attack_1",
+		"SkillID2": "Sacador_Attack_2",
+		"SkillID3": "Sacador_Ultimate_2",
+		"StarLevel": 2
+	},
+	{
+		"Comment": "萨卡多3",
+		"DeductList": [
+			{
+				"ID": 215003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5003,
+		"ID": 5003003,
+		"SkillID1": "Sacador_Attack_1",
+		"SkillID2": "Sacador_Attack_2",
+		"SkillID3": "Sacador_Ultimate_3",
+		"StarLevel": 3
+	},
+	{
+		"Comment": "萨卡多4",
+		"DeductList": [
+			{
+				"ID": 215003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5003,
+		"ID": 5003004,
+		"SkillID1": "Sacador_Attack_1",
+		"SkillID2": "Sacador_Attack_2",
+		"SkillID3": "Sacador_Ultimate_4",
+		"StarLevel": 4
+	},
+	{
+		"Comment": "萨卡多5",
+		"HeroID": 5003,
+		"ID": 5003005,
+		"SkillID1": "Sacador_Attack_1",
+		"SkillID2": "Sacador_Attack_2",
+		"SkillID3": "Sacador_Ultimate_5",
+		"StarLevel": 5
+	},
+	{
+		"Comment": "西维林0",
+		"DeductList": [
+			{
+				"ID": 215004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5004,
+		"ID": 5004000,
+		"SkillID1": "Severin_Attack_1",
+		"SkillID2": "Severin_Attack_2",
+		"SkillID3": "Severin_Ultimate",
+		"StarLevel": 0
+	},
+	{
+		"Comment": "西维林1",
+		"DeductList": [
+			{
+				"ID": 215004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5004,
+		"ID": 5004001,
+		"SkillID1": "Severin_Attack_1",
+		"SkillID2": "Severin_Attack_2",
+		"SkillID3": "Severin_Ultimate_1",
+		"StarLevel": 1
+	},
+	{
+		"Comment": "西维林2",
+		"DeductList": [
+			{
+				"ID": 215004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5004,
+		"ID": 5004002,
+		"SkillID1": "Severin_Attack_1",
+		"SkillID2": "Severin_Attack_2",
+		"SkillID3": "Severin_Ultimate_2",
+		"StarLevel": 2
+	},
+	{
+		"Comment": "西维林3",
+		"DeductList": [
+			{
+				"ID": 215004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5004,
+		"ID": 5004003,
+		"SkillID1": "Severin_Attack_1",
+		"SkillID2": "Severin_Attack_2",
+		"SkillID3": "Severin_Ultimate_3",
+		"StarLevel": 3
+	},
+	{
+		"Comment": "西维林4",
+		"DeductList": [
+			{
+				"ID": 215004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5004,
+		"ID": 5004004,
+		"SkillID1": "Severin_Attack_1",
+		"SkillID2": "Severin_Attack_2",
+		"SkillID3": "Severin_Ultimate_4",
+		"StarLevel": 4
+	},
+	{
+		"Comment": "西维林5",
+		"HeroID": 5004,
+		"ID": 5004005,
+		"SkillID1": "Severin_Attack_1",
+		"SkillID2": "Severin_Attack_2",
+		"SkillID3": "Severin_Ultimate_5",
+		"StarLevel": 5
+	},
+	{
+		"Comment": "蝎0",
+		"DeductList": [
+			{
+				"ID": 215005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5005,
+		"ID": 5005000,
+		"SkillID1": "Scorpion_Attack_1",
+		"SkillID2": "Scorpion_Attack_2",
+		"SkillID3": "Scorpion_Ultimate",
+		"StarLevel": 0
+	},
+	{
+		"Comment": "蝎1",
+		"DeductList": [
+			{
+				"ID": 215005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5005,
+		"ID": 5005001,
+		"SkillID1": "Scorpion_Attack_1",
+		"SkillID2": "Scorpion_Attack_2",
+		"SkillID3": "Scorpion_Ultimate_1",
+		"StarLevel": 1
+	},
+	{
+		"Comment": "蝎2",
+		"DeductList": [
+			{
+				"ID": 215005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5005,
+		"ID": 5005002,
+		"SkillID1": "Scorpion_Attack_1",
+		"SkillID2": "Scorpion_Attack_2",
+		"SkillID3": "Scorpion_Ultimate_2",
+		"StarLevel": 2
+	},
+	{
+		"Comment": "蝎3",
+		"DeductList": [
+			{
+				"ID": 215005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5005,
+		"ID": 5005003,
+		"SkillID1": "Scorpion_Attack_1",
+		"SkillID2": "Scorpion_Attack_2",
+		"SkillID3": "Scorpion_Ultimate_3",
+		"StarLevel": 3
+	},
+	{
+		"Comment": "蝎4",
+		"DeductList": [
+			{
+				"ID": 215005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5005,
+		"ID": 5005004,
+		"SkillID1": "Scorpion_Attack_1",
+		"SkillID2": "Scorpion_Attack_2",
+		"SkillID3": "Scorpion_Ultimate_4",
+		"StarLevel": 4
+	},
+	{
+		"Comment": "蝎5",
+		"HeroID": 5005,
+		"ID": 5005005,
+		"SkillID1": "Scorpion_Attack_1",
+		"SkillID2": "Scorpion_Attack_2",
+		"SkillID3": "Scorpion_Ultimate_5",
+		"StarLevel": 5
+	},
+	{
+		"Comment": "AXE0",
+		"DeductList": [
+			{
+				"ID": 215006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5006,
+		"ID": 5006000,
+		"SkillID1": "AXE_Attack_1",
+		"SkillID2": "AXE_Attack_2",
+		"SkillID3": "AXE_Ultimate",
+		"StarLevel": 0
+	},
+	{
+		"Comment": "AXE1",
+		"DeductList": [
+			{
+				"ID": 215006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5006,
+		"ID": 5006001,
+		"SkillID1": "AXE_Attack_1",
+		"SkillID2": "AXE_Attack_2",
+		"SkillID3": "AXE_Ultimate_1",
+		"StarLevel": 1
+	},
+	{
+		"Comment": "AXE2",
+		"DeductList": [
+			{
+				"ID": 215006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5006,
+		"ID": 5006002,
+		"SkillID1": "AXE_Attack_1",
+		"SkillID2": "AXE_Attack_2",
+		"SkillID3": "AXE_Ultimate_2",
+		"StarLevel": 2
+	},
+	{
+		"Comment": "AXE3",
+		"DeductList": [
+			{
+				"ID": 215006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5006,
+		"ID": 5006003,
+		"SkillID1": "AXE_Attack_1",
+		"SkillID2": "AXE_Attack_2",
+		"SkillID3": "AXE_Ultimate_3",
+		"StarLevel": 3
+	},
+	{
+		"Comment": "AXE4",
+		"DeductList": [
+			{
+				"ID": 215006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5006,
+		"ID": 5006004,
+		"SkillID1": "AXE_Attack_1",
+		"SkillID2": "AXE_Attack_2",
+		"SkillID3": "AXE_Ultimate_4",
+		"StarLevel": 4
+	},
+	{
+		"Comment": "AXE5",
+		"HeroID": 5006,
+		"ID": 5006005,
+		"SkillID1": "AXE_Attack_1",
+		"SkillID2": "AXE_Attack_2",
+		"SkillID3": "AXE_Ultimate_5",
+		"StarLevel": 5
+	},
+	{
+		"Comment": "弹痕0",
+		"DeductList": [
+			{
+				"ID": 215007,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5007,
+		"ID": 5007000,
+		"SkillID1": "Ricochet_Attack_1",
+		"SkillID2": "Ricochet_Attack_2",
+		"SkillID3": "Ricochet_Ultimate",
+		"StarLevel": 0
+	},
+	{
+		"Comment": "弹痕1",
+		"DeductList": [
+			{
+				"ID": 215007,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5007,
+		"ID": 5007001,
+		"SkillID1": "Ricochet_Attack_1",
+		"SkillID2": "Ricochet_Attack_2",
+		"SkillID3": "Ricochet_Ultimate_1",
+		"StarLevel": 1
+	},
+	{
+		"Comment": "弹痕2",
+		"DeductList": [
+			{
+				"ID": 215007,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5007,
+		"ID": 5007002,
+		"SkillID1": "Ricochet_Attack_1",
+		"SkillID2": "Ricochet_Attack_2",
+		"SkillID3": "Ricochet_Ultimate_2",
+		"StarLevel": 2
+	},
+	{
+		"Comment": "弹痕3",
+		"DeductList": [
+			{
+				"ID": 215007,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5007,
+		"ID": 5007003,
+		"SkillID1": "Ricochet_Attack_1",
+		"SkillID2": "Ricochet_Attack_2",
+		"SkillID3": "Ricochet_Ultimate_3",
+		"StarLevel": 3
+	},
+	{
+		"Comment": "弹痕4",
+		"DeductList": [
+			{
+				"ID": 215007,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5007,
+		"ID": 5007004,
+		"SkillID1": "Ricochet_Attack_1",
+		"SkillID2": "Ricochet_Attack_2",
+		"SkillID3": "Ricochet_Ultimate_4",
+		"StarLevel": 4
+	},
+	{
+		"Comment": "弹痕5",
+		"HeroID": 5007,
+		"ID": 5007005,
+		"SkillID1": "Ricochet_Attack_1",
+		"SkillID2": "Ricochet_Attack_2",
+		"SkillID3": "Ricochet_Ultimate_5",
+		"StarLevel": 5
+	},
+	{
+		"Comment": "科维耶洛0",
+		"DeductList": [
+			{
+				"ID": 215010,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5010,
+		"ID": 5010000,
+		"SkillID1": "Coviello_Attack_1",
+		"SkillID2": "Coviello_Attack_2",
+		"SkillID3": "Coviello_Ultimate_1",
+		"StarLevel": 0
+	},
+	{
+		"Comment": "科维耶洛1",
+		"DeductList": [
+			{
+				"ID": 215010,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5010,
+		"ID": 5010001,
+		"SkillID1": "Coviello_Attack_1",
+		"SkillID2": "Coviello_Attack_2",
+		"SkillID3": "Coviello_Ultimate_2",
+		"StarLevel": 1
+	},
+	{
+		"Comment": "科维耶洛2",
+		"DeductList": [
+			{
+				"ID": 215010,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5010,
+		"ID": 5010002,
+		"SkillID1": "Coviello_Attack_1",
+		"SkillID2": "Coviello_Attack_2",
+		"SkillID3": "Coviello_Ultimate_3",
+		"StarLevel": 2
+	},
+	{
+		"Comment": "科维耶洛3（4 星大招彩球连环）",
+		"DeductList": [
+			{
+				"ID": 215010,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5010,
+		"ID": 5010003,
+		"SkillID1": "Coviello_Attack_1",
+		"SkillID2": "Coviello_Attack_2",
+		"SkillID3": "Coviello_Ultimate_4",
+		"StarLevel": 3
+	},
+	{
+		"Comment": "科维耶洛4",
+		"DeductList": [
+			{
+				"ID": 215010,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5010,
+		"ID": 5010004,
+		"SkillID1": "Coviello_Attack_1",
+		"SkillID2": "Coviello_Attack_2",
+		"SkillID3": "Coviello_Ultimate_5",
+		"StarLevel": 4
+	},
+	{
+		"Comment": "科维耶洛5",
+		"HeroID": 5010,
+		"ID": 5010005,
+		"SkillID1": "Coviello_Attack_1",
+		"SkillID2": "Coviello_Attack_2",
+		"SkillID3": "Coviello_Ultimate_6",
+		"StarLevel": 5
+	},
+	{
+		"Comment": "安多尼0（谭晓峰 11-19 飞书第 302 行：1 星大招）",
+		"DeductList": [
+			{
+				"ID": 213006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3006,
+		"ID": 3006000,
+		"SkillID1": "Andoni_Attack_1",
+		"SkillID2": "Andoni_Attack_2",
+		"SkillID3": "Andoni_Ultimate",
+		"StarLevel": 0
+	},
+	{
+		"Comment": "安多尼1（谭晓峰 11-19 飞书第 303 行：2 星大招）",
+		"DeductList": [
+			{
+				"ID": 213006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3006,
+		"ID": 3006001,
+		"SkillID1": "Andoni_Attack_1",
+		"SkillID2": "Andoni_Attack_2",
+		"SkillID3": "Andoni_Ultimate_1",
+		"StarLevel": 1
+	},
+	{
+		"Comment": "安多尼2（谭晓峰 11-19 飞书第 304 行：3 星大招）",
+		"DeductList": [
+			{
+				"ID": 213006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3006,
+		"ID": 3006002,
+		"SkillID1": "Andoni_Attack_1",
+		"SkillID2": "Andoni_Attack_2",
+		"SkillID3": "Andoni_Ultimate_2",
+		"StarLevel": 2
+	},
+	{
+		"Comment": "安多尼3（谭晓峰 11-19 飞书第 305 行：4 星大招）",
+		"DeductList": [
+			{
+				"ID": 213006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3006,
+		"ID": 3006003,
+		"SkillID1": "Andoni_Attack_1",
+		"SkillID2": "Andoni_Attack_2",
+		"SkillID3": "Andoni_Ultimate_3",
+		"StarLevel": 3
+	},
+	{
+		"Comment": "安多尼4（谭晓峰 11-19 飞书第 306 行：5 星大招）",
+		"DeductList": [
+			{
+				"ID": 213006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3006,
+		"ID": 3006004,
+		"SkillID1": "Andoni_Attack_1",
+		"SkillID2": "Andoni_Attack_2",
+		"SkillID3": "Andoni_Ultimate_4",
+		"StarLevel": 4
+	},
+	{
+		"Comment": "安多尼5（谭晓峰 11-19 飞书第 307 行：6 星大招）",
+		"HeroID": 3006,
+		"ID": 3006005,
+		"SkillID1": "Andoni_Attack_1",
+		"SkillID2": "Andoni_Attack_2",
+		"SkillID3": "Andoni_Ultimate_5",
+		"StarLevel": 5
+	},
+	{
+		"Comment": "咏昼0（谭晓峰 11-19 飞书第 328 行：1 星大招）",
+		"DeductList": [
+			{
+				"ID": 213007,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3007,
+		"ID": 3007000,
+		"SkillID1": "Oday_Attack_1",
+		"SkillID2": "Oday_Attack_2",
+		"SkillID3": "Oday_Ultimate",
+		"StarLevel": 0
+	},
+	{
+		"Comment": "咏昼1（谭晓峰 11-19 飞书第 329 行：2 星大招）",
+		"DeductList": [
+			{
+				"ID": 213007,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3007,
+		"ID": 3007001,
+		"SkillID1": "Oday_Attack_1",
+		"SkillID2": "Oday_Attack_2",
+		"SkillID3": "Oday_Ultimate_1",
+		"StarLevel": 1
+	},
+	{
+		"Comment": "咏昼2（谭晓峰 11-19 飞书第 330 行：3 星大招）",
+		"DeductList": [
+			{
+				"ID": 213007,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3007,
+		"ID": 3007002,
+		"SkillID1": "Oday_Attack_1",
+		"SkillID2": "Oday_Attack_2",
+		"SkillID3": "Oday_Ultimate_2",
+		"StarLevel": 2
+	},
+	{
+		"Comment": "咏昼3（谭晓峰 11-19 飞书第 331 行：4 星大招）",
+		"DeductList": [
+			{
+				"ID": 213007,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3007,
+		"ID": 3007003,
+		"SkillID1": "Oday_Attack_1",
+		"SkillID2": "Oday_Attack_2",
+		"SkillID3": "Oday_Ultimate_3",
+		"StarLevel": 3
+	},
+	{
+		"Comment": "咏昼4（谭晓峰 11-19 飞书第 332 行：5 星大招）",
+		"DeductList": [
+			{
+				"ID": 213007,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 3007,
+		"ID": 3007004,
+		"SkillID1": "Oday_Attack_1",
+		"SkillID2": "Oday_Attack_2",
+		"SkillID3": "Oday_Ultimate_4",
+		"StarLevel": 4
+	},
+	{
+		"Comment": "咏昼5（谭晓峰 11-19 飞书第 333 行：6 星大招）",
+		"HeroID": 3007,
+		"ID": 3007005,
+		"SkillID1": "Oday_Attack_1",
+		"SkillID2": "Oday_Attack_2",
+		"SkillID3": "Oday_Ultimate_5",
+		"StarLevel": 5
+	},
+	{
+		"Comment": "米可洛洛0（属性与消耗数量照抄萨卡多，待策划填写）",
+		"DeductList": [
+			{
+				"ID": 215011,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5011,
+		"ID": 5011000,
+		"SkillID1": "Mikololo_Attack_1",
+		"SkillID2": "Mikololo_Attack_2",
+		"SkillID3": "Mikololo_Ultimate",
+		"StarLevel": 0
+	},
+	{
+		"Comment": "米可洛洛1",
+		"DeductList": [
+			{
+				"ID": 215011,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5011,
+		"ID": 5011001,
+		"SkillID1": "Mikololo_Attack_1",
+		"SkillID2": "Mikololo_Attack_2",
+		"SkillID3": "Mikololo_Ultimate_1",
+		"StarLevel": 1
+	},
+	{
+		"Comment": "米可洛洛2",
+		"DeductList": [
+			{
+				"ID": 215011,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5011,
+		"ID": 5011002,
+		"SkillID1": "Mikololo_Attack_1",
+		"SkillID2": "Mikololo_Attack_2",
+		"SkillID3": "Mikololo_Ultimate_2",
+		"StarLevel": 2
+	},
+	{
+		"Comment": "米可洛洛3",
+		"DeductList": [
+			{
+				"ID": 215011,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5011,
+		"ID": 5011003,
+		"SkillID1": "Mikololo_Attack_1",
+		"SkillID2": "Mikololo_Attack_2",
+		"SkillID3": "Mikololo_Ultimate_3",
+		"StarLevel": 3
+	},
+	{
+		"Comment": "米可洛洛4",
+		"DeductList": [
+			{
+				"ID": 215011,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroID": 5011,
+		"ID": 5011004,
+		"SkillID1": "Mikololo_Attack_1",
+		"SkillID2": "Mikololo_Attack_2",
+		"SkillID3": "Mikololo_Ultimate_4",
+		"StarLevel": 4
+	},
+	{
+		"Comment": "米可洛洛5",
+		"HeroID": 5011,
+		"ID": 5011005,
+		"SkillID1": "Mikololo_Attack_1",
+		"SkillID2": "Mikololo_Attack_2",
+		"SkillID3": "Mikololo_Ultimate_5",
+		"StarLevel": 5
+	}
+]

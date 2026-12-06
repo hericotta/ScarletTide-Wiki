@@ -1,0 +1,68 @@
+[
+	{
+		"Comment": "零·Lv1·入队+2小时（待写）",
+		"HeroId": 5001,
+		"ID": 500101,
+		"OffsetMinutes": 120,
+		"Review": 0,
+		"Sort": 0,
+		"SubCardId": 0,
+		"Text": "MomentPost.500101",
+		"UnlockLevel": 1
+	},
+	{
+		"Comment": "零·Lv2·入队+5小时（待写）",
+		"HeroId": 5001,
+		"ID": 500102,
+		"OffsetMinutes": 300,
+		"Review": 0,
+		"Sort": 0,
+		"SubCardId": 0,
+		"Text": "MomentPost.500102",
+		"UnlockLevel": 2
+	},
+	{
+		"Comment": "零·Lv3·入队+20小时（待写）",
+		"HeroId": 5001,
+		"ID": 500103,
+		"OffsetMinutes": 1200,
+		"Review": 0,
+		"Sort": 0,
+		"SubCardId": 0,
+		"Text": "MomentPost.500103",
+		"UnlockLevel": 3
+	},
+	{
+		"Comment": "零·Lv4·入队+44小时（待写）",
+		"HeroId": 5001,
+		"ID": 500104,
+		"OffsetMinutes": 2640,
+		"Review": 0,
+		"Sort": 0,
+		"SubCardId": 0,
+		"Text": "MomentPost.500104",
+		"UnlockLevel": 4
+	},
+	{
+		"Comment": "零·Lv5·入队+70小时（待写）",
+		"HeroId": 5001,
+		"ID": 500105,
+		"OffsetMinutes": 4200,
+		"Review": 0,
+		"Sort": 0,
+		"SubCardId": 0,
+		"Text": "MomentPost.500105",
+		"UnlockLevel": 5
+	},
+	{
+		"Comment": "零 · Lv7（批 E 关系里程碑；待写）",
+		"HeroId": 5001,
+		"ID": 500107,
+		"OffsetMinutes": 0,
+		"Review": 0,
+		"Sort": 0,
+		"SubCardId": 0,
+		"Text": "MomentPost.500107",
+		"UnlockLevel": 7
+	}
+]

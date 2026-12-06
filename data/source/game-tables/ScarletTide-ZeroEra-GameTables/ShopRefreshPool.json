@@ -1,0 +1,969 @@
+[
+	{
+		"Comment": "普通抽卡",
+		"Deduct": {
+			"ID": 7,
+			"Num": 150,
+			"Type": 1
+		},
+		"ID": 1,
+		"Reward": {
+			"ID": 250001,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 1,
+		"Weight": 1
+	},
+	{
+		"Comment": "精神力",
+		"Deduct": {
+			"ID": 7,
+			"Num": 50,
+			"Type": 1
+		},
+		"ID": 3,
+		"Param": [
+			50,
+			120,
+			200
+		],
+		"PurchaseLimit": 3,
+		"Reward": {
+			"ID": 8,
+			"Num": 50,
+			"Type": 1
+		},
+		"ShopID": 1,
+		"Weight": 1
+	},
+	{
+		"Comment": "絳长石",
+		"Deduct": {
+			"ID": 6,
+			"Num": 1,
+			"Type": 1
+		},
+		"ID": 4,
+		"Reward": {
+			"ID": 7,
+			"Num": 1,
+			"Type": 1
+		},
+		"ShopID": 1,
+		"Weight": 1
+	},
+	{
+		"Comment": "聊天次数金币",
+		"Deduct": {
+			"ID": 5,
+			"Num": 1000,
+			"Type": 1
+		},
+		"ID": 5,
+		"PurchaseLimit": 5,
+		"Reward": {
+			"ID": 110001,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 2,
+		"Weight": 1
+	},
+	{
+		"Comment": "聊天次数赤晶",
+		"Deduct": {
+			"ID": 7,
+			"Num": 15,
+			"Type": 1
+		},
+		"ID": 6,
+		"Reward": {
+			"ID": 110001,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 2,
+		"Weight": 1
+	},
+	{
+		"Comment": "普通抽卡赤晶",
+		"Deduct": {
+			"ID": 7,
+			"Num": 150,
+			"Type": 1
+		},
+		"ID": 7,
+		"Reward": {
+			"ID": 250001,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Weight": 1
+	},
+	{
+		"Comment": "克里",
+		"Deduct": {
+			"ID": 7,
+			"Num": 150,
+			"Type": 1
+		},
+		"ID": 8,
+		"PurchaseLimit": 20,
+		"Reward": {
+			"ID": 5,
+			"Num": 10000,
+			"Type": 1
+		},
+		"ShopID": 3,
+		"Weight": 1
+	},
+	{
+		"Comment": "精神力金币",
+		"Deduct": {
+			"ID": 5,
+			"Num": 10000,
+			"Type": 1
+		},
+		"ID": 9,
+		"PurchaseLimit": 3,
+		"Reward": {
+			"ID": 8,
+			"Num": 50,
+			"Type": 1
+		},
+		"ShopID": 3,
+		"Weight": 1
+	},
+	{
+		"Comment": "小经验",
+		"Deduct": {
+			"ID": 5,
+			"Num": 150,
+			"Type": 1
+		},
+		"ID": 10,
+		"PurchaseLimit": 40,
+		"Reward": {
+			"ID": 300001,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Weight": 1
+	},
+	{
+		"Comment": "中经验",
+		"Deduct": {
+			"ID": 5,
+			"Num": 500,
+			"Type": 1
+		},
+		"ID": 11,
+		"PurchaseLimit": 12,
+		"Reward": {
+			"ID": 300002,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Weight": 1
+	},
+	{
+		"Comment": "大经验",
+		"Deduct": {
+			"ID": 5,
+			"Num": 1000,
+			"Type": 1
+		},
+		"ID": 12,
+		"PurchaseLimit": 8,
+		"Reward": {
+			"ID": 300003,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Weight": 1
+	},
+	{
+		"Comment": "手信",
+		"Deduct": {
+			"ID": 7,
+			"Num": 30,
+			"Type": 1
+		},
+		"ID": 15,
+		"PurchaseLimit": 20,
+		"Reward": {
+			"ID": 110001,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Weight": 1
+	},
+	{
+		"Comment": "副卡升级道具",
+		"Deduct": {
+			"ID": 5,
+			"Num": 400,
+			"Type": 1
+		},
+		"ID": 17,
+		"PurchaseLimit": 20,
+		"Reward": {
+			"ID": 420001,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Weight": 1
+	},
+	{
+		"Comment": "普通抽卡金币",
+		"Deduct": {
+			"ID": 5,
+			"Num": 10000,
+			"Type": 1
+		},
+		"ID": 18,
+		"PurchaseLimit": 3,
+		"Reward": {
+			"ID": 250001,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 4,
+		"Weight": 1
+	},
+	{
+		"Comment": "手信",
+		"Deduct": {
+			"ID": 5,
+			"Num": 10000,
+			"Type": 1
+		},
+		"ID": 19,
+		"PurchaseLimit": 3,
+		"Reward": {
+			"ID": 110001,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 4,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店高级坚壁证章",
+		"Deduct": {
+			"ID": 5,
+			"Num": 8000,
+			"Type": 1
+		},
+		"ID": 302,
+		"PurchaseLimit": 6,
+		"Reward": {
+			"ID": 220004,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Version": 1,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店高级利刃证章",
+		"Deduct": {
+			"ID": 5,
+			"Num": 8000,
+			"Type": 1
+		},
+		"ID": 303,
+		"PurchaseLimit": 6,
+		"Reward": {
+			"ID": 220010,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Version": 1,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店高级协助证章",
+		"Deduct": {
+			"ID": 5,
+			"Num": 8000,
+			"Type": 1
+		},
+		"ID": 304,
+		"PurchaseLimit": 6,
+		"Reward": {
+			"ID": 220016,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Version": 1,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店汐痕经验绿",
+		"Deduct": {
+			"ID": 5,
+			"Num": 570,
+			"Type": 1
+		},
+		"ID": 305,
+		"PurchaseLimit": 9,
+		"Reward": {
+			"ID": 420006,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Version": 1,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店抽卡道具",
+		"Deduct": {
+			"ID": 7,
+			"Num": 150,
+			"Type": 1
+		},
+		"ID": 306,
+		"Reward": {
+			"ID": 250001,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店小经验",
+		"Deduct": {
+			"ID": 5,
+			"Num": 760,
+			"Type": 1
+		},
+		"ID": 307,
+		"PurchaseLimit": 9,
+		"Reward": {
+			"ID": 300001,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Version": 1,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店中经验",
+		"Deduct": {
+			"ID": 5,
+			"Num": 2270,
+			"Type": 1
+		},
+		"ID": 308,
+		"PurchaseLimit": 3,
+		"Reward": {
+			"ID": 300002,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Version": 1,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店大经验",
+		"Deduct": {
+			"ID": 5,
+			"Num": 6820,
+			"Type": 1
+		},
+		"ID": 309,
+		"PurchaseLimit": 2,
+		"Reward": {
+			"ID": 300003,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Version": 1,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店副卡突破小",
+		"Deduct": {
+			"ID": 5,
+			"Num": 1710,
+			"Type": 1
+		},
+		"ID": 310,
+		"PurchaseLimit": 3,
+		"Reward": {
+			"ID": 420001,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Version": 1,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店坚壁手记初级",
+		"Deduct": {
+			"ID": 5,
+			"Num": 5390,
+			"Type": 1
+		},
+		"ID": 312,
+		"PurchaseLimit": 5,
+		"Reward": {
+			"ID": 310011,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Version": 1,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店利刃手记初级",
+		"Deduct": {
+			"ID": 5,
+			"Num": 5390,
+			"Type": 1
+		},
+		"ID": 313,
+		"PurchaseLimit": 5,
+		"Reward": {
+			"ID": 310021,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Version": 1,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店协助手记初级",
+		"Deduct": {
+			"ID": 5,
+			"Num": 5390,
+			"Type": 1
+		},
+		"ID": 314,
+		"PurchaseLimit": 5,
+		"Reward": {
+			"ID": 310031,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Version": 1,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店坚壁手记中级",
+		"Deduct": {
+			"ID": 5,
+			"Num": 16170,
+			"Type": 1
+		},
+		"ID": 315,
+		"PurchaseLimit": 3,
+		"Reward": {
+			"ID": 310012,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Version": 1,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店利刃手记中级",
+		"Deduct": {
+			"ID": 5,
+			"Num": 16170,
+			"Type": 1
+		},
+		"ID": 316,
+		"PurchaseLimit": 3,
+		"Reward": {
+			"ID": 310022,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Version": 1,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店协助手记中级",
+		"Deduct": {
+			"ID": 5,
+			"Num": 16170,
+			"Type": 1
+		},
+		"ID": 317,
+		"PurchaseLimit": 3,
+		"Reward": {
+			"ID": 310032,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Version": 1,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店小钻石",
+		"Deduct": {
+			"ID": 6,
+			"Num": 1,
+			"Type": 1
+		},
+		"ID": 318,
+		"Reward": {
+			"ID": 7,
+			"Num": 1,
+			"Type": 1
+		},
+		"ShopID": 3,
+		"Weight": 1
+	},
+	{
+		"Comment": "初级希望之种",
+		"Deduct": {
+			"ID": 5,
+			"Num": 1710,
+			"Type": 1
+		},
+		"ID": 26,
+		"PurchaseLimit": 10,
+		"Reward": {
+			"ID": 420001,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 4,
+		"Version": 1,
+		"Weight": 1
+	},
+	{
+		"Comment": "高级希望之种",
+		"Deduct": {
+			"ID": 5,
+			"Num": 5120,
+			"Type": 1
+		},
+		"ID": 27,
+		"PurchaseLimit": 2,
+		"Reward": {
+			"ID": 420002,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 4,
+		"Version": 1,
+		"Weight": 1
+	},
+	{
+		"Comment": "莱蒙测试时装",
+		"Deduct": {
+			"ID": 7,
+			"Num": 188,
+			"Type": 1
+		},
+		"ID": 53,
+		"PurchaseLimit": 1,
+		"Reward": {
+			"ID": 400502,
+			"Num": 1,
+			"Type": 10
+		},
+		"ShopID": 7,
+		"Weight": 1
+	},
+	{
+		"Comment": "瑟瓦尔时装",
+		"Deduct": {
+			"ID": 7,
+			"Num": 128,
+			"Type": 1
+		},
+		"ID": 54,
+		"PurchaseLimit": 1,
+		"Reward": {
+			"ID": 400102,
+			"Num": 1,
+			"Type": 10
+		},
+		"ShopID": 7,
+		"Weight": 1
+	},
+	{
+		"Comment": "萨卡多副卡时装(测试)",
+		"Deduct": {
+			"ID": 7,
+			"Num": 168,
+			"Type": 1
+		},
+		"ID": 55,
+		"PurchaseLimit": 1,
+		"Reward": {
+			"ID": 500302,
+			"Num": 1,
+			"Type": 10
+		},
+		"ShopID": 7,
+		"Weight": 1
+	},
+	{
+		"Comment": "AXE副卡时装(测试)",
+		"Deduct": {
+			"ID": 7,
+			"Num": 168,
+			"Type": 1
+		},
+		"ID": 56,
+		"PurchaseLimit": 1,
+		"Reward": {
+			"ID": 500602,
+			"Num": 1,
+			"Type": 10
+		},
+		"ShopID": 7,
+		"Weight": 1
+	},
+	{
+		"Comment": "瑞冬副卡时装(测试)",
+		"Deduct": {
+			"ID": 7,
+			"Num": 128,
+			"Type": 1
+		},
+		"ID": 57,
+		"PurchaseLimit": 1,
+		"Reward": {
+			"ID": 300102,
+			"Num": 1,
+			"Type": 10
+		},
+		"ShopID": 7,
+		"Weight": 1
+	},
+	{
+		"Comment": "约书亚副卡时装(测试)",
+		"Deduct": {
+			"ID": 7,
+			"Num": 128,
+			"Type": 1
+		},
+		"ID": 58,
+		"PurchaseLimit": 1,
+		"Reward": {
+			"ID": 400602,
+			"Num": 1,
+			"Type": 10
+		},
+		"ShopID": 7,
+		"Weight": 1
+	},
+	{
+		"Comment": "利齿副卡时装(测试)",
+		"Deduct": {
+			"ID": 7,
+			"Num": 188,
+			"Type": 1
+		},
+		"ID": 59,
+		"PurchaseLimit": 1,
+		"Reward": {
+			"ID": 500202,
+			"Num": 1,
+			"Type": 10
+		},
+		"ShopID": 7,
+		"Weight": 1
+	},
+	{
+		"Comment": "咏昼副卡时装(测试)",
+		"Deduct": {
+			"ID": 7,
+			"Num": 188,
+			"Type": 1
+		},
+		"ID": 60,
+		"PurchaseLimit": 1,
+		"Reward": {
+			"ID": 300702,
+			"Num": 1,
+			"Type": 10
+		},
+		"ShopID": 7,
+		"Weight": 1
+	},
+	{
+		"Comment": "抓大鹅·时间到复活凭证（50 贝里，不限购）",
+		"Deduct": {
+			"ID": 5,
+			"Num": 50,
+			"Type": 1
+		},
+		"ID": 13001,
+		"PurchaseLimit": 0,
+		"Reward": {
+			"ID": 390002,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 13,
+		"Weight": 1
+	},
+	{
+		"Comment": "抓大鹅·满格救场凭证（50 贝里，不限购）",
+		"Deduct": {
+			"ID": 5,
+			"Num": 50,
+			"Type": 1
+		},
+		"ID": 13002,
+		"PurchaseLimit": 0,
+		"Reward": {
+			"ID": 390003,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 13,
+		"Weight": 1
+	},
+	{
+		"Comment": "保卫红薯·蝎解锁凭证（648 贝里，限购 1）",
+		"Deduct": {
+			"ID": 5,
+			"Num": 648,
+			"Type": 1
+		},
+		"ID": 12001,
+		"PurchaseLimit": 1,
+		"Reward": {
+			"ID": 390001,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 12,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店金币（不限次）",
+		"Deduct": {
+			"ID": 7,
+			"Num": 50,
+			"Type": 1
+		},
+		"ID": 319,
+		"PurchaseLimit": 0,
+		"Reward": {
+			"ID": 5,
+			"Num": 5000,
+			"Type": 1
+		},
+		"ShopID": 3,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店高级坚壁素材 稀有青铜甲片",
+		"Deduct": {
+			"ID": 5,
+			"Num": 8000,
+			"Type": 1
+		},
+		"ID": 321,
+		"PurchaseLimit": 9,
+		"Reward": {
+			"ID": 220005,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店高级坚壁素材 永恒壁垒的残片",
+		"Deduct": {
+			"ID": 5,
+			"Num": 8000,
+			"Type": 1
+		},
+		"ID": 322,
+		"PurchaseLimit": 9,
+		"Reward": {
+			"ID": 220006,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店高级利刃素材 重弹引芯",
+		"Deduct": {
+			"ID": 5,
+			"Num": 8000,
+			"Type": 1
+		},
+		"ID": 323,
+		"PurchaseLimit": 9,
+		"Reward": {
+			"ID": 220011,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店高级利刃素材 无序震颤的残影",
+		"Deduct": {
+			"ID": 5,
+			"Num": 8000,
+			"Type": 1
+		},
+		"ID": 324,
+		"PurchaseLimit": 9,
+		"Reward": {
+			"ID": 220012,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店高级协助素材 守望者之眼",
+		"Deduct": {
+			"ID": 5,
+			"Num": 8000,
+			"Type": 1
+		},
+		"ID": 325,
+		"PurchaseLimit": 9,
+		"Reward": {
+			"ID": 220017,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店高级协助素材 失传魔法的残迹",
+		"Deduct": {
+			"ID": 5,
+			"Num": 8000,
+			"Type": 1
+		},
+		"ID": 326,
+		"PurchaseLimit": 9,
+		"Reward": {
+			"ID": 220018,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店初级坚壁证章",
+		"Deduct": {
+			"ID": 5,
+			"Num": 2670,
+			"Type": 1
+		},
+		"ID": 327,
+		"PurchaseLimit": 3,
+		"Reward": {
+			"ID": 220001,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店初级利刃证章",
+		"Deduct": {
+			"ID": 5,
+			"Num": 2670,
+			"Type": 1
+		},
+		"ID": 328,
+		"PurchaseLimit": 3,
+		"Reward": {
+			"ID": 220007,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Weight": 1
+	},
+	{
+		"Comment": "道具商店初级协助证章",
+		"Deduct": {
+			"ID": 5,
+			"Num": 2670,
+			"Type": 1
+		},
+		"ID": 329,
+		"PurchaseLimit": 3,
+		"Reward": {
+			"ID": 220013,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 3,
+		"Weight": 1
+	},
+	{
+		"Comment": "兑换商店 恒光密钥（琉光火树 / 深海化石 150，每月限 5）",
+		"Deduct": {
+			"ID": 250003,
+			"Num": 150,
+			"Type": 2
+		},
+		"ID": 14005,
+		"PurchaseLimit": 5,
+		"Reward": {
+			"ID": 250001,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 14,
+		"Weight": 1
+	},
+	{
+		"Comment": "兑换商店 恒光密钥（幻海水晶 15，每月限 5）",
+		"Deduct": {
+			"ID": 250004,
+			"Num": 15,
+			"Type": 2
+		},
+		"ID": 14006,
+		"PurchaseLimit": 5,
+		"Reward": {
+			"ID": 250001,
+			"Num": 1,
+			"Type": 2
+		},
+		"ShopID": 14,
+		"Weight": 1
+	}
+]

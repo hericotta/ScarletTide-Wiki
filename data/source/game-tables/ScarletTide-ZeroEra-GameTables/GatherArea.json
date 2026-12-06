@@ -1,0 +1,38 @@
+[
+	{
+		"AreaOrdinal": 1,
+		"Class": 4,
+		"Comment": "种植区域1",
+		"ID": 4001,
+		"MaxAmount": 12,
+		"MinAmount": 12,
+		"PointNum": 12
+	},
+	{
+		"AreaOrdinal": 2,
+		"Class": 4,
+		"Comment": "种植区域2",
+		"ID": 4002,
+		"MaxAmount": 12,
+		"MinAmount": 12,
+		"PointNum": 12
+	},
+	{
+		"AreaOrdinal": 3,
+		"Class": 4,
+		"Comment": "种植区域3",
+		"ID": 4003,
+		"MaxAmount": 12,
+		"MinAmount": 12,
+		"PointNum": 12
+	},
+	{
+		"AreaOrdinal": 4,
+		"Class": 4,
+		"Comment": "种植区域4",
+		"ID": 4004,
+		"MaxAmount": 12,
+		"MinAmount": 12,
+		"PointNum": 12
+	}
+]

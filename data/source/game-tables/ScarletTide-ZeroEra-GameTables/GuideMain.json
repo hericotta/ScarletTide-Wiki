@@ -1,0 +1,527 @@
+[
+	{
+		"Comment": "新手战斗Avg",
+		"GuidePara": [
+			"01001001bb",
+			"01001001ab"
+		],
+		"GuideType": 1,
+		"ID": 1001
+	},
+	{
+		"Comment": "起名Avg",
+		"GuidePara": [
+			"01001002bb"
+		],
+		"GuideType": 1,
+		"ID": 1002
+	},
+	{
+		"Comment": "家园Avg",
+		"GuidePara": [
+			"01001003ps"
+		],
+		"GuideType": 1,
+		"ID": 1003
+	},
+	{
+		"Comment": "任务1引导",
+		"GuideDialog": "Guide_1",
+		"GuidePara": [
+			"@#BtnTask0",
+			"#BtnConfirm"
+		],
+		"GuideType": 3,
+		"ID": 1004
+	},
+	{
+		"Comment": "任务1行走",
+		"GuideDialog": "Guide_2",
+		"GuidePara": [
+			"Virtual Sitck"
+		],
+		"GuideType": 2,
+		"ID": 1005
+	},
+	{
+		"Comment": "领取奖励",
+		"GuidePara": [
+			"@#BtnTask0",
+			"#BtnConfirm_@"
+		],
+		"GuideType": 3,
+		"ID": 1006,
+		"Precondition": "Task=1001"
+	},
+	{
+		"Comment": "主城派遣任务",
+		"GuideDialog": "Guide_3",
+		"GuidePara": [
+			"@#BtnTask0",
+			"#BtnConfirm",
+			"@PortalBtn",
+			"@#gatherEditBtn",
+			"HeroItemUI(Clone)_1",
+			"DispatchBtn_@",
+			"#backButton"
+		],
+		"GuideType": 3,
+		"ID": 1007
+	},
+	{
+		"Comment": "领取奖励",
+		"GuidePara": [
+			"@#BtnTask0",
+			"#BtnConfirm_@"
+		],
+		"GuideType": 3,
+		"ID": 1008
+	},
+	{
+		"Comment": "狩猎派遣任务",
+		"GuideDialog": "Guide_4",
+		"GuidePara": [
+			"@#BtnTask0",
+			"#BtnConfirm",
+			"@PortalBtn",
+			"@#battleEditBtn",
+			"HeroItemUI(Clone)_1",
+			"HeroItemUI(Clone)_2",
+			"DispatchBtn_@",
+			"#backButton"
+		],
+		"GuideType": 3,
+		"ID": 1009
+	},
+	{
+		"Comment": "领取奖励",
+		"GuidePara": [
+			"@#BtnTask0",
+			"#BtnConfirm_@"
+		],
+		"GuideType": 3,
+		"ID": 1010
+	},
+	{
+		"Comment": "收取金钱任务",
+		"GuideDialog": "Guide_5",
+		"GuidePara": [
+			"@#BtnTask0",
+			"#BtnConfirm"
+		],
+		"GuideType": 3,
+		"ID": 1011
+	},
+	{
+		"Comment": "摇杆引导",
+		"GuidePara": [
+			"Virtual Sitck"
+		],
+		"GuideType": 2,
+		"ID": 1012
+	},
+	{
+		"Comment": "领取奖励",
+		"GuidePara": [
+			"@#BtnTask0",
+			"#BtnConfirm_@"
+		],
+		"GuideType": 3,
+		"ID": 1013,
+		"Precondition": "Task=1004"
+	},
+	{
+		"Comment": "交易所任务",
+		"GuideDialog": "Guide_6",
+		"GuidePara": [
+			"@#BtnTask0",
+			"#BtnConfirm"
+		],
+		"GuideType": 3,
+		"ID": 1014
+	},
+	{
+		"Comment": "摇杆引导",
+		"GuidePara": [
+			"Virtual Sitck"
+		],
+		"GuideType": 2,
+		"ID": 1015
+	},
+	{
+		"Comment": "交易所交易蜂蜜",
+		"GuidePara": [
+			"@BourseView_enterButton",
+			"@#bourseButton",
+			"KnapsackItemUI(Clone)_3",
+			"maxBtn",
+			"publishBtn_@",
+			"#BackButton",
+			"#backButton"
+		],
+		"GuideType": 3,
+		"ID": 1016,
+		"Precondition": "Building=Bourse"
+	},
+	{
+		"Comment": "领取奖励",
+		"GuidePara": [
+			"@#BtnTask0",
+			"#BtnConfirm_@"
+		],
+		"GuideType": 3,
+		"ID": 1017
+	},
+	{
+		"Comment": "餐厅任务",
+		"GuideDialog": "Guide_7",
+		"GuidePara": [
+			"@#BtnTask0",
+			"#BtnConfirm"
+		],
+		"GuideType": 3,
+		"ID": 1018
+	},
+	{
+		"Comment": "摇杆引导",
+		"GuidePara": [
+			"Virtual Sitck"
+		],
+		"GuideType": 2,
+		"ID": 1019
+	},
+	{
+		"Comment": "餐厅制作餐饮",
+		"GuidePara": [
+			"@RestaurantView_enterButton",
+			"@#GotoButton",
+			"KnapsackItemUI(Clone)_1",
+			"maxBtn",
+			"publishBtn_@",
+			"#BackButton",
+			"#backButton"
+		],
+		"GuideType": 3,
+		"ID": 1020,
+		"Precondition": "Building=Restaurant"
+	},
+	{
+		"Comment": "领取奖励",
+		"GuidePara": [
+			"@#BtnTask0",
+			"#BtnConfirm_@"
+		],
+		"GuideType": 3,
+		"ID": 1021
+	},
+	{
+		"Comment": "交易所任务",
+		"GuideDialog": "Guide_8",
+		"GuidePara": [
+			"@#BtnTask0",
+			"#BtnConfirm"
+		],
+		"GuideType": 3,
+		"ID": 1022
+	},
+	{
+		"Comment": "摇杆引导",
+		"GuidePara": [
+			"Virtual Sitck"
+		],
+		"GuideType": 2,
+		"ID": 1023
+	},
+	{
+		"Comment": "交易所交易麻绳",
+		"GuidePara": [
+			"@BourseView_enterButton",
+			"@#bourseButton",
+			"KnapsackItemUI(Clone)_4",
+			"maxBtn",
+			"publishBtn_@",
+			"#BackButton",
+			"#backButton"
+		],
+		"GuideType": 3,
+		"ID": 1024,
+		"Precondition": "Building=Bourse"
+	},
+	{
+		"Comment": "领取奖励",
+		"GuidePara": [
+			"@#BtnTask0",
+			"#BtnConfirm_@"
+		],
+		"GuideType": 3,
+		"ID": 1025
+	},
+	{
+		"Comment": "医院任务",
+		"GuideDialog": "Guide_9",
+		"GuidePara": [
+			"@#BtnTask0",
+			"#BtnConfirm"
+		],
+		"GuideType": 3,
+		"ID": 1026
+	},
+	{
+		"Comment": "摇杆引导",
+		"GuidePara": [
+			"Virtual Sitck"
+		],
+		"GuideType": 2,
+		"ID": 1027
+	},
+	{
+		"Comment": "医院制作医疗包",
+		"GuidePara": [
+			"@HospitalView_enterButton",
+			"@#GotoButton",
+			"KnapsackItemUI(Clone)_1",
+			"maxBtn",
+			"publishBtn_@",
+			"#BackButton",
+			"#backButton"
+		],
+		"GuideType": 3,
+		"ID": 1028,
+		"Precondition": "Building=Hospital"
+	},
+	{
+		"Comment": "领取奖励",
+		"GuidePara": [
+			"@#BtnTask0",
+			"#BtnConfirm_@"
+		],
+		"GuideType": 3,
+		"ID": 1029
+	},
+	{
+		"Comment": "选择1-1关卡",
+		"GuideDialog": "Guide_10",
+		"GuidePara": [
+			"@#BtnTask0",
+			"#BtnConfirm",
+			"@AttackButton",
+			"Chapter Selection Button",
+			"1",
+			"@Attack Group_Button"
+		],
+		"GuideType": 3,
+		"ID": 1030
+	},
+	{
+		"Comment": "编辑队伍",
+		"GuideDialog": "@Guide_11",
+		"GuidePara": [
+			"Edit Button",
+			"HeroItemUI(Clone)_1",
+			"HeroItemUI(Clone)_2",
+			"HeroItemUI(Clone)_3",
+			"BattleBtn",
+			"EnterBattleButton_@"
+		],
+		"GuideType": 3,
+		"ID": 1031,
+		"Skip": "1034"
+	},
+	{
+		"Comment": "再次选择1-1关卡（防止退出程序）",
+		"GuidePara": [
+			"@AttackButton",
+			"Chapter Selection Button",
+			"1",
+			"@Attack Group_Button",
+			"EnterBattleButton"
+		],
+		"GuideType": 3,
+		"ID": 1032,
+		"Skip": "1034"
+	},
+	{
+		"Comment": "失败后重新选择1-1战斗",
+		"GuidePara": [
+			"1",
+			"@Attack Group_Button",
+			"EnterBattleButton"
+		],
+		"GuideType": 3,
+		"ID": 1033,
+		"Precondition": "Panel=StageWindow(Clone)"
+	},
+	{
+		"Comment": "战斗摇杆指引",
+		"GuideDialog": "Guide_12",
+		"GuidePara": [
+			"Virtual Sitck"
+		],
+		"GuideType": 2,
+		"ID": 1034,
+		"Precondition": "Scene=BattleScene",
+		"Unlock": "GameFail"
+	},
+	{
+		"Comment": "战斗晶能指引",
+		"GuideDialog": "Guide_13",
+		"GuidePara": [
+			"Crimstal UI Component"
+		],
+		"GuideType": 2,
+		"ID": 1035,
+		"Postposition": "2"
+	},
+	{
+		"Comment": "战斗技能指引",
+		"GuideDialog": "Guide_14",
+		"GuidePara": [
+			"Character Avatar(Clone)_3"
+		],
+		"GuideType": 2,
+		"ID": 1036,
+		"Postposition": "2"
+	},
+	{
+		"Comment": "战斗躲避指引",
+		"GuideDialog": "Guide_15",
+		"GuideType": 0,
+		"ID": 1037,
+		"Postposition": "2",
+		"Precondition": "Action=Moltentoise_Attack_1"
+	},
+	{
+		"Comment": "战斗结束",
+		"GuidePara": [
+			"@@"
+		],
+		"GuideType": 0,
+		"ID": 1038,
+		"Precondition": "Level=1",
+		"Unlock": "GameSuccess"
+	},
+	{
+		"Comment": "返回",
+		"GuidePara": [
+			"BackBtn",
+			"BackBtn"
+		],
+		"GuideType": 3,
+		"ID": 1039,
+		"Precondition": "Panel=StageWindow(Clone)"
+	},
+	{
+		"Comment": "领取奖励",
+		"GuidePara": [
+			"@#BtnTask0",
+			"#BtnConfirm_@"
+		],
+		"GuideType": 3,
+		"ID": 1040,
+		"Precondition": "Task=1009"
+	},
+	{
+		"Comment": "抽卡",
+		"GuideDialog": "Guide_16",
+		"GuidePara": [
+			"@GachaBtn",
+			"GachaTenBtn_@"
+		],
+		"GuideType": 3,
+		"ID": 1041,
+		"Precondition": "Level=1",
+		"Unlock": "BuildingInteraction"
+	},
+	{
+		"Comment": "二次战斗编队",
+		"GuideDialog": "@Guide_17",
+		"GuidePara": [
+			"Edit Button"
+		],
+		"GuideType": 3,
+		"ID": 1042,
+		"Precondition": "Panel=FormationEditWindow(Clone)"
+	},
+	{
+		"Comment": "英雄选择提示",
+		"GuideDialog": "Guide_18",
+		"GuidePara": [
+			"@"
+		],
+		"GuideType": 0,
+		"ID": 1043,
+		"Postposition": "2"
+	},
+	{
+		"Comment": "1-4关卡结束",
+		"GuidePara": [
+			"@@"
+		],
+		"GuideType": 0,
+		"ID": 1044,
+		"Precondition": "Level=4",
+		"Unlock": "HeroListMenu"
+	},
+	{
+		"Comment": "返回",
+		"GuidePara": [
+			"BackBtn",
+			"BackBtn"
+		],
+		"GuideType": 3,
+		"ID": 1045,
+		"Precondition": "Panel=StageWindow(Clone)"
+	},
+	{
+		"Comment": "角色升级",
+		"GuideDialog": "@Guide_19",
+		"GuidePara": [
+			"@HeroBtn",
+			"HeroItemUI(Clone)_5001",
+			"CultivateBtn"
+		],
+		"GuideType": 3,
+		"ID": 1046,
+		"Precondition": "Level=4"
+	},
+	{
+		"Comment": "升级按键",
+		"GuideDialog": "@Guide_20",
+		"GuidePara": [
+			"UpgradeBtn"
+		],
+		"GuideType": 3,
+		"ID": 1047
+	},
+	{
+		"Comment": "点击道具",
+		"GuideDialog": "@Guide_21",
+		"GuidePara": [
+			"ConsumablesUI(Clone)_3",
+			"ConsumablesUI(Clone)_3",
+			"ConsumablesUI(Clone)_3",
+			"ConsumablesUI(Clone)_3",
+			"ConsumablesUI(Clone)_3",
+			"ConsumablesUI(Clone)_3",
+			"ConsumablesUI(Clone)_3",
+			"ConsumablesUI(Clone)_3",
+			"ConsumablesUI(Clone)_3"
+		],
+		"GuideType": 3,
+		"ID": 1048
+	},
+	{
+		"Comment": "点击升级",
+		"GuideDialog": "@Guide_22",
+		"GuidePara": [
+			"UpgradeBtn_@"
+		],
+		"GuideType": 3,
+		"ID": 1049
+	},
+	{
+		"Comment": "Null",
+		"GuideType": 0,
+		"ID": 1050
+	}
+]

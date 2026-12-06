@@ -1,0 +1,185 @@
+[
+	{
+		"Comment": "家园(舱内实况)",
+		"ConstName": "FunctionIdHome",
+		"ID": 1,
+		"InDetail": 0,
+		"Name": "UI.Function.Home",
+		"Sort": 0,
+		"URL": "@Dormitory"
+	},
+	{
+		"Comment": "战斗(起航)",
+		"ConstName": "FunctionIdBattle",
+		"ID": 2,
+		"InDetail": 0,
+		"Name": "UI.Function.Battle",
+		"Sort": 0,
+		"URL": "StageWindow"
+	},
+	{
+		"Comment": "任务",
+		"ConstName": "FunctionIdTask",
+		"ID": 3,
+		"InDetail": 1,
+		"Name": "UI.Function.Task",
+		"Sort": 10,
+		"URL": "DailyAchieveView?value=0"
+	},
+	{
+		"Comment": "抽卡(联络)",
+		"ConstName": "FunctionIdGacha",
+		"ID": 4,
+		"InDetail": 1,
+		"Name": "UI.Function.Gacha",
+		"Sort": 20,
+		"URL": "GachaWindow"
+	},
+	{
+		"Comment": "商城",
+		"ConstName": "FunctionIdShop",
+		"ID": 5,
+		"InDetail": 1,
+		"Name": "UI.Function.Shop",
+		"Sort": 30,
+		"URL": "ShopWindow"
+	},
+	{
+		"Comment": "伙伴(失序者、角色仓库)",
+		"ConstName": "FunctionIdPartner",
+		"ID": 6,
+		"InDetail": 1,
+		"Name": "UI.Function.Partner",
+		"Sort": 40,
+		"URL": "@HeroList"
+	},
+	{
+		"Comment": "聊天(通讯、AI聊天)",
+		"ConstName": "FunctionIdChat",
+		"ID": 7,
+		"InDetail": 1,
+		"Name": "UI.Function.Chat",
+		"Sort": 50,
+		"URL": "@Phone"
+	},
+	{
+		"Comment": "背包",
+		"ConstName": "FunctionIdBackpack",
+		"ID": 8,
+		"InDetail": 1,
+		"Name": "UI.Function.Backpack",
+		"Sort": 60,
+		"URL": "BackpackWindow"
+	},
+	{
+		"Comment": "签到(任务界面签到页)",
+		"ConstName": "FunctionIdCheckin",
+		"ID": 9,
+		"InDetail": 1,
+		"Name": "UI.Function.Checkin",
+		"Sort": 70,
+		"URL": "DailyAchieveView?value=4"
+	},
+	{
+		"Comment": "活动(左侧活动+banner)",
+		"ConstName": "FunctionIdActivity",
+		"ID": 10,
+		"InDetail": 1,
+		"Name": "UI.Function.Activity",
+		"Sort": 80,
+		"URL": "ActivityWindow"
+	},
+	{
+		"Comment": "月卡(合约、大月卡，未开发)",
+		"ConstName": "FunctionIdMonthCard",
+		"ID": 11,
+		"InDetail": 1,
+		"Name": "UI.Function.MonthCard",
+		"Sort": 90
+	},
+	{
+		"Comment": "好友(未开发)",
+		"ConstName": "FunctionIdFriend",
+		"ID": 12,
+		"InDetail": 1,
+		"Name": "UI.Function.Friend",
+		"Sort": 100
+	},
+	{
+		"Comment": "成就（AchievementWindow；玩家详情入口 PlayerDetailEntry 14）",
+		"ConstName": "FunctionIdAchievement",
+		"ID": 13,
+		"InDetail": 1,
+		"Name": "UI.Function.Achievement",
+		"Sort": 110,
+		"URL": "AchievementWindow"
+	},
+	{
+		"Comment": "公告",
+		"ConstName": "FunctionIdNotice",
+		"ID": 14,
+		"InDetail": 1,
+		"Name": "UI.Function.Notice",
+		"Sort": 120,
+		"URL": "AnnouncementWindow"
+	},
+	{
+		"Comment": "邮件(信件)",
+		"ConstName": "FunctionIdMail",
+		"ID": 15,
+		"InDetail": 1,
+		"Name": "UI.Function.Mail",
+		"Sort": 130,
+		"URL": "EmailView"
+	},
+	{
+		"Comment": "设置(玩家详情侧边栏，常驻)",
+		"ConstName": "FunctionIdSetting",
+		"ID": 16,
+		"InDetail": 0,
+		"Name": "UI.Function.Setting",
+		"Sort": 0
+	},
+	{
+		"Comment": "退出登录(玩家详情侧边栏，常驻)",
+		"ConstName": "FunctionIdLogout",
+		"ID": 17,
+		"InDetail": 0,
+		"Name": "UI.Function.Logout",
+		"Sort": 0
+	},
+	{
+		"Comment": "隐藏UI(主界面眼睛)",
+		"ConstName": "FunctionIdHideUI",
+		"ID": 18,
+		"InDetail": 0,
+		"Name": "UI.Function.HideUI",
+		"Sort": 0
+	},
+	{
+		"Comment": "换看板(主界面)",
+		"ConstName": "FunctionIdChangeBoard",
+		"ID": 19,
+		"InDetail": 0,
+		"Name": "UI.Function.ChangeBoard",
+		"Sort": 0
+	},
+	{
+		"Closed": 1,
+		"Comment": "兑换码(玩家详情侧栏「…」杂项浮层；兑换功能本体未开发，打开后点了弹敬请期待)",
+		"ConstName": "FunctionIdRedeemCode",
+		"ID": 20,
+		"InDetail": 0,
+		"Name": "UI.Function.RedeemCode",
+		"Sort": 0
+	},
+	{
+		"Comment": "日常副本(资源本，起航底栏入口；原用 20，11-19 主线 20 给了兑换码，改 21；解锁临时清空（本人 11-16：先不上锁）；原值=注册满2天 EventType37 Num2 + 通关 2014 EventType3 Cond1 2014 Num1)",
+		"ConstName": "FunctionIdResDungeon",
+		"ID": 21,
+		"InDetail": 0,
+		"Name": "UI.Function.ResDungeon",
+		"Sort": 0,
+		"URL": "ResDungeonWindow"
+	}
+]

@@ -1,0 +1,1481 @@
+[
+	{
+		"Comment": "2.完成主线第一章",
+		"FinishEvent": {
+			"Cond1": 2014,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 1001,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 2,
+		"TaskDes": "UI.Achievement.Des.1001",
+		"TaskTitle": "UI.Achievement.Title.1001",
+		"Type": 1,
+		"URL": "StageWindow"
+	},
+	{
+		"Comment": "57.完成主线第二章",
+		"FinishEvent": {
+			"Cond1": 3017,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 1002,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 57,
+		"TaskDes": "UI.Achievement.Des.1002",
+		"TaskTitle": "UI.Achievement.Title.1002",
+		"Type": 1,
+		"URL": "StageWindow"
+	},
+	{
+		"Comment": "4.完成“深渊秘境”第一部分",
+		"FinishEvent": {
+			"Cond1": 100110,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 1003,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 4,
+		"TaskDes": "UI.Achievement.Des.1003",
+		"TaskTitle": "UI.Achievement.Title.1003",
+		"Type": 1,
+		"URL": "AbyssTowerSelectWindow"
+	},
+	{
+		"Comment": "4.完成“深渊秘境”第二部分（需求表写「不要了」，先关闭）",
+		"FinishEvent": {
+			"Cond1": 100210,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 1004,
+		"Open": 0,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 4,
+		"TaskDes": "UI.Achievement.Des.1004",
+		"TaskTitle": "UI.Achievement.Title.1004",
+		"Type": 1,
+		"URL": "AbyssTowerSelectWindow"
+	},
+	{
+		"Comment": "5.完成任意关卡10次",
+		"FinishEvent": {
+			"EventType": 1017,
+			"Num": 10
+		},
+		"ID": 1005,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 5,
+		"TaskDes": "UI.Achievement.Des.1005",
+		"TaskTitle": "UI.Achievement.Title.1005",
+		"Type": 1,
+		"URL": "StageWindow"
+	},
+	{
+		"Comment": "6.完成任意关卡50次",
+		"FinishEvent": {
+			"EventType": 1017,
+			"Num": 50
+		},
+		"ID": 1006,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 6,
+		"TaskDes": "UI.Achievement.Des.1006",
+		"TaskTitle": "UI.Achievement.Title.1006",
+		"Type": 1,
+		"URL": "StageWindow"
+	},
+	{
+		"Comment": "7.完成任意关卡100次",
+		"FinishEvent": {
+			"EventType": 1017,
+			"Num": 100
+		},
+		"ID": 1007,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 7,
+		"TaskDes": "UI.Achievement.Des.1007",
+		"TaskTitle": "UI.Achievement.Title.1007",
+		"Type": 1,
+		"URL": "StageWindow"
+	},
+	{
+		"Comment": "8.拥有10名失序者伙伴",
+		"FinishEvent": {
+			"Cond1": 1,
+			"EventType": 12,
+			"Num": 10
+		},
+		"ID": 2008,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 8,
+		"TaskDes": "UI.Achievement.Des.2008",
+		"TaskTitle": "UI.Achievement.Title.2008",
+		"Type": 2,
+		"URL": "GachaWindow"
+	},
+	{
+		"Comment": "9.拥有15名失序者伙伴",
+		"FinishEvent": {
+			"Cond1": 1,
+			"EventType": 12,
+			"Num": 15
+		},
+		"ID": 2009,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 9,
+		"TaskDes": "UI.Achievement.Des.2009",
+		"TaskTitle": "UI.Achievement.Title.2009",
+		"Type": 2,
+		"URL": "GachaWindow"
+	},
+	{
+		"Comment": "10.拥有20名失序者伙伴",
+		"FinishEvent": {
+			"Cond1": 1,
+			"EventType": 12,
+			"Num": 20
+		},
+		"ID": 2010,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 10,
+		"TaskDes": "UI.Achievement.Des.2010",
+		"TaskTitle": "UI.Achievement.Title.2010",
+		"Type": 2,
+		"URL": "GachaWindow"
+	},
+	{
+		"Comment": "11.拥有10个汐痕",
+		"FinishEvent": {
+			"EventType": 1018,
+			"Num": 10
+		},
+		"ID": 2011,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 11,
+		"TaskDes": "UI.Achievement.Des.2011",
+		"TaskTitle": "UI.Achievement.Title.2011",
+		"Type": 2,
+		"URL": "GachaWindow"
+	},
+	{
+		"Comment": "12.拥有15个汐痕",
+		"FinishEvent": {
+			"EventType": 1018,
+			"Num": 15
+		},
+		"ID": 2012,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 12,
+		"TaskDes": "UI.Achievement.Des.2012",
+		"TaskTitle": "UI.Achievement.Title.2012",
+		"Type": 2,
+		"URL": "GachaWindow"
+	},
+	{
+		"Comment": "13.拥有20个汐痕",
+		"FinishEvent": {
+			"EventType": 1018,
+			"Num": 20
+		},
+		"ID": 2013,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 13,
+		"TaskDes": "UI.Achievement.Des.2013",
+		"TaskTitle": "UI.Achievement.Title.2013",
+		"Type": 2,
+		"URL": "GachaWindow"
+	},
+	{
+		"Comment": "14.累计联络100次",
+		"FinishEvent": {
+			"EventType": 1019,
+			"Num": 100
+		},
+		"ID": 2014,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 14,
+		"TaskDes": "UI.Achievement.Des.2014",
+		"TaskTitle": "UI.Achievement.Title.2014",
+		"Type": 2,
+		"URL": "GachaWindow"
+	},
+	{
+		"Comment": "15.和任意伙伴自由聊天共10句",
+		"FinishEvent": {
+			"EventType": 1020,
+			"Num": 10
+		},
+		"ID": 3015,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 15,
+		"TaskDes": "UI.Achievement.Des.3015",
+		"TaskTitle": "UI.Achievement.Title.3015",
+		"Type": 3
+	},
+	{
+		"Comment": "16.和任意伙伴自由聊天共50句",
+		"FinishEvent": {
+			"EventType": 1020,
+			"Num": 50
+		},
+		"ID": 3016,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 16,
+		"TaskDes": "UI.Achievement.Des.3016",
+		"TaskTitle": "UI.Achievement.Title.3016",
+		"Type": 3
+	},
+	{
+		"Comment": "17.和任意伙伴自由聊天共200句",
+		"FinishEvent": {
+			"EventType": 1020,
+			"Num": 200
+		},
+		"ID": 3017,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 17,
+		"TaskDes": "UI.Achievement.Des.3017",
+		"TaskTitle": "UI.Achievement.Title.3017",
+		"Type": 3
+	},
+	{
+		"Comment": "18.向伙伴送出任意礼物10次",
+		"FinishEvent": {
+			"EventType": 1021,
+			"Num": 10
+		},
+		"ID": 3018,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 18,
+		"TaskDes": "UI.Achievement.Des.3018",
+		"TaskTitle": "UI.Achievement.Title.3018",
+		"Type": 3
+	},
+	{
+		"Comment": "19.向伙伴送出任意礼物50次",
+		"FinishEvent": {
+			"EventType": 1021,
+			"Num": 50
+		},
+		"ID": 3019,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 19,
+		"TaskDes": "UI.Achievement.Des.3019",
+		"TaskTitle": "UI.Achievement.Title.3019",
+		"Type": 3
+	},
+	{
+		"Comment": "20.向伙伴送出任意礼物200次",
+		"FinishEvent": {
+			"EventType": 1021,
+			"Num": 200
+		},
+		"ID": 3020,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 20,
+		"TaskDes": "UI.Achievement.Des.3020",
+		"TaskTitle": "UI.Achievement.Title.3020",
+		"Type": 3
+	},
+	{
+		"Comment": "21.和任意1名伙伴好感达到3级",
+		"FinishEvent": {
+			"Cond1": 3,
+			"EventType": 26,
+			"Num": 1
+		},
+		"ID": 3021,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 21,
+		"TaskDes": "UI.Achievement.Des.3021",
+		"TaskTitle": "UI.Achievement.Title.3021",
+		"Type": 3
+	},
+	{
+		"Comment": "22.和任意5名伙伴好感达到3级",
+		"FinishEvent": {
+			"Cond1": 3,
+			"EventType": 26,
+			"Num": 5
+		},
+		"ID": 3022,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 22,
+		"TaskDes": "UI.Achievement.Des.3022",
+		"TaskTitle": "UI.Achievement.Title.3022",
+		"Type": 3
+	},
+	{
+		"Comment": "23.和任意10名伙伴好感达到3级",
+		"FinishEvent": {
+			"Cond1": 3,
+			"EventType": 26,
+			"Num": 10
+		},
+		"ID": 3023,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 23,
+		"TaskDes": "UI.Achievement.Des.3023",
+		"TaskTitle": "UI.Achievement.Title.3023",
+		"Type": 3
+	},
+	{
+		"Comment": "24.和任意1名伙伴好感达到满级",
+		"FinishEvent": {
+			"Cond1": 7,
+			"EventType": 26,
+			"Num": 1
+		},
+		"ID": 3024,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 24,
+		"TaskDes": "UI.Achievement.Des.3024",
+		"TaskTitle": "UI.Achievement.Title.3024",
+		"Type": 3
+	},
+	{
+		"Comment": "25.和任意5名伙伴好感达到满级",
+		"FinishEvent": {
+			"Cond1": 7,
+			"EventType": 26,
+			"Num": 5
+		},
+		"ID": 3025,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 25,
+		"TaskDes": "UI.Achievement.Des.3025",
+		"TaskTitle": "UI.Achievement.Title.3025",
+		"Type": 3
+	},
+	{
+		"Comment": "26.和任意10名伙伴好感达到满级",
+		"FinishEvent": {
+			"Cond1": 7,
+			"EventType": 26,
+			"Num": 10
+		},
+		"ID": 3026,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 26,
+		"TaskDes": "UI.Achievement.Des.3026",
+		"TaskTitle": "UI.Achievement.Title.3026",
+		"Type": 3
+	},
+	{
+		"Comment": "27.和任意1名伙伴约会",
+		"FinishEvent": {
+			"EventType": 1022,
+			"Num": 1
+		},
+		"ID": 3027,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 27,
+		"TaskDes": "UI.Achievement.Des.3027",
+		"TaskTitle": "UI.Achievement.Title.3027",
+		"Type": 3
+	},
+	{
+		"Comment": "28.和任意5名伙伴约会",
+		"FinishEvent": {
+			"EventType": 1022,
+			"Num": 5
+		},
+		"ID": 3028,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 28,
+		"TaskDes": "UI.Achievement.Des.3028",
+		"TaskTitle": "UI.Achievement.Title.3028",
+		"Type": 3
+	},
+	{
+		"Comment": "29.和任意10名伙伴约会",
+		"FinishEvent": {
+			"EventType": 1022,
+			"Num": 10
+		},
+		"ID": 3029,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 29,
+		"TaskDes": "UI.Achievement.Des.3029",
+		"TaskTitle": "UI.Achievement.Title.3029",
+		"Type": 3
+	},
+	{
+		"Comment": "30.和任意1名伙伴约会5次",
+		"FinishEvent": {
+			"EventType": 1023,
+			"Num": 5
+		},
+		"ID": 3030,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 30,
+		"TaskDes": "UI.Achievement.Des.3030",
+		"TaskTitle": "UI.Achievement.Title.3030",
+		"Type": 3
+	},
+	{
+		"Comment": "31.和任意1名伙伴约会10次",
+		"FinishEvent": {
+			"EventType": 1023,
+			"Num": 10
+		},
+		"ID": 3031,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 31,
+		"TaskDes": "UI.Achievement.Des.3031",
+		"TaskTitle": "UI.Achievement.Title.3031",
+		"Type": 3
+	},
+	{
+		"Comment": "32.使用1次聊天道具",
+		"FinishEvent": {
+			"Cond1": 10,
+			"EventType": 1024,
+			"Num": 1
+		},
+		"ID": 3032,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 32,
+		"TaskDes": "UI.Achievement.Des.3032",
+		"TaskTitle": "UI.Achievement.Title.3032",
+		"Type": 3
+	},
+	{
+		"Comment": "33.使用10次聊天道具",
+		"FinishEvent": {
+			"Cond1": 10,
+			"EventType": 1024,
+			"Num": 10
+		},
+		"ID": 3033,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 33,
+		"TaskDes": "UI.Achievement.Des.3033",
+		"TaskTitle": "UI.Achievement.Title.3033",
+		"Type": 3
+	},
+	{
+		"Comment": "34.使用50次聊天道具",
+		"FinishEvent": {
+			"Cond1": 10,
+			"EventType": 1024,
+			"Num": 50
+		},
+		"ID": 3034,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 34,
+		"TaskDes": "UI.Achievement.Des.3034",
+		"TaskTitle": "UI.Achievement.Title.3034",
+		"Type": 3
+	},
+	{
+		"Comment": "35.任意1名伙伴完成1次超序",
+		"FinishEvent": {
+			"Cond1": 2,
+			"EventType": 14,
+			"Num": 1
+		},
+		"ID": 4035,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 35,
+		"TaskDes": "UI.Achievement.Des.4035",
+		"TaskTitle": "UI.Achievement.Title.4035",
+		"Type": 4,
+		"URL": "HeroListWindow"
+	},
+	{
+		"Comment": "36.任意1名伙伴达到满级",
+		"FinishEvent": {
+			"Cond1": 100,
+			"EventType": 12,
+			"Num": 1
+		},
+		"ID": 4036,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 36,
+		"TaskDes": "UI.Achievement.Des.4036",
+		"TaskTitle": "UI.Achievement.Title.4036",
+		"Type": 4,
+		"URL": "HeroListWindow"
+	},
+	{
+		"Comment": "37.任意5名伙伴达到满级",
+		"FinishEvent": {
+			"Cond1": 100,
+			"EventType": 12,
+			"Num": 5
+		},
+		"ID": 4037,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 37,
+		"TaskDes": "UI.Achievement.Des.4037",
+		"TaskTitle": "UI.Achievement.Title.4037",
+		"Type": 4,
+		"URL": "HeroListWindow"
+	},
+	{
+		"Comment": "38.任意10名伙伴达到满级",
+		"FinishEvent": {
+			"Cond1": 100,
+			"EventType": 12,
+			"Num": 10
+		},
+		"ID": 4038,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 38,
+		"TaskDes": "UI.Achievement.Des.4038",
+		"TaskTitle": "UI.Achievement.Title.4038",
+		"Type": 4,
+		"URL": "HeroListWindow"
+	},
+	{
+		"Comment": "39.任意1名伙伴完成所有天赋强化",
+		"FinishEvent": {
+			"EventType": 1025,
+			"Num": 1
+		},
+		"ID": 4039,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 39,
+		"TaskDes": "UI.Achievement.Des.4039",
+		"TaskTitle": "UI.Achievement.Title.4039",
+		"Type": 4,
+		"URL": "HeroListWindow"
+	},
+	{
+		"Comment": "40.任意5名伙伴完成所有天赋强化",
+		"FinishEvent": {
+			"EventType": 1025,
+			"Num": 5
+		},
+		"ID": 4040,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 40,
+		"TaskDes": "UI.Achievement.Des.4040",
+		"TaskTitle": "UI.Achievement.Title.4040",
+		"Type": 4,
+		"URL": "HeroListWindow"
+	},
+	{
+		"Comment": "41.任意10名伙伴完成所有天赋强化",
+		"FinishEvent": {
+			"EventType": 1025,
+			"Num": 10
+		},
+		"ID": 4041,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 41,
+		"TaskDes": "UI.Achievement.Des.4041",
+		"TaskTitle": "UI.Achievement.Title.4041",
+		"Type": 4,
+		"URL": "HeroListWindow"
+	},
+	{
+		"Comment": "42.任意1名五星伙伴完成所有重构",
+		"FinishEvent": {
+			"Cond1": 5,
+			"Cond2": [
+				5
+			],
+			"EventType": 1026,
+			"Num": 1
+		},
+		"ID": 4042,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 42,
+		"TaskDes": "UI.Achievement.Des.4042",
+		"TaskTitle": "UI.Achievement.Title.4042",
+		"Type": 4,
+		"URL": "HeroListWindow"
+	},
+	{
+		"Comment": "43.拥有50件装备",
+		"FinishEvent": {
+			"EventType": 1027,
+			"Num": 50
+		},
+		"ID": 4043,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 43,
+		"TaskDes": "UI.Achievement.Des.4043",
+		"TaskTitle": "UI.Achievement.Title.4043",
+		"Type": 4
+	},
+	{
+		"Comment": "44.拥有100件装备",
+		"FinishEvent": {
+			"EventType": 1027,
+			"Num": 100
+		},
+		"ID": 4044,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 44,
+		"TaskDes": "UI.Achievement.Des.4044",
+		"TaskTitle": "UI.Achievement.Title.4044",
+		"Type": 4
+	},
+	{
+		"Comment": "45.拥有200件装备",
+		"FinishEvent": {
+			"EventType": 1027,
+			"Num": 200
+		},
+		"ID": 4045,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 45,
+		"TaskDes": "UI.Achievement.Des.4045",
+		"TaskTitle": "UI.Achievement.Title.4045",
+		"Type": 4
+	},
+	{
+		"Comment": "46.拥有10件满级装备",
+		"FinishEvent": {
+			"Cond2": [
+				1
+			],
+			"EventType": 1027,
+			"Num": 10
+		},
+		"ID": 4046,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 46,
+		"TaskDes": "UI.Achievement.Des.4046",
+		"TaskTitle": "UI.Achievement.Title.4046",
+		"Type": 4
+	},
+	{
+		"Comment": "47.拥有20件满级装备",
+		"FinishEvent": {
+			"Cond2": [
+				1
+			],
+			"EventType": 1027,
+			"Num": 20
+		},
+		"ID": 4047,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 47,
+		"TaskDes": "UI.Achievement.Des.4047",
+		"TaskTitle": "UI.Achievement.Title.4047",
+		"Type": 4
+	},
+	{
+		"Comment": "48.拥有50件满级装备",
+		"FinishEvent": {
+			"Cond2": [
+				1
+			],
+			"EventType": 1027,
+			"Num": 50
+		},
+		"ID": 4048,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 48,
+		"TaskDes": "UI.Achievement.Des.4048",
+		"TaskTitle": "UI.Achievement.Title.4048",
+		"Type": 4
+	},
+	{
+		"Comment": "49.拥有1个满级套装",
+		"FinishEvent": {
+			"EventType": 1028,
+			"Num": 1
+		},
+		"ID": 4049,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 49,
+		"TaskDes": "UI.Achievement.Des.4049",
+		"TaskTitle": "UI.Achievement.Title.4049",
+		"Type": 4
+	},
+	{
+		"Comment": "50.拥有1件红色装备",
+		"FinishEvent": {
+			"Cond1": 6,
+			"EventType": 1027,
+			"Num": 1
+		},
+		"ID": 4050,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 50,
+		"TaskDes": "UI.Achievement.Des.4050",
+		"TaskTitle": "UI.Achievement.Title.4050",
+		"Type": 4
+	},
+	{
+		"Comment": "51.拥有5件红色装备",
+		"FinishEvent": {
+			"Cond1": 6,
+			"EventType": 1027,
+			"Num": 5
+		},
+		"ID": 4051,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 51,
+		"TaskDes": "UI.Achievement.Des.4051",
+		"TaskTitle": "UI.Achievement.Title.4051",
+		"Type": 4
+	},
+	{
+		"Comment": "52.拥有10件红色装备",
+		"FinishEvent": {
+			"Cond1": 6,
+			"EventType": 1027,
+			"Num": 10
+		},
+		"ID": 4052,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 52,
+		"TaskDes": "UI.Achievement.Des.4052",
+		"TaskTitle": "UI.Achievement.Title.4052",
+		"Type": 4
+	},
+	{
+		"Comment": "1.完成序章",
+		"FinishEvent": {
+			"Cond1": 1009,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 1071,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 1,
+		"TaskDes": "UI.Achievement.Des.1071",
+		"TaskTitle": "UI.Achievement.Title.1071",
+		"Type": 1,
+		"URL": "StageWindow"
+	},
+	{
+		"Comment": "58.完成主线第三章",
+		"FinishEvent": {
+			"Cond1": 4021,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 1058,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 58,
+		"TaskDes": "UI.Achievement.Des.1058",
+		"TaskTitle": "UI.Achievement.Title.1058",
+		"Type": 1,
+		"URL": "StageWindow"
+	},
+	{
+		"Comment": "64.在舱内实况探班并获取好感1次",
+		"FinishEvent": {
+			"EventType": 1031,
+			"Num": 1
+		},
+		"ID": 3064,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 64,
+		"TaskDes": "UI.Achievement.Des.3064",
+		"TaskTitle": "UI.Achievement.Title.3064",
+		"Type": 3,
+		"URL": "@Dormitory"
+	},
+	{
+		"Comment": "65.在舱内实况探班并获取好感10次",
+		"FinishEvent": {
+			"EventType": 1031,
+			"Num": 10
+		},
+		"ID": 3065,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 65,
+		"TaskDes": "UI.Achievement.Des.3065",
+		"TaskTitle": "UI.Achievement.Title.3065",
+		"Type": 3,
+		"URL": "@Dormitory"
+	},
+	{
+		"Comment": "66.在舱内实况探班并获取好感50次",
+		"FinishEvent": {
+			"EventType": 1031,
+			"Num": 50
+		},
+		"ID": 3066,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 66,
+		"TaskDes": "UI.Achievement.Des.3066",
+		"TaskTitle": "UI.Achievement.Title.3066",
+		"Type": 3,
+		"URL": "@Dormitory"
+	},
+	{
+		"Comment": "67.累计赚取100,000贝里",
+		"FinishEvent": {
+			"Cond1": 5,
+			"EventType": 6,
+			"Num": 100000
+		},
+		"ID": 1067,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 67,
+		"TaskDes": "UI.Achievement.Des.1067",
+		"TaskTitle": "UI.Achievement.Title.1067",
+		"Type": 1
+	},
+	{
+		"Comment": "68.累计赚取300,000贝里",
+		"FinishEvent": {
+			"Cond1": 5,
+			"EventType": 6,
+			"Num": 300000
+		},
+		"ID": 1068,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 68,
+		"TaskDes": "UI.Achievement.Des.1068",
+		"TaskTitle": "UI.Achievement.Title.1068",
+		"Type": 1
+	},
+	{
+		"Comment": "69.累计赚取500,000贝里",
+		"FinishEvent": {
+			"Cond1": 5,
+			"EventType": 6,
+			"Num": 500000
+		},
+		"ID": 1069,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 69,
+		"TaskDes": "UI.Achievement.Des.1069",
+		"TaskTitle": "UI.Achievement.Title.1069",
+		"Type": 1
+	},
+	{
+		"Comment": "70.累计赚取1,000,000贝里",
+		"FinishEvent": {
+			"Cond1": 5,
+			"EventType": 6,
+			"Num": 1000000
+		},
+		"ID": 1070,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 70,
+		"TaskDes": "UI.Achievement.Des.1070",
+		"TaskTitle": "UI.Achievement.Title.1070",
+		"Type": 1
+	},
+	{
+		"Comment": "53.满星完成“深渊秘境”第一部分",
+		"FinishEvent": {
+			"Cond1": 1001,
+			"EventType": 1047,
+			"Num": 30
+		},
+		"ID": 1053,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 53,
+		"TaskDes": "UI.Achievement.Des.1053",
+		"TaskTitle": "UI.Achievement.Title.1053",
+		"Type": 1,
+		"URL": "AbyssTowerSelectWindow"
+	},
+	{
+		"Comment": "54.通关所有金币副本",
+		"FinishEvent": {
+			"Cond1": 2001,
+			"EventType": 1048,
+			"Num": 1
+		},
+		"ID": 1054,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 54,
+		"TaskDes": "UI.Achievement.Des.1054",
+		"TaskTitle": "UI.Achievement.Title.1054",
+		"Type": 1,
+		"URL": "@ResDungeon"
+	},
+	{
+		"Comment": "55.通关所有升级材料副本",
+		"FinishEvent": {
+			"Cond1": 2002,
+			"EventType": 1048,
+			"Num": 1
+		},
+		"ID": 1055,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 55,
+		"TaskDes": "UI.Achievement.Des.1055",
+		"TaskTitle": "UI.Achievement.Title.1055",
+		"Type": 1,
+		"URL": "@ResDungeon"
+	},
+	{
+		"Comment": "56.通关所有天赋材料副本",
+		"FinishEvent": {
+			"Cond1": 2004,
+			"EventType": 1048,
+			"Num": 1
+		},
+		"ID": 1056,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 56,
+		"TaskDes": "UI.Achievement.Des.1056",
+		"TaskTitle": "UI.Achievement.Title.1056",
+		"Type": 1,
+		"URL": "@ResDungeon"
+	},
+	{
+		"Comment": "59.完成所有“新航导向”任务",
+		"FinishEvent": {
+			"EventType": 1045,
+			"Num": 1
+		},
+		"ID": 1059,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 59,
+		"TaskDes": "UI.Achievement.Des.1059",
+		"TaskTitle": "UI.Achievement.Title.1059",
+		"Type": 1,
+		"URL": "DailyAchieveView?value=2"
+	},
+	{
+		"Comment": "60.累计5天完成所有日常任务",
+		"FinishEvent": {
+			"EventType": 1044,
+			"Num": 5
+		},
+		"ID": 1060,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 60,
+		"TaskDes": "UI.Achievement.Des.1060",
+		"TaskTitle": "UI.Achievement.Title.1060",
+		"Type": 1,
+		"URL": "DailyAchieveView?value=1"
+	},
+	{
+		"Comment": "61.完成10个成就",
+		"FinishEvent": {
+			"EventType": 1046,
+			"Num": 10
+		},
+		"ID": 1061,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 61,
+		"TaskDes": "UI.Achievement.Des.1061",
+		"TaskTitle": "UI.Achievement.Title.1061",
+		"Type": 1
+	},
+	{
+		"Comment": "62.完成30个成就",
+		"FinishEvent": {
+			"EventType": 1046,
+			"Num": 30
+		},
+		"ID": 1062,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 62,
+		"TaskDes": "UI.Achievement.Des.1062",
+		"TaskTitle": "UI.Achievement.Title.1062",
+		"Type": 1
+	},
+	{
+		"Comment": "63.完成50个成就",
+		"FinishEvent": {
+			"EventType": 1046,
+			"Num": 50
+		},
+		"ID": 1063,
+		"Open": 1,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Sort": 63,
+		"TaskDes": "UI.Achievement.Des.1063",
+		"TaskTitle": "UI.Achievement.Title.1063",
+		"Type": 1
+	}
+]

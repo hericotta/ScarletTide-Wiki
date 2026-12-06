@@ -1,0 +1,56 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+
+const ROOT = process.cwd();
+const read = (file) => JSON.parse(fs.readFileSync(path.join(ROOT, file), 'utf8'));
+
+const localization = read('data/normalized/localization.json');
+const meta = read('data/normalized/meta.json');
+const items = read('data/normalized/items.json');
+const zh = read('data/source/StringCn_zh-Hans.textmap.json');
+
+const vi = localization.vi;
+const sources = localization.viSources;
+const stats = meta.localization.vi;
+
+test('Crowdin remains the primary direct translation source', () => {
+  assert.equal(stats.sourceCounts.crowdin, 1164);
+  assert.equal(stats.crowdinUsableKeys, 1164);
+  assert.equal(stats.conflicts, 4);
+  assert.equal(stats.sourceMismatches, 4);
+});
+
+test('secondary and exact-reuse layers are additive, not overwriting Crowdin', () => {
+  assert.ok(stats.sourceCounts.secondary > 0);
+  assert.ok(stats.sourceCounts['reuse-crowdin'] > 0);
+  assert.equal(stats.usableKeys, 1164 + stats.sourceCounts.secondary + stats.sourceCounts['reuse-crowdin']);
+  assert.equal(Object.keys(vi).length, stats.usableKeys);
+});
+
+test('every translated key has a known provenance source', () => {
+  const allowed = new Set(['crowdin', 'secondary', 'reuse-crowdin', 'reuse-secondary']);
+  assert.equal(Object.keys(sources).length, Object.keys(vi).length);
+  for (const [key, source] of Object.entries(sources)) {
+    assert.ok(allowed.has(source), `unknown translation source ${source} for ${key}`);
+    assert.ok(Object.hasOwn(vi, key), `source without translation for ${key}`);
+    assert.ok(String(vi[key]).trim().length > 0, `empty translation for ${key}`);
+  }
+});
+
+test('untranslated text is not replaced with a copy of Chinese', () => {
+  for (const [key, target] of Object.entries(vi)) {
+    assert.notEqual(target, zh[key], `untranslated Chinese was stored as VI for ${key}`);
+  }
+});
+
+test('item catalog uses direct secondary translations when available', () => {
+  assert.equal(items.filter((item) => item.name?.vi).length, 382);
+  assert.equal(items.filter((item) => item.description?.vi).length, 356);
+  const sample = items.find((item) => item.id === '200001');
+  assert.equal(sample.name.vi, 'Nguồn Đồng Cơ Bản');
+  assert.equal(sample.name.viSource, 'secondary');
+  assert.equal(sample.name.zh, '基础铜源');
+  assert.equal(sample.name.en, 'Basic Copper Source');
+});

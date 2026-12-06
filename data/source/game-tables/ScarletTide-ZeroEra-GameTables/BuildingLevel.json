@@ -1,0 +1,1024 @@
+[
+	{
+		"BuildingID": 1,
+		"Comment": "主城等级0",
+		"GatherUpgradeExperience": 100,
+		"ID": 1000,
+		"Level": 0,
+		"ManNumber": 0,
+		"Time": 5,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 1,
+		"Comment": "主城等级1",
+		"GatherUpgradeExperience": 100,
+		"ID": 1001,
+		"Level": 1,
+		"ManNumber": 5,
+		"Time": 70,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 1
+			},
+			{
+				"Cond1": 1006,
+				"EventType": 3,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 1,
+		"Comment": "主城等级2",
+		"GatherUpgradeExperience": 100,
+		"ID": 1002,
+		"Level": 2,
+		"ManNumber": 6,
+		"Time": 90,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 2
+			},
+			{
+				"Cond1": 2001,
+				"EventType": 3,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 1,
+		"Comment": "主城等级3",
+		"GatherUpgradeExperience": 100,
+		"ID": 1003,
+		"Level": 3,
+		"ManNumber": 7,
+		"Time": 110,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 3
+			},
+			{
+				"Cond1": 2003,
+				"EventType": 3,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 1,
+		"Comment": "主城等级4",
+		"GatherUpgradeExperience": 100,
+		"ID": 1004,
+		"Level": 4,
+		"ManNumber": 8,
+		"Time": 130,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 4
+			},
+			{
+				"Cond1": 2006,
+				"EventType": 3,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 1,
+		"Comment": "主城等级5",
+		"GatherUpgradeExperience": 100,
+		"ID": 1005,
+		"Level": 5,
+		"ManNumber": 8,
+		"Time": 150,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 5
+			},
+			{
+				"Cond1": 2009,
+				"EventType": 3,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 1,
+		"Comment": "主城等级6",
+		"GatherUpgradeExperience": 100,
+		"ID": 1006,
+		"Level": 6,
+		"ManNumber": 8,
+		"Time": 180,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 2,
+		"Comment": "伐木场等级0",
+		"GatherUpgradeExperience": 100,
+		"ID": 2000,
+		"Level": 0,
+		"ManNumber": 0,
+		"Time": 50,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 2,
+		"Comment": "伐木场等级1",
+		"GatherUpgradeExperience": 100,
+		"ID": 2001,
+		"Level": 1,
+		"ManNumber": 1,
+		"Time": 50,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 2
+			},
+			{
+				"Cond1": 2,
+				"EventType": 2,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 2,
+		"Comment": "伐木场等级2",
+		"GatherUpgradeExperience": 100,
+		"ID": 2002,
+		"Level": 2,
+		"ManNumber": 1,
+		"Time": 70,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 3
+			},
+			{
+				"Cond1": 2,
+				"EventType": 2,
+				"Num": 2
+			}
+		]
+	},
+	{
+		"BuildingID": 2,
+		"Comment": "伐木场等级3",
+		"GatherUpgradeExperience": 100,
+		"ID": 2003,
+		"Level": 3,
+		"ManNumber": 1,
+		"Time": 90,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 4
+			},
+			{
+				"Cond1": 2,
+				"EventType": 2,
+				"Num": 3
+			}
+		]
+	},
+	{
+		"BuildingID": 2,
+		"Comment": "伐木场等级4",
+		"GatherUpgradeExperience": 100,
+		"ID": 2004,
+		"Level": 4,
+		"ManNumber": 1,
+		"Time": 110,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 3,
+		"Comment": "防具店等级0",
+		"CookAmount": 4,
+		"GatherUpgradeExperience": 100,
+		"ID": 3000,
+		"Level": 0,
+		"Time": 50,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 2
+			}
+		]
+	},
+	{
+		"BuildingID": 3,
+		"Comment": "防具店等级1",
+		"CookAmount": 4,
+		"GatherUpgradeExperience": 100,
+		"ID": 3001,
+		"Level": 1,
+		"Time": 50,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 3
+			},
+			{
+				"Cond1": 3,
+				"EventType": 2,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 3,
+		"Comment": "防具店等级2",
+		"CookAmount": 5,
+		"GatherUpgradeExperience": 100,
+		"ID": 3002,
+		"Level": 2,
+		"Time": 70,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 5
+			},
+			{
+				"Cond1": 3,
+				"EventType": 2,
+				"Num": 2
+			}
+		]
+	},
+	{
+		"BuildingID": 3,
+		"Comment": "防具店等级3",
+		"CookAmount": 6,
+		"GatherUpgradeExperience": 100,
+		"ID": 3003,
+		"Level": 3,
+		"Time": 90,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 6,
+		"Comment": "医院等级0",
+		"CookAmount": 4,
+		"GatherUpgradeExperience": 100,
+		"ID": 6000,
+		"Level": 0,
+		"ManNumber": 0,
+		"Time": 50,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 6,
+		"Comment": "医院等级1",
+		"CookAmount": 4,
+		"GatherUpgradeExperience": 100,
+		"ID": 6001,
+		"Level": 1,
+		"ManNumber": 1,
+		"Time": 70,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 3
+			},
+			{
+				"Cond1": 6,
+				"EventType": 2,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 6,
+		"Comment": "医院等级2",
+		"CookAmount": 5,
+		"GatherUpgradeExperience": 100,
+		"ID": 6002,
+		"Level": 2,
+		"ManNumber": 1,
+		"Time": 90,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 5
+			},
+			{
+				"Cond1": 6,
+				"EventType": 2,
+				"Num": 2
+			}
+		]
+	},
+	{
+		"BuildingID": 6,
+		"Comment": "医院等级3",
+		"CookAmount": 6,
+		"GatherUpgradeExperience": 100,
+		"ID": 6003,
+		"Level": 3,
+		"ManNumber": 1,
+		"Time": 110,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 8,
+		"Comment": "饰品店等级0",
+		"CookAmount": 4,
+		"GatherUpgradeExperience": 100,
+		"ID": 8000,
+		"Level": 0,
+		"Time": 50,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 6
+			}
+		]
+	},
+	{
+		"BuildingID": 8,
+		"Comment": "饰品店等级1",
+		"CookAmount": 4,
+		"GatherUpgradeExperience": 100,
+		"ID": 8001,
+		"Level": 1,
+		"Time": 50,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 7
+			},
+			{
+				"Cond1": 8,
+				"EventType": 2,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 8,
+		"Comment": "饰品店等级2",
+		"CookAmount": 5,
+		"GatherUpgradeExperience": 100,
+		"ID": 8002,
+		"Level": 2,
+		"Time": 70,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 9
+			},
+			{
+				"Cond1": 8,
+				"EventType": 2,
+				"Num": 2
+			}
+		]
+	},
+	{
+		"BuildingID": 8,
+		"Comment": "饰品店等级3",
+		"CookAmount": 6,
+		"GatherUpgradeExperience": 100,
+		"ID": 8003,
+		"Level": 3,
+		"Time": 90,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 9,
+		"Comment": "强化所等级0",
+		"GatherUpgradeExperience": 100,
+		"ID": 9000,
+		"Level": 0,
+		"Time": 50,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 6
+			}
+		]
+	},
+	{
+		"BuildingID": 9,
+		"Comment": "强化所等级1",
+		"GatherUpgradeExperience": 100,
+		"ID": 9001,
+		"Level": 1,
+		"Time": 50,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 7
+			},
+			{
+				"Cond1": 9,
+				"EventType": 2,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 9,
+		"Comment": "强化所等级2",
+		"GatherUpgradeExperience": 100,
+		"ID": 9002,
+		"Level": 2,
+		"Time": 70,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 9
+			},
+			{
+				"Cond1": 9,
+				"EventType": 2,
+				"Num": 2
+			}
+		]
+	},
+	{
+		"BuildingID": 9,
+		"Comment": "强化所等级3",
+		"GatherUpgradeExperience": 100,
+		"ID": 9003,
+		"Level": 3,
+		"Time": 90,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 10,
+		"Comment": "农田等级0",
+		"GatherUpgradeExperience": 100,
+		"ID": 10000,
+		"Level": 0,
+		"ManNumber": 0,
+		"Time": 50,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 1
+			},
+			{
+				"Cond1": 1004,
+				"EventType": 3,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 10,
+		"Comment": "农田等级1",
+		"GatherUpgradeExperience": 100,
+		"ID": 10001,
+		"Level": 1,
+		"ManNumber": 1,
+		"Time": 75,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 3
+			},
+			{
+				"Cond1": 10,
+				"EventType": 2,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 10,
+		"Comment": "农田等级2",
+		"GatherUpgradeExperience": 100,
+		"ID": 10002,
+		"Level": 2,
+		"ManNumber": 1,
+		"Time": 100,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 5
+			},
+			{
+				"Cond1": 10,
+				"EventType": 2,
+				"Num": 2
+			}
+		]
+	},
+	{
+		"BuildingID": 10,
+		"Comment": "农田等级3",
+		"GatherUpgradeExperience": 100,
+		"ID": 10003,
+		"Level": 3,
+		"ManNumber": 1,
+		"Time": 125,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 7
+			},
+			{
+				"Cond1": 10,
+				"EventType": 2,
+				"Num": 3
+			}
+		]
+	},
+	{
+		"BuildingID": 10,
+		"Comment": "农田等级4",
+		"GatherUpgradeExperience": 100,
+		"ID": 10004,
+		"Level": 4,
+		"ManNumber": 1,
+		"Time": 150,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 9
+			},
+			{
+				"Cond1": 10,
+				"EventType": 2,
+				"Num": 4
+			}
+		]
+	},
+	{
+		"BuildingID": 10,
+		"Comment": "农田等级5",
+		"GatherUpgradeExperience": 100,
+		"ID": 10005,
+		"Level": 5,
+		"ManNumber": 1,
+		"Time": 200,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 11,
+		"Comment": "烹饪台等级0",
+		"CookAmount": 3,
+		"GatherUpgradeExperience": 100,
+		"ID": 11000,
+		"Level": 0,
+		"ManNumber": 0,
+		"Time": 50,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 11,
+		"Comment": "烹饪台等级1",
+		"CookAmount": 3,
+		"GatherUpgradeExperience": 100,
+		"ID": 11001,
+		"Level": 1,
+		"ManNumber": 1,
+		"Time": 75,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 3
+			},
+			{
+				"Cond1": 11,
+				"EventType": 2,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 11,
+		"Comment": "烹饪台等级2",
+		"CookAmount": 4,
+		"GatherUpgradeExperience": 100,
+		"ID": 11002,
+		"Level": 2,
+		"ManNumber": 1,
+		"Time": 100,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 5
+			},
+			{
+				"Cond1": 11,
+				"EventType": 2,
+				"Num": 2
+			}
+		]
+	},
+	{
+		"BuildingID": 11,
+		"Comment": "烹饪台等级3",
+		"CookAmount": 4,
+		"GatherUpgradeExperience": 100,
+		"ID": 11003,
+		"Level": 3,
+		"ManNumber": 1,
+		"Time": 125,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 7
+			},
+			{
+				"Cond1": 11,
+				"EventType": 2,
+				"Num": 3
+			}
+		]
+	},
+	{
+		"BuildingID": 11,
+		"Comment": "烹饪台等级4",
+		"CookAmount": 5,
+		"GatherUpgradeExperience": 100,
+		"ID": 11004,
+		"Level": 4,
+		"ManNumber": 1,
+		"Time": 150,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 8
+			},
+			{
+				"Cond1": 11,
+				"EventType": 2,
+				"Num": 4
+			}
+		]
+	},
+	{
+		"BuildingID": 11,
+		"Comment": "烹饪台等级5",
+		"CookAmount": 6,
+		"GatherUpgradeExperience": 100,
+		"ID": 11005,
+		"Level": 5,
+		"ManNumber": 1,
+		"Time": 200,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 12,
+		"Comment": "制造台等级0",
+		"CookAmount": 3,
+		"GatherUpgradeExperience": 100,
+		"ID": 12000,
+		"Level": 0,
+		"ManNumber": 0,
+		"Time": 50,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 12,
+		"Comment": "制造台等级1",
+		"CookAmount": 3,
+		"GatherUpgradeExperience": 100,
+		"ID": 12001,
+		"Level": 1,
+		"ManNumber": 1,
+		"Time": 75,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 4
+			},
+			{
+				"Cond1": 11,
+				"EventType": 2,
+				"Num": 1
+			}
+		]
+	},
+	{
+		"BuildingID": 12,
+		"Comment": "制造台等级2",
+		"CookAmount": 4,
+		"GatherUpgradeExperience": 100,
+		"ID": 12002,
+		"Level": 2,
+		"ManNumber": 1,
+		"Time": 100,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 6
+			},
+			{
+				"Cond1": 11,
+				"EventType": 2,
+				"Num": 2
+			}
+		]
+	},
+	{
+		"BuildingID": 12,
+		"Comment": "制造台等级3",
+		"CookAmount": 4,
+		"GatherUpgradeExperience": 100,
+		"ID": 12003,
+		"Level": 3,
+		"ManNumber": 1,
+		"Time": 125,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 7
+			},
+			{
+				"Cond1": 11,
+				"EventType": 2,
+				"Num": 3
+			}
+		]
+	},
+	{
+		"BuildingID": 12,
+		"Comment": "制造台等级4",
+		"CookAmount": 5,
+		"GatherUpgradeExperience": 100,
+		"ID": 12004,
+		"Level": 4,
+		"ManNumber": 1,
+		"Time": 150,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			},
+			{
+				"Cond1": 1,
+				"EventType": 2,
+				"Num": 8
+			},
+			{
+				"Cond1": 11,
+				"EventType": 2,
+				"Num": 4
+			}
+		]
+	},
+	{
+		"BuildingID": 12,
+		"Comment": "制造台等级5",
+		"CookAmount": 6,
+		"GatherUpgradeExperience": 100,
+		"ID": 12005,
+		"Level": 5,
+		"ManNumber": 1,
+		"Time": 200,
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 1
+			}
+		]
+	}
+]

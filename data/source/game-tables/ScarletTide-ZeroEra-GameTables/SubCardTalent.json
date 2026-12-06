@@ -1,0 +1,281 @@
+[
+	{
+		"BufflName": "0000_Test_Buff",
+		"Comment": "增加攻击力x",
+		"Des": "SubcardTalentDes1",
+		"ID": 101,
+		"Icon": "FangSub1",
+		"Name": "SubcardTalentName1",
+		"Type": 1
+	},
+	{
+		"BufflName": "0000_Test_Buff",
+		"Comment": "增加防御力x",
+		"Des": "SubcardTalentDes2",
+		"ID": 102,
+		"Icon": "SacadorSub1",
+		"Name": "SubcardTalentName2",
+		"Type": 2
+	},
+	{
+		"BufflName": "0000_Test_Buff",
+		"Comment": "增加治疗量x",
+		"Des": "SubcardTalentDes3",
+		"ID": 103,
+		"Icon": "SubTalent_HealUp",
+		"Name": "SubcardTalentName3",
+		"Type": 3
+	},
+	{
+		"BufflName": "0000_Test_Buff",
+		"Comment": "增加暴击率x",
+		"Des": "SubcardTalentDes4",
+		"ID": 104,
+		"Icon": "LiufengSub1",
+		"Name": "SubcardTalentName4",
+		"Type": 1
+	},
+	{
+		"BufflName": "0000_Test_Buff",
+		"Comment": "增加闪避率x",
+		"Des": "SubcardTalentDes5",
+		"ID": 105,
+		"Icon": "HemingSub1",
+		"Name": "SubcardTalentName5",
+		"Type": 2
+	},
+	{
+		"BufflName": "0000_Test_Buff",
+		"Comment": "增加命中率X",
+		"Des": "SubcardTalentDes6",
+		"ID": 106,
+		"Icon": "LaimontSub1",
+		"Name": "SubcardTalentName6",
+		"Type": 1
+	},
+	{
+		"BufflName": "0000_Test_Buff",
+		"Comment": "技能伤害增加X",
+		"Des": "SubcardTalentDes201",
+		"ID": 201,
+		"Icon": "SubTalent_SkillDmg_1",
+		"Name": "SubcardTalentName201",
+		"Type": 4
+	},
+	{
+		"BufflName": "0000_Test_Buff",
+		"Comment": "技能忽视对方x%%防御",
+		"Des": "SubcardTalentDes202",
+		"ID": 202,
+		"Icon": "SubTalent_Pierce_1",
+		"Name": "SubcardTalentName202",
+		"Type": 4
+	},
+	{
+		"BufflName": "0000_Test_Buff",
+		"Comment": "释放大招后加闪避x持续Y秒",
+		"Des": "SubcardTalentDes203",
+		"ID": 203,
+		"Icon": "SubTalent_EvaCharge_1",
+		"Name": "SubcardTalentName203",
+		"Type": 4
+	},
+	{
+		"BufflName": "0000_Test_Buff",
+		"Comment": "大招增伤x%%",
+		"Des": "SubcardTalentDes204",
+		"ID": 204,
+		"Icon": "SubTalent_UltDmg_1",
+		"Name": "SubcardTalentName204",
+		"Type": 4
+	},
+	{
+		"BufflName": "0000_Test_Buff",
+		"Comment": "闪避后回复自己血量x",
+		"Des": "SubcardTalentDes205",
+		"ID": 205,
+		"Icon": "SubTalent_EvaHeal_1",
+		"Name": "SubcardTalentName205",
+		"Type": 4
+	},
+	{
+		"BufflName": "0000_Test_Buff",
+		"Comment": "感电增强x%%",
+		"Des": "SubcardTalentDes206",
+		"ID": 206,
+		"Icon": "SubTalent_Electric_1",
+		"Name": "SubcardTalentName206",
+		"Type": 4
+	},
+	{
+		"BufflName": "0000_Test_Buff",
+		"Comment": "毒增强x%%",
+		"Des": "SubcardTalentDes207",
+		"ID": 207,
+		"Icon": "SubTalent_Nature_1",
+		"Name": "SubcardTalentName207",
+		"Type": 4
+	},
+	{
+		"BufflName": "0000_Test_Buff",
+		"Comment": "灼烧增强x%%",
+		"Des": "SubcardTalentDes208",
+		"ID": 208,
+		"Icon": "SubTalent_Fire_1",
+		"Name": "SubcardTalentName208",
+		"Type": 4
+	},
+	{
+		"BufflName": "0000_Test_Buff",
+		"Comment": "冰冻增强x%%",
+		"Des": "SubcardTalentDes209",
+		"ID": 209,
+		"Icon": "SubTalent_Frost_1",
+		"Name": "SubcardTalentName209",
+		"Type": 4
+	},
+	{
+		"BufflName": "0000_Test_Buff",
+		"Comment": "暗增强x%%",
+		"Des": "SubcardTalentDes210",
+		"ID": 210,
+		"Icon": "SubTalent_Dark_1",
+		"Name": "SubcardTalentName210",
+		"Type": 4
+	},
+	{
+		"BufflName": "0000_Test_Buff",
+		"Comment": "大招为友方也回生命x",
+		"Des": "SubcardTalentDes211",
+		"ID": 211,
+		"Icon": "SubTalent_UltLifesteal_1",
+		"Name": "SubcardTalentName211",
+		"Type": 4
+	},
+	{
+		"BufflName": "0000_Test_Buff",
+		"Comment": "第一次濒死时y秒无敌",
+		"Des": "SubcardTalentDes212",
+		"ID": 212,
+		"Icon": "SubTalent_Genki",
+		"Name": "SubcardTalentName212",
+		"Type": 4
+	},
+	{
+		"BufflName": "0000_Test_Buff",
+		"Comment": "释放大招回能X",
+		"Des": "SubcardTalentDes213",
+		"ID": 213,
+		"Icon": "JoshuaSub1",
+		"Name": "SubcardTalentName213",
+		"Type": 4
+	},
+	{
+		"BufflName": "5001_FangSub1T",
+		"Comment": "每次被伤害后，提升下次被治疗效果5%，最高叠加5次，持续时间3秒",
+		"Des": "SubcardTalentDes5001",
+		"ID": 5001,
+		"Icon": "FangSub1",
+		"Name": "SubcardTalentName5001",
+		"Type": 4
+	},
+	{
+		"BufflName": "5002_SacadorSub1T",
+		"Comment": "治疗效果提升10%，如果治疗时对方血量低于50%，再提高10%",
+		"Des": "SubcardTalentDes5002",
+		"ID": 5002,
+		"Icon": "SacadorSub1",
+		"Name": "SubcardTalentName5002",
+		"Type": 4
+	},
+	{
+		"BufflName": "5003_ScorphinSub1T",
+		"Comment": "攻击提高10%，无视对方12%防御力",
+		"Des": "SubcardTalentDes5004",
+		"ID": 5003,
+		"Icon": "ScorpionSub1",
+		"Name": "SubcardTalentName5004",
+		"Type": 4
+	},
+	{
+		"BufflName": "5004_LiufengSub1TU",
+		"Comment": "释放大招后，技能1和技能2的伤害效果增加10%，持续10秒",
+		"Des": "SubcardTalentDes5005",
+		"ID": 5004,
+		"Icon": "LiufengSub1",
+		"Name": "SubcardTalentName5005",
+		"Type": 4
+	},
+	{
+		"BufflName": "5007_HemingSub1T",
+		"Comment": "治疗效果提升8%，治疗时有30%几率驱散伙伴身上的负面效果",
+		"Des": "SubcardTalentDes5007",
+		"ID": 5007,
+		"Icon": "HemingSub1",
+		"Name": "SubcardTalentName5007",
+		"Type": 4
+	},
+	{
+		"BufflName": "5009_LaimontSub1T",
+		"Comment": "治疗效果提升8%，被治疗到的人提高伤害3%，持续10秒",
+		"Des": "SubcardTalentDes5009",
+		"ID": 5009,
+		"Icon": "LaimontSub1",
+		"Name": "SubcardTalentName5009",
+		"Type": 4
+	},
+	{
+		"BufflName": "5013_JoshuaSub1T",
+		"Comment": "装配者身上的护盾效果增加10%（11-12 按描述由20%改，待策划确认）",
+		"Des": "SubcardTalentDes5013",
+		"ID": 5013,
+		"Icon": "JoshuaSub1",
+		"Name": "SubcardTalentName5013",
+		"Type": 4
+	},
+	{
+		"BufflName": "5011_ServalSub1T",
+		"Comment": "终结技伤害提高15%，有30%概率驱散敌人身上的BUFF",
+		"Des": "SubcardTalentDes5011",
+		"ID": 5011,
+		"Icon": "ServalSub1",
+		"Name": "SubcardTalentName5011",
+		"Type": 4
+	},
+	{
+		"BufflName": "5014_OdaySub1T",
+		"Comment": "提升自然伤害5%，释放技能1时有几率增加50点（半格）能量",
+		"Des": "SubcardTalentDes5014",
+		"ID": 5014,
+		"Icon": "OdaySub1",
+		"Name": "SubcardTalentName5014",
+		"Type": 4
+	},
+	{
+		"BufflName": "5015_AndoniSub1T",
+		"Comment": "造成暴击时，基于伤害的10%作用于自身治疗",
+		"Des": "SubcardTalentDes5015",
+		"ID": 5015,
+		"Icon": "AndoniSub1",
+		"Name": "SubcardTalentName5015",
+		"Type": 4
+	},
+	{
+		"BufflName": "5016_IgnaSub1T",
+		"Comment": "生命值大于70%时，伤害提升10%",
+		"Des": "SubcardTalentDes5016",
+		"ID": 5016,
+		"Icon": "IgnaSub1",
+		"Name": "SubcardTalentName5016",
+		"Type": 4
+	},
+	{
+		"BufflName": "5017_RydonSub1T",
+		"Comment": "普通攻击击中后可以增加治疗效果2%，持续5秒，最多叠加5次",
+		"Des": "SubcardTalentDes5017",
+		"ID": 5017,
+		"Icon": "RydonSub1",
+		"Name": "SubcardTalentName5017",
+		"Type": 4
+	}
+]

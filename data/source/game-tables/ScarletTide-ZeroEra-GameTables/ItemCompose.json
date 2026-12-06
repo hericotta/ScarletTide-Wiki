@@ -1,0 +1,662 @@
+[
+	{
+		"Category": 1,
+		"Comment": "合成 坚壁高级证章 220004 = 3 × 低级 220001",
+		"DeductList": [
+			{
+				"ID": 220001,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"ID": 1001,
+		"ItemID": 220004,
+		"Mode": 1,
+		"RewardList": [
+			{
+				"ID": 220004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Sort": 1
+	},
+	{
+		"Category": 1,
+		"Comment": "分解 坚壁高级证章 220004 → 3 × 低级 220001",
+		"DeductList": [
+			{
+				"ID": 220004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 2001,
+		"ItemID": 220004,
+		"Mode": 2,
+		"RewardList": [
+			{
+				"ID": 220001,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"Sort": 1
+	},
+	{
+		"Category": 1,
+		"Comment": "合成 坚壁高级素材1 220005 = 3 × 低级 220002",
+		"DeductList": [
+			{
+				"ID": 220002,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"ID": 1002,
+		"ItemID": 220005,
+		"Mode": 1,
+		"RewardList": [
+			{
+				"ID": 220005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Sort": 2
+	},
+	{
+		"Category": 1,
+		"Comment": "分解 坚壁高级素材1 220005 → 3 × 低级 220002",
+		"DeductList": [
+			{
+				"ID": 220005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 2002,
+		"ItemID": 220005,
+		"Mode": 2,
+		"RewardList": [
+			{
+				"ID": 220002,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"Sort": 2
+	},
+	{
+		"Category": 1,
+		"Comment": "合成 坚壁高级素材2 220006 = 3 × 低级 220003",
+		"DeductList": [
+			{
+				"ID": 220003,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"ID": 1003,
+		"ItemID": 220006,
+		"Mode": 1,
+		"RewardList": [
+			{
+				"ID": 220006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Sort": 3
+	},
+	{
+		"Category": 1,
+		"Comment": "分解 坚壁高级素材2 220006 → 3 × 低级 220003",
+		"DeductList": [
+			{
+				"ID": 220006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 2003,
+		"ItemID": 220006,
+		"Mode": 2,
+		"RewardList": [
+			{
+				"ID": 220003,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"Sort": 3
+	},
+	{
+		"Category": 1,
+		"Comment": "合成 利刃高级证章 220010 = 3 × 低级 220007",
+		"DeductList": [
+			{
+				"ID": 220007,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"ID": 1004,
+		"ItemID": 220010,
+		"Mode": 1,
+		"RewardList": [
+			{
+				"ID": 220010,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Sort": 4
+	},
+	{
+		"Category": 1,
+		"Comment": "分解 利刃高级证章 220010 → 3 × 低级 220007",
+		"DeductList": [
+			{
+				"ID": 220010,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 2004,
+		"ItemID": 220010,
+		"Mode": 2,
+		"RewardList": [
+			{
+				"ID": 220007,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"Sort": 4
+	},
+	{
+		"Category": 1,
+		"Comment": "合成 利刃高级素材1 220011 = 3 × 低级 220008",
+		"DeductList": [
+			{
+				"ID": 220008,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"ID": 1005,
+		"ItemID": 220011,
+		"Mode": 1,
+		"RewardList": [
+			{
+				"ID": 220011,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Sort": 5
+	},
+	{
+		"Category": 1,
+		"Comment": "分解 利刃高级素材1 220011 → 3 × 低级 220008",
+		"DeductList": [
+			{
+				"ID": 220011,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 2005,
+		"ItemID": 220011,
+		"Mode": 2,
+		"RewardList": [
+			{
+				"ID": 220008,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"Sort": 5
+	},
+	{
+		"Category": 1,
+		"Comment": "合成 利刃高级素材2 220012 = 3 × 低级 220009",
+		"DeductList": [
+			{
+				"ID": 220009,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"ID": 1006,
+		"ItemID": 220012,
+		"Mode": 1,
+		"RewardList": [
+			{
+				"ID": 220012,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Sort": 6
+	},
+	{
+		"Category": 1,
+		"Comment": "分解 利刃高级素材2 220012 → 3 × 低级 220009",
+		"DeductList": [
+			{
+				"ID": 220012,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 2006,
+		"ItemID": 220012,
+		"Mode": 2,
+		"RewardList": [
+			{
+				"ID": 220009,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"Sort": 6
+	},
+	{
+		"Category": 1,
+		"Comment": "合成 协助高级证章 220016 = 3 × 低级 220013",
+		"DeductList": [
+			{
+				"ID": 220013,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"ID": 1007,
+		"ItemID": 220016,
+		"Mode": 1,
+		"RewardList": [
+			{
+				"ID": 220016,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Sort": 7
+	},
+	{
+		"Category": 1,
+		"Comment": "分解 协助高级证章 220016 → 3 × 低级 220013",
+		"DeductList": [
+			{
+				"ID": 220016,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 2007,
+		"ItemID": 220016,
+		"Mode": 2,
+		"RewardList": [
+			{
+				"ID": 220013,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"Sort": 7
+	},
+	{
+		"Category": 1,
+		"Comment": "合成 协助高级素材1 220017 = 3 × 低级 220014",
+		"DeductList": [
+			{
+				"ID": 220014,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"ID": 1008,
+		"ItemID": 220017,
+		"Mode": 1,
+		"RewardList": [
+			{
+				"ID": 220017,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Sort": 8
+	},
+	{
+		"Category": 1,
+		"Comment": "分解 协助高级素材1 220017 → 3 × 低级 220014",
+		"DeductList": [
+			{
+				"ID": 220017,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 2008,
+		"ItemID": 220017,
+		"Mode": 2,
+		"RewardList": [
+			{
+				"ID": 220014,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"Sort": 8
+	},
+	{
+		"Category": 1,
+		"Comment": "合成 协助高级素材2 220018 = 3 × 低级 220015",
+		"DeductList": [
+			{
+				"ID": 220015,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"ID": 1009,
+		"ItemID": 220018,
+		"Mode": 1,
+		"RewardList": [
+			{
+				"ID": 220018,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Sort": 9
+	},
+	{
+		"Category": 1,
+		"Comment": "分解 协助高级素材2 220018 → 3 × 低级 220015",
+		"DeductList": [
+			{
+				"ID": 220018,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 2009,
+		"ItemID": 220018,
+		"Mode": 2,
+		"RewardList": [
+			{
+				"ID": 220015,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"Sort": 9
+	},
+	{
+		"Category": 2,
+		"Comment": "合成 坚壁手记中级（蓝） 310012 = 3 × 310011",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"ID": 1010,
+		"ItemID": 310012,
+		"Mode": 1,
+		"RewardList": [
+			{
+				"ID": 310012,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Sort": 10
+	},
+	{
+		"Category": 2,
+		"Comment": "分解 坚壁手记中级（蓝） 310012 → 3 × 310011",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 2010,
+		"ItemID": 310012,
+		"Mode": 2,
+		"RewardList": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"Sort": 10
+	},
+	{
+		"Category": 2,
+		"Comment": "合成 坚壁手记高级（紫） 310013 = 3 × 310012",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"ID": 1011,
+		"ItemID": 310013,
+		"Mode": 1,
+		"RewardList": [
+			{
+				"ID": 310013,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Sort": 11
+	},
+	{
+		"Category": 2,
+		"Comment": "分解 坚壁手记高级（紫） 310013 → 3 × 310012",
+		"DeductList": [
+			{
+				"ID": 310013,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 2011,
+		"ItemID": 310013,
+		"Mode": 2,
+		"RewardList": [
+			{
+				"ID": 310012,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"Sort": 11
+	},
+	{
+		"Category": 2,
+		"Comment": "合成 利刃手记中级（蓝） 310022 = 3 × 310021",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"ID": 1012,
+		"ItemID": 310022,
+		"Mode": 1,
+		"RewardList": [
+			{
+				"ID": 310022,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Sort": 12
+	},
+	{
+		"Category": 2,
+		"Comment": "分解 利刃手记中级（蓝） 310022 → 3 × 310021",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 2012,
+		"ItemID": 310022,
+		"Mode": 2,
+		"RewardList": [
+			{
+				"ID": 310021,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"Sort": 12
+	},
+	{
+		"Category": 2,
+		"Comment": "合成 利刃手记高级（紫） 310023 = 3 × 310022",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"ID": 1013,
+		"ItemID": 310023,
+		"Mode": 1,
+		"RewardList": [
+			{
+				"ID": 310023,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Sort": 13
+	},
+	{
+		"Category": 2,
+		"Comment": "分解 利刃手记高级（紫） 310023 → 3 × 310022",
+		"DeductList": [
+			{
+				"ID": 310023,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 2013,
+		"ItemID": 310023,
+		"Mode": 2,
+		"RewardList": [
+			{
+				"ID": 310022,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"Sort": 13
+	},
+	{
+		"Category": 2,
+		"Comment": "合成 协助手记中级（蓝） 310032 = 3 × 310031",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"ID": 1014,
+		"ItemID": 310032,
+		"Mode": 1,
+		"RewardList": [
+			{
+				"ID": 310032,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Sort": 14
+	},
+	{
+		"Category": 2,
+		"Comment": "分解 协助手记中级（蓝） 310032 → 3 × 310031",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 2014,
+		"ItemID": 310032,
+		"Mode": 2,
+		"RewardList": [
+			{
+				"ID": 310031,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"Sort": 14
+	},
+	{
+		"Category": 2,
+		"Comment": "合成 协助手记高级（紫） 310033 = 3 × 310032",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"ID": 1015,
+		"ItemID": 310033,
+		"Mode": 1,
+		"RewardList": [
+			{
+				"ID": 310033,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Sort": 15
+	},
+	{
+		"Category": 2,
+		"Comment": "分解 协助手记高级（紫） 310033 → 3 × 310032",
+		"DeductList": [
+			{
+				"ID": 310033,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 2015,
+		"ItemID": 310033,
+		"Mode": 2,
+		"RewardList": [
+			{
+				"ID": 310032,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"Sort": 15
+	}
+]

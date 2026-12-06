@@ -1,0 +1,44 @@
+[
+	{
+		"Comment": "常规英雄招募",
+		"GachaType": 1,
+		"ID": 1,
+		"Rare4CertainNum": 10,
+		"Rare5CertainNum": 70
+	},
+	{
+		"Comment": "常规副卡招募",
+		"GachaType": 2,
+		"ID": 2,
+		"Rare4CertainNum": 10,
+		"Rare5CertainNum": 50
+	},
+	{
+		"Comment": "限时招募",
+		"GachaType": 3,
+		"ID": 3,
+		"IsLimited": 1,
+		"Rare4CertainNum": 10,
+		"Rare5CertainNum": 50,
+		"Rare5UpCertainNum": 2
+	},
+	{
+		"Comment": "常规混池（角色+汐痕，占位，待策划）",
+		"GachaType": 4,
+		"ID": 4,
+		"IsLimited": 0,
+		"OddsType": 1,
+		"Rare4CertainNum": 10,
+		"Rare5CertainNum": 70
+	},
+	{
+		"Comment": "限定混池（角色+汐痕，占位，待策划）",
+		"GachaType": 5,
+		"ID": 5,
+		"IsLimited": 1,
+		"OddsType": 1,
+		"Rare4CertainNum": 10,
+		"Rare5CertainNum": 70,
+		"Rare5UpCertainNum": 2
+	}
+]

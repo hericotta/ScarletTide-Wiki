@@ -1,0 +1,46 @@
+[
+	{
+		"Comment": "默认推荐",
+		"ID": 0,
+		"MainBottom": [
+			2,
+			3
+		],
+		"MainHeadwear": [
+			6,
+			1
+		],
+		"MainLegwear": [
+			5,
+			4
+		],
+		"MainNeck": [
+			1,
+			4
+		],
+		"MainShoes": [
+			1,
+			5
+		],
+		"MainTop": [
+			3,
+			2
+		],
+		"SubAttrs": [
+			10,
+			6,
+			1,
+			4
+		],
+		"SuitPieces": [
+			4,
+			2,
+			4
+		],
+		"Suits": [
+			1,
+			2,
+			3
+		]
+	}
+]

@@ -1,0 +1,853 @@
+[
+	{
+		"Comment": "抽卡次数",
+		"ID": 1,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 2,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 3,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 4,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 5,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 6,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 7,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 8,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 9,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 10,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 11,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 12,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 13,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 14,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 15,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 16,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 17,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 18,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 19,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 20,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 21,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 22,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 23,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 24,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 25,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 26,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 27,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 28,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 29,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 30,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 31,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 32,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 33,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 34,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 35,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 36,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 37,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 38,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 39,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 40,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 41,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 42,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 43,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 44,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 45,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 46,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 47,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 48,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 49,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 20
+			},
+			{
+				"Rare": 4,
+				"Weight": 150
+			},
+			{
+				"Rare": 3,
+				"Weight": 830
+			}
+		]
+	},
+	{
+		"ID": 50,
+		"WeightList": [
+			{
+				"Rare": 5,
+				"Weight": 1000
+			},
+			{
+				"Rare": 4,
+				"Weight": 0
+			},
+			{
+				"Rare": 3,
+				"Weight": 0
+			}
+		]
+	}
+]

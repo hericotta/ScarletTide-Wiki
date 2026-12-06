@@ -1,0 +1,249 @@
+[
+	{
+		"Comment": "自选宝箱1",
+		"ID": 201,
+		"Icon": "shop_milk",
+		"RareLevel": 1,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 910,
+				"Type": 1
+			},
+			{
+				"ID": 300003,
+				"Num": 5,
+				"Type": 2
+			}
+		],
+		"StringDesID": "BoxDes.201",
+		"StringID": "Box.201",
+		"Type": 2
+	},
+	{
+		"Comment": "自选宝箱2",
+		"ID": 202,
+		"Icon": "shop_milk",
+		"RareLevel": 2,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 910,
+				"Type": 1
+			},
+			{
+				"ID": 300003,
+				"Num": 5,
+				"Type": 2
+			}
+		],
+		"StringDesID": "BoxDes.202",
+		"StringID": "Box.202",
+		"Type": 2
+	},
+	{
+		"Comment": "自选宝箱3",
+		"ID": 203,
+		"Icon": "shop_milk",
+		"RareLevel": 3,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 910,
+				"Type": 1
+			},
+			{
+				"ID": 300003,
+				"Num": 5,
+				"Type": 2
+			}
+		],
+		"StringDesID": "BoxDes.203",
+		"StringID": "Box.203",
+		"Type": 2
+	},
+	{
+		"Comment": "四星伙伴自选箱（兑换商店，深海化石 60）",
+		"ID": 211,
+		"Icon": "shop_milk",
+		"RareLevel": 4,
+		"RewardList": [
+			{
+				"ID": 4001,
+				"Num": 1,
+				"Type": 3
+			},
+			{
+				"ID": 4002,
+				"Num": 1,
+				"Type": 3
+			},
+			{
+				"ID": 4003,
+				"Num": 1,
+				"Type": 3
+			},
+			{
+				"ID": 4004,
+				"Num": 1,
+				"Type": 3
+			},
+			{
+				"ID": 4005,
+				"Num": 1,
+				"Type": 3
+			},
+			{
+				"ID": 4006,
+				"Num": 1,
+				"Type": 3
+			}
+		],
+		"StringDesID": "BoxDes.211",
+		"StringID": "Box.211",
+		"Type": 2
+	},
+	{
+		"Comment": "四星汐痕自选箱（兑换商店，深海化石 40）",
+		"ID": 212,
+		"Icon": "shop_milk",
+		"RareLevel": 4,
+		"RewardList": [
+			{
+				"ID": 400101,
+				"Num": 1,
+				"Type": 8
+			},
+			{
+				"ID": 400201,
+				"Num": 1,
+				"Type": 8
+			},
+			{
+				"ID": 400301,
+				"Num": 1,
+				"Type": 8
+			},
+			{
+				"ID": 400401,
+				"Num": 1,
+				"Type": 8
+			},
+			{
+				"ID": 400501,
+				"Num": 1,
+				"Type": 8
+			},
+			{
+				"ID": 400601,
+				"Num": 1,
+				"Type": 8
+			},
+			{
+				"ID": 400701,
+				"Num": 1,
+				"Type": 8
+			},
+			{
+				"ID": 400801,
+				"Num": 1,
+				"Type": 8
+			}
+		],
+		"StringDesID": "BoxDes.212",
+		"StringID": "Box.212",
+		"Type": 2
+	},
+	{
+		"Comment": "五星伙伴自选箱（兑换商店，幻海水晶 120）",
+		"ID": 213,
+		"Icon": "shop_milk",
+		"RareLevel": 5,
+		"RewardList": [
+			{
+				"ID": 5001,
+				"Num": 1,
+				"Type": 3
+			},
+			{
+				"ID": 5002,
+				"Num": 1,
+				"Type": 3
+			},
+			{
+				"ID": 5003,
+				"Num": 1,
+				"Type": 3
+			},
+			{
+				"ID": 5005,
+				"Num": 1,
+				"Type": 3
+			},
+			{
+				"ID": 5007,
+				"Num": 1,
+				"Type": 3
+			}
+		],
+		"StringDesID": "BoxDes.213",
+		"StringID": "Box.213",
+		"Type": 2
+	},
+	{
+		"Comment": "五星汐痕自选箱（兑换商店，幻海水晶 80）",
+		"ID": 214,
+		"Icon": "shop_milk",
+		"RareLevel": 5,
+		"RewardList": [
+			{
+				"ID": 500101,
+				"Num": 1,
+				"Type": 8
+			},
+			{
+				"ID": 500201,
+				"Num": 1,
+				"Type": 8
+			},
+			{
+				"ID": 500301,
+				"Num": 1,
+				"Type": 8
+			},
+			{
+				"ID": 500401,
+				"Num": 1,
+				"Type": 8
+			},
+			{
+				"ID": 500501,
+				"Num": 1,
+				"Type": 8
+			},
+			{
+				"ID": 500601,
+				"Num": 1,
+				"Type": 8
+			}
+		],
+		"StringDesID": "BoxDes.214",
+		"StringID": "Box.214",
+		"Type": 2
+	}
+]

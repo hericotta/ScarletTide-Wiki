@@ -1,0 +1,128 @@
+[
+	{
+		"Comment": "克里(金币)",
+		"ConstName": "RewardResCoin",
+		"DesStringID": "ResourceDes.1005",
+		"ID": 5,
+		"Icon": "cree",
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopGoods",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=3"
+			},
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Mission==true\u0026\u0026B_MainMission==true",
+				"InvalidKey": "TaskLocked",
+				"SourceText": "SourceText.TaskDaily",
+				"SourceType": 6,
+				"URL": "DailyAchieveView?value=1"
+			},
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Mission==true\u0026\u0026B_MainMission==true",
+				"InvalidKey": "TaskLocked",
+				"SourceText": "SourceText.TaskWeekly",
+				"SourceType": 6,
+				"URL": "DailyAchieveView?value=5"
+			},
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Mission==true\u0026\u0026B_MainMission==true",
+				"InvalidKey": "TaskLocked",
+				"SourceText": "SourceText.TaskNovice",
+				"SourceType": 6,
+				"URL": "DailyAchieveView?value=2"
+			}
+		],
+		"StringID": "Resource.1005"
+	},
+	{
+		"Comment": "赤晶核(付费钻石)",
+		"ConstName": "RewardResDiamond",
+		"DesStringID": "ResourceDes.1006",
+		"ID": 6,
+		"Icon": "crimstal_core",
+		"RareLevel": 5,
+		"StringID": "Resource.1006"
+	},
+	{
+		"Comment": "绛长石(免费钻石)",
+		"ConstName": "RewardResFreeDiamond",
+		"DesStringID": "ResourceDes.1007",
+		"ID": 7,
+		"Icon": "coralite",
+		"RareLevel": 5,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopGoods",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=3"
+			},
+			{
+				"ButtonKey": "Go",
+				"SourceType": 2,
+				"URL": "StageWindow/StageSelectionWindow?chapterId=1\u0026stageId=1001"
+			},
+			{
+				"ButtonKey": "Go",
+				"SourceType": 2,
+				"URL": "StageWindow/StageSelectionWindow?chapterId=2\u0026stageId=2011"
+			},
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Mission==true\u0026\u0026B_MainMission==true",
+				"InvalidKey": "TaskLocked",
+				"SourceText": "SourceText.TaskDaily",
+				"SourceType": 6,
+				"URL": "DailyAchieveView?value=1"
+			}
+		],
+		"StringID": "Resource.1007"
+	},
+	{
+		"Comment": "精神力",
+		"ConstName": "RewardResEnergy",
+		"DesStringID": "ResourceDes.1008",
+		"ID": 8,
+		"Icon": "psyche",
+		"RareLevel": 3,
+		"SourceList": [
+			{
+				"ButtonKey": "Go",
+				"Cond": "B_Shop==true",
+				"InvalidKey": "ShopLocked",
+				"SourceText": "SourceText.ShopGoods",
+				"SourceType": 4,
+				"URL": "ShopWindow?id=3"
+			}
+		],
+		"StringID": "Resource.1008"
+	},
+	{
+		"Comment": "家园币（原公会币，用户 11-14 改）",
+		"ConstName": "RewardResHome",
+		"DesStringID": "ResourceDes.1010",
+		"ID": 10,
+		"Icon": "ie_home_coin",
+		"RareLevel": 4,
+		"StringID": "Resource.1010"
+	},
+	{
+		"Comment": "皮肤券（时装商店购买时装）",
+		"ConstName": "RewardResSkinTicket",
+		"DesStringID": "ResourceDes.1011",
+		"ID": 11,
+		"Icon": "ie_skin_ticket",
+		"RareLevel": 4,
+		"StringID": "Resource.1011"
+	}
+]

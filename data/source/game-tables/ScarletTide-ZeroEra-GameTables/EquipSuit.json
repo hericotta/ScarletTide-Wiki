@@ -1,0 +1,56 @@
+[
+	{
+		"Attr2": [
+			{
+				"Type": 16,
+				"Val": 150
+			}
+		],
+		"Attr4": [
+			{
+				"Type": 10,
+				"Val": 400
+			}
+		],
+		"Comment": "套装晨日",
+		"ID": 1,
+		"Icon": "equip_dawn_choker",
+		"Name": "EquipSuit.1"
+	},
+	{
+		"Attr2": [
+			{
+				"Type": 16,
+				"Val": 150
+			}
+		],
+		"Attr4": [
+			{
+				"Type": 10,
+				"Val": 400
+			}
+		],
+		"Comment": "套装王庭",
+		"ID": 2,
+		"Icon": "equip_royal_choker",
+		"Name": "EquipSuit.2"
+	},
+	{
+		"Attr2": [
+			{
+				"Type": 16,
+				"Val": 150
+			}
+		],
+		"Attr4": [
+			{
+				"Type": 10,
+				"Val": 400
+			}
+		],
+		"Comment": "套装川岚",
+		"ID": 3,
+		"Icon": "equip_cl_choker",
+		"Name": "EquipSuit.3"
+	}
+]

@@ -1,0 +1,563 @@
+[
+	{
+		"BuildingLv": 1,
+		"BuildingType": 1,
+		"Comment": "星群导航中心1级",
+		"DefaultUnlock": 1,
+		"ID": 1001
+	},
+	{
+		"BuildingLv": 2,
+		"BuildingType": 1,
+		"Comment": "星群导航中心2级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 2,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 1002,
+		"Unlock": 1001
+	},
+	{
+		"BuildingLv": 3,
+		"BuildingType": 1,
+		"Comment": "星群导航中心3级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 2,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 1003,
+		"Unlock": 1002
+	},
+	{
+		"BuildingLv": 4,
+		"BuildingType": 1,
+		"Comment": "星群导航中心4级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 2,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 1004,
+		"Unlock": 1003
+	},
+	{
+		"BuildingLv": 5,
+		"BuildingType": 1,
+		"Comment": "星群导航中心5级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 2,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 1005,
+		"Unlock": 1004
+	},
+	{
+		"BuildingLv": 6,
+		"BuildingType": 1,
+		"Comment": "星群导航中心6级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 2,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 1006,
+		"Unlock": 1005
+	},
+	{
+		"BuildingLv": 7,
+		"BuildingType": 1,
+		"Comment": "星群导航中心7级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 2,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 1007,
+		"Unlock": 1006
+	},
+	{
+		"BuildingLv": 8,
+		"BuildingType": 1,
+		"Comment": "星群导航中心8级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 2,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 1008,
+		"Unlock": 1007
+	},
+	{
+		"BuildingLv": 9,
+		"BuildingType": 1,
+		"Comment": "星群导航中心9级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 2,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 1009,
+		"Unlock": 1008
+	},
+	{
+		"BuildingLv": 10,
+		"BuildingType": 1,
+		"Comment": "星群导航中心10级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 2,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 1010,
+		"Unlock": 1009
+	},
+	{
+		"BuildingLv": 1,
+		"BuildingType": 2,
+		"Comment": "共鸣科技1级",
+		"DefaultUnlock": 0,
+		"ID": 2001
+	},
+	{
+		"BuildingLv": 2,
+		"BuildingType": 2,
+		"Comment": "共鸣科技2级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 3,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 2002,
+		"Unlock": 1002
+	},
+	{
+		"BuildingLv": 3,
+		"BuildingType": 2,
+		"Comment": "共鸣科技3级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 3,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 2003,
+		"Unlock": 1003
+	},
+	{
+		"BuildingLv": 4,
+		"BuildingType": 2,
+		"Comment": "共鸣科技4级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 3,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 2004,
+		"Unlock": 1004
+	},
+	{
+		"BuildingLv": 5,
+		"BuildingType": 2,
+		"Comment": "共鸣科技5级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 3,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 2005,
+		"Unlock": 1005
+	},
+	{
+		"BuildingLv": 6,
+		"BuildingType": 2,
+		"Comment": "共鸣科技6级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 3,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 2006,
+		"Unlock": 1006
+	},
+	{
+		"BuildingLv": 7,
+		"BuildingType": 2,
+		"Comment": "共鸣科技7级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 3,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 2007,
+		"Unlock": 1007
+	},
+	{
+		"BuildingLv": 8,
+		"BuildingType": 2,
+		"Comment": "共鸣科技8级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 3,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 2008,
+		"Unlock": 1008
+	},
+	{
+		"BuildingLv": 9,
+		"BuildingType": 2,
+		"Comment": "共鸣科技9级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 3,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 2009,
+		"Unlock": 1009
+	},
+	{
+		"BuildingLv": 10,
+		"BuildingType": 2,
+		"Comment": "共鸣科技10级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 3,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 2010,
+		"Unlock": 1010
+	},
+	{
+		"BuildingLv": 1,
+		"BuildingType": 3,
+		"Comment": "漂流收集所1级",
+		"DefaultUnlock": 1,
+		"ID": 3001
+	},
+	{
+		"BuildingLv": 2,
+		"BuildingType": 3,
+		"Comment": "漂流收集所2级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 3,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 3002,
+		"Unlock": 1002
+	},
+	{
+		"BuildingLv": 3,
+		"BuildingType": 3,
+		"Comment": "漂流收集所3级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 3,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 3003,
+		"Unlock": 1003
+	},
+	{
+		"BuildingLv": 4,
+		"BuildingType": 3,
+		"Comment": "漂流收集所4级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 3,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 3004,
+		"Unlock": 1004
+	},
+	{
+		"BuildingLv": 5,
+		"BuildingType": 3,
+		"Comment": "漂流收集所5级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 3,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 3005,
+		"Unlock": 1005
+	},
+	{
+		"BuildingLv": 6,
+		"BuildingType": 3,
+		"Comment": "漂流收集所6级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 3,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 3006,
+		"Unlock": 1006
+	},
+	{
+		"BuildingLv": 7,
+		"BuildingType": 3,
+		"Comment": "漂流收集所7级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 3,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 3007,
+		"Unlock": 1007
+	},
+	{
+		"BuildingLv": 8,
+		"BuildingType": 3,
+		"Comment": "漂流收集所8级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 3,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 3008,
+		"Unlock": 1008
+	},
+	{
+		"BuildingLv": 9,
+		"BuildingType": 3,
+		"Comment": "漂流收集所9级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 3,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 3009,
+		"Unlock": 1009
+	},
+	{
+		"BuildingLv": 10,
+		"BuildingType": 3,
+		"Comment": "漂流收集所10级",
+		"DeductList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 5
+			},
+			{
+				"ID": 3,
+				"Num": 100,
+				"Type": 5
+			}
+		],
+		"DefaultUnlock": 0,
+		"ID": 3010,
+		"Unlock": 1010
+	}
+]

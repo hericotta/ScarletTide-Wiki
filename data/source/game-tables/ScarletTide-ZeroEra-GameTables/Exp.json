@@ -1,0 +1,35 @@
+[
+	{
+		"Comment": "玩家人物经验（领航者经验；图标 craft_compass 占位，11-24 zw）",
+		"ConstName": "Player",
+		"DesStringID": "ExpDes.1001",
+		"ID": 1,
+		"Icon": "craft_compass",
+		"RareLevel": 5,
+		"StringID": "Exp.1001"
+	},
+	{
+		"Comment": "种植经验",
+		"ConstName": "Farm",
+		"DesStringID": "ExpDes.1002",
+		"ID": 2,
+		"RareLevel": 5,
+		"StringID": "Exp.1002"
+	},
+	{
+		"Comment": "烹饪经验",
+		"ConstName": "Cook",
+		"DesStringID": "ExpDes.1003",
+		"ID": 3,
+		"RareLevel": 5,
+		"StringID": "Exp.1003"
+	},
+	{
+		"Comment": "制造经验",
+		"ConstName": "Craft",
+		"DesStringID": "ExpDes.1004",
+		"ID": 4,
+		"RareLevel": 5,
+		"StringID": "Exp.1004"
+	}
+]

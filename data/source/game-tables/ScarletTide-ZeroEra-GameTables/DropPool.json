@@ -1,0 +1,4436 @@
+[
+	{
+		"Comment": "首通掉落池",
+		"DropRate": 1000,
+		"ID": 2,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 120,
+				"Type": 1,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "1星钻石掉落池",
+		"DropRate": 1000,
+		"ID": 3,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 80,
+				"Type": 1,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯初级怪物1掉落池2",
+		"DropRate": 472,
+		"ID": 31011,
+		"RewardPools": [
+			{
+				"ID": 220001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220007,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220013,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220019,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 95
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯初级怪物2掉落池2",
+		"DropRate": 472,
+		"ID": 31021,
+		"RewardPools": [
+			{
+				"ID": 220001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220007,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220013,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220019,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 95
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯初级怪物3掉落池2",
+		"DropRate": 472,
+		"ID": 31031,
+		"RewardPools": [
+			{
+				"ID": 220001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220007,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220013,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220019,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 95
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯初级怪物4掉落池2",
+		"DropRate": 472,
+		"ID": 31041,
+		"RewardPools": [
+			{
+				"ID": 220001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220007,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220013,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220019,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 95
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯中级怪物1掉落池2",
+		"DropRate": 472,
+		"ID": 31051,
+		"RewardPools": [
+			{
+				"ID": 220001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220007,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220013,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220019,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 95
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯中级怪物2掉落池2",
+		"DropRate": 472,
+		"ID": 31061,
+		"RewardPools": [
+			{
+				"ID": 220001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220007,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220013,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220019,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 95
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯中级怪物3掉落池2",
+		"DropRate": 472,
+		"ID": 31071,
+		"RewardPools": [
+			{
+				"ID": 220001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220007,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220013,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220019,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 95
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯高级怪物1掉落池1",
+		"DropRate": 438,
+		"ID": 31080,
+		"RewardPools": [
+			{
+				"ID": 220009,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 41
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯高级怪物1掉落池2",
+		"DropRate": 472,
+		"ID": 31081,
+		"RewardPools": [
+			{
+				"ID": 220001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220007,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220013,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220019,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 95
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯高级怪物2掉落池1",
+		"DropRate": 438,
+		"ID": 31090,
+		"RewardPools": [
+			{
+				"ID": 220009,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 41
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯高级怪物2掉落池2",
+		"DropRate": 472,
+		"ID": 31091,
+		"RewardPools": [
+			{
+				"ID": 220001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220007,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220013,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220019,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 95
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯高级怪物3掉落池1",
+		"DropRate": 438,
+		"ID": 31100,
+		"RewardPools": [
+			{
+				"ID": 220009,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 41
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯高级怪物3掉落池2",
+		"DropRate": 472,
+		"ID": 31101,
+		"RewardPools": [
+			{
+				"ID": 220001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220007,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220013,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 220019,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 2
+			},
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 95
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯BOSS1掉落池1",
+		"DropRate": 1000,
+		"ID": 32010,
+		"RewardPools": [
+			{
+				"ID": 220008,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			},
+			{
+				"ID": 220002,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			},
+			{
+				"ID": 220014,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			},
+			{
+				"ID": 220020,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯BOSS1掉落池2",
+		"DropRate": 1000,
+		"ID": 32011,
+		"RewardPools": [
+			{
+				"ID": 420001,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 90
+			},
+			{
+				"ID": 300001,
+				"Num": 17,
+				"Type": 2,
+				"Weight": 210
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯BOSS1掉落池1LV2",
+		"DropRate": 1000,
+		"ID": 32020,
+		"RewardPools": [
+			{
+				"ID": 220008,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			},
+			{
+				"ID": 220002,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			},
+			{
+				"ID": 220014,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			},
+			{
+				"ID": 220020,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯BOSS1掉落池2LV2",
+		"DropRate": 1000,
+		"ID": 32021,
+		"RewardPools": [
+			{
+				"ID": 420001,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 90
+			},
+			{
+				"ID": 300001,
+				"Num": 24,
+				"Type": 2,
+				"Weight": 210
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯BOSS1掉落池1LV3",
+		"DropRate": 1000,
+		"ID": 32030,
+		"RewardPools": [
+			{
+				"ID": 220008,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			},
+			{
+				"ID": 220002,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			},
+			{
+				"ID": 220014,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			},
+			{
+				"ID": 220020,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯BOSS1掉落池2LV3",
+		"DropRate": 1000,
+		"ID": 32031,
+		"RewardPools": [
+			{
+				"ID": 420001,
+				"Num": 4,
+				"Type": 2,
+				"Weight": 90
+			},
+			{
+				"ID": 300001,
+				"Num": 31,
+				"Type": 2,
+				"Weight": 210
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯BOSS1掉落池1LV4",
+		"DropRate": 1000,
+		"ID": 32040,
+		"RewardPools": [
+			{
+				"ID": 220008,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			},
+			{
+				"ID": 220002,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			},
+			{
+				"ID": 220014,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			},
+			{
+				"ID": 220020,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯BOSS1掉落池2LV4",
+		"DropRate": 1000,
+		"ID": 32041,
+		"RewardPools": [
+			{
+				"ID": 420001,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 90
+			},
+			{
+				"ID": 300001,
+				"Num": 38,
+				"Type": 2,
+				"Weight": 210
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯BOSS1掉落池1LV5",
+		"DropRate": 1000,
+		"ID": 32050,
+		"RewardPools": [
+			{
+				"ID": 220008,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			},
+			{
+				"ID": 220002,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			},
+			{
+				"ID": 220014,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			},
+			{
+				"ID": 220020,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯BOSS1掉落池2LV5",
+		"DropRate": 1000,
+		"ID": 32051,
+		"RewardPools": [
+			{
+				"ID": 420001,
+				"Num": 6,
+				"Type": 2,
+				"Weight": 90
+			},
+			{
+				"ID": 300001,
+				"Num": 45,
+				"Type": 2,
+				"Weight": 210
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯BOSS1掉落池1LV6",
+		"DropRate": 1000,
+		"ID": 32060,
+		"RewardPools": [
+			{
+				"ID": 220008,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			},
+			{
+				"ID": 220002,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			},
+			{
+				"ID": 220014,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			},
+			{
+				"ID": 220020,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯BOSS1掉落池2LV6",
+		"DropRate": 1000,
+		"ID": 32061,
+		"RewardPools": [
+			{
+				"ID": 420001,
+				"Num": 7,
+				"Type": 2,
+				"Weight": 90
+			},
+			{
+				"ID": 300001,
+				"Num": 52,
+				"Type": 2,
+				"Weight": 210
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯BOSS1掉落池1LV7",
+		"DropRate": 1000,
+		"ID": 32070,
+		"RewardPools": [
+			{
+				"ID": 220008,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			},
+			{
+				"ID": 220002,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			},
+			{
+				"ID": 220014,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			},
+			{
+				"ID": 220020,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯BOSS1掉落池2LV7",
+		"DropRate": 1000,
+		"ID": 32071,
+		"RewardPools": [
+			{
+				"ID": 420001,
+				"Num": 8,
+				"Type": 2,
+				"Weight": 90
+			},
+			{
+				"ID": 300001,
+				"Num": 59,
+				"Type": 2,
+				"Weight": 210
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯BOSS2掉落池1",
+		"DropRate": 1000,
+		"ID": 33020,
+		"RewardPools": [
+			{
+				"ID": 220008,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			},
+			{
+				"ID": 220002,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			},
+			{
+				"ID": 220014,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			},
+			{
+				"ID": 220020,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 8
+			}
+		]
+	},
+	{
+		"Comment": "野外派遣阿特拉斯BOSS2掉落池2",
+		"DropRate": 1000,
+		"ID": 33021,
+		"RewardPools": [
+			{
+				"ID": 420001,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 90
+			}
+		]
+	},
+	{
+		"Comment": "关卡1掉落池1（11-24 起只剩剧情关 0-1、3-1 在用）",
+		"DropRate": 1000,
+		"ID": 40001,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 100,
+				"Type": 1,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡2掉落池1（11-24 已无关卡引用，保留）",
+		"DropRate": 1000,
+		"ID": 40011,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 10,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡3掉落池1（11-24 起只剩剧情关 0-3、1-14 在用）",
+		"DropRate": 1000,
+		"ID": 40021,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 10,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡4掉落池1（11-24 起只剩剧情关 2-1 在用）",
+		"DropRate": 1000,
+		"ID": 40031,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 10,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡5掉落池1（11-24 起只剩剧情关 0-5、3-5 在用）",
+		"DropRate": 1000,
+		"ID": 40041,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 10,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡6掉落池1（11-24 已无关卡引用，保留）",
+		"DropRate": 1000,
+		"ID": 40051,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 10,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡7掉落池1（11-24 已无关卡引用，保留）",
+		"DropRate": 1000,
+		"ID": 40061,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 10,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡8掉落池1（11-24 起只剩剧情关 2-5 在用）",
+		"DropRate": 1000,
+		"ID": 40071,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 10,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡9掉落池1（11-24 起只剩剧情关 3-9 在用）",
+		"DropRate": 1000,
+		"ID": 40081,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 10,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡10掉落池1（11-24 起只剩剧情关 1-1 在用）",
+		"DropRate": 1000,
+		"ID": 40091,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 10,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡11掉落池1（11-24 已无关卡引用，保留）",
+		"DropRate": 1000,
+		"ID": 40101,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 10,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡12掉落池1（11-24 起只剩剧情关 2-9 在用）",
+		"DropRate": 1000,
+		"ID": 40111,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 10,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡13掉落池1（11-24 起只剩剧情关 1-4、3-13 在用）",
+		"DropRate": 1000,
+		"ID": 40121,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 10,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡14掉落池1（11-24 已无关卡引用，保留）",
+		"DropRate": 1000,
+		"ID": 40131,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 10,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡15掉落池1（11-24 已无关卡引用，保留）",
+		"DropRate": 1000,
+		"ID": 40141,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 10,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡16掉落池1（11-24 起只剩剧情关 2-13 在用）",
+		"DropRate": 1000,
+		"ID": 40151,
+		"RewardPools": [
+			{
+				"ID": 220002,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡17掉落池1（11-24 起只剩剧情关 1-8、3-17 在用）",
+		"DropRate": 1000,
+		"ID": 40161,
+		"RewardPools": [
+			{
+				"ID": 220008,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡18掉落池（11-24 已无关卡引用，保留）",
+		"DropRate": 1000,
+		"ID": 40171,
+		"RewardPools": [
+			{
+				"ID": 220014,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡19掉落池（11-24 已无关卡引用，保留）",
+		"DropRate": 1000,
+		"ID": 40181,
+		"RewardPools": [
+			{
+				"ID": 220020,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡20掉落池（11-24 起只剩剧情关 2-17、3-21 在用）",
+		"DropRate": 1000,
+		"ID": 40191,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 100,
+				"Type": 1,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡21掉落池（11-24 已无关卡引用，保留）",
+		"DropRate": 1000,
+		"ID": 40201,
+		"RewardPools": [
+			{
+				"ID": 220001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			},
+			{
+				"ID": 220007,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			},
+			{
+				"ID": 220013,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			},
+			{
+				"ID": 220019,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡22掉落池（11-24 已无关卡引用，保留）",
+		"DropRate": 1000,
+		"ID": 40211,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 9,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡23掉落池（11-24 已无关卡引用，保留）",
+		"DropRate": 1000,
+		"ID": 40221,
+		"RewardPools": [
+			{
+				"ID": 220002,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡24掉落池（11-24 已无关卡引用，保留）",
+		"DropRate": 1000,
+		"ID": 40231,
+		"RewardPools": [
+			{
+				"ID": 220008,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡25掉落池（11-24 已无关卡引用，保留）",
+		"DropRate": 1000,
+		"ID": 40241,
+		"RewardPools": [
+			{
+				"ID": 220014,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡26掉落池（11-24 已无关卡引用，保留）",
+		"DropRate": 1000,
+		"ID": 40251,
+		"RewardPools": [
+			{
+				"ID": 220020,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡27掉落池（11-24 已无关卡引用，保留）",
+		"DropRate": 1000,
+		"ID": 40261,
+		"RewardPools": [
+			{
+				"ID": 220001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡28掉落池（11-24 已无关卡引用，保留）",
+		"DropRate": 1000,
+		"ID": 40271,
+		"RewardPools": [
+			{
+				"ID": 220009,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡29掉落池（11-24 已无关卡引用，保留）",
+		"DropRate": 1000,
+		"ID": 40281,
+		"RewardPools": [
+			{
+				"ID": 220015,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "关卡30掉落池（11-24 已无关卡引用，保留）",
+		"DropRate": 1000,
+		"ID": 40291,
+		"RewardPools": [
+			{
+				"ID": 220021,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "金币关卡1003掉落池",
+		"DropRate": 1000,
+		"ID": 50001
+	},
+	{
+		"Comment": "经验关卡1004掉落池",
+		"DropRate": 1000,
+		"ID": 50011
+	},
+	{
+		"Comment": "突破材料关卡10005掉落池",
+		"DropRate": 1000,
+		"ID": 50021
+	},
+	{
+		"Comment": "主线0-2首通-抽卡券（经济表系统产出 r56）",
+		"DropRate": 1000,
+		"ID": 4110022,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线0-2首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r56）",
+		"DropRate": 1000,
+		"ID": 4110023,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线0-2首通-汐痕经验书（经济表系统产出 r56）",
+		"DropRate": 1000,
+		"ID": 4110024,
+		"RewardPools": [
+			{
+				"ID": 420001,
+				"Num": 4,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线0-4首通-抽卡券（经济表系统产出 r57）",
+		"DropRate": 1000,
+		"ID": 4110042,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线0-4首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r57）",
+		"DropRate": 1000,
+		"ID": 4110043,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线0-4首通-汐痕经验书（经济表系统产出 r57）",
+		"DropRate": 1000,
+		"ID": 4110044,
+		"RewardPools": [
+			{
+				"ID": 420001,
+				"Num": 4,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线0-6首通-抽卡券（经济表系统产出 r58）",
+		"DropRate": 1000,
+		"ID": 4110062,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线0-6首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r58）",
+		"DropRate": 1000,
+		"ID": 4110063,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线0-6首通-汐痕经验书（经济表系统产出 r58）",
+		"DropRate": 1000,
+		"ID": 4110064,
+		"RewardPools": [
+			{
+				"ID": 420001,
+				"Num": 4,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线0-7首通-抽卡券（经济表系统产出 r59）",
+		"DropRate": 1000,
+		"ID": 4110072,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线0-7首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r59）",
+		"DropRate": 1000,
+		"ID": 4110073,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线0-7首通-汐痕经验书（经济表系统产出 r59）",
+		"DropRate": 1000,
+		"ID": 4110074,
+		"RewardPools": [
+			{
+				"ID": 420001,
+				"Num": 4,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线0-8首通-抽卡券（经济表系统产出 r60）",
+		"DropRate": 1000,
+		"ID": 4110082,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线0-8首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r60）",
+		"DropRate": 1000,
+		"ID": 4110083,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线0-8首通-汐痕经验书（经济表系统产出 r60）",
+		"DropRate": 1000,
+		"ID": 4110084,
+		"RewardPools": [
+			{
+				"ID": 420001,
+				"Num": 4,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线0-9首通-钻石（经济表系统产出 r61）",
+		"DropRate": 1000,
+		"ID": 4110091,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 1000,
+				"Type": 1,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线0-9首通-抽卡券（经济表系统产出 r61）",
+		"DropRate": 1000,
+		"ID": 4110092,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线0-9首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r61）",
+		"DropRate": 1000,
+		"ID": 4110093,
+		"RewardPools": [
+			{
+				"ID": 300002,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线0-9首通-汐痕经验书（经济表系统产出 r61）",
+		"DropRate": 1000,
+		"ID": 4110094,
+		"RewardPools": [
+			{
+				"ID": 420001,
+				"Num": 7,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-2首通-抽卡券（经济表系统产出 r62）",
+		"DropRate": 1000,
+		"ID": 4120022,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-2首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r62）",
+		"DropRate": 1000,
+		"ID": 4120023,
+		"RewardPools": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-2首通-汐痕经验书（经济表系统产出 r62）",
+		"DropRate": 1000,
+		"ID": 4120024,
+		"RewardPools": [
+			{
+				"ID": 420001,
+				"Num": 4,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-3首通-抽卡券（经济表系统产出 r63）",
+		"DropRate": 1000,
+		"ID": 4120032,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-3首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r63）",
+		"DropRate": 1000,
+		"ID": 4120033,
+		"RewardPools": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-3首通-汐痕经验书（经济表系统产出 r63）",
+		"DropRate": 1000,
+		"ID": 4120034,
+		"RewardPools": [
+			{
+				"ID": 420001,
+				"Num": 4,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-5首通-抽卡券（经济表系统产出 r64）",
+		"DropRate": 1000,
+		"ID": 4120052,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-5首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r64）",
+		"DropRate": 1000,
+		"ID": 4120053,
+		"RewardPools": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-5首通-汐痕经验书（经济表系统产出 r64）",
+		"DropRate": 1000,
+		"ID": 4120054,
+		"RewardPools": [
+			{
+				"ID": 420001,
+				"Num": 4,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-6首通-抽卡券（经济表系统产出 r65）",
+		"DropRate": 1000,
+		"ID": 4120062,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-6首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r65）",
+		"DropRate": 1000,
+		"ID": 4120063,
+		"RewardPools": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-6首通-汐痕经验书（经济表系统产出 r65）",
+		"DropRate": 1000,
+		"ID": 4120064,
+		"RewardPools": [
+			{
+				"ID": 420001,
+				"Num": 4,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-7首通-抽卡券（经济表系统产出 r66）",
+		"DropRate": 1000,
+		"ID": 4120072,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-7首通角色经验书（经济表 系统产出 M66:N66，11-25 #1）",
+		"DropRate": 1000,
+		"ID": 4120073,
+		"RewardPools": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-7首通-汐痕经验书（经济表系统产出 r66）",
+		"DropRate": 1000,
+		"ID": 4120074,
+		"RewardPools": [
+			{
+				"ID": 420001,
+				"Num": 4,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-9首通-抽卡券（经济表系统产出 r67）",
+		"DropRate": 1000,
+		"ID": 4120092,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-9首通角色经验书（经济表 系统产出 M67:N67，11-25 #1）",
+		"DropRate": 1000,
+		"ID": 4120093,
+		"RewardPools": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-9首通-汐痕经验书（经济表系统产出 r67）",
+		"DropRate": 1000,
+		"ID": 4120094,
+		"RewardPools": [
+			{
+				"ID": 420001,
+				"Num": 4,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-10首通-抽卡券（经济表系统产出 r68）",
+		"DropRate": 1000,
+		"ID": 4120102,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-10首通角色经验书（经济表 系统产出 M68:N68，11-25 #1）",
+		"DropRate": 1000,
+		"ID": 4120103,
+		"RewardPools": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-10首通-汐痕经验书（经济表系统产出 r68）",
+		"DropRate": 1000,
+		"ID": 4120104,
+		"RewardPools": [
+			{
+				"ID": 420001,
+				"Num": 4,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-11首通-抽卡券（经济表系统产出 r69）",
+		"DropRate": 1000,
+		"ID": 4120112,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-11首通角色经验书（经济表 系统产出 M69:N69，11-25 #1）",
+		"DropRate": 1000,
+		"ID": 4120113,
+		"RewardPools": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-11首通-汐痕经验书（经济表系统产出 r69）",
+		"DropRate": 1000,
+		"ID": 4120114,
+		"RewardPools": [
+			{
+				"ID": 420001,
+				"Num": 4,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-12首通-抽卡券（经济表系统产出 r70）",
+		"DropRate": 1000,
+		"ID": 4120122,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-12首通角色经验书（经济表 系统产出 M70:N70，11-25 #1）",
+		"DropRate": 1000,
+		"ID": 4120123,
+		"RewardPools": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-12首通-汐痕经验书（经济表系统产出 r70）",
+		"DropRate": 1000,
+		"ID": 4120124,
+		"RewardPools": [
+			{
+				"ID": 420001,
+				"Num": 4,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-13首通-钻石（经济表系统产出 r71）",
+		"DropRate": 1000,
+		"ID": 4120131,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 1000,
+				"Type": 1,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-13首通-抽卡券（经济表系统产出 r71）",
+		"DropRate": 1000,
+		"ID": 4120132,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-13首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r71）",
+		"DropRate": 1000,
+		"ID": 4120133,
+		"RewardPools": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线1-13首通-汐痕经验书（经济表系统产出 r71）",
+		"DropRate": 1000,
+		"ID": 4120134,
+		"RewardPools": [
+			{
+				"ID": 420001,
+				"Num": 4,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-2首通-抽卡券（经济表系统产出 r72）",
+		"DropRate": 1000,
+		"ID": 4130022,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-2首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r72）",
+		"DropRate": 1000,
+		"ID": 4130023,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-2首通-汐痕经验书（经济表系统产出 r72）",
+		"DropRate": 1000,
+		"ID": 4130024,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-3首通-抽卡券（经济表系统产出 r73）",
+		"DropRate": 1000,
+		"ID": 4130032,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-3首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r73）",
+		"DropRate": 1000,
+		"ID": 4130033,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-3首通-汐痕经验书（经济表系统产出 r73）",
+		"DropRate": 1000,
+		"ID": 4130034,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-4首通-抽卡券（经济表系统产出 r74）",
+		"DropRate": 1000,
+		"ID": 4130042,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-4首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r74）",
+		"DropRate": 1000,
+		"ID": 4130043,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-4首通-汐痕经验书（经济表系统产出 r74）",
+		"DropRate": 1000,
+		"ID": 4130044,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-6首通-抽卡券（经济表系统产出 r75）",
+		"DropRate": 1000,
+		"ID": 4130062,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-6首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r75）",
+		"DropRate": 1000,
+		"ID": 4130063,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-6首通-汐痕经验书（经济表系统产出 r75）",
+		"DropRate": 1000,
+		"ID": 4130064,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-7首通-抽卡券（经济表系统产出 r76）",
+		"DropRate": 1000,
+		"ID": 4130072,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-7首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r76）",
+		"DropRate": 1000,
+		"ID": 4130073,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-7首通-汐痕经验书（经济表系统产出 r76）",
+		"DropRate": 1000,
+		"ID": 4130074,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-8首通-抽卡券（经济表系统产出 r77）",
+		"DropRate": 1000,
+		"ID": 4130082,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-8首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r77）",
+		"DropRate": 1000,
+		"ID": 4130083,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-8首通-汐痕经验书（经济表系统产出 r77）",
+		"DropRate": 1000,
+		"ID": 4130084,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-10首通-抽卡券（经济表系统产出 r78）",
+		"DropRate": 1000,
+		"ID": 4130102,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-10首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r78）",
+		"DropRate": 1000,
+		"ID": 4130103,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-10首通-汐痕经验书（经济表系统产出 r78）",
+		"DropRate": 1000,
+		"ID": 4130104,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-11首通-抽卡券（经济表系统产出 r79）",
+		"DropRate": 1000,
+		"ID": 4130112,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-11首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r79）",
+		"DropRate": 1000,
+		"ID": 4130113,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-11首通-汐痕经验书（经济表系统产出 r79）",
+		"DropRate": 1000,
+		"ID": 4130114,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-12首通-抽卡券（经济表系统产出 r80）",
+		"DropRate": 1000,
+		"ID": 4130122,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-12首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r80）",
+		"DropRate": 1000,
+		"ID": 4130123,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-12首通-汐痕经验书（经济表系统产出 r80）",
+		"DropRate": 1000,
+		"ID": 4130124,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-14首通-抽卡券（经济表系统产出 r81）",
+		"DropRate": 1000,
+		"ID": 4130142,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-14首通角色经验书（经济表 系统产出 M81:N81，11-25 #1）",
+		"DropRate": 1000,
+		"ID": 4130143,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-14首通-汐痕经验书（经济表系统产出 r81）",
+		"DropRate": 1000,
+		"ID": 4130144,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-15首通-抽卡券（经济表系统产出 r82）",
+		"DropRate": 1000,
+		"ID": 4130152,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-15首通角色经验书（经济表 系统产出 M82:N82，11-25 #1）",
+		"DropRate": 1000,
+		"ID": 4130153,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-15首通-汐痕经验书（经济表系统产出 r82）",
+		"DropRate": 1000,
+		"ID": 4130154,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-16首通-钻石（经济表系统产出 r83）",
+		"DropRate": 1000,
+		"ID": 4130161,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 1000,
+				"Type": 1,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-16首通-抽卡券（经济表系统产出 r83）",
+		"DropRate": 1000,
+		"ID": 4130162,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-16首通角色经验书（经济表 系统产出 M83:N83，11-25 #1）",
+		"DropRate": 1000,
+		"ID": 4130163,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线2-16首通-汐痕经验书（经济表系统产出 r83）",
+		"DropRate": 1000,
+		"ID": 4130164,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-2首通-抽卡券（经济表系统产出 r84）",
+		"DropRate": 1000,
+		"ID": 4140022,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-2首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r84）",
+		"DropRate": 1000,
+		"ID": 4140023,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-2首通-汐痕经验书（经济表系统产出 r84）",
+		"DropRate": 1000,
+		"ID": 4140024,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-3首通-抽卡券（经济表系统产出 r85）",
+		"DropRate": 1000,
+		"ID": 4140032,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-3首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r85）",
+		"DropRate": 1000,
+		"ID": 4140033,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-3首通-汐痕经验书（经济表系统产出 r85）",
+		"DropRate": 1000,
+		"ID": 4140034,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-4首通-抽卡券（经济表系统产出 r86）",
+		"DropRate": 1000,
+		"ID": 4140042,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-4首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r86）",
+		"DropRate": 1000,
+		"ID": 4140043,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-4首通-汐痕经验书（经济表系统产出 r86）",
+		"DropRate": 1000,
+		"ID": 4140044,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-6首通-抽卡券（经济表系统产出 r87）",
+		"DropRate": 1000,
+		"ID": 4140062,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-6首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r87）",
+		"DropRate": 1000,
+		"ID": 4140063,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-6首通-汐痕经验书（经济表系统产出 r87）",
+		"DropRate": 1000,
+		"ID": 4140064,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-7首通-抽卡券（经济表系统产出 r88）",
+		"DropRate": 1000,
+		"ID": 4140072,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-7首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r88）",
+		"DropRate": 1000,
+		"ID": 4140073,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-7首通-汐痕经验书（经济表系统产出 r88）",
+		"DropRate": 1000,
+		"ID": 4140074,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-8首通-抽卡券（经济表系统产出 r89）",
+		"DropRate": 1000,
+		"ID": 4140082,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-8首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r89）",
+		"DropRate": 1000,
+		"ID": 4140083,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-8首通-汐痕经验书（经济表系统产出 r89）",
+		"DropRate": 1000,
+		"ID": 4140084,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-10首通-抽卡券（经济表系统产出 r90）",
+		"DropRate": 1000,
+		"ID": 4140102,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-10首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r90）",
+		"DropRate": 1000,
+		"ID": 4140103,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-10首通-汐痕经验书（经济表系统产出 r90）",
+		"DropRate": 1000,
+		"ID": 4140104,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-11首通-抽卡券（经济表系统产出 r91）",
+		"DropRate": 1000,
+		"ID": 4140112,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-11首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r91）",
+		"DropRate": 1000,
+		"ID": 4140113,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-11首通-汐痕经验书（经济表系统产出 r91）",
+		"DropRate": 1000,
+		"ID": 4140114,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-12首通-抽卡券（经济表系统产出 r92）",
+		"DropRate": 1000,
+		"ID": 4140122,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-12首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r92）",
+		"DropRate": 1000,
+		"ID": 4140123,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-12首通-汐痕经验书（经济表系统产出 r92）",
+		"DropRate": 1000,
+		"ID": 4140124,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-14首通-抽卡券（经济表系统产出 r93）",
+		"DropRate": 1000,
+		"ID": 4140142,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-14首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r93）",
+		"DropRate": 1000,
+		"ID": 4140143,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-14首通-汐痕经验书（经济表系统产出 r93）",
+		"DropRate": 1000,
+		"ID": 4140144,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-15首通-抽卡券（经济表系统产出 r94）",
+		"DropRate": 1000,
+		"ID": 4140152,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-15首通-角色经验书（11-25 按经济表 rev 1128）（经济表系统产出 r94）",
+		"DropRate": 1000,
+		"ID": 4140153,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-15首通-汐痕经验书（经济表系统产出 r94）",
+		"DropRate": 1000,
+		"ID": 4140154,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-16首通-抽卡券（经济表系统产出 r95）",
+		"DropRate": 1000,
+		"ID": 4140162,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-16首通角色经验书（经济表 系统产出 M95:N95，11-25 #1）",
+		"DropRate": 1000,
+		"ID": 4140163,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-16首通-汐痕经验书（经济表系统产出 r95）",
+		"DropRate": 1000,
+		"ID": 4140164,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-18首通-抽卡券（经济表系统产出 r96）",
+		"DropRate": 1000,
+		"ID": 4140182,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-18首通角色经验书（经济表 系统产出 M96:N96，11-25 #1）",
+		"DropRate": 1000,
+		"ID": 4140183,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-18首通-汐痕经验书（经济表系统产出 r96）",
+		"DropRate": 1000,
+		"ID": 4140184,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-19首通-抽卡券（经济表系统产出 r97）",
+		"DropRate": 1000,
+		"ID": 4140192,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-19首通角色经验书（经济表 系统产出 M97:N97，11-25 #1）",
+		"DropRate": 1000,
+		"ID": 4140193,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-19首通-汐痕经验书（经济表系统产出 r97）",
+		"DropRate": 1000,
+		"ID": 4140194,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-20首通-钻石（经济表系统产出 r98）",
+		"DropRate": 1000,
+		"ID": 4140201,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 1000,
+				"Type": 1,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-20首通-抽卡券（经济表系统产出 r98）",
+		"DropRate": 1000,
+		"ID": 4140202,
+		"RewardPools": [
+			{
+				"ID": 250001,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-20首通角色经验书（经济表 系统产出 M98:N98，11-25 #1）",
+		"DropRate": 1000,
+		"ID": 4140203,
+		"RewardPools": [
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "主线3-20首通-汐痕经验书（经济表系统产出 r98）",
+		"DropRate": 1000,
+		"ID": 4140204,
+		"RewardPools": [
+			{
+				"ID": 420002,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "资源本200101每次掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20010111,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200101首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20010121,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200101首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20010122,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200102每次掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20010211,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200102首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20010221,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200102首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20010222,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200103每次掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20010311,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200103首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20010321,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200103首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20010322,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200104每次掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20010411,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200104首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20010421,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200104首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20010422,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200105每次掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20010511,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 25000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200105首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20010521,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200105首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20010522,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200201每次掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20020111,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200201每次掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20020112,
+		"RewardPools": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200201首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20020121,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200201首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20020122,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200202每次掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20020211,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 4,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200202每次掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20020212,
+		"RewardPools": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200202首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20020221,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200202首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20020222,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200203每次掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20020311,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 6,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200203每次掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20020312,
+		"RewardPools": [
+			{
+				"ID": 300002,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200203首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20020321,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200203首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20020322,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200204每次掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20020411,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 8,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200204每次掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20020412,
+		"RewardPools": [
+			{
+				"ID": 300002,
+				"Num": 4,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200204首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20020421,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200204首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20020422,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200205每次掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20020511,
+		"RewardPools": [
+			{
+				"ID": 300001,
+				"Num": 10,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200205每次掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20020512,
+		"RewardPools": [
+			{
+				"ID": 300002,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200205首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20020521,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200205首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20020522,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200301每次掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20030111,
+		"RewardPools": [
+			{
+				"ID": 220001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200301每次掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20030112,
+		"RewardPools": [
+			{
+				"ID": 220007,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200301每次掉落3(占位)",
+		"DropRate": 500,
+		"ID": 20030113,
+		"RewardPools": [
+			{
+				"ID": 220013,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 1
+			},
+			{
+				"ID": 220019,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200301首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20030121,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200301首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20030122,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200302每次掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20030211,
+		"RewardPools": [
+			{
+				"ID": 220001,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200302每次掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20030212,
+		"RewardPools": [
+			{
+				"ID": 220007,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200302每次掉落3(占位)",
+		"DropRate": 500,
+		"ID": 20030213,
+		"RewardPools": [
+			{
+				"ID": 220013,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 1
+			},
+			{
+				"ID": 220019,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200302首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20030221,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200302首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20030222,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200303每次掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20030311,
+		"RewardPools": [
+			{
+				"ID": 220001,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200303每次掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20030312,
+		"RewardPools": [
+			{
+				"ID": 220007,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200303每次掉落3(占位)",
+		"DropRate": 500,
+		"ID": 20030313,
+		"RewardPools": [
+			{
+				"ID": 220013,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 1
+			},
+			{
+				"ID": 220019,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200303首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20030321,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200303首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20030322,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200304每次掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20030411,
+		"RewardPools": [
+			{
+				"ID": 220001,
+				"Num": 4,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200304每次掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20030412,
+		"RewardPools": [
+			{
+				"ID": 220007,
+				"Num": 4,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200304每次掉落3(占位)",
+		"DropRate": 500,
+		"ID": 20030413,
+		"RewardPools": [
+			{
+				"ID": 220013,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 1
+			},
+			{
+				"ID": 220019,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200304首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20030421,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200304首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20030422,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200305每次掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20030511,
+		"RewardPools": [
+			{
+				"ID": 220001,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200305每次掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20030512,
+		"RewardPools": [
+			{
+				"ID": 220007,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200305每次掉落3(占位)",
+		"DropRate": 500,
+		"ID": 20030513,
+		"RewardPools": [
+			{
+				"ID": 220013,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 1
+			},
+			{
+				"ID": 220019,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200305首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20030521,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200305首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20030522,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200306每次掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20030611,
+		"RewardPools": [
+			{
+				"ID": 220001,
+				"Num": 6,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200306每次掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20030612,
+		"RewardPools": [
+			{
+				"ID": 220007,
+				"Num": 6,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200306每次掉落3(占位)",
+		"DropRate": 500,
+		"ID": 20030613,
+		"RewardPools": [
+			{
+				"ID": 220013,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 1
+			},
+			{
+				"ID": 220019,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200306首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20030621,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200306首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20030622,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200401每次掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20040111,
+		"RewardPools": [
+			{
+				"ID": 310011,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200401每次掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20040112,
+		"RewardPools": [
+			{
+				"ID": 310021,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200401首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20040121,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200401首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20040122,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200402每次掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20040211,
+		"RewardPools": [
+			{
+				"ID": 310011,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200402每次掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20040212,
+		"RewardPools": [
+			{
+				"ID": 310021,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200402首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20040221,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200402首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20040222,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200403每次掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20040311,
+		"RewardPools": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200403每次掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20040312,
+		"RewardPools": [
+			{
+				"ID": 310021,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200403首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20040321,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200403首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20040322,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200404每次掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20040411,
+		"RewardPools": [
+			{
+				"ID": 310011,
+				"Num": 4,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200404每次掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20040412,
+		"RewardPools": [
+			{
+				"ID": 310021,
+				"Num": 4,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200404首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20040421,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200404首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20040422,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200405每次掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20040511,
+		"RewardPools": [
+			{
+				"ID": 310011,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200405每次掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20040512,
+		"RewardPools": [
+			{
+				"ID": 310021,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200405首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20040521,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200405首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20040522,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200501每次掉落1(占位)",
+		"DropRate": 600,
+		"ID": 20050111,
+		"RewardPools": [
+			{
+				"ID": 31011,
+				"Num": 1,
+				"Type": 4,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200501每次掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20050112,
+		"RewardPools": [
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200501首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20050121,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200501首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20050122,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200502每次掉落1(占位)",
+		"DropRate": 600,
+		"ID": 20050211,
+		"RewardPools": [
+			{
+				"ID": 31011,
+				"Num": 1,
+				"Type": 4,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200502每次掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20050212,
+		"RewardPools": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200502首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20050221,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200502首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20050222,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200503每次掉落1(占位)",
+		"DropRate": 600,
+		"ID": 20050311,
+		"RewardPools": [
+			{
+				"ID": 31011,
+				"Num": 1,
+				"Type": 4,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200503每次掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20050312,
+		"RewardPools": [
+			{
+				"ID": 410001,
+				"Num": 3,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200503首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20050321,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200503首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20050322,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200504每次掉落1(占位)",
+		"DropRate": 600,
+		"ID": 20050411,
+		"RewardPools": [
+			{
+				"ID": 31011,
+				"Num": 1,
+				"Type": 4,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200504每次掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20050412,
+		"RewardPools": [
+			{
+				"ID": 410001,
+				"Num": 4,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200504首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20050421,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200504首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20050422,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200505每次掉落1(占位)",
+		"DropRate": 600,
+		"ID": 20050511,
+		"RewardPools": [
+			{
+				"ID": 31011,
+				"Num": 1,
+				"Type": 4,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200505每次掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20050512,
+		"RewardPools": [
+			{
+				"ID": 410001,
+				"Num": 5,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200505首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20050521,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200505首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20050522,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200506每次掉落1(占位)",
+		"DropRate": 600,
+		"ID": 20050611,
+		"RewardPools": [
+			{
+				"ID": 31011,
+				"Num": 1,
+				"Type": 4,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200506每次掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20050612,
+		"RewardPools": [
+			{
+				"ID": 410001,
+				"Num": 6,
+				"Type": 2,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200506首通掉落1(占位)",
+		"DropRate": 1000,
+		"ID": 20050621,
+		"RewardPools": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	},
+	{
+		"Comment": "资源本200506首通掉落2(占位)",
+		"DropRate": 1000,
+		"ID": 20050622,
+		"RewardPools": [
+			{
+				"ID": 5,
+				"Num": 2000,
+				"Type": 1,
+				"Weight": 1
+			}
+		]
+	}
+]

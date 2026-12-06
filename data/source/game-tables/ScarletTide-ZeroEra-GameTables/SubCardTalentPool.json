@@ -1,0 +1,363 @@
+[
+	{
+		"Comment": "初级小天赋",
+		"ID": 1001,
+		"TalentPools": [
+			{
+				"ID": 101,
+				"Weight": 10
+			}
+		],
+		"UnlockList": [
+			{
+				"EventType": 101,
+				"Num": 10
+			}
+		]
+	},
+	{
+		"Comment": "初级小天赋",
+		"ID": 1002,
+		"TalentPools": [
+			{
+				"ID": 102,
+				"Weight": 10
+			}
+		],
+		"UnlockList": [
+			{
+				"EventType": 101,
+				"Num": 20
+			}
+		]
+	},
+	{
+		"Comment": "初级小天赋",
+		"ID": 1003,
+		"TalentPools": [
+			{
+				"ID": 103,
+				"Weight": 10
+			}
+		],
+		"UnlockList": [
+			{
+				"EventType": 101,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "初级小天赋",
+		"ID": 1004,
+		"TalentPools": [
+			{
+				"ID": 101,
+				"Weight": 10
+			}
+		],
+		"UnlockList": [
+			{
+				"EventType": 101,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "初级小天赋",
+		"ID": 1005,
+		"TalentPools": [
+			{
+				"ID": 101,
+				"Weight": 10
+			}
+		],
+		"UnlockList": [
+			{
+				"EventType": 101,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "初级小天赋",
+		"ID": 1006,
+		"TalentPools": [
+			{
+				"ID": 102,
+				"Weight": 10
+			}
+		],
+		"UnlockList": [
+			{
+				"EventType": 101,
+				"Num": 60
+			}
+		]
+	},
+	{
+		"Comment": "专属天赋",
+		"ID": 2001,
+		"TalentPools": [
+			{
+				"ID": 206,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "利齿",
+		"ID": 5001,
+		"TalentPools": [
+			{
+				"ID": 5001,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "萨卡多",
+		"ID": 5002,
+		"TalentPools": [
+			{
+				"ID": 5002,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "蝎",
+		"ID": 5003,
+		"TalentPools": [
+			{
+				"ID": 5003,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "流烽",
+		"ID": 5004,
+		"TalentPools": [
+			{
+				"ID": 5004,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "海冥",
+		"ID": 5007,
+		"TalentPools": [
+			{
+				"ID": 5007,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "莱蒙",
+		"ID": 5009,
+		"TalentPools": [
+			{
+				"ID": 5009,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "约书亚",
+		"ID": 5013,
+		"TalentPools": [
+			{
+				"ID": 5013,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "瑟瓦尔",
+		"ID": 5011,
+		"TalentPools": [
+			{
+				"ID": 5011,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "咏昼",
+		"ID": 5014,
+		"TalentPools": [
+			{
+				"ID": 5014,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "安多尼",
+		"ID": 5015,
+		"TalentPools": [
+			{
+				"ID": 5015,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "伊格纳",
+		"ID": 5016,
+		"TalentPools": [
+			{
+				"ID": 5016,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "瑞冬",
+		"ID": 5017,
+		"TalentPools": [
+			{
+				"ID": 5017,
+				"Weight": 10
+			}
+		]
+	},
+	{
+		"Comment": "高级天赋掉落池1",
+		"ID": 2002,
+		"TalentPools": [
+			{
+				"ID": 201,
+				"Weight": 10
+			},
+			{
+				"ID": 202,
+				"Weight": 10
+			},
+			{
+				"ID": 203,
+				"Weight": 10
+			},
+			{
+				"ID": 204,
+				"Weight": 10
+			},
+			{
+				"ID": 205,
+				"Weight": 10
+			},
+			{
+				"ID": 211,
+				"Weight": 10
+			},
+			{
+				"ID": 212,
+				"Weight": 10
+			},
+			{
+				"ID": 213,
+				"Weight": 100
+			}
+		],
+		"UnlockList": [
+			{
+				"Cond1": 1,
+				"EventType": 102,
+				"Num": 20
+			}
+		]
+	},
+	{
+		"Comment": "高级天赋掉落池2",
+		"ID": 2003,
+		"TalentPools": [
+			{
+				"ID": 201,
+				"Weight": 10
+			},
+			{
+				"ID": 202,
+				"Weight": 10
+			},
+			{
+				"ID": 203,
+				"Weight": 10
+			},
+			{
+				"ID": 204,
+				"Weight": 10
+			},
+			{
+				"ID": 205,
+				"Weight": 10
+			},
+			{
+				"ID": 211,
+				"Weight": 10
+			},
+			{
+				"ID": 212,
+				"Weight": 10
+			},
+			{
+				"ID": 213,
+				"Weight": 100
+			}
+		],
+		"UnlockList": [
+			{
+				"Cond1": 2,
+				"EventType": 102,
+				"Num": 15
+			}
+		]
+	},
+	{
+		"Comment": "高级天赋掉落池3",
+		"ID": 2004,
+		"TalentPools": [
+			{
+				"ID": 201,
+				"Weight": 10
+			},
+			{
+				"ID": 202,
+				"Weight": 10
+			},
+			{
+				"ID": 203,
+				"Weight": 10
+			},
+			{
+				"ID": 204,
+				"Weight": 10
+			},
+			{
+				"ID": 205,
+				"Weight": 10
+			},
+			{
+				"ID": 211,
+				"Weight": 10
+			},
+			{
+				"ID": 212,
+				"Weight": 10
+			},
+			{
+				"ID": 213,
+				"Weight": 100
+			}
+		],
+		"UnlockList": [
+			{
+				"Cond1": 3,
+				"EventType": 102,
+				"Num": 10
+			}
+		]
+	}
+]

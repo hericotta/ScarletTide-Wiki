@@ -1,0 +1,2502 @@
+[
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 0,
+		"Comment": "弹痕0",
+		"DeductList": [
+			{
+				"ID": 263001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 10,
+		"ID": 30010100,
+		"StarDes": "StarDes_30010100",
+		"SubCardID": 300101
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 22,
+		"BreakLevel": 1,
+		"Comment": "弹痕1",
+		"DeductList": [
+			{
+				"ID": 263001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 20,
+		"ID": 30010101,
+		"StarDes": "StarDes_30010101",
+		"SubCardID": 300101
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 44,
+		"BreakLevel": 2,
+		"Comment": "弹痕2",
+		"DeductList": [
+			{
+				"ID": 263001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 30,
+		"ID": 30010102,
+		"StarDes": "StarDes_30010102",
+		"SubCardID": 300101
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 66,
+		"BreakLevel": 3,
+		"Comment": "弹痕3",
+		"DeductList": [
+			{
+				"ID": 263001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 40,
+		"ID": 30010103,
+		"StarDes": "StarDes_30010103",
+		"SubCardID": 300101
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 88,
+		"BreakLevel": 4,
+		"Comment": "弹痕4",
+		"DeductList": [
+			{
+				"ID": 263001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 50,
+		"ID": 30010104,
+		"StarDes": "StarDes_30010104",
+		"SubCardID": 300101
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 110,
+		"BreakLevel": 5,
+		"Comment": "弹痕5",
+		"HeroLevelUpLimit": 80,
+		"ID": 30010105,
+		"StarDes": "StarDes_30010105",
+		"SubCardID": 300101
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 0,
+		"Comment": "伊格那0",
+		"DeductList": [
+			{
+				"ID": 263002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 10,
+		"ID": 30020100,
+		"StarDes": "StarDes_30020100",
+		"SubCardID": 300201
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 29,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 1,
+		"Comment": "伊格那1",
+		"DeductList": [
+			{
+				"ID": 263002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 20,
+		"ID": 30020101,
+		"StarDes": "StarDes_30020101",
+		"SubCardID": 300201
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 57,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 2,
+		"Comment": "伊格那2",
+		"DeductList": [
+			{
+				"ID": 263002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 30,
+		"ID": 30020102,
+		"StarDes": "StarDes_30020102",
+		"SubCardID": 300201
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 86,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 3,
+		"Comment": "伊格那3",
+		"DeductList": [
+			{
+				"ID": 263002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 40,
+		"ID": 30020103,
+		"StarDes": "StarDes_30020103",
+		"SubCardID": 300201
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 115,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 4,
+		"Comment": "伊格那4",
+		"DeductList": [
+			{
+				"ID": 263002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 50,
+		"ID": 30020104,
+		"StarDes": "StarDes_30020104",
+		"SubCardID": 300201
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 143,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 5,
+		"Comment": "伊格那5",
+		"HeroLevelUpLimit": 80,
+		"ID": 30020105,
+		"StarDes": "StarDes_30020105",
+		"SubCardID": 300201
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 0,
+		"Comment": "安多尼0",
+		"DeductList": [
+			{
+				"ID": 263003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 10,
+		"ID": 30030100,
+		"StarDes": "StarDes_30030100",
+		"SubCardID": 300301
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 26,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 1,
+		"Comment": "安多尼1",
+		"DeductList": [
+			{
+				"ID": 263003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 20,
+		"ID": 30030101,
+		"StarDes": "StarDes_30030101",
+		"SubCardID": 300301
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 52,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 2,
+		"Comment": "安多尼2",
+		"DeductList": [
+			{
+				"ID": 263003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 30,
+		"ID": 30030102,
+		"StarDes": "StarDes_30030102",
+		"SubCardID": 300301
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 79,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 3,
+		"Comment": "安多尼3",
+		"DeductList": [
+			{
+				"ID": 263003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 40,
+		"ID": 30030103,
+		"StarDes": "StarDes_30030103",
+		"SubCardID": 300301
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 105,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 4,
+		"Comment": "安多尼4",
+		"DeductList": [
+			{
+				"ID": 263003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 50,
+		"ID": 30030104,
+		"StarDes": "StarDes_30030104",
+		"SubCardID": 300301
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 131,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 5,
+		"Comment": "安多尼5",
+		"HeroLevelUpLimit": 80,
+		"ID": 30030105,
+		"StarDes": "StarDes_30030105",
+		"SubCardID": 300301
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 0,
+		"Comment": "急救5号0",
+		"DeductList": [
+			{
+				"ID": 263004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 10,
+		"ID": 30040100,
+		"StarDes": "StarDes_30040100",
+		"SubCardID": 300401
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 25,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 1,
+		"Comment": "急救5号1",
+		"DeductList": [
+			{
+				"ID": 263004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 20,
+		"ID": 30040101,
+		"StarDes": "StarDes_30040101",
+		"SubCardID": 300401
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 50,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 2,
+		"Comment": "急救5号2",
+		"DeductList": [
+			{
+				"ID": 263004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 30,
+		"ID": 30040102,
+		"StarDes": "StarDes_30040102",
+		"SubCardID": 300401
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 76,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 3,
+		"Comment": "急救5号3",
+		"DeductList": [
+			{
+				"ID": 263004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 40,
+		"ID": 30040103,
+		"StarDes": "StarDes_30040103",
+		"SubCardID": 300401
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 101,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 4,
+		"Comment": "急救5号4",
+		"DeductList": [
+			{
+				"ID": 263004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 50,
+		"ID": 30040104,
+		"StarDes": "StarDes_30040104",
+		"SubCardID": 300401
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 126,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 5,
+		"Comment": "急救5号5",
+		"HeroLevelUpLimit": 80,
+		"ID": 30040105,
+		"StarDes": "StarDes_30040105",
+		"SubCardID": 300401
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 0,
+		"Comment": "主战3号0",
+		"DeductList": [
+			{
+				"ID": 263005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 10,
+		"ID": 30050100,
+		"StarDes": "StarDes_30050100",
+		"SubCardID": 300501
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 45,
+		"BreakLevel": 1,
+		"Comment": "主战3号1",
+		"DeductList": [
+			{
+				"ID": 263005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 20,
+		"ID": 30050101,
+		"StarDes": "StarDes_30050101",
+		"SubCardID": 300501
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 90,
+		"BreakLevel": 2,
+		"Comment": "主战3号2",
+		"DeductList": [
+			{
+				"ID": 263005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 30,
+		"ID": 30050102,
+		"StarDes": "StarDes_30050102",
+		"SubCardID": 300501
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 135,
+		"BreakLevel": 3,
+		"Comment": "主战3号3",
+		"DeductList": [
+			{
+				"ID": 263005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 40,
+		"ID": 30050103,
+		"StarDes": "StarDes_30050103",
+		"SubCardID": 300501
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 180,
+		"BreakLevel": 4,
+		"Comment": "主战3号4",
+		"DeductList": [
+			{
+				"ID": 263005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 50,
+		"ID": 30050104,
+		"StarDes": "StarDes_30050104",
+		"SubCardID": 300501
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 225,
+		"BreakLevel": 5,
+		"Comment": "主战3号5",
+		"HeroLevelUpLimit": 80,
+		"ID": 30050105,
+		"StarDes": "StarDes_30050105",
+		"SubCardID": 300501
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 0,
+		"Comment": "约书亚0",
+		"DeductList": [
+			{
+				"ID": 263006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 10,
+		"ID": 30060100,
+		"StarDes": "StarDes_30060100",
+		"SubCardID": 300601
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 30,
+		"BreakLevel": 1,
+		"Comment": "约书亚1",
+		"DeductList": [
+			{
+				"ID": 263006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 20,
+		"ID": 30060101,
+		"StarDes": "StarDes_30060101",
+		"SubCardID": 300601
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 61,
+		"BreakLevel": 2,
+		"Comment": "约书亚2",
+		"DeductList": [
+			{
+				"ID": 263006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 30,
+		"ID": 30060102,
+		"StarDes": "StarDes_30060102",
+		"SubCardID": 300601
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 91,
+		"BreakLevel": 3,
+		"Comment": "约书亚3",
+		"DeductList": [
+			{
+				"ID": 263006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 40,
+		"ID": 30060103,
+		"StarDes": "StarDes_30060103",
+		"SubCardID": 300601
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 122,
+		"BreakLevel": 4,
+		"Comment": "约书亚4",
+		"DeductList": [
+			{
+				"ID": 263006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 50,
+		"ID": 30060104,
+		"StarDes": "StarDes_30060104",
+		"SubCardID": 300601
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 152,
+		"BreakLevel": 5,
+		"Comment": "约书亚5",
+		"HeroLevelUpLimit": 80,
+		"ID": 30060105,
+		"StarDes": "StarDes_30060105",
+		"SubCardID": 300601
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 0,
+		"Comment": "瑟瓦尔0",
+		"DeductList": [
+			{
+				"ID": 264001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 10,
+		"ID": 40010100,
+		"StarDes": "StarDes_40010100",
+		"SubCardID": 400101
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 25,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 1,
+		"Comment": "瑟瓦尔1",
+		"DeductList": [
+			{
+				"ID": 264001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 20,
+		"ID": 40010101,
+		"StarDes": "StarDes_40010101",
+		"SubCardID": 400101
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 50,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 2,
+		"Comment": "瑟瓦尔2",
+		"DeductList": [
+			{
+				"ID": 264001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 30,
+		"ID": 40010102,
+		"StarDes": "StarDes_40010102",
+		"SubCardID": 400101
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 76,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 3,
+		"Comment": "瑟瓦尔3",
+		"DeductList": [
+			{
+				"ID": 264001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 40,
+		"ID": 40010103,
+		"StarDes": "StarDes_40010103",
+		"SubCardID": 400101
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 101,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 4,
+		"Comment": "瑟瓦尔4",
+		"DeductList": [
+			{
+				"ID": 264001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 50,
+		"ID": 40010104,
+		"StarDes": "StarDes_40010104",
+		"SubCardID": 400101
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 126,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 5,
+		"Comment": "瑟瓦尔5",
+		"HeroLevelUpLimit": 80,
+		"ID": 40010105,
+		"StarDes": "StarDes_40010105",
+		"SubCardID": 400101
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 0,
+		"Comment": "蝎0",
+		"DeductList": [
+			{
+				"ID": 264002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 10,
+		"ID": 40020100,
+		"StarDes": "StarDes_40020100",
+		"SubCardID": 400201
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 40,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 1,
+		"Comment": "蝎1",
+		"DeductList": [
+			{
+				"ID": 264002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 20,
+		"ID": 40020101,
+		"StarDes": "StarDes_40020101",
+		"SubCardID": 400201
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 80,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 2,
+		"Comment": "蝎2",
+		"DeductList": [
+			{
+				"ID": 264002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 30,
+		"ID": 40020102,
+		"StarDes": "StarDes_40020102",
+		"SubCardID": 400201
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 121,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 3,
+		"Comment": "蝎3",
+		"DeductList": [
+			{
+				"ID": 264002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 40,
+		"ID": 40020103,
+		"StarDes": "StarDes_40020103",
+		"SubCardID": 400201
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 161,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 4,
+		"Comment": "蝎4",
+		"DeductList": [
+			{
+				"ID": 264002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 50,
+		"ID": 40020104,
+		"StarDes": "StarDes_40020104",
+		"SubCardID": 400201
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 201,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 5,
+		"Comment": "蝎5",
+		"HeroLevelUpLimit": 80,
+		"ID": 40020105,
+		"StarDes": "StarDes_40020105",
+		"SubCardID": 400201
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 0,
+		"Comment": "咏昼0",
+		"DeductList": [
+			{
+				"ID": 264003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 10,
+		"ID": 40030100,
+		"StarDes": "StarDes_40030100",
+		"SubCardID": 400301
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 32,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 1,
+		"Comment": "咏昼1",
+		"DeductList": [
+			{
+				"ID": 264003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 20,
+		"ID": 40030101,
+		"StarDes": "StarDes_40030101",
+		"SubCardID": 400301
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 65,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 2,
+		"Comment": "咏昼2",
+		"DeductList": [
+			{
+				"ID": 264003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 30,
+		"ID": 40030102,
+		"StarDes": "StarDes_40030102",
+		"SubCardID": 400301
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 97,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 3,
+		"Comment": "咏昼3",
+		"DeductList": [
+			{
+				"ID": 264003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 40,
+		"ID": 40030103,
+		"StarDes": "StarDes_40030103",
+		"SubCardID": 400301
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 130,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 4,
+		"Comment": "咏昼4",
+		"DeductList": [
+			{
+				"ID": 264003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 50,
+		"ID": 40030104,
+		"StarDes": "StarDes_40030104",
+		"SubCardID": 400301
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 162,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 5,
+		"Comment": "咏昼5",
+		"HeroLevelUpLimit": 80,
+		"ID": 40030105,
+		"StarDes": "StarDes_40030105",
+		"SubCardID": 400301
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 0,
+		"Comment": "瑞冬0",
+		"DeductList": [
+			{
+				"ID": 264004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 10,
+		"ID": 40040100,
+		"StarDes": "StarDes_40040100",
+		"SubCardID": 400401
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 33,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 1,
+		"Comment": "瑞冬1",
+		"DeductList": [
+			{
+				"ID": 264004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 20,
+		"ID": 40040101,
+		"StarDes": "StarDes_40040101",
+		"SubCardID": 400401
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 65,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 2,
+		"Comment": "瑞冬2",
+		"DeductList": [
+			{
+				"ID": 264004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 30,
+		"ID": 40040102,
+		"StarDes": "StarDes_40040102",
+		"SubCardID": 400401
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 98,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 3,
+		"Comment": "瑞冬3",
+		"DeductList": [
+			{
+				"ID": 264004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 40,
+		"ID": 40040103,
+		"StarDes": "StarDes_40040103",
+		"SubCardID": 400401
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 131,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 4,
+		"Comment": "瑞冬4",
+		"DeductList": [
+			{
+				"ID": 264004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 50,
+		"ID": 40040104,
+		"StarDes": "StarDes_40040104",
+		"SubCardID": 400401
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 163,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 5,
+		"Comment": "瑞冬5",
+		"HeroLevelUpLimit": 80,
+		"ID": 40040105,
+		"StarDes": "StarDes_40040105",
+		"SubCardID": 400401
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 0,
+		"Comment": "莱蒙0",
+		"DeductList": [
+			{
+				"ID": 264005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 10,
+		"ID": 40050100,
+		"StarDes": "StarDes_40050100",
+		"SubCardID": 400501
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 20,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 1,
+		"Comment": "莱蒙1",
+		"DeductList": [
+			{
+				"ID": 264005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 20,
+		"ID": 40050101,
+		"StarDes": "StarDes_40050101",
+		"SubCardID": 400501
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 39,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 2,
+		"Comment": "莱蒙2",
+		"DeductList": [
+			{
+				"ID": 264005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 30,
+		"ID": 40050102,
+		"StarDes": "StarDes_40050102",
+		"SubCardID": 400501
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 59,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 3,
+		"Comment": "莱蒙3",
+		"DeductList": [
+			{
+				"ID": 264005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 40,
+		"ID": 40050103,
+		"StarDes": "StarDes_40050103",
+		"SubCardID": 400501
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 78,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 4,
+		"Comment": "莱蒙4",
+		"DeductList": [
+			{
+				"ID": 264005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 50,
+		"ID": 40050104,
+		"StarDes": "StarDes_40050104",
+		"SubCardID": 400501
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 98,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 5,
+		"Comment": "莱蒙5",
+		"HeroLevelUpLimit": 80,
+		"ID": 40050105,
+		"StarDes": "StarDes_40050105",
+		"SubCardID": 400501
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 0,
+		"Comment": "流烽0",
+		"DeductList": [
+			{
+				"ID": 264006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 10,
+		"ID": 40060100,
+		"StarDes": "StarDes_40060100",
+		"SubCardID": 400601
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 25,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 1,
+		"Comment": "流烽1",
+		"DeductList": [
+			{
+				"ID": 264006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 20,
+		"ID": 40060101,
+		"StarDes": "StarDes_40060101",
+		"SubCardID": 400601
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 50,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 2,
+		"Comment": "流烽2",
+		"DeductList": [
+			{
+				"ID": 264006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 30,
+		"ID": 40060102,
+		"StarDes": "StarDes_40060102",
+		"SubCardID": 400601
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 74,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 3,
+		"Comment": "流烽3",
+		"DeductList": [
+			{
+				"ID": 264006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 40,
+		"ID": 40060103,
+		"StarDes": "StarDes_40060103",
+		"SubCardID": 400601
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 99,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 4,
+		"Comment": "流烽4",
+		"DeductList": [
+			{
+				"ID": 264006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 50,
+		"ID": 40060104,
+		"StarDes": "StarDes_40060104",
+		"SubCardID": 400601
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 124,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 5,
+		"Comment": "流烽5",
+		"HeroLevelUpLimit": 80,
+		"ID": 40060105,
+		"StarDes": "StarDes_40060105",
+		"SubCardID": 400601
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 0,
+		"Comment": "海冥0",
+		"DeductList": [
+			{
+				"ID": 264007,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 10,
+		"ID": 40070100,
+		"StarDes": "StarDes_40070100",
+		"SubCardID": 400701
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 32,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 1,
+		"Comment": "海冥1",
+		"DeductList": [
+			{
+				"ID": 264007,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 20,
+		"ID": 40070101,
+		"StarDes": "StarDes_40070101",
+		"SubCardID": 400701
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 63,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 2,
+		"Comment": "海冥2",
+		"DeductList": [
+			{
+				"ID": 264007,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 30,
+		"ID": 40070102,
+		"StarDes": "StarDes_40070102",
+		"SubCardID": 400701
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 95,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 3,
+		"Comment": "海冥3",
+		"DeductList": [
+			{
+				"ID": 264007,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 40,
+		"ID": 40070103,
+		"StarDes": "StarDes_40070103",
+		"SubCardID": 400701
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 127,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 4,
+		"Comment": "海冥4",
+		"DeductList": [
+			{
+				"ID": 264007,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 50,
+		"ID": 40070104,
+		"StarDes": "StarDes_40070104",
+		"SubCardID": 400701
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 158,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 5,
+		"Comment": "海冥5",
+		"HeroLevelUpLimit": 80,
+		"ID": 40070105,
+		"StarDes": "StarDes_40070105",
+		"SubCardID": 400701
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 0,
+		"Comment": "零0",
+		"DeductList": [
+			{
+				"ID": 265001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 10,
+		"ID": 50010100,
+		"StarDes": "StarDes_50010100",
+		"SubCardID": 500101
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 20,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 1,
+		"Comment": "零1",
+		"DeductList": [
+			{
+				"ID": 265001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 20,
+		"ID": 50010101,
+		"StarDes": "StarDes_50010101",
+		"SubCardID": 500101
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 41,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 2,
+		"Comment": "零2",
+		"DeductList": [
+			{
+				"ID": 265001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 30,
+		"ID": 50010102,
+		"StarDes": "StarDes_50010102",
+		"SubCardID": 500101
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 61,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 3,
+		"Comment": "零3",
+		"DeductList": [
+			{
+				"ID": 265001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 40,
+		"ID": 50010103,
+		"StarDes": "StarDes_50010103",
+		"SubCardID": 500101
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 82,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 4,
+		"Comment": "零4",
+		"DeductList": [
+			{
+				"ID": 265001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 50,
+		"ID": 50010104,
+		"StarDes": "StarDes_50010104",
+		"SubCardID": 500101
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 102,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 5,
+		"Comment": "零5",
+		"HeroLevelUpLimit": 80,
+		"ID": 50010105,
+		"StarDes": "StarDes_50010105",
+		"SubCardID": 500101
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 0,
+		"Comment": "利齿0",
+		"DeductList": [
+			{
+				"ID": 265002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 10,
+		"ID": 50020100,
+		"StarDes": "StarDes_50020100",
+		"SubCardID": 500201
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 24,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 1,
+		"Comment": "利齿1",
+		"DeductList": [
+			{
+				"ID": 265002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 20,
+		"ID": 50020101,
+		"StarDes": "StarDes_50020101",
+		"SubCardID": 500201
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 47,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 2,
+		"Comment": "利齿2",
+		"DeductList": [
+			{
+				"ID": 265002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 30,
+		"ID": 50020102,
+		"StarDes": "StarDes_50020102",
+		"SubCardID": 500201
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 71,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 3,
+		"Comment": "利齿3",
+		"DeductList": [
+			{
+				"ID": 265002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 40,
+		"ID": 50020103,
+		"StarDes": "StarDes_50020103",
+		"SubCardID": 500201
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 95,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 4,
+		"Comment": "利齿4",
+		"DeductList": [
+			{
+				"ID": 265002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 50,
+		"ID": 50020104,
+		"StarDes": "StarDes_50020104",
+		"SubCardID": 500201
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 119,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 5,
+		"Comment": "利齿5",
+		"HeroLevelUpLimit": 80,
+		"ID": 50020105,
+		"StarDes": "StarDes_50020105",
+		"SubCardID": 500201
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 0,
+		"Comment": "萨卡多0",
+		"DeductList": [
+			{
+				"ID": 265003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 10,
+		"ID": 50030100,
+		"StarDes": "StarDes_50030100",
+		"SubCardID": 500301
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 17,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 1,
+		"Comment": "萨卡多1",
+		"DeductList": [
+			{
+				"ID": 265003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 20,
+		"ID": 50030101,
+		"StarDes": "StarDes_50030101",
+		"SubCardID": 500301
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 34,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 2,
+		"Comment": "萨卡多2",
+		"DeductList": [
+			{
+				"ID": 265003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 30,
+		"ID": 50030102,
+		"StarDes": "StarDes_50030102",
+		"SubCardID": 500301
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 51,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 3,
+		"Comment": "萨卡多3",
+		"DeductList": [
+			{
+				"ID": 265003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 40,
+		"ID": 50030103,
+		"StarDes": "StarDes_50030103",
+		"SubCardID": 500301
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 68,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 4,
+		"Comment": "萨卡多4",
+		"DeductList": [
+			{
+				"ID": 265003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 50,
+		"ID": 50030104,
+		"StarDes": "StarDes_50030104",
+		"SubCardID": 500301
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 84,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 5,
+		"Comment": "萨卡多5",
+		"HeroLevelUpLimit": 80,
+		"ID": 50030105,
+		"StarDes": "StarDes_50030105",
+		"SubCardID": 500301
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 0,
+		"Comment": "西维林0",
+		"DeductList": [
+			{
+				"ID": 265004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 10,
+		"ID": 50040100,
+		"StarDes": "StarDes_50040100",
+		"SubCardID": 500401
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 27,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 1,
+		"Comment": "西维林1",
+		"DeductList": [
+			{
+				"ID": 265004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 20,
+		"ID": 50040101,
+		"StarDes": "StarDes_50040101",
+		"SubCardID": 500401
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 54,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 2,
+		"Comment": "西维林2",
+		"DeductList": [
+			{
+				"ID": 265004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 30,
+		"ID": 50040102,
+		"StarDes": "StarDes_50040102",
+		"SubCardID": 500401
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 81,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 3,
+		"Comment": "西维林3",
+		"DeductList": [
+			{
+				"ID": 265004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 40,
+		"ID": 50040103,
+		"StarDes": "StarDes_50040103",
+		"SubCardID": 500401
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 108,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 4,
+		"Comment": "西维林4",
+		"DeductList": [
+			{
+				"ID": 265004,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 50,
+		"ID": 50040104,
+		"StarDes": "StarDes_50040104",
+		"SubCardID": 500401
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 134,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 5,
+		"Comment": "西维林5",
+		"HeroLevelUpLimit": 80,
+		"ID": 50040105,
+		"StarDes": "StarDes_50040105",
+		"SubCardID": 500401
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 0,
+		"Comment": "奥普雷0",
+		"DeductList": [
+			{
+				"ID": 265005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 10,
+		"ID": 50050100,
+		"StarDes": "StarDes_50050100",
+		"SubCardID": 500501
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 26,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 1,
+		"Comment": "奥普雷1",
+		"DeductList": [
+			{
+				"ID": 265005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 20,
+		"ID": 50050101,
+		"StarDes": "StarDes_50050101",
+		"SubCardID": 500501
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 53,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 2,
+		"Comment": "奥普雷2",
+		"DeductList": [
+			{
+				"ID": 265005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 30,
+		"ID": 50050102,
+		"StarDes": "StarDes_50050102",
+		"SubCardID": 500501
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 79,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 3,
+		"Comment": "奥普雷3",
+		"DeductList": [
+			{
+				"ID": 265005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 40,
+		"ID": 50050103,
+		"StarDes": "StarDes_50050103",
+		"SubCardID": 500501
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 106,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 4,
+		"Comment": "奥普雷4",
+		"DeductList": [
+			{
+				"ID": 265005,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 50,
+		"ID": 50050104,
+		"StarDes": "StarDes_50050104",
+		"SubCardID": 500501
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 132,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 5,
+		"Comment": "奥普雷5",
+		"HeroLevelUpLimit": 80,
+		"ID": 50050105,
+		"StarDes": "StarDes_50050105",
+		"SubCardID": 500501
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 0,
+		"Comment": "AXE0",
+		"DeductList": [
+			{
+				"ID": 265006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 10,
+		"ID": 50060100,
+		"StarDes": "StarDes_50060100",
+		"SubCardID": 500601
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 39,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 1,
+		"Comment": "AXE1",
+		"DeductList": [
+			{
+				"ID": 265006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 20,
+		"ID": 50060101,
+		"StarDes": "StarDes_50060101",
+		"SubCardID": 500601
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 78,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 2,
+		"Comment": "AXE2",
+		"DeductList": [
+			{
+				"ID": 265006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 30,
+		"ID": 50060102,
+		"StarDes": "StarDes_50060102",
+		"SubCardID": 500601
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 117,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 3,
+		"Comment": "AXE3",
+		"DeductList": [
+			{
+				"ID": 265006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 40,
+		"ID": 50060103,
+		"StarDes": "StarDes_50060103",
+		"SubCardID": 500601
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 156,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 4,
+		"Comment": "AXE4",
+		"DeductList": [
+			{
+				"ID": 265006,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 50,
+		"ID": 50060104,
+		"StarDes": "StarDes_50060104",
+		"SubCardID": 500601
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 194,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 5,
+		"Comment": "AXE5",
+		"HeroLevelUpLimit": 80,
+		"ID": 50060105,
+		"StarDes": "StarDes_50060105",
+		"SubCardID": 500601
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 0,
+		"Comment": "皮皮0（占位，待策划：照400701）",
+		"DeductList": [
+			{
+				"ID": 264008,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 10,
+		"ID": 40080100,
+		"StarDes": "StarDes_40080100",
+		"SubCardID": 400801
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 22,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 1,
+		"Comment": "皮皮1（占位，待策划：照400701）",
+		"DeductList": [
+			{
+				"ID": 264008,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 20,
+		"ID": 40080101,
+		"StarDes": "StarDes_40080101",
+		"SubCardID": 400801
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 44,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 2,
+		"Comment": "皮皮2（占位，待策划：照400701）",
+		"DeductList": [
+			{
+				"ID": 264008,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 30,
+		"ID": 40080102,
+		"StarDes": "StarDes_40080102",
+		"SubCardID": 400801
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 66,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 3,
+		"Comment": "皮皮3（占位，待策划：照400701）",
+		"DeductList": [
+			{
+				"ID": 264008,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 40,
+		"ID": 40080103,
+		"StarDes": "StarDes_40080103",
+		"SubCardID": 400801
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 88,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 4,
+		"Comment": "皮皮4（占位，待策划：照400701）",
+		"DeductList": [
+			{
+				"ID": 264008,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"HeroLevelUpLimit": 50,
+		"ID": 40080104,
+		"StarDes": "StarDes_40080104",
+		"SubCardID": 400801
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeAttPerMil": 110,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeHp": 0,
+		"AttrTypeHpPerMil": 0,
+		"BreakLevel": 5,
+		"Comment": "皮皮5（占位，待策划：照400701）",
+		"HeroLevelUpLimit": 80,
+		"ID": 40080105,
+		"StarDes": "StarDes_40080105",
+		"SubCardID": 400801
+	}
+]

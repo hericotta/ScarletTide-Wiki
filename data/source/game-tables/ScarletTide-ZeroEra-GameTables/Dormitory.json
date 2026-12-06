@@ -1,0 +1,13 @@
+[
+	{
+		"Comment": "宿舍101",
+		"FloorDepth": 18,
+		"FloorWidth": 22,
+		"ID": 101,
+		"MaxMembers": 6,
+		"Name": "UI.Dorm.Room.101",
+		"Res": "DormRoom_Jiayuan",
+		"UnlockLevel": 0,
+		"WallHeight": 5
+	}
+]

@@ -1,0 +1,146 @@
+[
+	{
+		"Comment": "任务（主线 TaskBtn）",
+		"Gray": 0,
+		"ID": 1,
+		"Icon": "Assets/Remote/Remaster/Sprite/Homeland/UserInfo/ui20/information_icon_renwu.png",
+		"Jump": "TaskBtn",
+		"JumpType": 4,
+		"RedDot": [
+			"Main/Task"
+		],
+		"Sort": 10
+	},
+	{
+		"Comment": "编队（主线 FormationBtn）",
+		"Gray": 0,
+		"ID": 5,
+		"Icon": "Assets/Remote/Remaster/Sprite/Homeland/UserInfo/ui20/information_icon_biandui.png",
+		"Jump": "FormationBtn",
+		"JumpType": 4,
+		"Sort": 20
+	},
+	{
+		"Comment": "抽卡；名字引用主界面入口同一个 key（宗豪卡 q1115-1759-sbd A）",
+		"Gray": 0,
+		"ID": 2,
+		"Icon": "Assets/Remote/Remaster/Sprite/Homeland/UserInfo/ui20/information_icon_chouka.png",
+		"Jump": "GachaWindow",
+		"JumpType": 1,
+		"Name": "UI.Main.Gacha",
+		"Sort": 30
+	},
+	{
+		"Comment": "商城；名字引用主界面入口同一个 key（宗豪卡 q1115-1759-sbd A）",
+		"Gray": 0,
+		"ID": 3,
+		"Icon": "Assets/Remote/Remaster/Sprite/Homeland/UserInfo/ui20/information_icon_shangcheng.png",
+		"Jump": "ShopWindow",
+		"JumpType": 1,
+		"Name": "UI.Main.Shop",
+		"Sort": 40
+	},
+	{
+		"Comment": "伙伴(角色仓库)；名字引用主界面入口同一个 key（宗豪卡 q1115-1759-sbd A）",
+		"Gray": 0,
+		"ID": 4,
+		"Icon": "Assets/Remote/Remaster/Sprite/Homeland/UserInfo/ui20/information_icon_huoban.png",
+		"Jump": "HeroList",
+		"JumpType": 3,
+		"Name": "UI.Main.Outlier",
+		"Sort": 50
+	},
+	{
+		"Comment": "聊天(好感度/AI聊天)；名字引用主界面入口同一个 key（宗豪卡 q1115-1759-sbd A）",
+		"Gray": 0,
+		"ID": 6,
+		"Icon": "Assets/Remote/Remaster/Sprite/Homeland/UserInfo/ui20/information_icon_liaotian.png",
+		"Jump": "Phone",
+		"JumpType": 3,
+		"Name": "UI.Main.Chat",
+		"RedDot": [
+			"Main/LikabilityBtn/Chat"
+		],
+		"Sort": 60
+	},
+	{
+		"Comment": "仓库（主线 WarehouseBtn；稿上叫背包，名字按 11-05 定的「仓库」）",
+		"Gray": 0,
+		"ID": 7,
+		"Icon": "Assets/Remote/Remaster/Sprite/Homeland/UserInfo/ui20/information_icon_beibao.png",
+		"Jump": "WarehouseBtn",
+		"JumpType": 4,
+		"RedDot": [
+			"Main/Backpack"
+		],
+		"Sort": 70
+	},
+	{
+		"Comment": "签到（主线 CheckInBtn，日常签到弹窗）",
+		"Gray": 0,
+		"ID": 8,
+		"Icon": "Assets/Remote/Remaster/Sprite/Homeland/UserInfo/ui20/information_icon_qiandao.png",
+		"Jump": "CheckInBtn",
+		"JumpType": 4,
+		"Sort": 80
+	},
+	{
+		"Comment": "活动；名字引用主界面入口同一个 key（宗豪卡 q1115-1759-sbd A）",
+		"Gray": 0,
+		"ID": 9,
+		"Icon": "Assets/Remote/Remaster/Sprite/Homeland/UserInfo/ui20/information_icon_huodong.png",
+		"Jump": "ActivityWindow",
+		"JumpType": 1,
+		"Name": "UI.Main.Event",
+		"Sort": 90
+	},
+	{
+		"Comment": "信件（名字引用主界面「信件」按钮同一个 key UI.Main.Mail；小季 11-15 17:37 和主界面统一）",
+		"Gray": 0,
+		"ID": 10,
+		"Icon": "Assets/Remote/Remaster/Sprite/Homeland/UserInfo/ui20/information_icon_youjian02.png",
+		"Jump": "EmailView",
+		"JumpType": 1,
+		"Name": "UI.Main.Mail",
+		"RedDot": [
+			"Main/Avatar/Email"
+		],
+		"Sort": 100
+	},
+	{
+		"Comment": "家园（主界面「舱内实况」同一入口 MainHudPsdView.CabinHandler；宿舍没合入时提示暂未开放）；名字引用主界面入口同一个 key（宗豪卡 q1115-1759-sbd A）",
+		"Gray": 0,
+		"ID": 17,
+		"Icon": "Assets/Remote/Remaster/Sprite/Homeland/UserInfo/ui20/information_icon_jiayuan.png",
+		"Jump": "Cabin",
+		"JumpType": 3,
+		"Name": "UI.Main.Cabin",
+		"Sort": 120
+	},
+	{
+		"Comment": "好友（宗豪卡片 q1115-0846-sn5「不要删好友，向下加一行」：第 4 行只放这一格；跳转 / 红点照主线 idea/friend）",
+		"Gray": 0,
+		"ID": 13,
+		"Icon": "Assets/Remote/Remaster/Sprite/Homeland/UserInfo/ui20/information_icon_haoyou.png",
+		"Jump": "FriendWindow",
+		"JumpType": 1,
+		"Name": "UI.PlayerDetail.Entry.Friend",
+		"RedDot": [
+			"Main/Avatar/Friend"
+		],
+		"Sort": 130
+	},
+	{
+		"Comment": "成就（idea/achievement：成就界面 AchievementWindow；和好友同在第 4 行）",
+		"Gray": 0,
+		"ID": 14,
+		"Icon": "Assets/Remote/Remaster/Sprite/Homeland/UserInfo/ui20/information_icon_chengjiu.png",
+		"Jump": "AchievementWindow",
+		"JumpType": 1,
+		"Name": "UI.Function.Achievement",
+		"RedDot": [
+			"Main/Avatar/Achievement"
+		],
+		"Sort": 140
+	}
+]

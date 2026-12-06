@@ -1,0 +1,128 @@
+[
+	{
+		"Comment": "攻击",
+		"ID": 1,
+		"SubMax": 83,
+		"SubMin": 83,
+		"Weight": 9
+	},
+	{
+		"Comment": "防御",
+		"ID": 2,
+		"SubMax": 29,
+		"SubMin": 29,
+		"Weight": 10
+	},
+	{
+		"Comment": "生命",
+		"ID": 3,
+		"SubMax": 662,
+		"SubMin": 662,
+		"Weight": 10
+	},
+	{
+		"Comment": "命中‰",
+		"ID": 4,
+		"SubMax": 57,
+		"SubMin": 57,
+		"Weight": 8
+	},
+	{
+		"Comment": "闪避‰",
+		"ID": 5,
+		"SubMax": 57,
+		"SubMin": 57,
+		"Weight": 8
+	},
+	{
+		"Comment": "暴击‰",
+		"ID": 6,
+		"SubMax": 57,
+		"SubMin": 57,
+		"Weight": 5
+	},
+	{
+		"Comment": "抗暴‰",
+		"ID": 7,
+		"SubMax": 57,
+		"SubMin": 57,
+		"Weight": 5
+	},
+	{
+		"Comment": "格挡‰",
+		"ID": 8,
+		"SubMax": 57,
+		"SubMin": 57,
+		"Weight": 8
+	},
+	{
+		"Comment": "穿透‰",
+		"ID": 9,
+		"SubMax": 57,
+		"SubMin": 57,
+		"Weight": 8
+	},
+	{
+		"Comment": "暴伤‰",
+		"ID": 10,
+		"SubMax": 114,
+		"SubMin": 114,
+		"Weight": 8
+	},
+	{
+		"Comment": "暴击免伤‰",
+		"ID": 11,
+		"SubMax": 114,
+		"SubMin": 114,
+		"Weight": 8
+	},
+	{
+		"Comment": "格挡强度‰",
+		"ID": 12,
+		"SubMax": 57,
+		"SubMin": 57,
+		"Weight": 8
+	},
+	{
+		"Comment": "穿透强度‰",
+		"ID": 13,
+		"SubMax": 57,
+		"SubMin": 57,
+		"Weight": 8
+	},
+	{
+		"Comment": "攻击%‰",
+		"ID": 16,
+		"SubMax": 86,
+		"SubMin": 86,
+		"Weight": 8
+	},
+	{
+		"Comment": "防御%‰",
+		"ID": 17,
+		"SubMax": 100,
+		"SubMin": 100,
+		"Weight": 10
+	},
+	{
+		"Comment": "生命%‰",
+		"ID": 18,
+		"SubMax": 100,
+		"SubMin": 100,
+		"Weight": 10
+	},
+	{
+		"Comment": "治疗加成‰",
+		"ID": 19,
+		"SubMax": 71,
+		"SubMin": 71,
+		"Weight": 10
+	},
+	{
+		"Comment": "受治疗加成‰",
+		"ID": 20,
+		"SubMax": 100,
+		"SubMin": 100,
+		"Weight": 10
+	}
+]

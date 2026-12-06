@@ -1,0 +1,62 @@
+[
+	{
+		"BreakLevel": 1,
+		"Comment": "机器人ID1",
+		"HeroEquipList": [
+			{
+				"EquipID": 510001,
+				"EquipLevel": 10
+			},
+			{
+				"EquipID": 520001,
+				"EquipLevel": 10
+			},
+			{
+				"EquipID": 530001,
+				"EquipLevel": 10
+			},
+			{
+				"EquipID": 540001,
+				"EquipLevel": 10
+			},
+			{
+				"EquipID": 550001,
+				"EquipLevel": 10
+			}
+		],
+		"HeroID": 1001,
+		"HeroLevel": 10,
+		"ID": 1001,
+		"StarLevel": 2
+	},
+	{
+		"BreakLevel": 1,
+		"Comment": "机器人ID2",
+		"HeroEquipList": [
+			{
+				"EquipID": 510001,
+				"EquipLevel": 10
+			},
+			{
+				"EquipID": 520001,
+				"EquipLevel": 10
+			},
+			{
+				"EquipID": 530001,
+				"EquipLevel": 10
+			},
+			{
+				"EquipID": 540001,
+				"EquipLevel": 10
+			},
+			{
+				"EquipID": 550001,
+				"EquipLevel": 10
+			}
+		],
+		"HeroID": 1002,
+		"HeroLevel": 10,
+		"ID": 1002,
+		"StarLevel": 2
+	}
+]

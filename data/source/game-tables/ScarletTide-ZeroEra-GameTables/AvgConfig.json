@@ -1,0 +1,567 @@
+[
+	{
+		"FileName": "01before",
+		"ID": 1,
+		"SummaryKey": "领航者从空无一人的街道上醒来，尚未从诡异的情景中摸清状况，一道机械的电子音响起——旅程开始了。",
+		"TitleKey": "伊始"
+	},
+	{
+		"FileName": "02before",
+		"ID": 2,
+		"SummaryKey": "领航者的「老师」出现，为其说明状况，却又突然消失，取而代之的是无差别攻击人类的「灾祸」。在奥普雷的帮助下，二人合力击退灾祸。",
+		"TitleKey": "领航者的方向"
+	},
+	{
+		"FileName": "02after",
+		"ID": 3,
+		"SummaryKey": "领航者的「老师」出现，为其说明状况，却又突然消失，取而代之的是无差别攻击人类的「灾祸」。在奥普雷的帮助下，二人合力击退灾祸。",
+		"TitleKey": "领航者的方向"
+	},
+	{
+		"FileName": "03before",
+		"ID": 4,
+		"SummaryKey": "领航者苏醒，原来此前发生的一切，都是「齐零科技」对其是否具备领航者资质的「考核」。考核通过，领航者要去为「西西弗斯号」的启航做准备了。",
+		"TitleKey": "考核"
+	},
+	{
+		"FileName": "03after",
+		"ID": 5,
+		"SummaryKey": "领航者苏醒，原来此前发生的一切，都是「齐零科技」对其是否具备领航者资质的「考核」。考核通过，领航者要去为「西西弗斯号」的启航做准备了。",
+		"TitleKey": "考核"
+	},
+	{
+		"FileName": "04before",
+		"ID": 6,
+		"SummaryKey": "在领航者的就任仪式上，观众们议论起「老师」的「丑闻」，困惑迷茫、好友支持，共同鼓舞着领航者许下任职誓言。",
+		"TitleKey": "上任"
+	},
+	{
+		"FileName": "04after",
+		"ID": 7,
+		"SummaryKey": "在领航者的就任仪式上，观众们议论起「老师」的「丑闻」，困惑迷茫、好友支持，共同鼓舞着领航者许下任职誓言。",
+		"TitleKey": "上任"
+	},
+	{
+		"FileName": "05before",
+		"ID": 8,
+		"SummaryKey": "领航者正式登上西西弗斯号，与自己的船员见面。西西弗斯号顺利起航，却很快就遭到了灾祸的攻击。一场战斗过后，神秘少年自海上来……",
+		"TitleKey": "船员们"
+	},
+	{
+		"FileName": "05after",
+		"ID": 9,
+		"SummaryKey": "领航者正式登上西西弗斯号，与自己的船员见面。西西弗斯号顺利起航，却很快就遭到了灾祸的攻击。一场战斗过后，神秘少年自海上来……",
+		"TitleKey": "船员们"
+	},
+	{
+		"FileName": "06before",
+		"ID": 10,
+		"SummaryKey": "神秘少年因不明原因失忆，在确认其对西西弗斯号不存在威胁后，领航者决定暂时将其留在船上，并起名为「零」。在防卫部部长流烽的提议下，加入新成员的西西弗斯号开始了「魔鬼训练」。",
+		"TitleKey": "少年"
+	},
+	{
+		"FileName": "10before",
+		"ID": 11,
+		"SummaryKey": "「齐零科技」的弹痕突然出现在船上，对西西弗斯号发起攻击，众人虽协力将其制服，但他的同伴还是成功切断了西西弗斯号的电力源。",
+		"TitleKey": "意外来客"
+	},
+	{
+		"FileName": "10after",
+		"ID": 12,
+		"SummaryKey": "「齐零科技」的弹痕突然出现在船上，对西西弗斯号发起攻击，众人虽协力将其制服，但他的同伴还是成功切断了西西弗斯号的电力源。",
+		"TitleKey": "意外来客"
+	},
+	{
+		"FileName": "14before",
+		"ID": 13,
+		"SummaryKey": "另一名「入侵者」利齿疑似提取了零的DNA样本，后被不知何故出现在船上的AXE拦下，领航者等人得以及时赶到。利齿执意要带样本和弹痕一起离开，战斗一触即发。",
+		"TitleKey": "对峙"
+	},
+	{
+		"FileName": "18before",
+		"ID": 14,
+		"SummaryKey": "弹痕与利齿实为兄弟，过去的某段时间，他们过着平凡却温馨的生活，直到某个事件将安宁打破。",
+		"TitleKey": "兄弟"
+	},
+	{
+		"FileName": "19before",
+		"ID": 15,
+		"SummaryKey": "利齿战败，兄弟二人却因外伤之外的情况双双昏厥。领航者决定先为二人治疗，之后再询问其入侵目的。AXE提出，西西弗斯号上或许有「间谍」。",
+		"TitleKey": "战后总结"
+	},
+	{
+		"FileName": "20before",
+		"ID": 16,
+		"SummaryKey": "重重谜团并未解开，但西西弗斯号仍会伴随着欢声笑语前行。而本被认为已经遗失的零的样本，却被齐零科技的某人接收成功。",
+		"TitleKey": "与未来"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "ZeroHobbyLevel0",
+		"ID": 17,
+		"SummaryKey": "HobbyStoryDes.500101",
+		"TitleKey": "HobbyStoryTitle.500101"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "ZeroHobbyLevel1",
+		"ID": 18,
+		"SummaryKey": "HobbyStoryDes.500104",
+		"TitleKey": "HobbyStoryTitle.500104"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "ZeroHobbyLevel2",
+		"ID": 19,
+		"SummaryKey": "HobbyStoryDes.500107",
+		"TitleKey": "HobbyStoryTitle.500107"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "FangHobbyLevel0",
+		"ID": 20,
+		"SummaryKey": "HobbyStoryDes.500201",
+		"TitleKey": "HobbyStoryTitle.500201"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "FangHobbyLevel1",
+		"ID": 21,
+		"SummaryKey": "HobbyStoryDes.500204",
+		"TitleKey": "HobbyStoryTitle.500204"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "FangHobbyLevel2",
+		"ID": 22,
+		"SummaryKey": "HobbyStoryDes.500207",
+		"TitleKey": "HobbyStoryTitle.500207"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "SeverinHobbyLevel0",
+		"ID": 23,
+		"SummaryKey": "HobbyStoryDes.500401",
+		"TitleKey": "HobbyStoryTitle.500401"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "SeverinHobbyLevel1",
+		"ID": 24,
+		"SummaryKey": "HobbyStoryDes.500404",
+		"TitleKey": "HobbyStoryTitle.500404"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "SeverinHobbyLevel2",
+		"ID": 25,
+		"SummaryKey": "HobbyStoryDes.500407",
+		"TitleKey": "HobbyStoryTitle.500407"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "ScorpionHobbyLevel0",
+		"ID": 26,
+		"SummaryKey": "HobbyStoryDes.500501",
+		"TitleKey": "HobbyStoryTitle.500501"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "ScorpionHobbyLevel1",
+		"ID": 27,
+		"SummaryKey": "HobbyStoryDes.500504",
+		"TitleKey": "HobbyStoryTitle.500504"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "ScorpionHobbyLevel2",
+		"ID": 28,
+		"SummaryKey": "HobbyStoryDes.500507",
+		"TitleKey": "HobbyStoryTitle.500507"
+	},
+	{
+		"Comment": "主线261028",
+		"FileName": "1001ps",
+		"ID": 10013,
+		"SummaryKey": "AvgSummary.1001ps",
+		"TitleKey": "StageName.1001"
+	},
+	{
+		"Comment": "主线261028",
+		"FileName": "1002bb",
+		"ID": 10021,
+		"SummaryKey": "AvgSummary.1002bb",
+		"TitleKey": "StageName.1002"
+	},
+	{
+		"Comment": "主线261028",
+		"FileName": "1002ab",
+		"ID": 10022,
+		"SummaryKey": "AvgSummary.1002ab",
+		"TitleKey": "StageName.1002"
+	},
+	{
+		"Comment": "主线261028",
+		"FileName": "1003ps",
+		"ID": 10033,
+		"SummaryKey": "AvgSummary.1003ps",
+		"TitleKey": "StageName.1003"
+	},
+	{
+		"Comment": "主线261028",
+		"FileName": "1005ps",
+		"ID": 10053,
+		"SummaryKey": "AvgSummary.1005ps",
+		"TitleKey": "StageName.1005"
+	},
+	{
+		"Comment": "主线261028",
+		"FileName": "1007bb",
+		"ID": 10071,
+		"SummaryKey": "AvgSummary.1007bb",
+		"TitleKey": "StageName.1007"
+	},
+	{
+		"Comment": "主线261028",
+		"FileName": "1009ab",
+		"ID": 10092,
+		"SummaryKey": "AvgSummary.1009ab",
+		"TitleKey": "StageName.1009"
+	},
+	{
+		"Comment": "主线261028",
+		"FileName": "2001ps",
+		"ID": 20013,
+		"SummaryKey": "AvgSummary.2001ps",
+		"TitleKey": "StageName.2001"
+	},
+	{
+		"Comment": "主线261028",
+		"FileName": "2004ps",
+		"ID": 20043,
+		"SummaryKey": "AvgSummary.2004ps",
+		"TitleKey": "StageName.2004"
+	},
+	{
+		"Comment": "主线261028",
+		"FileName": "2008ps",
+		"ID": 20083,
+		"SummaryKey": "AvgSummary.2008ps",
+		"TitleKey": "StageName.2008"
+	},
+	{
+		"Comment": "主线261028",
+		"FileName": "2009bb",
+		"ID": 20091,
+		"SummaryKey": "AvgSummary.2009bb",
+		"TitleKey": "StageName.2009"
+	},
+	{
+		"Comment": "主线261028",
+		"FileName": "2012bb",
+		"ID": 20121,
+		"SummaryKey": "AvgSummary.2012bb",
+		"TitleKey": "StageName.2012"
+	},
+	{
+		"Comment": "主线261028",
+		"FileName": "2012ab",
+		"ID": 20122,
+		"SummaryKey": "AvgSummary.2012ab",
+		"TitleKey": "StageName.2012"
+	},
+	{
+		"Comment": "主线261028",
+		"FileName": "2013ab",
+		"ID": 20132,
+		"SummaryKey": "AvgSummary.2013ab",
+		"TitleKey": "StageName.2013"
+	},
+	{
+		"Comment": "主线261028",
+		"FileName": "2014ps",
+		"ID": 20143,
+		"SummaryKey": "AvgSummary.2014ps",
+		"TitleKey": "StageName.2014"
+	},
+	{
+		"Comment": "主线261028",
+		"FileName": "3001ps",
+		"ID": 30013,
+		"SummaryKey": "AvgSummary.3001ps",
+		"TitleKey": "StageName.3001"
+	},
+	{
+		"Comment": "主线261028",
+		"FileName": "3002bb",
+		"ID": 30021,
+		"SummaryKey": "AvgSummary.3002bb",
+		"TitleKey": "StageName.3002"
+	},
+	{
+		"Comment": "主线261117（2-4 战后，原 3002ab）",
+		"FileName": "3004ab",
+		"ID": 30042,
+		"SummaryKey": "AvgSummary.3002ab",
+		"TitleKey": "StageName.3004"
+	},
+	{
+		"Comment": "主线261028",
+		"FileName": "3005ps",
+		"ID": 30053,
+		"SummaryKey": "AvgSummary.3005ps",
+		"TitleKey": "StageName.3005"
+	},
+	{
+		"Comment": "主线261028",
+		"FileName": "3009ps",
+		"ID": 30093,
+		"SummaryKey": "AvgSummary.3009ps",
+		"TitleKey": "StageName.3009"
+	},
+	{
+		"Comment": "主线261028",
+		"FileName": "3010bb",
+		"ID": 30101,
+		"SummaryKey": "AvgSummary.3010bb",
+		"TitleKey": "StageName.3010"
+	},
+	{
+		"Comment": "主线261117（2-12 战后，原 3010ab）",
+		"FileName": "3012ab",
+		"ID": 30122,
+		"SummaryKey": "AvgSummary.3010ab",
+		"TitleKey": "StageName.3012"
+	},
+	{
+		"Comment": "主线261028",
+		"FileName": "3013ps",
+		"ID": 30133,
+		"SummaryKey": "AvgSummary.3013ps",
+		"TitleKey": "StageName.3013"
+	},
+	{
+		"Comment": "主线261028",
+		"FileName": "3015bb",
+		"ID": 30151,
+		"SummaryKey": "AvgSummary.3015bb",
+		"TitleKey": "StageName.3015"
+	},
+	{
+		"Comment": "主线261117（2-16 战后，原 3015ab）",
+		"FileName": "3016ab",
+		"ID": 30162,
+		"SummaryKey": "AvgSummary.3015ab",
+		"TitleKey": "StageName.3016"
+	},
+	{
+		"Comment": "主线261028",
+		"FileName": "3017ps",
+		"ID": 30173,
+		"SummaryKey": "AvgSummary.3017ps",
+		"TitleKey": "StageName.3017"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "RydonHobbyLevel0",
+		"ID": 29,
+		"SummaryKey": "HobbyStoryDes.300101",
+		"TitleKey": "HobbyStoryTitle.300101"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "RydonHobbyLevel1",
+		"ID": 30,
+		"SummaryKey": "HobbyStoryDes.300104",
+		"TitleKey": "HobbyStoryTitle.300104"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "IgnaHobbyLevel0",
+		"ID": 31,
+		"SummaryKey": "HobbyStoryDes.300201",
+		"TitleKey": "HobbyStoryTitle.300201"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "IgnaHobbyLevel1",
+		"ID": 32,
+		"SummaryKey": "HobbyStoryDes.300204",
+		"TitleKey": "HobbyStoryTitle.300204"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "AndoniHobbyLevel0",
+		"ID": 33,
+		"SummaryKey": "HobbyStoryDes.300601",
+		"TitleKey": "HobbyStoryTitle.300601"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "AndoniHobbyLevel1",
+		"ID": 34,
+		"SummaryKey": "HobbyStoryDes.300604",
+		"TitleKey": "HobbyStoryTitle.300604"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "ServalHobbyLevel0",
+		"ID": 35,
+		"SummaryKey": "HobbyStoryDes.400101",
+		"TitleKey": "HobbyStoryTitle.400101"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "ServalHobbyLevel1",
+		"ID": 36,
+		"SummaryKey": "HobbyStoryDes.400104",
+		"TitleKey": "HobbyStoryTitle.400104"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "OprayHobbyLevel0",
+		"ID": 37,
+		"SummaryKey": "HobbyStoryDes.400201",
+		"TitleKey": "HobbyStoryTitle.400201"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "OprayHobbyLevel1",
+		"ID": 38,
+		"SummaryKey": "HobbyStoryDes.400204",
+		"TitleKey": "HobbyStoryTitle.400204"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "HemingHobbyLevel0",
+		"ID": 39,
+		"SummaryKey": "HobbyStoryDes.400301",
+		"TitleKey": "HobbyStoryTitle.400301"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "HemingHobbyLevel1",
+		"ID": 40,
+		"SummaryKey": "HobbyStoryDes.400304",
+		"TitleKey": "HobbyStoryTitle.400304"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "LaimontHobbyLevel0",
+		"ID": 41,
+		"SummaryKey": "HobbyStoryDes.400501",
+		"TitleKey": "HobbyStoryTitle.400501"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "LaimontHobbyLevel1",
+		"ID": 42,
+		"SummaryKey": "HobbyStoryDes.400504",
+		"TitleKey": "HobbyStoryTitle.400504"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "JoshuaHobbyLevel0",
+		"ID": 43,
+		"SummaryKey": "HobbyStoryDes.400601",
+		"TitleKey": "HobbyStoryTitle.400601"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "JoshuaHobbyLevel1",
+		"ID": 44,
+		"SummaryKey": "HobbyStoryDes.400604",
+		"TitleKey": "HobbyStoryTitle.400604"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "SacadorHobbyLevel0",
+		"ID": 45,
+		"SummaryKey": "HobbyStoryDes.500301",
+		"TitleKey": "HobbyStoryTitle.500301"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "SacadorHobbyLevel1",
+		"ID": 46,
+		"SummaryKey": "HobbyStoryDes.500304",
+		"TitleKey": "HobbyStoryTitle.500304"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "SacadorHobbyLevel2",
+		"ID": 47,
+		"SummaryKey": "HobbyStoryDes.500307",
+		"TitleKey": "HobbyStoryTitle.500307"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "RicochetHobbyLevel0",
+		"ID": 48,
+		"SummaryKey": "HobbyStoryDes.500701",
+		"TitleKey": "HobbyStoryTitle.500701"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "RicochetHobbyLevel1",
+		"ID": 49,
+		"SummaryKey": "HobbyStoryDes.500704",
+		"TitleKey": "HobbyStoryTitle.500704"
+	},
+	{
+		"Comment": "好感故事（affection-fix 11-25：标题 / 梗概走 StringCn key）",
+		"FileName": "RicochetHobbyLevel2",
+		"ID": 50,
+		"SummaryKey": "HobbyStoryDes.500707",
+		"TitleKey": "HobbyStoryTitle.500707"
+	},
+	{
+		"Comment": "主线261125 第3章（#74 11-26）",
+		"FileName": "4001ps",
+		"ID": 40013,
+		"SummaryKey": "AvgSummary.4001ps",
+		"TitleKey": "StageName.4001"
+	},
+	{
+		"Comment": "主线261125 第3章（#74 11-26）",
+		"FileName": "4005ps",
+		"ID": 40053,
+		"SummaryKey": "AvgSummary.4005ps",
+		"TitleKey": "StageName.4005"
+	},
+	{
+		"Comment": "主线261125 第3章（#74 11-26）",
+		"FileName": "4009ps",
+		"ID": 40093,
+		"SummaryKey": "AvgSummary.4009ps",
+		"TitleKey": "StageName.4009"
+	},
+	{
+		"Comment": "主线261125 第3章（#74 11-26）",
+		"FileName": "4013ps",
+		"ID": 40133,
+		"SummaryKey": "AvgSummary.4013ps",
+		"TitleKey": "StageName.4013"
+	},
+	{
+		"Comment": "主线261125 第3章（#74 11-26）",
+		"FileName": "4014bb",
+		"ID": 40141,
+		"SummaryKey": "AvgSummary.4014bb",
+		"TitleKey": "StageName.4014"
+	},
+	{
+		"Comment": "主线261125 第3章（#74 11-26）",
+		"FileName": "4017ps",
+		"ID": 40173,
+		"SummaryKey": "AvgSummary.4017ps",
+		"TitleKey": "StageName.4017"
+	},
+	{
+		"Comment": "主线261125 第3章（#74 11-26）",
+		"FileName": "4021ps",
+		"ID": 40213,
+		"SummaryKey": "AvgSummary.4021ps",
+		"TitleKey": "StageName.4021"
+	}
+]

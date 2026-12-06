@@ -1,0 +1,902 @@
+[
+	{
+		"AwardStamina": 14,
+		"Comment": "等级1",
+		"ID": 1,
+		"MaxMonster": 2000,
+		"MaxStamina": 241,
+		"MaxWood": 5000,
+		"UpgradeExperience": 180
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级2",
+		"ID": 2,
+		"MaxMonster": 2000,
+		"MaxStamina": 242,
+		"MaxWood": 5100,
+		"UpgradeExperience": 220
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级3",
+		"ID": 3,
+		"MaxMonster": 2000,
+		"MaxStamina": 243,
+		"MaxWood": 5200,
+		"UpgradeExperience": 250
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级4",
+		"ID": 4,
+		"MaxMonster": 2000,
+		"MaxStamina": 244,
+		"MaxWood": 5300,
+		"UpgradeExperience": 290
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级5",
+		"ID": 5,
+		"MaxMonster": 2000,
+		"MaxStamina": 245,
+		"MaxWood": 5400,
+		"UpgradeExperience": 330
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级6",
+		"ID": 6,
+		"MaxMonster": 2200,
+		"MaxStamina": 246,
+		"MaxWood": 5500,
+		"UpgradeExperience": 360
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级7",
+		"ID": 7,
+		"MaxMonster": 2200,
+		"MaxStamina": 247,
+		"MaxWood": 5600,
+		"UpgradeExperience": 400
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级8",
+		"ID": 8,
+		"MaxMonster": 2200,
+		"MaxStamina": 248,
+		"MaxWood": 5700,
+		"UpgradeExperience": 430
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级9",
+		"ID": 9,
+		"MaxMonster": 2200,
+		"MaxStamina": 249,
+		"MaxWood": 5800,
+		"UpgradeExperience": 470
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级10",
+		"ID": 10,
+		"MaxMonster": 2200,
+		"MaxStamina": 250,
+		"MaxWood": 5900,
+		"UpgradeExperience": 510
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级11",
+		"ID": 11,
+		"MaxMonster": 2500,
+		"MaxStamina": 251,
+		"MaxWood": 6000,
+		"UpgradeExperience": 540
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级12",
+		"ID": 12,
+		"MaxMonster": 2500,
+		"MaxStamina": 252,
+		"MaxWood": 6100,
+		"UpgradeExperience": 580
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级13",
+		"ID": 13,
+		"MaxMonster": 2500,
+		"MaxStamina": 253,
+		"MaxWood": 6200,
+		"UpgradeExperience": 620
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级14",
+		"ID": 14,
+		"MaxMonster": 2500,
+		"MaxStamina": 254,
+		"MaxWood": 6300,
+		"UpgradeExperience": 650
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级15",
+		"ID": 15,
+		"MaxMonster": 2500,
+		"MaxStamina": 255,
+		"MaxWood": 6400,
+		"UpgradeExperience": 690
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级16",
+		"ID": 16,
+		"MaxMonster": 2500,
+		"MaxStamina": 256,
+		"MaxWood": 6500,
+		"UpgradeExperience": 730
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级17",
+		"ID": 17,
+		"MaxMonster": 2500,
+		"MaxStamina": 257,
+		"MaxWood": 6600,
+		"UpgradeExperience": 760
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级18",
+		"ID": 18,
+		"MaxMonster": 2500,
+		"MaxStamina": 258,
+		"MaxWood": 6700,
+		"UpgradeExperience": 800
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级19",
+		"ID": 19,
+		"MaxMonster": 2500,
+		"MaxStamina": 259,
+		"MaxWood": 6800,
+		"UpgradeExperience": 840
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级20",
+		"ID": 20,
+		"MaxMonster": 2500,
+		"MaxStamina": 260,
+		"MaxWood": 6900,
+		"UpgradeExperience": 870
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级21",
+		"ID": 21,
+		"MaxMonster": 2800,
+		"MaxStamina": 261,
+		"MaxWood": 7000,
+		"UpgradeExperience": 910
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级22",
+		"ID": 22,
+		"MaxMonster": 2800,
+		"MaxStamina": 262,
+		"MaxWood": 7100,
+		"UpgradeExperience": 940
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级23",
+		"ID": 23,
+		"MaxMonster": 2800,
+		"MaxStamina": 263,
+		"MaxWood": 7200,
+		"UpgradeExperience": 980
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级24",
+		"ID": 24,
+		"MaxMonster": 2800,
+		"MaxStamina": 264,
+		"MaxWood": 7300,
+		"UpgradeExperience": 1020
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级25",
+		"ID": 25,
+		"MaxMonster": 2800,
+		"MaxStamina": 265,
+		"MaxWood": 7400,
+		"UpgradeExperience": 1050
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级26",
+		"ID": 26,
+		"MaxMonster": 2800,
+		"MaxStamina": 266,
+		"MaxWood": 7500,
+		"UpgradeExperience": 1090
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级27",
+		"ID": 27,
+		"MaxMonster": 2800,
+		"MaxStamina": 267,
+		"MaxWood": 7600,
+		"UpgradeExperience": 1130
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级28",
+		"ID": 28,
+		"MaxMonster": 2800,
+		"MaxStamina": 268,
+		"MaxWood": 7700,
+		"UpgradeExperience": 1160
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级29",
+		"ID": 29,
+		"MaxMonster": 2800,
+		"MaxStamina": 269,
+		"MaxWood": 7800,
+		"UpgradeExperience": 1200
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级30",
+		"ID": 30,
+		"MaxMonster": 2800,
+		"MaxStamina": 270,
+		"MaxWood": 7900,
+		"UpgradeExperience": 1230
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级31",
+		"ID": 31,
+		"MaxMonster": 3000,
+		"MaxStamina": 271,
+		"MaxWood": 8000,
+		"UpgradeExperience": 1260
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级32",
+		"ID": 32,
+		"MaxMonster": 3000,
+		"MaxStamina": 272,
+		"MaxWood": 8100,
+		"UpgradeExperience": 1300
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级33",
+		"ID": 33,
+		"MaxMonster": 3000,
+		"MaxStamina": 273,
+		"MaxWood": 8200,
+		"UpgradeExperience": 1330
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级34",
+		"ID": 34,
+		"MaxMonster": 3000,
+		"MaxStamina": 274,
+		"MaxWood": 8300,
+		"UpgradeExperience": 1370
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级35",
+		"ID": 35,
+		"MaxMonster": 3000,
+		"MaxStamina": 275,
+		"MaxWood": 8400,
+		"UpgradeExperience": 1400
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级36",
+		"ID": 36,
+		"MaxMonster": 3000,
+		"MaxStamina": 276,
+		"MaxWood": 8500,
+		"UpgradeExperience": 1440
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级37",
+		"ID": 37,
+		"MaxMonster": 3000,
+		"MaxStamina": 277,
+		"MaxWood": 8600,
+		"UpgradeExperience": 1480
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级38",
+		"ID": 38,
+		"MaxMonster": 3000,
+		"MaxStamina": 278,
+		"MaxWood": 8700,
+		"UpgradeExperience": 1520
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级39",
+		"ID": 39,
+		"MaxMonster": 3000,
+		"MaxStamina": 279,
+		"MaxWood": 8800,
+		"UpgradeExperience": 1560
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级40",
+		"ID": 40,
+		"MaxMonster": 3000,
+		"MaxStamina": 280,
+		"MaxWood": 8900,
+		"UpgradeExperience": 1600
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级41",
+		"ID": 41,
+		"MaxMonster": 3000,
+		"MaxStamina": 281,
+		"MaxWood": 9000,
+		"UpgradeExperience": 1650
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级42",
+		"ID": 42,
+		"MaxMonster": 3000,
+		"MaxStamina": 282,
+		"MaxWood": 9100,
+		"UpgradeExperience": 1690
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级43",
+		"ID": 43,
+		"MaxMonster": 3000,
+		"MaxStamina": 283,
+		"MaxWood": 9200,
+		"UpgradeExperience": 1740
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级44",
+		"ID": 44,
+		"MaxMonster": 3000,
+		"MaxStamina": 284,
+		"MaxWood": 9300,
+		"UpgradeExperience": 1790
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级45",
+		"ID": 45,
+		"MaxMonster": 3000,
+		"MaxStamina": 285,
+		"MaxWood": 9400,
+		"UpgradeExperience": 1830
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级46",
+		"ID": 46,
+		"MaxMonster": 3000,
+		"MaxStamina": 286,
+		"MaxWood": 9500,
+		"UpgradeExperience": 1880
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级47",
+		"ID": 47,
+		"MaxMonster": 3000,
+		"MaxStamina": 287,
+		"MaxWood": 9600,
+		"UpgradeExperience": 1930
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级48",
+		"ID": 48,
+		"MaxMonster": 3000,
+		"MaxStamina": 288,
+		"MaxWood": 9700,
+		"UpgradeExperience": 1990
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级49",
+		"ID": 49,
+		"MaxMonster": 3000,
+		"MaxStamina": 289,
+		"MaxWood": 9800,
+		"UpgradeExperience": 2040
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级50",
+		"ID": 50,
+		"MaxMonster": 3000,
+		"MaxStamina": 290,
+		"MaxWood": 9900,
+		"UpgradeExperience": 2090
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级51",
+		"ID": 51,
+		"MaxMonster": 3000,
+		"MaxStamina": 291,
+		"MaxWood": 10000,
+		"UpgradeExperience": 2150
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级52",
+		"ID": 52,
+		"MaxMonster": 3000,
+		"MaxStamina": 292,
+		"MaxWood": 10100,
+		"UpgradeExperience": 2210
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级53",
+		"ID": 53,
+		"MaxMonster": 3000,
+		"MaxStamina": 293,
+		"MaxWood": 10200,
+		"UpgradeExperience": 2270
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级54",
+		"ID": 54,
+		"MaxMonster": 3000,
+		"MaxStamina": 294,
+		"MaxWood": 10300,
+		"UpgradeExperience": 2330
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级55",
+		"ID": 55,
+		"MaxMonster": 3000,
+		"MaxStamina": 295,
+		"MaxWood": 10400,
+		"UpgradeExperience": 2390
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级56",
+		"ID": 56,
+		"MaxMonster": 3000,
+		"MaxStamina": 296,
+		"MaxWood": 10500,
+		"UpgradeExperience": 2450
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级57",
+		"ID": 57,
+		"MaxMonster": 3000,
+		"MaxStamina": 297,
+		"MaxWood": 10600,
+		"UpgradeExperience": 2510
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级58",
+		"ID": 58,
+		"MaxMonster": 3000,
+		"MaxStamina": 298,
+		"MaxWood": 10700,
+		"UpgradeExperience": 2570
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级59",
+		"ID": 59,
+		"MaxMonster": 3000,
+		"MaxStamina": 299,
+		"MaxWood": 10800,
+		"UpgradeExperience": 2640
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级60",
+		"ID": 60,
+		"MaxMonster": 3000,
+		"MaxStamina": 300,
+		"MaxWood": 10900,
+		"UpgradeExperience": 2710
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级61",
+		"ID": 61,
+		"MaxMonster": 3000,
+		"MaxStamina": 301,
+		"MaxWood": 11000,
+		"UpgradeExperience": 2770
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级62",
+		"ID": 62,
+		"MaxMonster": 3000,
+		"MaxStamina": 302,
+		"MaxWood": 11100,
+		"UpgradeExperience": 2840
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级63",
+		"ID": 63,
+		"MaxMonster": 3000,
+		"MaxStamina": 303,
+		"MaxWood": 11200,
+		"UpgradeExperience": 2910
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级64",
+		"ID": 64,
+		"MaxMonster": 3000,
+		"MaxStamina": 304,
+		"MaxWood": 11300,
+		"UpgradeExperience": 2990
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级65",
+		"ID": 65,
+		"MaxMonster": 3000,
+		"MaxStamina": 305,
+		"MaxWood": 11400,
+		"UpgradeExperience": 3060
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级66",
+		"ID": 66,
+		"MaxMonster": 3000,
+		"MaxStamina": 306,
+		"MaxWood": 11500,
+		"UpgradeExperience": 3130
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级67",
+		"ID": 67,
+		"MaxMonster": 3000,
+		"MaxStamina": 307,
+		"MaxWood": 11600,
+		"UpgradeExperience": 3210
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级68",
+		"ID": 68,
+		"MaxMonster": 3000,
+		"MaxStamina": 308,
+		"MaxWood": 11700,
+		"UpgradeExperience": 3280
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级69",
+		"ID": 69,
+		"MaxMonster": 3000,
+		"MaxStamina": 309,
+		"MaxWood": 11800,
+		"UpgradeExperience": 3360
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级70",
+		"ID": 70,
+		"MaxMonster": 3000,
+		"MaxStamina": 310,
+		"MaxWood": 11900,
+		"UpgradeExperience": 3440
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级71",
+		"ID": 71,
+		"MaxMonster": 3000,
+		"MaxStamina": 311,
+		"MaxWood": 12000,
+		"UpgradeExperience": 3520
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级72",
+		"ID": 72,
+		"MaxMonster": 3000,
+		"MaxStamina": 312,
+		"MaxWood": 12100,
+		"UpgradeExperience": 3600
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级73",
+		"ID": 73,
+		"MaxMonster": 3000,
+		"MaxStamina": 313,
+		"MaxWood": 12200,
+		"UpgradeExperience": 3680
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级74",
+		"ID": 74,
+		"MaxMonster": 3000,
+		"MaxStamina": 314,
+		"MaxWood": 12300,
+		"UpgradeExperience": 3770
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级75",
+		"ID": 75,
+		"MaxMonster": 3000,
+		"MaxStamina": 315,
+		"MaxWood": 12400,
+		"UpgradeExperience": 3850
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级76",
+		"ID": 76,
+		"MaxMonster": 3000,
+		"MaxStamina": 316,
+		"MaxWood": 12500,
+		"UpgradeExperience": 3940
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级77",
+		"ID": 77,
+		"MaxMonster": 3000,
+		"MaxStamina": 317,
+		"MaxWood": 12600,
+		"UpgradeExperience": 4020
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级78",
+		"ID": 78,
+		"MaxMonster": 3000,
+		"MaxStamina": 318,
+		"MaxWood": 12700,
+		"UpgradeExperience": 4110
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级79",
+		"ID": 79,
+		"MaxMonster": 3000,
+		"MaxStamina": 319,
+		"MaxWood": 12800,
+		"UpgradeExperience": 4200
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级80",
+		"ID": 80,
+		"MaxMonster": 3000,
+		"MaxStamina": 320,
+		"MaxWood": 12900,
+		"UpgradeExperience": 4290
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级81",
+		"ID": 81,
+		"MaxMonster": 3000,
+		"MaxStamina": 321,
+		"MaxWood": 13000,
+		"UpgradeExperience": 4380
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级82",
+		"ID": 82,
+		"MaxMonster": 3000,
+		"MaxStamina": 322,
+		"MaxWood": 13100,
+		"UpgradeExperience": 4480
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级83",
+		"ID": 83,
+		"MaxMonster": 3000,
+		"MaxStamina": 323,
+		"MaxWood": 13200,
+		"UpgradeExperience": 4570
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级84",
+		"ID": 84,
+		"MaxMonster": 3000,
+		"MaxStamina": 324,
+		"MaxWood": 13300,
+		"UpgradeExperience": 4670
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级85",
+		"ID": 85,
+		"MaxMonster": 3000,
+		"MaxStamina": 325,
+		"MaxWood": 13400,
+		"UpgradeExperience": 4760
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级86",
+		"ID": 86,
+		"MaxMonster": 3000,
+		"MaxStamina": 326,
+		"MaxWood": 13500,
+		"UpgradeExperience": 4860
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级87",
+		"ID": 87,
+		"MaxMonster": 3000,
+		"MaxStamina": 327,
+		"MaxWood": 13600,
+		"UpgradeExperience": 4960
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级88",
+		"ID": 88,
+		"MaxMonster": 3000,
+		"MaxStamina": 328,
+		"MaxWood": 13700,
+		"UpgradeExperience": 5060
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级89",
+		"ID": 89,
+		"MaxMonster": 3000,
+		"MaxStamina": 329,
+		"MaxWood": 13800,
+		"UpgradeExperience": 5160
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级90",
+		"ID": 90,
+		"MaxMonster": 3000,
+		"MaxStamina": 330,
+		"MaxWood": 13900,
+		"UpgradeExperience": 5260
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级91",
+		"ID": 91,
+		"MaxMonster": 3000,
+		"MaxStamina": 331,
+		"MaxWood": 14000,
+		"UpgradeExperience": 5370
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级92",
+		"ID": 92,
+		"MaxMonster": 3000,
+		"MaxStamina": 332,
+		"MaxWood": 14100,
+		"UpgradeExperience": 5470
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级93",
+		"ID": 93,
+		"MaxMonster": 3000,
+		"MaxStamina": 333,
+		"MaxWood": 14200,
+		"UpgradeExperience": 5580
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级94",
+		"ID": 94,
+		"MaxMonster": 3000,
+		"MaxStamina": 334,
+		"MaxWood": 14300,
+		"UpgradeExperience": 5690
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级95",
+		"ID": 95,
+		"MaxMonster": 3000,
+		"MaxStamina": 335,
+		"MaxWood": 14400,
+		"UpgradeExperience": 5790
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级96",
+		"ID": 96,
+		"MaxMonster": 3000,
+		"MaxStamina": 336,
+		"MaxWood": 14500,
+		"UpgradeExperience": 5900
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级97",
+		"ID": 97,
+		"MaxMonster": 3000,
+		"MaxStamina": 337,
+		"MaxWood": 14600,
+		"UpgradeExperience": 6010
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级98",
+		"ID": 98,
+		"MaxMonster": 3000,
+		"MaxStamina": 338,
+		"MaxWood": 14700,
+		"UpgradeExperience": 6130
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级99",
+		"ID": 99,
+		"MaxMonster": 3000,
+		"MaxStamina": 339,
+		"MaxWood": 14800,
+		"UpgradeExperience": 6240
+	},
+	{
+		"AwardStamina": 14,
+		"Comment": "等级100",
+		"ID": 100,
+		"MaxMonster": -1,
+		"MaxStamina": 340,
+		"MaxWood": 14900,
+		"UpgradeExperience": -1
+	}
+]

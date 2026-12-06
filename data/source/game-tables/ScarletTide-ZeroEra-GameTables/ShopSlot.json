@@ -1,0 +1,327 @@
+[
+	{
+		"ID": 1001,
+		"Pool": [
+			1
+		],
+		"ShopID": 1,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 1003,
+		"Pool": [
+			3
+		],
+		"ShopID": 1,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 1004,
+		"Pool": [
+			4
+		],
+		"ShopID": 1,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 2001,
+		"Pool": [
+			5
+		],
+		"ShopID": 2,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 2002,
+		"Pool": [
+			6
+		],
+		"ShopID": 2,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3002,
+		"Pool": [
+			302
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3003,
+		"Pool": [
+			303
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3004,
+		"Pool": [
+			304
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3005,
+		"Pool": [
+			321
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3006,
+		"Pool": [
+			322
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3007,
+		"Pool": [
+			323
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3008,
+		"Pool": [
+			324
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3009,
+		"Pool": [
+			325
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3010,
+		"Pool": [
+			326
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3011,
+		"Pool": [
+			327
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3012,
+		"Pool": [
+			328
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3013,
+		"Pool": [
+			329
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3014,
+		"Pool": [
+			307
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3015,
+		"Pool": [
+			308
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3016,
+		"Pool": [
+			309
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3017,
+		"Pool": [
+			305
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3018,
+		"Pool": [
+			310
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3019,
+		"Pool": [
+			312
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3020,
+		"Pool": [
+			313
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3021,
+		"Pool": [
+			314
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3022,
+		"Pool": [
+			315
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3023,
+		"Pool": [
+			316
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3024,
+		"Pool": [
+			317
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3025,
+		"Pool": [
+			306
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3027,
+		"Pool": [
+			319
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 3028,
+		"Pool": [
+			318
+		],
+		"ShopID": 3,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 4001,
+		"Pool": [
+			18
+		],
+		"ShopID": 4,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 4002,
+		"Pool": [
+			19
+		],
+		"ShopID": 4,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 4009,
+		"Pool": [
+			26
+		],
+		"ShopID": 4,
+		"UnlockLevel": 0
+	},
+	{
+		"ID": 4101,
+		"Pool": [
+			27
+		],
+		"ShopID": 4,
+		"UnlockLevel": 0
+	},
+	{
+		"Comment": "角色 / 汐痕兑换商店（经济表第 401–404 行）",
+		"ID": 14001,
+		"Pool": [
+			14005
+		],
+		"ShopID": 14,
+		"UnlockLevel": 0
+	},
+	{
+		"Comment": "角色 / 汐痕兑换商店（经济表第 401–404 行）",
+		"ID": 14002,
+		"Pool": [
+			14006
+		],
+		"ShopID": 14,
+		"UnlockLevel": 0
+	},
+	{
+		"Comment": "小游戏商店 保卫红薯·蝎解锁",
+		"ID": 12001,
+		"Pool": [
+			12001
+		],
+		"ShopID": 12,
+		"UnlockLevel": 0
+	},
+	{
+		"Comment": "抓大鹅商店 时间到复活（续 4 分钟）",
+		"ID": 13001,
+		"Pool": [
+			13001
+		],
+		"ShopID": 13,
+		"UnlockLevel": 0
+	},
+	{
+		"Comment": "抓大鹅商店 满格救场（底槽全移到暂存）",
+		"ID": 13002,
+		"Pool": [
+			13002
+		],
+		"ShopID": 13,
+		"UnlockLevel": 0
+	}
+]

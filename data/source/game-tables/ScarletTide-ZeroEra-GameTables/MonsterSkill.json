@@ -1,0 +1,319 @@
+[
+	{
+		"Comment": "垃圾桶",
+		"Des": "MonsterSkillDes.100101",
+		"ID": 100101,
+		"Icon": "Monster_Square_Head_Garbage",
+		"Name": "MonsterSkillName.100101"
+	},
+	{
+		"Comment": "章鱼",
+		"Des": "MonsterSkillDes.100201",
+		"ID": 100201,
+		"Icon": "Monster_Square_Head_Octako",
+		"Name": "MonsterSkillName.100201"
+	},
+	{
+		"Comment": "凶爪水母",
+		"Des": "MonsterSkillDes.100301",
+		"ID": 100301,
+		"Icon": "Monster_Square_Head_Cutterfish",
+		"Name": "MonsterSkillName.100301"
+	},
+	{
+		"Comment": "科学怪人",
+		"Des": "MonsterSkillDes.100401",
+		"ID": 100401,
+		"Icon": "Monster_Square_Head_Scientist",
+		"Name": "MonsterSkillName.100401"
+	},
+	{
+		"Des": "MonsterSkillDes.100402",
+		"ID": 100402,
+		"Icon": "Monster_Square_Head_Scientist",
+		"Name": "MonsterSkillName.100402"
+	},
+	{
+		"Comment": "萝卜",
+		"Des": "MonsterSkillDes.100501",
+		"ID": 100501,
+		"Icon": "Monster_Square_Head_Runppini",
+		"Name": "MonsterSkillName.100501"
+	},
+	{
+		"Des": "MonsterSkillDes.100502",
+		"ID": 100502,
+		"Icon": "Monster_Square_Head_Runppini",
+		"Name": "MonsterSkillName.100502"
+	},
+	{
+		"Comment": "骇影喵",
+		"Des": "MonsterSkillDes.100601",
+		"ID": 100601,
+		"Icon": "Monster_Square_Head_WraithKit",
+		"Name": "MonsterSkillName.100601"
+	},
+	{
+		"Comment": "特种枪手",
+		"Des": "MonsterSkillDes.100701",
+		"ID": 100701,
+		"Icon": "Monster_Square_Head_Rifer",
+		"Name": "MonsterSkillName.100701"
+	},
+	{
+		"Comment": "雇佣兵",
+		"Des": "MonsterSkillDes.100801",
+		"ID": 100801,
+		"Icon": "Monster_Square_Head_Mercenary",
+		"Name": "MonsterSkillName.100801"
+	},
+	{
+		"Comment": "螃蟹",
+		"Des": "MonsterSkillDes.200101",
+		"ID": 200101,
+		"Icon": "Monster_Square_Head_MimirockHermit",
+		"Name": "MonsterSkillName.200101"
+	},
+	{
+		"Comment": "喷火兵",
+		"Des": "MonsterSkillDes.200201",
+		"ID": 200201,
+		"Icon": "Monster_Square_Head_Flamethrower",
+		"Name": "MonsterSkillName.200201"
+	},
+	{
+		"Comment": "狗鱼",
+		"Des": "MonsterSkillDes.200301",
+		"ID": 200301,
+		"Icon": "Monster_Square_Head_Doggimairay",
+		"Name": "MonsterSkillName.200301"
+	},
+	{
+		"Des": "MonsterSkillDes.200302",
+		"ID": 200302,
+		"Icon": "Monster_Square_Head_Doggimairay",
+		"Name": "MonsterSkillName.200302"
+	},
+	{
+		"Comment": "蝎",
+		"Des": "MonsterSkillDes.200401",
+		"ID": 200401,
+		"Icon": "Monster_Square_Head_ScorpionElite",
+		"Name": "MonsterSkillName.200401"
+	},
+	{
+		"Des": "MonsterSkillDes.200402",
+		"ID": 200402,
+		"Icon": "Monster_Square_Head_ScorpionElite",
+		"Name": "MonsterSkillName.200402"
+	},
+	{
+		"Comment": "火焰人",
+		"Des": "MonsterSkillDes.200501",
+		"ID": 200501,
+		"Icon": "Monster_Square_Head_Fireman",
+		"Name": "MonsterSkillName.200501"
+	},
+	{
+		"Comment": "重装防爆兵",
+		"Des": "MonsterSkillDes.200601",
+		"ID": 200601,
+		"Icon": "Monster_Square_Head_Armorman",
+		"Name": "MonsterSkillName.200601"
+	},
+	{
+		"Comment": "利齿",
+		"Des": "MonsterSkillDes.300101",
+		"ID": 300101,
+		"Icon": "Monster_Square_Head_BossFang",
+		"Name": "MonsterSkillName.300101"
+	},
+	{
+		"Des": "MonsterSkillDes.300102",
+		"ID": 300102,
+		"Icon": "Monster_Square_Head_BossFang",
+		"Name": "MonsterSkillName.300102"
+	},
+	{
+		"Des": "MonsterSkillDes.300103",
+		"ID": 300103,
+		"Icon": "Monster_Square_Head_BossFang",
+		"Name": "MonsterSkillName.300103"
+	},
+	{
+		"Comment": "弹痕",
+		"Des": "MonsterSkillDes.300201",
+		"ID": 300201,
+		"Icon": "Monster_Square_Head_BossRicochet",
+		"Name": "MonsterSkillName.300201"
+	},
+	{
+		"Des": "MonsterSkillDes.300202",
+		"ID": 300202,
+		"Icon": "Monster_Square_Head_BossRicochet",
+		"Name": "MonsterSkillName.300202"
+	},
+	{
+		"Des": "MonsterSkillDes.300203",
+		"ID": 300203,
+		"Icon": "Monster_Square_Head_BossRicochet",
+		"Name": "MonsterSkillName.300203"
+	},
+	{
+		"Des": "MonsterSkillDes.100602",
+		"ID": 100602,
+		"Icon": "Monster_Square_Head_WraithKit",
+		"Name": "MonsterSkillName.100602"
+	},
+	{
+		"Des": "MonsterSkillDes.200102",
+		"ID": 200102,
+		"Icon": "Monster_Square_Head_MimirockHermit",
+		"Name": "MonsterSkillName.200102"
+	},
+	{
+		"Comment": "黑刀",
+		"Des": "MonsterSkillDes.100901",
+		"ID": 100901,
+		"Icon": "Monster_Square_Head_BlackKnife",
+		"Name": "MonsterSkillName.100901"
+	},
+	{
+		"Comment": "黑枪",
+		"Des": "MonsterSkillDes.101001",
+		"ID": 101001,
+		"Icon": "Monster_Square_Head_IllegalGuns",
+		"Name": "MonsterSkillName.101001"
+	},
+	{
+		"Comment": "黑帮老大",
+		"Des": "MonsterSkillDes.200701",
+		"ID": 200701,
+		"Icon": "Monster_Square_Head_Gangster",
+		"Name": "MonsterSkillName.200701"
+	},
+	{
+		"Des": "MonsterSkillDes.200702",
+		"ID": 200702,
+		"Icon": "Monster_Square_Head_Gangster",
+		"Name": "MonsterSkillName.200702"
+	},
+	{
+		"Comment": "暗男爵",
+		"Des": "MonsterSkillDes.200801",
+		"ID": 200801,
+		"Icon": "Monster_Square_Head_DB",
+		"Name": "MonsterSkillName.200801"
+	},
+	{
+		"Des": "MonsterSkillDes.200802",
+		"ID": 200802,
+		"Icon": "Monster_Square_Head_DB",
+		"Name": "MonsterSkillName.200802"
+	},
+	{
+		"Comment": "棺材怪（照抄 100901，待策划填写）",
+		"Des": "MonsterSkillDes.101201",
+		"ID": 101201,
+		"Icon": "Monster_Square_Head_Coffin_AI",
+		"Name": "MonsterSkillName.101201"
+	},
+	{
+		"Comment": "猎鸭（照抄 200801，待策划填写）",
+		"Des": "MonsterSkillDes.101301",
+		"ID": 101301,
+		"Icon": "Monster_Square_Head_HunterDuck_AI",
+		"Name": "MonsterSkillName.101301"
+	},
+	{
+		"Comment": "猎鸭（照抄 200802，待策划填写）",
+		"Des": "MonsterSkillDes.101302",
+		"ID": 101302,
+		"Icon": "Monster_Square_Head_HunterDuck_AI",
+		"Name": "MonsterSkillName.101302"
+	},
+	{
+		"Comment": "稻草人（照抄 200801，待策划填写）",
+		"Des": "MonsterSkillDes.201101",
+		"ID": 201101,
+		"Icon": "Monster_Square_Head_Scarecrow_AI",
+		"Name": "MonsterSkillName.201101"
+	},
+	{
+		"Comment": "诡医 普攻（法杖弹）",
+		"Des": "MonsterSkillDes.201401",
+		"ID": 201401,
+		"Icon": "Monster_Square_Head_Guiyi_AI",
+		"Name": "MonsterSkillName.201401"
+	},
+	{
+		"Comment": "诡医 技能二（法阵护盾）",
+		"Des": "MonsterSkillDes.201402",
+		"ID": 201402,
+		"Icon": "Monster_Square_Head_Guiyi_AI",
+		"Name": "MonsterSkillName.201402"
+	},
+	{
+		"Comment": "蓝兔子玩偶 普攻（挺肚子）",
+		"Des": "MonsterSkillDes.101101",
+		"ID": 101101,
+		"Icon": "Monster_Square_Head_Bluerabbit",
+		"Name": "MonsterSkillName.101101"
+	},
+	{
+		"Comment": "蓝兔子玩偶 死亡被动（自爆）",
+		"Des": "MonsterSkillDes.101102",
+		"ID": 101102,
+		"Icon": "Monster_Square_Head_Bluerabbit",
+		"Name": "MonsterSkillName.101102"
+	},
+	{
+		"Comment": "红色兔子玩偶 普攻（挺肚子）",
+		"Des": "MonsterSkillDes.201001",
+		"ID": 201001,
+		"Icon": "Monster_Square_Head_Redrabbit",
+		"Name": "MonsterSkillName.201001"
+	},
+	{
+		"Comment": "红色兔子玩偶 技能二（甩耳）",
+		"Des": "MonsterSkillDes.201002",
+		"ID": 201002,
+		"Icon": "Monster_Square_Head_Redrabbit",
+		"Name": "MonsterSkillName.201002"
+	},
+	{
+		"Comment": "红色兔子玩偶 死亡被动（自爆）",
+		"Des": "MonsterSkillDes.201003",
+		"ID": 201003,
+		"Icon": "Monster_Square_Head_Redrabbit",
+		"Name": "MonsterSkillName.201003"
+	},
+	{
+		"Comment": "幽灵骑士 普攻（下劈）",
+		"Des": "MonsterSkillDes.200901",
+		"ID": 200901,
+		"Icon": "Monster_Square_Head_DK",
+		"Name": "MonsterSkillName.200901"
+	},
+	{
+		"Comment": "幽灵骑士 技能二（敬礼突刺）",
+		"Des": "MonsterSkillDes.200902",
+		"ID": 200902,
+		"Icon": "Monster_Square_Head_DK",
+		"Name": "MonsterSkillName.200902"
+	},
+	{
+		"Comment": "百应奇商 普攻（匕现）",
+		"Des": "MonsterSkillDes.201501",
+		"ID": 201501,
+		"Icon": "Monster_Square_Head_BYMerchant_AI",
+		"Name": "MonsterSkillName.201501"
+	},
+	{
+		"Comment": "百应奇商 技能二（不容协定）",
+		"Des": "MonsterSkillDes.201502",
+		"ID": 201502,
+		"Icon": "Monster_Square_Head_BYMerchant_AI",
+		"Name": "MonsterSkillName.201502"
+	}
+]

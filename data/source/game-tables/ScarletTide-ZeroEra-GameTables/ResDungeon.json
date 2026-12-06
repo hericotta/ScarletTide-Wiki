@@ -1,0 +1,191 @@
+[
+	{
+		"Background": "ResDungeonBg_2001",
+		"BannerIcon": "ResDungeonBanner_2001",
+		"Comment": "弹痕·金币本（配合怪利齿）(占位)；解锁临时清空（本人 11-16：先不上锁；原值=注册满2天 EventType37 Num2 + 通关 2014 EventType3 Cond1 2014 Num1）",
+		"Des": "ResDungeonDes.2001",
+		"EntryPrefab": "ResDungeonEntry_2001",
+		"ID": 2001,
+		"Live2D": "ResDungeonL2D_2001",
+		"Name": "ResDungeonName.2001",
+		"PreviewList": [
+			{
+				"ID": 5,
+				"Num": 0,
+				"Type": 1
+			}
+		],
+		"SettleType": 1,
+		"Sort": 1,
+		"StageList": [
+			200101,
+			200102,
+			200103,
+			200104,
+			200105
+		],
+		"SubTitle": "ResDungeonSub.2001"
+	},
+	{
+		"Background": "ResDungeonBg_2002",
+		"BannerIcon": "ResDungeonBanner_2002",
+		"Comment": "蝎·升级材料本(占位)；解锁临时清空（本人 11-16：先不上锁；原值=注册满3天 EventType37 Num3 + 通关 2014 EventType3 Cond1 2014 Num1）",
+		"Des": "ResDungeonDes.2002",
+		"EntryPrefab": "ResDungeonEntry_2002",
+		"ID": 2002,
+		"Live2D": "ResDungeonL2D_2002",
+		"Name": "ResDungeonName.2002",
+		"PreviewList": [
+			{
+				"ID": 300001,
+				"Num": 0,
+				"Type": 2
+			},
+			{
+				"ID": 300002,
+				"Num": 0,
+				"Type": 2
+			},
+			{
+				"ID": 300003,
+				"Num": 0,
+				"Type": 2
+			}
+		],
+		"SettleType": 2,
+		"Sort": 2,
+		"StageList": [
+			200201,
+			200202,
+			200203,
+			200204,
+			200205
+		],
+		"SubTitle": "ResDungeonSub.2002"
+	},
+	{
+		"Background": "ResDungeonBg_2003",
+		"BannerIcon": "ResDungeonBanner_2003",
+		"Comment": "懒惰·突破材料本(占位)；默认上锁（玩家等级999=界面显示暂未开放）",
+		"Des": "ResDungeonDes.2003",
+		"EntryPrefab": "ResDungeonEntry_2003",
+		"ID": 2003,
+		"Live2D": "ResDungeonL2D_2003",
+		"Name": "ResDungeonName.2003",
+		"PreviewList": [
+			{
+				"ID": 220001,
+				"Num": 0,
+				"Type": 2
+			},
+			{
+				"ID": 220007,
+				"Num": 0,
+				"Type": 2
+			},
+			{
+				"ID": 220013,
+				"Num": 0,
+				"Type": 2
+			},
+			{
+				"ID": 220019,
+				"Num": 0,
+				"Type": 2
+			}
+		],
+		"SettleType": 3,
+		"Sort": 3,
+		"StageList": [
+			200301,
+			200302,
+			200303,
+			200304,
+			200305,
+			200306
+		],
+		"SubTitle": "ResDungeonSub.2003",
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 999
+			}
+		]
+	},
+	{
+		"Background": "ResDungeonBg_2004",
+		"BannerIcon": "ResDungeonBanner_2004",
+		"Comment": "科维耶洛·天赋材料本（占位模型暗男爵）(占位)；解锁临时清空（本人 11-16：先不上锁；原值=注册满4天 EventType37 Num4 + 通关 2014 EventType3 Cond1 2014 Num1）",
+		"Des": "ResDungeonDes.2004",
+		"EntryPrefab": "ResDungeonEntry_2004",
+		"ID": 2004,
+		"Live2D": "ResDungeonL2D_2004",
+		"Name": "ResDungeonName.2004",
+		"PreviewList": [
+			{
+				"ID": 310011,
+				"Num": 0,
+				"Type": 2
+			},
+			{
+				"ID": 310021,
+				"Num": 0,
+				"Type": 2
+			},
+			{
+				"ID": 310031,
+				"Num": 0,
+				"Type": 2
+			}
+		],
+		"SettleType": 3,
+		"Sort": 4,
+		"StageList": [
+			200401,
+			200402,
+			200403,
+			200404,
+			200405
+		],
+		"SubTitle": "ResDungeonSub.2004"
+	},
+	{
+		"Background": "ResDungeonBg_2005",
+		"BannerIcon": "ResDungeonBanner_2005",
+		"Comment": "愤怒·装备本(占位)；默认上锁（玩家等级999=界面显示暂未开放）",
+		"Des": "ResDungeonDes.2005",
+		"EntryPrefab": "ResDungeonEntry_2005",
+		"ID": 2005,
+		"Live2D": "ResDungeonL2D_2005",
+		"Name": "ResDungeonName.2005",
+		"PreviewList": [
+			{
+				"ID": 31011,
+				"Num": 0,
+				"Type": 4
+			},
+			{
+				"ID": 410001,
+				"Num": 0,
+				"Type": 2
+			}
+		],
+		"SettleType": 3,
+		"Sort": 5,
+		"StageList": [
+			200501,
+			200502,
+			200503,
+			200504,
+			200505,
+			200506
+		],
+		"SubTitle": "ResDungeonSub.2005",
+		"UnlockList": [
+			{
+				"EventType": 1,
+				"Num": 999
+			}
+		]
+	}
+]

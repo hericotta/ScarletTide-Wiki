@@ -1,0 +1,5892 @@
+[
+	{
+		"AttrList": [
+			{
+				"Type": 1,
+				"Val": 10
+			}
+		],
+		"Comment": "增加攻击力x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 101001,
+		"Level": 1,
+		"SubCardTalentID": 101
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 1,
+				"Val": 20
+			}
+		],
+		"Comment": "增加攻击力x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 101002,
+		"Level": 2,
+		"SubCardTalentID": 101
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 1,
+				"Val": 30
+			}
+		],
+		"Comment": "增加攻击力x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 101003,
+		"Level": 3,
+		"SubCardTalentID": 101
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 1,
+				"Val": 40
+			}
+		],
+		"Comment": "增加攻击力x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 101004,
+		"Level": 4,
+		"SubCardTalentID": 101
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 1,
+				"Val": 50
+			}
+		],
+		"Comment": "增加攻击力x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 101005,
+		"Level": 5,
+		"SubCardTalentID": 101
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 1,
+				"Val": 60
+			}
+		],
+		"Comment": "增加攻击力x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 101006,
+		"Level": 6,
+		"SubCardTalentID": 101
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 1,
+				"Val": 70
+			}
+		],
+		"Comment": "增加攻击力x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 101007,
+		"Level": 7,
+		"SubCardTalentID": 101
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 1,
+				"Val": 80
+			}
+		],
+		"Comment": "增加攻击力x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 101008,
+		"Level": 8,
+		"SubCardTalentID": 101
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 1,
+				"Val": 90
+			}
+		],
+		"Comment": "增加攻击力x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 101009,
+		"Level": 9,
+		"SubCardTalentID": 101
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 1,
+				"Val": 100
+			}
+		],
+		"Comment": "增加攻击力x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 101010,
+		"Level": 10,
+		"SubCardTalentID": 101
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 2,
+				"Val": 10
+			}
+		],
+		"Comment": "增加防御力x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 102001,
+		"Level": 1,
+		"SubCardTalentID": 102
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 2,
+				"Val": 20
+			}
+		],
+		"Comment": "增加防御力x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 102002,
+		"Level": 2,
+		"SubCardTalentID": 102
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 2,
+				"Val": 30
+			}
+		],
+		"Comment": "增加防御力x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 102003,
+		"Level": 3,
+		"SubCardTalentID": 102
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 2,
+				"Val": 40
+			}
+		],
+		"Comment": "增加防御力x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 102004,
+		"Level": 4,
+		"SubCardTalentID": 102
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 2,
+				"Val": 50
+			}
+		],
+		"Comment": "增加防御力x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 102005,
+		"Level": 5,
+		"SubCardTalentID": 102
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 2,
+				"Val": 60
+			}
+		],
+		"Comment": "增加防御力x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 102006,
+		"Level": 6,
+		"SubCardTalentID": 102
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 2,
+				"Val": 70
+			}
+		],
+		"Comment": "增加防御力x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 102007,
+		"Level": 7,
+		"SubCardTalentID": 102
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 2,
+				"Val": 80
+			}
+		],
+		"Comment": "增加防御力x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 102008,
+		"Level": 8,
+		"SubCardTalentID": 102
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 2,
+				"Val": 90
+			}
+		],
+		"Comment": "增加防御力x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 102009,
+		"Level": 9,
+		"SubCardTalentID": 102
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 2,
+				"Val": 100
+			}
+		],
+		"Comment": "增加防御力x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 102010,
+		"Level": 10,
+		"SubCardTalentID": 102
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 3,
+				"Val": 10
+			}
+		],
+		"Comment": "增加血量x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 103001,
+		"Level": 1,
+		"SubCardTalentID": 103
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 3,
+				"Val": 20
+			}
+		],
+		"Comment": "增加血量x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 103002,
+		"Level": 2,
+		"SubCardTalentID": 103
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 3,
+				"Val": 30
+			}
+		],
+		"Comment": "增加血量x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 103003,
+		"Level": 3,
+		"SubCardTalentID": 103
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 3,
+				"Val": 40
+			}
+		],
+		"Comment": "增加血量x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 103004,
+		"Level": 4,
+		"SubCardTalentID": 103
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 3,
+				"Val": 50
+			}
+		],
+		"Comment": "增加血量x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 103005,
+		"Level": 5,
+		"SubCardTalentID": 103
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 3,
+				"Val": 60
+			}
+		],
+		"Comment": "增加血量x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 103006,
+		"Level": 6,
+		"SubCardTalentID": 103
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 3,
+				"Val": 70
+			}
+		],
+		"Comment": "增加血量x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 103007,
+		"Level": 7,
+		"SubCardTalentID": 103
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 3,
+				"Val": 80
+			}
+		],
+		"Comment": "增加血量x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 103008,
+		"Level": 8,
+		"SubCardTalentID": 103
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 3,
+				"Val": 90
+			}
+		],
+		"Comment": "增加血量x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 103009,
+		"Level": 9,
+		"SubCardTalentID": 103
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 3,
+				"Val": 100
+			}
+		],
+		"Comment": "增加血量x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 103010,
+		"Level": 10,
+		"SubCardTalentID": 103
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 10
+			}
+		],
+		"Comment": "增加暴击率x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 104001,
+		"Level": 1,
+		"SubCardTalentID": 104
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 20
+			}
+		],
+		"Comment": "增加暴击率x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 104002,
+		"Level": 2,
+		"SubCardTalentID": 104
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 30
+			}
+		],
+		"Comment": "增加暴击率x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 104003,
+		"Level": 3,
+		"SubCardTalentID": 104
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 40
+			}
+		],
+		"Comment": "增加暴击率x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 104004,
+		"Level": 4,
+		"SubCardTalentID": 104
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 50
+			}
+		],
+		"Comment": "增加暴击率x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 104005,
+		"Level": 5,
+		"SubCardTalentID": 104
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 60
+			}
+		],
+		"Comment": "增加暴击率x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 104006,
+		"Level": 6,
+		"SubCardTalentID": 104
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 70
+			}
+		],
+		"Comment": "增加暴击率x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 104007,
+		"Level": 7,
+		"SubCardTalentID": 104
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 80
+			}
+		],
+		"Comment": "增加暴击率x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 104008,
+		"Level": 8,
+		"SubCardTalentID": 104
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 90
+			}
+		],
+		"Comment": "增加暴击率x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 104009,
+		"Level": 9,
+		"SubCardTalentID": 104
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 6,
+				"Val": 100
+			}
+		],
+		"Comment": "增加暴击率x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 104010,
+		"Level": 10,
+		"SubCardTalentID": 104
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5,
+				"Val": 10
+			}
+		],
+		"Comment": "增加闪避率x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 105001,
+		"Level": 1,
+		"SubCardTalentID": 105
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5,
+				"Val": 20
+			}
+		],
+		"Comment": "增加闪避率x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 105002,
+		"Level": 2,
+		"SubCardTalentID": 105
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5,
+				"Val": 30
+			}
+		],
+		"Comment": "增加闪避率x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 105003,
+		"Level": 3,
+		"SubCardTalentID": 105
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5,
+				"Val": 40
+			}
+		],
+		"Comment": "增加闪避率x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 105004,
+		"Level": 4,
+		"SubCardTalentID": 105
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5,
+				"Val": 50
+			}
+		],
+		"Comment": "增加闪避率x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 105005,
+		"Level": 5,
+		"SubCardTalentID": 105
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5,
+				"Val": 60
+			}
+		],
+		"Comment": "增加闪避率x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 105006,
+		"Level": 6,
+		"SubCardTalentID": 105
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5,
+				"Val": 70
+			}
+		],
+		"Comment": "增加闪避率x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 105007,
+		"Level": 7,
+		"SubCardTalentID": 105
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5,
+				"Val": 80
+			}
+		],
+		"Comment": "增加闪避率x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 105008,
+		"Level": 8,
+		"SubCardTalentID": 105
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5,
+				"Val": 90
+			}
+		],
+		"Comment": "增加闪避率x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 105009,
+		"Level": 9,
+		"SubCardTalentID": 105
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5,
+				"Val": 100
+			}
+		],
+		"Comment": "增加闪避率x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 105010,
+		"Level": 10,
+		"SubCardTalentID": 105
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 10
+			}
+		],
+		"Comment": "增加命中率x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 106001,
+		"Level": 1,
+		"SubCardTalentID": 106
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 20
+			}
+		],
+		"Comment": "增加命中率x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 106002,
+		"Level": 2,
+		"SubCardTalentID": 106
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 30
+			}
+		],
+		"Comment": "增加命中率x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 106003,
+		"Level": 3,
+		"SubCardTalentID": 106
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 40
+			}
+		],
+		"Comment": "增加命中率x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 106004,
+		"Level": 4,
+		"SubCardTalentID": 106
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 50
+			}
+		],
+		"Comment": "增加命中率x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 106005,
+		"Level": 5,
+		"SubCardTalentID": 106
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 60
+			}
+		],
+		"Comment": "增加命中率x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 106006,
+		"Level": 6,
+		"SubCardTalentID": 106
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 70
+			}
+		],
+		"Comment": "增加命中率x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 106007,
+		"Level": 7,
+		"SubCardTalentID": 106
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 80
+			}
+		],
+		"Comment": "增加命中率x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 106008,
+		"Level": 8,
+		"SubCardTalentID": 106
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 90
+			}
+		],
+		"Comment": "增加命中率x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 106009,
+		"Level": 9,
+		"SubCardTalentID": 106
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 4,
+				"Val": 100
+			}
+		],
+		"Comment": "增加命中率x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 106010,
+		"Level": 10,
+		"SubCardTalentID": 106
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 201,
+				"Val": 10
+			}
+		],
+		"Comment": "技能伤害增加X",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 201001,
+		"Level": 1,
+		"SubCardTalentID": 201
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 201,
+				"Val": 20
+			}
+		],
+		"Comment": "技能伤害增加X",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 201002,
+		"Level": 2,
+		"SubCardTalentID": 201
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 201,
+				"Val": 30
+			}
+		],
+		"Comment": "技能伤害增加X",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 201003,
+		"Level": 3,
+		"SubCardTalentID": 201
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 201,
+				"Val": 40
+			}
+		],
+		"Comment": "技能伤害增加X",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 201004,
+		"Level": 4,
+		"SubCardTalentID": 201
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 201,
+				"Val": 50
+			}
+		],
+		"Comment": "技能伤害增加X",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 201005,
+		"Level": 5,
+		"SubCardTalentID": 201
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 201,
+				"Val": 60
+			}
+		],
+		"Comment": "技能伤害增加X",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 201006,
+		"Level": 6,
+		"SubCardTalentID": 201
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 201,
+				"Val": 70
+			}
+		],
+		"Comment": "技能伤害增加X",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 201007,
+		"Level": 7,
+		"SubCardTalentID": 201
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 201,
+				"Val": 80
+			}
+		],
+		"Comment": "技能伤害增加X",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 201008,
+		"Level": 8,
+		"SubCardTalentID": 201
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 201,
+				"Val": 90
+			}
+		],
+		"Comment": "技能伤害增加X",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 201009,
+		"Level": 9,
+		"SubCardTalentID": 201
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 201,
+				"Val": 100
+			}
+		],
+		"Comment": "技能伤害增加X",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 201010,
+		"Level": 10,
+		"SubCardTalentID": 201
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 202,
+				"Val": 10
+			}
+		],
+		"Comment": "技能忽视对方x%防御",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 202001,
+		"Level": 1,
+		"SubCardTalentID": 202
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 202,
+				"Val": 20
+			}
+		],
+		"Comment": "技能忽视对方x%防御",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 202002,
+		"Level": 2,
+		"SubCardTalentID": 202
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 202,
+				"Val": 30
+			}
+		],
+		"Comment": "技能忽视对方x%防御",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 202003,
+		"Level": 3,
+		"SubCardTalentID": 202
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 202,
+				"Val": 40
+			}
+		],
+		"Comment": "技能忽视对方x%防御",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 202004,
+		"Level": 4,
+		"SubCardTalentID": 202
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 202,
+				"Val": 50
+			}
+		],
+		"Comment": "技能忽视对方x%防御",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 202005,
+		"Level": 5,
+		"SubCardTalentID": 202
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 202,
+				"Val": 60
+			}
+		],
+		"Comment": "技能忽视对方x%防御",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 202006,
+		"Level": 6,
+		"SubCardTalentID": 202
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 202,
+				"Val": 70
+			}
+		],
+		"Comment": "技能忽视对方x%防御",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 202007,
+		"Level": 7,
+		"SubCardTalentID": 202
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 202,
+				"Val": 80
+			}
+		],
+		"Comment": "技能忽视对方x%防御",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 202008,
+		"Level": 8,
+		"SubCardTalentID": 202
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 202,
+				"Val": 90
+			}
+		],
+		"Comment": "技能忽视对方x%防御",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 202009,
+		"Level": 9,
+		"SubCardTalentID": 202
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 202,
+				"Val": 100
+			}
+		],
+		"Comment": "技能忽视对方x%防御",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 202010,
+		"Level": 10,
+		"SubCardTalentID": 202
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 203,
+				"Val": 10
+			}
+		],
+		"Comment": "释放大招后加闪避x持续Y秒",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 203001,
+		"Level": 1,
+		"SubCardTalentID": 203
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 203,
+				"Val": 20
+			}
+		],
+		"Comment": "释放大招后加闪避x持续Y秒",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 203002,
+		"Level": 2,
+		"SubCardTalentID": 203
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 203,
+				"Val": 30
+			}
+		],
+		"Comment": "释放大招后加闪避x持续Y秒",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 203003,
+		"Level": 3,
+		"SubCardTalentID": 203
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 203,
+				"Val": 40
+			}
+		],
+		"Comment": "释放大招后加闪避x持续Y秒",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 203004,
+		"Level": 4,
+		"SubCardTalentID": 203
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 203,
+				"Val": 50
+			}
+		],
+		"Comment": "释放大招后加闪避x持续Y秒",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 203005,
+		"Level": 5,
+		"SubCardTalentID": 203
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 203,
+				"Val": 60
+			}
+		],
+		"Comment": "释放大招后加闪避x持续Y秒",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 203006,
+		"Level": 6,
+		"SubCardTalentID": 203
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 203,
+				"Val": 70
+			}
+		],
+		"Comment": "释放大招后加闪避x持续Y秒",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 203007,
+		"Level": 7,
+		"SubCardTalentID": 203
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 203,
+				"Val": 80
+			}
+		],
+		"Comment": "释放大招后加闪避x持续Y秒",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 203008,
+		"Level": 8,
+		"SubCardTalentID": 203
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 203,
+				"Val": 90
+			}
+		],
+		"Comment": "释放大招后加闪避x持续Y秒",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 203009,
+		"Level": 9,
+		"SubCardTalentID": 203
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 203,
+				"Val": 100
+			}
+		],
+		"Comment": "释放大招后加闪避x持续Y秒",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 203010,
+		"Level": 10,
+		"SubCardTalentID": 203
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 204,
+				"Val": 10
+			}
+		],
+		"Comment": "大招增伤x%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 204001,
+		"Level": 1,
+		"SubCardTalentID": 204
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 204,
+				"Val": 20
+			}
+		],
+		"Comment": "大招增伤x%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 204002,
+		"Level": 2,
+		"SubCardTalentID": 204
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 204,
+				"Val": 30
+			}
+		],
+		"Comment": "大招增伤x%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 204003,
+		"Level": 3,
+		"SubCardTalentID": 204
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 204,
+				"Val": 40
+			}
+		],
+		"Comment": "大招增伤x%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 204004,
+		"Level": 4,
+		"SubCardTalentID": 204
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 204,
+				"Val": 50
+			}
+		],
+		"Comment": "大招增伤x%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 204005,
+		"Level": 5,
+		"SubCardTalentID": 204
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 204,
+				"Val": 60
+			}
+		],
+		"Comment": "大招增伤x%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 204006,
+		"Level": 6,
+		"SubCardTalentID": 204
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 204,
+				"Val": 70
+			}
+		],
+		"Comment": "大招增伤x%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 204007,
+		"Level": 7,
+		"SubCardTalentID": 204
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 204,
+				"Val": 80
+			}
+		],
+		"Comment": "大招增伤x%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 204008,
+		"Level": 8,
+		"SubCardTalentID": 204
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 204,
+				"Val": 90
+			}
+		],
+		"Comment": "大招增伤x%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 204009,
+		"Level": 9,
+		"SubCardTalentID": 204
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 204,
+				"Val": 100
+			}
+		],
+		"Comment": "大招增伤x%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 204010,
+		"Level": 10,
+		"SubCardTalentID": 204
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 205,
+				"Val": 10
+			}
+		],
+		"Comment": "闪避后回复自己血量x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 205001,
+		"Level": 1,
+		"SubCardTalentID": 205
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 205,
+				"Val": 20
+			}
+		],
+		"Comment": "闪避后回复自己血量x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 205002,
+		"Level": 2,
+		"SubCardTalentID": 205
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 205,
+				"Val": 30
+			}
+		],
+		"Comment": "闪避后回复自己血量x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 205003,
+		"Level": 3,
+		"SubCardTalentID": 205
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 205,
+				"Val": 40
+			}
+		],
+		"Comment": "闪避后回复自己血量x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 205004,
+		"Level": 4,
+		"SubCardTalentID": 205
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 205,
+				"Val": 50
+			}
+		],
+		"Comment": "闪避后回复自己血量x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 205005,
+		"Level": 5,
+		"SubCardTalentID": 205
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 205,
+				"Val": 60
+			}
+		],
+		"Comment": "闪避后回复自己血量x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 205006,
+		"Level": 6,
+		"SubCardTalentID": 205
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 205,
+				"Val": 70
+			}
+		],
+		"Comment": "闪避后回复自己血量x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 205007,
+		"Level": 7,
+		"SubCardTalentID": 205
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 205,
+				"Val": 80
+			}
+		],
+		"Comment": "闪避后回复自己血量x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 205008,
+		"Level": 8,
+		"SubCardTalentID": 205
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 205,
+				"Val": 90
+			}
+		],
+		"Comment": "闪避后回复自己血量x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 205009,
+		"Level": 9,
+		"SubCardTalentID": 205
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 205,
+				"Val": 100
+			}
+		],
+		"Comment": "闪避后回复自己血量x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 205010,
+		"Level": 10,
+		"SubCardTalentID": 205
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 206,
+				"Val": 10
+			}
+		],
+		"Comment": "感电增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 206001,
+		"Level": 1,
+		"SubCardTalentID": 206
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 206,
+				"Val": 20
+			}
+		],
+		"Comment": "感电增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 206002,
+		"Level": 2,
+		"SubCardTalentID": 206
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 206,
+				"Val": 30
+			}
+		],
+		"Comment": "感电增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 206003,
+		"Level": 3,
+		"SubCardTalentID": 206
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 206,
+				"Val": 40
+			}
+		],
+		"Comment": "感电增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 206004,
+		"Level": 4,
+		"SubCardTalentID": 206
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 206,
+				"Val": 50
+			}
+		],
+		"Comment": "感电增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 206005,
+		"Level": 5,
+		"SubCardTalentID": 206
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 206,
+				"Val": 60
+			}
+		],
+		"Comment": "感电增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 206006,
+		"Level": 6,
+		"SubCardTalentID": 206
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 206,
+				"Val": 70
+			}
+		],
+		"Comment": "感电增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 206007,
+		"Level": 7,
+		"SubCardTalentID": 206
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 206,
+				"Val": 80
+			}
+		],
+		"Comment": "感电增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 206008,
+		"Level": 8,
+		"SubCardTalentID": 206
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 206,
+				"Val": 90
+			}
+		],
+		"Comment": "感电增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 206009,
+		"Level": 9,
+		"SubCardTalentID": 206
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 206,
+				"Val": 100
+			}
+		],
+		"Comment": "感电增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 206010,
+		"Level": 10,
+		"SubCardTalentID": 206
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 207,
+				"Val": 10
+			}
+		],
+		"Comment": "毒增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 207001,
+		"Level": 1,
+		"SubCardTalentID": 207
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 207,
+				"Val": 20
+			}
+		],
+		"Comment": "毒增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 207002,
+		"Level": 2,
+		"SubCardTalentID": 207
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 207,
+				"Val": 30
+			}
+		],
+		"Comment": "毒增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 207003,
+		"Level": 3,
+		"SubCardTalentID": 207
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 207,
+				"Val": 40
+			}
+		],
+		"Comment": "毒增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 207004,
+		"Level": 4,
+		"SubCardTalentID": 207
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 207,
+				"Val": 50
+			}
+		],
+		"Comment": "毒增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 207005,
+		"Level": 5,
+		"SubCardTalentID": 207
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 207,
+				"Val": 60
+			}
+		],
+		"Comment": "毒增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 207006,
+		"Level": 6,
+		"SubCardTalentID": 207
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 207,
+				"Val": 70
+			}
+		],
+		"Comment": "毒增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 207007,
+		"Level": 7,
+		"SubCardTalentID": 207
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 207,
+				"Val": 80
+			}
+		],
+		"Comment": "毒增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 207008,
+		"Level": 8,
+		"SubCardTalentID": 207
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 207,
+				"Val": 90
+			}
+		],
+		"Comment": "毒增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 207009,
+		"Level": 9,
+		"SubCardTalentID": 207
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 207,
+				"Val": 100
+			}
+		],
+		"Comment": "毒增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 207010,
+		"Level": 10,
+		"SubCardTalentID": 207
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 208,
+				"Val": 10
+			}
+		],
+		"Comment": "灼烧增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 208001,
+		"Level": 1,
+		"SubCardTalentID": 208
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 208,
+				"Val": 20
+			}
+		],
+		"Comment": "灼烧增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 208002,
+		"Level": 2,
+		"SubCardTalentID": 208
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 208,
+				"Val": 30
+			}
+		],
+		"Comment": "灼烧增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 208003,
+		"Level": 3,
+		"SubCardTalentID": 208
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 208,
+				"Val": 40
+			}
+		],
+		"Comment": "灼烧增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 208004,
+		"Level": 4,
+		"SubCardTalentID": 208
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 208,
+				"Val": 50
+			}
+		],
+		"Comment": "灼烧增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 208005,
+		"Level": 5,
+		"SubCardTalentID": 208
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 208,
+				"Val": 60
+			}
+		],
+		"Comment": "灼烧增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 208006,
+		"Level": 6,
+		"SubCardTalentID": 208
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 208,
+				"Val": 70
+			}
+		],
+		"Comment": "灼烧增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 208007,
+		"Level": 7,
+		"SubCardTalentID": 208
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 208,
+				"Val": 80
+			}
+		],
+		"Comment": "灼烧增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 208008,
+		"Level": 8,
+		"SubCardTalentID": 208
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 208,
+				"Val": 90
+			}
+		],
+		"Comment": "灼烧增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 208009,
+		"Level": 9,
+		"SubCardTalentID": 208
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 208,
+				"Val": 100
+			}
+		],
+		"Comment": "灼烧增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 208010,
+		"Level": 10,
+		"SubCardTalentID": 208
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 209,
+				"Val": 10
+			}
+		],
+		"Comment": "冰冻增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 209001,
+		"Level": 1,
+		"SubCardTalentID": 209
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 209,
+				"Val": 20
+			}
+		],
+		"Comment": "冰冻增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 209002,
+		"Level": 2,
+		"SubCardTalentID": 209
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 209,
+				"Val": 30
+			}
+		],
+		"Comment": "冰冻增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 209003,
+		"Level": 3,
+		"SubCardTalentID": 209
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 209,
+				"Val": 40
+			}
+		],
+		"Comment": "冰冻增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 209004,
+		"Level": 4,
+		"SubCardTalentID": 209
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 209,
+				"Val": 50
+			}
+		],
+		"Comment": "冰冻增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 209005,
+		"Level": 5,
+		"SubCardTalentID": 209
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 209,
+				"Val": 60
+			}
+		],
+		"Comment": "冰冻增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 209006,
+		"Level": 6,
+		"SubCardTalentID": 209
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 209,
+				"Val": 70
+			}
+		],
+		"Comment": "冰冻增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 209007,
+		"Level": 7,
+		"SubCardTalentID": 209
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 209,
+				"Val": 80
+			}
+		],
+		"Comment": "冰冻增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 209008,
+		"Level": 8,
+		"SubCardTalentID": 209
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 209,
+				"Val": 90
+			}
+		],
+		"Comment": "冰冻增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 209009,
+		"Level": 9,
+		"SubCardTalentID": 209
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 209,
+				"Val": 100
+			}
+		],
+		"Comment": "冰冻增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 209010,
+		"Level": 10,
+		"SubCardTalentID": 209
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 210,
+				"Val": 10
+			}
+		],
+		"Comment": "暗增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 210001,
+		"Level": 1,
+		"SubCardTalentID": 210
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 210,
+				"Val": 20
+			}
+		],
+		"Comment": "暗增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 210002,
+		"Level": 2,
+		"SubCardTalentID": 210
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 210,
+				"Val": 30
+			}
+		],
+		"Comment": "暗增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 210003,
+		"Level": 3,
+		"SubCardTalentID": 210
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 210,
+				"Val": 40
+			}
+		],
+		"Comment": "暗增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 210004,
+		"Level": 4,
+		"SubCardTalentID": 210
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 210,
+				"Val": 50
+			}
+		],
+		"Comment": "暗增强x%%",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 210005,
+		"Level": 5,
+		"SubCardTalentID": 210
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 210,
+				"Val": 60
+			}
+		],
+		"Comment": "暗增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 210006,
+		"Level": 6,
+		"SubCardTalentID": 210
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 210,
+				"Val": 70
+			}
+		],
+		"Comment": "暗增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 210007,
+		"Level": 7,
+		"SubCardTalentID": 210
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 210,
+				"Val": 80
+			}
+		],
+		"Comment": "暗增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 210008,
+		"Level": 8,
+		"SubCardTalentID": 210
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 210,
+				"Val": 90
+			}
+		],
+		"Comment": "暗增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 210009,
+		"Level": 9,
+		"SubCardTalentID": 210
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 210,
+				"Val": 100
+			}
+		],
+		"Comment": "暗增强x%%",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 210010,
+		"Level": 10,
+		"SubCardTalentID": 210
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 211,
+				"Val": 100
+			}
+		],
+		"Comment": "大招为友方也回生命x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 211001,
+		"Level": 1,
+		"SubCardTalentID": 211
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 211,
+				"Val": 200
+			}
+		],
+		"Comment": "大招为友方也回生命x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 211002,
+		"Level": 2,
+		"SubCardTalentID": 211
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 211,
+				"Val": 300
+			}
+		],
+		"Comment": "大招为友方也回生命x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 211003,
+		"Level": 3,
+		"SubCardTalentID": 211
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 211,
+				"Val": 400
+			}
+		],
+		"Comment": "大招为友方也回生命x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 211004,
+		"Level": 4,
+		"SubCardTalentID": 211
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 211,
+				"Val": 500
+			}
+		],
+		"Comment": "大招为友方也回生命x",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 211005,
+		"Level": 5,
+		"SubCardTalentID": 211
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 211,
+				"Val": 600
+			}
+		],
+		"Comment": "大招为友方也回生命x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 211006,
+		"Level": 6,
+		"SubCardTalentID": 211
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 211,
+				"Val": 700
+			}
+		],
+		"Comment": "大招为友方也回生命x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 211007,
+		"Level": 7,
+		"SubCardTalentID": 211
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 211,
+				"Val": 800
+			}
+		],
+		"Comment": "大招为友方也回生命x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 211008,
+		"Level": 8,
+		"SubCardTalentID": 211
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 211,
+				"Val": 900
+			}
+		],
+		"Comment": "大招为友方也回生命x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 211009,
+		"Level": 9,
+		"SubCardTalentID": 211
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 211,
+				"Val": 1000
+			}
+		],
+		"Comment": "大招为友方也回生命x",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 211010,
+		"Level": 10,
+		"SubCardTalentID": 211
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 212,
+				"Val": 1
+			}
+		],
+		"Comment": "第一次濒死时y秒无敌",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 212001,
+		"Level": 1,
+		"SubCardTalentID": 212
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 212,
+				"Val": 1
+			}
+		],
+		"Comment": "第一次濒死时y秒无敌",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 212002,
+		"Level": 2,
+		"SubCardTalentID": 212
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 212,
+				"Val": 1
+			}
+		],
+		"Comment": "第一次濒死时y秒无敌",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 212003,
+		"Level": 3,
+		"SubCardTalentID": 212
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 212,
+				"Val": 1
+			}
+		],
+		"Comment": "第一次濒死时y秒无敌",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 212004,
+		"Level": 4,
+		"SubCardTalentID": 212
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 212,
+				"Val": 1
+			}
+		],
+		"Comment": "第一次濒死时y秒无敌",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 212005,
+		"Level": 5,
+		"SubCardTalentID": 212
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 212,
+				"Val": 1
+			}
+		],
+		"Comment": "第一次濒死时y秒无敌",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 212006,
+		"Level": 6,
+		"SubCardTalentID": 212
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 212,
+				"Val": 1
+			}
+		],
+		"Comment": "第一次濒死时y秒无敌",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 212007,
+		"Level": 7,
+		"SubCardTalentID": 212
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 212,
+				"Val": 1
+			}
+		],
+		"Comment": "第一次濒死时y秒无敌",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 212008,
+		"Level": 8,
+		"SubCardTalentID": 212
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 212,
+				"Val": 1
+			}
+		],
+		"Comment": "第一次濒死时y秒无敌",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 212009,
+		"Level": 9,
+		"SubCardTalentID": 212
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 212,
+				"Val": 1
+			}
+		],
+		"Comment": "第一次濒死时y秒无敌",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 212010,
+		"Level": 10,
+		"SubCardTalentID": 212
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 213,
+				"Val": 10
+			}
+		],
+		"Comment": "释放大招回能X",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 213001,
+		"Level": 1,
+		"SubCardTalentID": 213
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 213,
+				"Val": 20
+			}
+		],
+		"Comment": "释放大招回能X",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 213002,
+		"Level": 2,
+		"SubCardTalentID": 213
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 213,
+				"Val": 30
+			}
+		],
+		"Comment": "释放大招回能X",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 213003,
+		"Level": 3,
+		"SubCardTalentID": 213
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 213,
+				"Val": 40
+			}
+		],
+		"Comment": "释放大招回能X",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 213004,
+		"Level": 4,
+		"SubCardTalentID": 213
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 213,
+				"Val": 50
+			}
+		],
+		"Comment": "释放大招回能X",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 213005,
+		"Level": 5,
+		"SubCardTalentID": 213
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 213,
+				"Val": 60
+			}
+		],
+		"Comment": "释放大招回能X",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 213006,
+		"Level": 6,
+		"SubCardTalentID": 213
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 213,
+				"Val": 70
+			}
+		],
+		"Comment": "释放大招回能X",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 213007,
+		"Level": 7,
+		"SubCardTalentID": 213
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 213,
+				"Val": 80
+			}
+		],
+		"Comment": "释放大招回能X",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 213008,
+		"Level": 8,
+		"SubCardTalentID": 213
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 213,
+				"Val": 90
+			}
+		],
+		"Comment": "释放大招回能X",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 213009,
+		"Level": 9,
+		"SubCardTalentID": 213
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 213,
+				"Val": 100
+			}
+		],
+		"Comment": "释放大招回能X",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 213010,
+		"Level": 10,
+		"SubCardTalentID": 213
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5001,
+				"Val": 1000
+			}
+		],
+		"Comment": "每次被伤害后，提升下次被治疗效果5%，最…1阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5001001,
+		"Level": 1,
+		"SubCardTalentID": 5001
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5001,
+				"Val": 1250
+			}
+		],
+		"Comment": "每次被伤害后，提升下次被治疗效果5%，最…2阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5001002,
+		"Level": 2,
+		"SubCardTalentID": 5001
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5001,
+				"Val": 1500
+			}
+		],
+		"Comment": "每次被伤害后，提升下次被治疗效果5%，最…3阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5001003,
+		"Level": 3,
+		"SubCardTalentID": 5001
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5001,
+				"Val": 1750
+			}
+		],
+		"Comment": "每次被伤害后，提升下次被治疗效果5%，最…4阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5001004,
+		"Level": 4,
+		"SubCardTalentID": 5001
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5001,
+				"Val": 2000
+			}
+		],
+		"Comment": "每次被伤害后，提升下次被治疗效果5%，最…5阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5001005,
+		"Level": 5,
+		"SubCardTalentID": 5001
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5001,
+				"Val": 2250
+			}
+		],
+		"Comment": "每次被伤害后，提升下次被治疗效果5%，最…6阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5001006,
+		"Level": 6,
+		"SubCardTalentID": 5001
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5001,
+				"Val": 2500
+			}
+		],
+		"Comment": "每次被伤害后，提升下次被治疗效果5%，最…7阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5001007,
+		"Level": 7,
+		"SubCardTalentID": 5001
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5001,
+				"Val": 2750
+			}
+		],
+		"Comment": "每次被伤害后，提升下次被治疗效果5%，最…8阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5001008,
+		"Level": 8,
+		"SubCardTalentID": 5001
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5001,
+				"Val": 3000
+			}
+		],
+		"Comment": "每次被伤害后，提升下次被治疗效果5%，最…9阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5001009,
+		"Level": 9,
+		"SubCardTalentID": 5001
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5001,
+				"Val": 3250
+			}
+		],
+		"Comment": "每次被伤害后，提升下次被治疗效果5%，最…10阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5001010,
+		"Level": 10,
+		"SubCardTalentID": 5001
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5002,
+				"Val": 1000
+			}
+		],
+		"Comment": "治疗效果提升10%，如果治疗时对方血量低…1阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5002001,
+		"Level": 1,
+		"SubCardTalentID": 5002
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5002,
+				"Val": 1250
+			}
+		],
+		"Comment": "治疗效果提升10%，如果治疗时对方血量低…2阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5002002,
+		"Level": 2,
+		"SubCardTalentID": 5002
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5002,
+				"Val": 1500
+			}
+		],
+		"Comment": "治疗效果提升10%，如果治疗时对方血量低…3阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5002003,
+		"Level": 3,
+		"SubCardTalentID": 5002
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5002,
+				"Val": 1750
+			}
+		],
+		"Comment": "治疗效果提升10%，如果治疗时对方血量低…4阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5002004,
+		"Level": 4,
+		"SubCardTalentID": 5002
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5002,
+				"Val": 2000
+			}
+		],
+		"Comment": "治疗效果提升10%，如果治疗时对方血量低…5阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5002005,
+		"Level": 5,
+		"SubCardTalentID": 5002
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5002,
+				"Val": 2250
+			}
+		],
+		"Comment": "治疗效果提升10%，如果治疗时对方血量低…6阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5002006,
+		"Level": 6,
+		"SubCardTalentID": 5002
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5002,
+				"Val": 2500
+			}
+		],
+		"Comment": "治疗效果提升10%，如果治疗时对方血量低…7阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5002007,
+		"Level": 7,
+		"SubCardTalentID": 5002
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5002,
+				"Val": 2750
+			}
+		],
+		"Comment": "治疗效果提升10%，如果治疗时对方血量低…8阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5002008,
+		"Level": 8,
+		"SubCardTalentID": 5002
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5002,
+				"Val": 3000
+			}
+		],
+		"Comment": "治疗效果提升10%，如果治疗时对方血量低…9阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5002009,
+		"Level": 9,
+		"SubCardTalentID": 5002
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5002,
+				"Val": 3250
+			}
+		],
+		"Comment": "治疗效果提升10%，如果治疗时对方血量低…10阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5002010,
+		"Level": 10,
+		"SubCardTalentID": 5002
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5003,
+				"Val": 1000
+			}
+		],
+		"Comment": "攻击提高10%，无视对方12%防御力…1阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5003001,
+		"Level": 1,
+		"SubCardTalentID": 5003
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5003,
+				"Val": 1250
+			}
+		],
+		"Comment": "攻击提高10%，无视对方12%防御力…2阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5003002,
+		"Level": 2,
+		"SubCardTalentID": 5003
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5003,
+				"Val": 1500
+			}
+		],
+		"Comment": "攻击提高10%，无视对方12%防御力…3阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5003003,
+		"Level": 3,
+		"SubCardTalentID": 5003
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5003,
+				"Val": 1750
+			}
+		],
+		"Comment": "攻击提高10%，无视对方12%防御力…4阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5003004,
+		"Level": 4,
+		"SubCardTalentID": 5003
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5003,
+				"Val": 2000
+			}
+		],
+		"Comment": "攻击提高10%，无视对方12%防御力…5阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5003005,
+		"Level": 5,
+		"SubCardTalentID": 5003
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5003,
+				"Val": 2250
+			}
+		],
+		"Comment": "攻击提高10%，无视对方12%防御力…6阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5003006,
+		"Level": 6,
+		"SubCardTalentID": 5003
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5003,
+				"Val": 2500
+			}
+		],
+		"Comment": "攻击提高10%，无视对方12%防御力…7阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5003007,
+		"Level": 7,
+		"SubCardTalentID": 5003
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5003,
+				"Val": 2750
+			}
+		],
+		"Comment": "攻击提高10%，无视对方12%防御力…8阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5003008,
+		"Level": 8,
+		"SubCardTalentID": 5003
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5003,
+				"Val": 3000
+			}
+		],
+		"Comment": "攻击提高10%，无视对方12%防御力…9阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5003009,
+		"Level": 9,
+		"SubCardTalentID": 5003
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5003,
+				"Val": 3250
+			}
+		],
+		"Comment": "攻击提高10%，无视对方12%防御力…10阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5003010,
+		"Level": 10,
+		"SubCardTalentID": 5003
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5004,
+				"Val": 1000
+			}
+		],
+		"Comment": "释放大招后，技能1和技能2的伤害效果增加…1阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5004001,
+		"Level": 1,
+		"SubCardTalentID": 5004
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5004,
+				"Val": 1250
+			}
+		],
+		"Comment": "释放大招后，技能1和技能2的伤害效果增加…2阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5004002,
+		"Level": 2,
+		"SubCardTalentID": 5004
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5004,
+				"Val": 1500
+			}
+		],
+		"Comment": "释放大招后，技能1和技能2的伤害效果增加…3阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5004003,
+		"Level": 3,
+		"SubCardTalentID": 5004
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5004,
+				"Val": 1750
+			}
+		],
+		"Comment": "释放大招后，技能1和技能2的伤害效果增加…4阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5004004,
+		"Level": 4,
+		"SubCardTalentID": 5004
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5004,
+				"Val": 2000
+			}
+		],
+		"Comment": "释放大招后，技能1和技能2的伤害效果增加…5阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5004005,
+		"Level": 5,
+		"SubCardTalentID": 5004
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5004,
+				"Val": 2250
+			}
+		],
+		"Comment": "释放大招后，技能1和技能2的伤害效果增加…6阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5004006,
+		"Level": 6,
+		"SubCardTalentID": 5004
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5004,
+				"Val": 2500
+			}
+		],
+		"Comment": "释放大招后，技能1和技能2的伤害效果增加…7阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5004007,
+		"Level": 7,
+		"SubCardTalentID": 5004
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5004,
+				"Val": 2750
+			}
+		],
+		"Comment": "释放大招后，技能1和技能2的伤害效果增加…8阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5004008,
+		"Level": 8,
+		"SubCardTalentID": 5004
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5004,
+				"Val": 3000
+			}
+		],
+		"Comment": "释放大招后，技能1和技能2的伤害效果增加…9阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5004009,
+		"Level": 9,
+		"SubCardTalentID": 5004
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5004,
+				"Val": 3250
+			}
+		],
+		"Comment": "释放大招后，技能1和技能2的伤害效果增加…10阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5004010,
+		"Level": 10,
+		"SubCardTalentID": 5004
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5007,
+				"Val": 1000
+			}
+		],
+		"Comment": "治疗效果提升8%，治疗时有30%几率驱散…1阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5007001,
+		"Level": 1,
+		"SubCardTalentID": 5007
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5007,
+				"Val": 1250
+			}
+		],
+		"Comment": "治疗效果提升8%，治疗时有30%几率驱散…2阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5007002,
+		"Level": 2,
+		"SubCardTalentID": 5007
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5007,
+				"Val": 1500
+			}
+		],
+		"Comment": "治疗效果提升8%，治疗时有30%几率驱散…3阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5007003,
+		"Level": 3,
+		"SubCardTalentID": 5007
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5007,
+				"Val": 1750
+			}
+		],
+		"Comment": "治疗效果提升8%，治疗时有30%几率驱散…4阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5007004,
+		"Level": 4,
+		"SubCardTalentID": 5007
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5007,
+				"Val": 2000
+			}
+		],
+		"Comment": "治疗效果提升8%，治疗时有30%几率驱散…5阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5007005,
+		"Level": 5,
+		"SubCardTalentID": 5007
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5007,
+				"Val": 2250
+			}
+		],
+		"Comment": "治疗效果提升8%，治疗时有30%几率驱散…6阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5007006,
+		"Level": 6,
+		"SubCardTalentID": 5007
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5007,
+				"Val": 2500
+			}
+		],
+		"Comment": "治疗效果提升8%，治疗时有30%几率驱散…7阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5007007,
+		"Level": 7,
+		"SubCardTalentID": 5007
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5007,
+				"Val": 2750
+			}
+		],
+		"Comment": "治疗效果提升8%，治疗时有30%几率驱散…8阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5007008,
+		"Level": 8,
+		"SubCardTalentID": 5007
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5007,
+				"Val": 3000
+			}
+		],
+		"Comment": "治疗效果提升8%，治疗时有30%几率驱散…9阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5007009,
+		"Level": 9,
+		"SubCardTalentID": 5007
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5007,
+				"Val": 3250
+			}
+		],
+		"Comment": "治疗效果提升8%，治疗时有30%几率驱散…10阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5007010,
+		"Level": 10,
+		"SubCardTalentID": 5007
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5009,
+				"Val": 1000
+			}
+		],
+		"Comment": "治疗效果提升8%，被治疗到的人提高伤害3…1阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5009001,
+		"Level": 1,
+		"SubCardTalentID": 5009
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5009,
+				"Val": 1250
+			}
+		],
+		"Comment": "治疗效果提升8%，被治疗到的人提高伤害3…2阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5009002,
+		"Level": 2,
+		"SubCardTalentID": 5009
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5009,
+				"Val": 1500
+			}
+		],
+		"Comment": "治疗效果提升8%，被治疗到的人提高伤害3…3阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5009003,
+		"Level": 3,
+		"SubCardTalentID": 5009
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5009,
+				"Val": 1750
+			}
+		],
+		"Comment": "治疗效果提升8%，被治疗到的人提高伤害3…4阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5009004,
+		"Level": 4,
+		"SubCardTalentID": 5009
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5009,
+				"Val": 2000
+			}
+		],
+		"Comment": "治疗效果提升8%，被治疗到的人提高伤害3…5阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5009005,
+		"Level": 5,
+		"SubCardTalentID": 5009
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5009,
+				"Val": 2250
+			}
+		],
+		"Comment": "治疗效果提升8%，被治疗到的人提高伤害3…6阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5009006,
+		"Level": 6,
+		"SubCardTalentID": 5009
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5009,
+				"Val": 2500
+			}
+		],
+		"Comment": "治疗效果提升8%，被治疗到的人提高伤害3…7阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5009007,
+		"Level": 7,
+		"SubCardTalentID": 5009
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5009,
+				"Val": 2750
+			}
+		],
+		"Comment": "治疗效果提升8%，被治疗到的人提高伤害3…8阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5009008,
+		"Level": 8,
+		"SubCardTalentID": 5009
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5009,
+				"Val": 3000
+			}
+		],
+		"Comment": "治疗效果提升8%，被治疗到的人提高伤害3…9阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5009009,
+		"Level": 9,
+		"SubCardTalentID": 5009
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5009,
+				"Val": 3250
+			}
+		],
+		"Comment": "治疗效果提升8%，被治疗到的人提高伤害3…10阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5009010,
+		"Level": 10,
+		"SubCardTalentID": 5009
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5013,
+				"Val": 1000
+			}
+		],
+		"Comment": "装配者身上的护盾效果增加20%…1阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5013001,
+		"Level": 1,
+		"SubCardTalentID": 5013
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5013,
+				"Val": 1250
+			}
+		],
+		"Comment": "装配者身上的护盾效果增加20%…2阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5013002,
+		"Level": 2,
+		"SubCardTalentID": 5013
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5013,
+				"Val": 1500
+			}
+		],
+		"Comment": "装配者身上的护盾效果增加20%…3阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5013003,
+		"Level": 3,
+		"SubCardTalentID": 5013
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5013,
+				"Val": 1750
+			}
+		],
+		"Comment": "装配者身上的护盾效果增加20%…4阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5013004,
+		"Level": 4,
+		"SubCardTalentID": 5013
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5013,
+				"Val": 2000
+			}
+		],
+		"Comment": "装配者身上的护盾效果增加20%…5阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5013005,
+		"Level": 5,
+		"SubCardTalentID": 5013
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5013,
+				"Val": 2250
+			}
+		],
+		"Comment": "装配者身上的护盾效果增加20%…6阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5013006,
+		"Level": 6,
+		"SubCardTalentID": 5013
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5013,
+				"Val": 2500
+			}
+		],
+		"Comment": "装配者身上的护盾效果增加20%…7阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5013007,
+		"Level": 7,
+		"SubCardTalentID": 5013
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5013,
+				"Val": 2750
+			}
+		],
+		"Comment": "装配者身上的护盾效果增加20%…8阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5013008,
+		"Level": 8,
+		"SubCardTalentID": 5013
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5013,
+				"Val": 3000
+			}
+		],
+		"Comment": "装配者身上的护盾效果增加20%…9阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5013009,
+		"Level": 9,
+		"SubCardTalentID": 5013
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5013,
+				"Val": 3250
+			}
+		],
+		"Comment": "装配者身上的护盾效果增加20%…10阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5013010,
+		"Level": 10,
+		"SubCardTalentID": 5013
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5011,
+				"Val": 1000
+			}
+		],
+		"Comment": "终结技伤害提高15%，有30%概率驱散敌…1阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5011001,
+		"Level": 1,
+		"SubCardTalentID": 5011
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5011,
+				"Val": 1250
+			}
+		],
+		"Comment": "终结技伤害提高15%，有30%概率驱散敌…2阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5011002,
+		"Level": 2,
+		"SubCardTalentID": 5011
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5011,
+				"Val": 1500
+			}
+		],
+		"Comment": "终结技伤害提高15%，有30%概率驱散敌…3阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5011003,
+		"Level": 3,
+		"SubCardTalentID": 5011
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5011,
+				"Val": 1750
+			}
+		],
+		"Comment": "终结技伤害提高15%，有30%概率驱散敌…4阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5011004,
+		"Level": 4,
+		"SubCardTalentID": 5011
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5011,
+				"Val": 2000
+			}
+		],
+		"Comment": "终结技伤害提高15%，有30%概率驱散敌…5阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5011005,
+		"Level": 5,
+		"SubCardTalentID": 5011
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5011,
+				"Val": 2250
+			}
+		],
+		"Comment": "终结技伤害提高15%，有30%概率驱散敌…6阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5011006,
+		"Level": 6,
+		"SubCardTalentID": 5011
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5011,
+				"Val": 2500
+			}
+		],
+		"Comment": "终结技伤害提高15%，有30%概率驱散敌…7阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5011007,
+		"Level": 7,
+		"SubCardTalentID": 5011
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5011,
+				"Val": 2750
+			}
+		],
+		"Comment": "终结技伤害提高15%，有30%概率驱散敌…8阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5011008,
+		"Level": 8,
+		"SubCardTalentID": 5011
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5011,
+				"Val": 3000
+			}
+		],
+		"Comment": "终结技伤害提高15%，有30%概率驱散敌…9阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5011009,
+		"Level": 9,
+		"SubCardTalentID": 5011
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5011,
+				"Val": 3250
+			}
+		],
+		"Comment": "终结技伤害提高15%，有30%概率驱散敌…10阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5011010,
+		"Level": 10,
+		"SubCardTalentID": 5011
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5014,
+				"Val": 1000
+			}
+		],
+		"Comment": "提升自然伤害5%，释放技能1时有几率增加…1阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5014001,
+		"Level": 1,
+		"SubCardTalentID": 5014
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5014,
+				"Val": 1250
+			}
+		],
+		"Comment": "提升自然伤害5%，释放技能1时有几率增加…2阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5014002,
+		"Level": 2,
+		"SubCardTalentID": 5014
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5014,
+				"Val": 1500
+			}
+		],
+		"Comment": "提升自然伤害5%，释放技能1时有几率增加…3阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5014003,
+		"Level": 3,
+		"SubCardTalentID": 5014
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5014,
+				"Val": 1750
+			}
+		],
+		"Comment": "提升自然伤害5%，释放技能1时有几率增加…4阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5014004,
+		"Level": 4,
+		"SubCardTalentID": 5014
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5014,
+				"Val": 2000
+			}
+		],
+		"Comment": "提升自然伤害5%，释放技能1时有几率增加…5阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5014005,
+		"Level": 5,
+		"SubCardTalentID": 5014
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5014,
+				"Val": 2250
+			}
+		],
+		"Comment": "提升自然伤害5%，释放技能1时有几率增加…6阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5014006,
+		"Level": 6,
+		"SubCardTalentID": 5014
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5014,
+				"Val": 2500
+			}
+		],
+		"Comment": "提升自然伤害5%，释放技能1时有几率增加…7阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5014007,
+		"Level": 7,
+		"SubCardTalentID": 5014
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5014,
+				"Val": 2750
+			}
+		],
+		"Comment": "提升自然伤害5%，释放技能1时有几率增加…8阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5014008,
+		"Level": 8,
+		"SubCardTalentID": 5014
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5014,
+				"Val": 3000
+			}
+		],
+		"Comment": "提升自然伤害5%，释放技能1时有几率增加…9阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5014009,
+		"Level": 9,
+		"SubCardTalentID": 5014
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5014,
+				"Val": 3250
+			}
+		],
+		"Comment": "提升自然伤害5%，释放技能1时有几率增加…10阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5014010,
+		"Level": 10,
+		"SubCardTalentID": 5014
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5015,
+				"Val": 1000
+			}
+		],
+		"Comment": "造成暴击时，基于伤害的10%作用于自身治…1阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5015001,
+		"Level": 1,
+		"SubCardTalentID": 5015
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5015,
+				"Val": 1250
+			}
+		],
+		"Comment": "造成暴击时，基于伤害的10%作用于自身治…2阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5015002,
+		"Level": 2,
+		"SubCardTalentID": 5015
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5015,
+				"Val": 1500
+			}
+		],
+		"Comment": "造成暴击时，基于伤害的10%作用于自身治…3阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5015003,
+		"Level": 3,
+		"SubCardTalentID": 5015
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5015,
+				"Val": 1750
+			}
+		],
+		"Comment": "造成暴击时，基于伤害的10%作用于自身治…4阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5015004,
+		"Level": 4,
+		"SubCardTalentID": 5015
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5015,
+				"Val": 2000
+			}
+		],
+		"Comment": "造成暴击时，基于伤害的10%作用于自身治…5阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5015005,
+		"Level": 5,
+		"SubCardTalentID": 5015
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5015,
+				"Val": 2250
+			}
+		],
+		"Comment": "造成暴击时，基于伤害的10%作用于自身治…6阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5015006,
+		"Level": 6,
+		"SubCardTalentID": 5015
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5015,
+				"Val": 2500
+			}
+		],
+		"Comment": "造成暴击时，基于伤害的10%作用于自身治…7阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5015007,
+		"Level": 7,
+		"SubCardTalentID": 5015
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5015,
+				"Val": 2750
+			}
+		],
+		"Comment": "造成暴击时，基于伤害的10%作用于自身治…8阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5015008,
+		"Level": 8,
+		"SubCardTalentID": 5015
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5015,
+				"Val": 3000
+			}
+		],
+		"Comment": "造成暴击时，基于伤害的10%作用于自身治…9阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5015009,
+		"Level": 9,
+		"SubCardTalentID": 5015
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5015,
+				"Val": 3250
+			}
+		],
+		"Comment": "造成暴击时，基于伤害的10%作用于自身治…10阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5015010,
+		"Level": 10,
+		"SubCardTalentID": 5015
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5016,
+				"Val": 1000
+			}
+		],
+		"Comment": "生命值大于70%时，伤害提升10%…1阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5016001,
+		"Level": 1,
+		"SubCardTalentID": 5016
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5016,
+				"Val": 1250
+			}
+		],
+		"Comment": "生命值大于70%时，伤害提升10%…2阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5016002,
+		"Level": 2,
+		"SubCardTalentID": 5016
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5016,
+				"Val": 1500
+			}
+		],
+		"Comment": "生命值大于70%时，伤害提升10%…3阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5016003,
+		"Level": 3,
+		"SubCardTalentID": 5016
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5016,
+				"Val": 1750
+			}
+		],
+		"Comment": "生命值大于70%时，伤害提升10%…4阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5016004,
+		"Level": 4,
+		"SubCardTalentID": 5016
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5016,
+				"Val": 2000
+			}
+		],
+		"Comment": "生命值大于70%时，伤害提升10%…5阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5016005,
+		"Level": 5,
+		"SubCardTalentID": 5016
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5016,
+				"Val": 2250
+			}
+		],
+		"Comment": "生命值大于70%时，伤害提升10%…6阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5016006,
+		"Level": 6,
+		"SubCardTalentID": 5016
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5016,
+				"Val": 2500
+			}
+		],
+		"Comment": "生命值大于70%时，伤害提升10%…7阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5016007,
+		"Level": 7,
+		"SubCardTalentID": 5016
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5016,
+				"Val": 2750
+			}
+		],
+		"Comment": "生命值大于70%时，伤害提升10%…8阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5016008,
+		"Level": 8,
+		"SubCardTalentID": 5016
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5016,
+				"Val": 3000
+			}
+		],
+		"Comment": "生命值大于70%时，伤害提升10%…9阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5016009,
+		"Level": 9,
+		"SubCardTalentID": 5016
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5016,
+				"Val": 3250
+			}
+		],
+		"Comment": "生命值大于70%时，伤害提升10%…10阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5016010,
+		"Level": 10,
+		"SubCardTalentID": 5016
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5017,
+				"Val": 1000
+			}
+		],
+		"Comment": "普通攻击击中后可以增加治疗效果2%，持续…1阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5017001,
+		"Level": 1,
+		"SubCardTalentID": 5017
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5017,
+				"Val": 1250
+			}
+		],
+		"Comment": "普通攻击击中后可以增加治疗效果2%，持续…2阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5017002,
+		"Level": 2,
+		"SubCardTalentID": 5017
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5017,
+				"Val": 1500
+			}
+		],
+		"Comment": "普通攻击击中后可以增加治疗效果2%，持续…3阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5017003,
+		"Level": 3,
+		"SubCardTalentID": 5017
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5017,
+				"Val": 1750
+			}
+		],
+		"Comment": "普通攻击击中后可以增加治疗效果2%，持续…4阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5017004,
+		"Level": 4,
+		"SubCardTalentID": 5017
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5017,
+				"Val": 2000
+			}
+		],
+		"Comment": "普通攻击击中后可以增加治疗效果2%，持续…5阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5017005,
+		"Level": 5,
+		"SubCardTalentID": 5017
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5017,
+				"Val": 2250
+			}
+		],
+		"Comment": "普通攻击击中后可以增加治疗效果2%，持续…6阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5017006,
+		"Level": 6,
+		"SubCardTalentID": 5017
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5017,
+				"Val": 2500
+			}
+		],
+		"Comment": "普通攻击击中后可以增加治疗效果2%，持续…7阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5017007,
+		"Level": 7,
+		"SubCardTalentID": 5017
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5017,
+				"Val": 2750
+			}
+		],
+		"Comment": "普通攻击击中后可以增加治疗效果2%，持续…8阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"ID": 5017008,
+		"Level": 8,
+		"SubCardTalentID": 5017
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5017,
+				"Val": 3000
+			}
+		],
+		"Comment": "普通攻击击中后可以增加治疗效果2%，持续…9阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5017009,
+		"Level": 9,
+		"SubCardTalentID": 5017
+	},
+	{
+		"AttrList": [
+			{
+				"Type": 5017,
+				"Val": 3250
+			}
+		],
+		"Comment": "普通攻击击中后可以增加治疗效果2%，持续…10阶（待策划：数值=技能等阶倍率‰，按每阶+25%生成）",
+		"DeductList": [
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"ID": 5017010,
+		"Level": 10,
+		"SubCardTalentID": 5017
+	}
+]

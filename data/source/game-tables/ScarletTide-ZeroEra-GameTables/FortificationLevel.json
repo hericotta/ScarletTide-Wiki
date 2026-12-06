@@ -1,0 +1,27 @@
+[
+	{
+		"Comment": "强化所等级1",
+		"ID": 1,
+		"UnlockLevel": 10
+	},
+	{
+		"Comment": "强化所等级2",
+		"ID": 2,
+		"UnlockLevel": 15
+	},
+	{
+		"Comment": "强化所等级3",
+		"ID": 3,
+		"UnlockLevel": 20
+	},
+	{
+		"Comment": "强化所等级4",
+		"ID": 4,
+		"UnlockLevel": 25
+	},
+	{
+		"Comment": "强化所等级5",
+		"ID": 5,
+		"UnlockLevel": 30
+	}
+]

@@ -1,0 +1,2134 @@
+[
+	{
+		"Comment": "瑞冬",
+		"Dialogue": 300101,
+		"HeroID": 3001,
+		"ID": 300101,
+		"Level": 1,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "RydonHobbyLevel0",
+		"StoryTitle": "HobbyStoryTitle.300101"
+	},
+	{
+		"Archive": "HeroStory.3001_2",
+		"ArchiveTitle": "HeroStoryTitle.2",
+		"AttrTypeAtt": 30,
+		"AttrTypeDef": 12,
+		"AttrTypeHp": 180,
+		"Comment": "瑞冬",
+		"Dialogue": 300104,
+		"HeroID": 3001,
+		"ID": 300102,
+		"Level": 2,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "RydonHobbyLevel1",
+		"StoryTitle": "HobbyStoryTitle.300104"
+	},
+	{
+		"Archive": "HeroStory.3001_3",
+		"ArchiveTitle": "HeroStoryTitle.3",
+		"AttrTypeAtt": 60,
+		"AttrTypeDef": 24,
+		"AttrTypeHp": 360,
+		"Comment": "瑞冬",
+		"HeroID": 3001,
+		"ID": 300103,
+		"Level": 3,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.3001_4",
+		"ArchiveTitle": "HeroStoryTitle.4",
+		"AttrTypeAtt": 90,
+		"AttrTypeDef": 36,
+		"AttrTypeHp": 540,
+		"Comment": "瑞冬",
+		"HeroID": 3001,
+		"ID": 300104,
+		"Level": 4,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.3001_5",
+		"ArchiveTitle": "HeroStoryTitle.5",
+		"AttrTypeAtt": 120,
+		"AttrTypeDef": 48,
+		"AttrTypeHp": 720,
+		"Comment": "瑞冬",
+		"HeroID": 3001,
+		"ID": 300105,
+		"Level": 5,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 150,
+		"AttrTypeDef": 60,
+		"AttrTypeHp": 900,
+		"Comment": "瑞冬",
+		"HeroID": 3001,
+		"ID": 300106,
+		"Level": 6,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 180,
+		"AttrTypeDef": 72,
+		"AttrTypeHp": 1080,
+		"Comment": "瑞冬",
+		"HeroID": 3001,
+		"ID": 300107,
+		"Level": 7
+	},
+	{
+		"Comment": "伊格那",
+		"Dialogue": 300201,
+		"HeroID": 3002,
+		"ID": 300201,
+		"Level": 1,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "IgnaHobbyLevel0",
+		"StoryTitle": "HobbyStoryTitle.300201"
+	},
+	{
+		"Archive": "HeroStory.3002_2",
+		"ArchiveTitle": "HeroStoryTitle.2",
+		"AttrTypeAtt": 30,
+		"AttrTypeDef": 12,
+		"AttrTypeHp": 180,
+		"Comment": "伊格那",
+		"Dialogue": 300204,
+		"HeroID": 3002,
+		"ID": 300202,
+		"Level": 2,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "IgnaHobbyLevel1",
+		"StoryTitle": "HobbyStoryTitle.300204"
+	},
+	{
+		"Archive": "HeroStory.3002_3",
+		"ArchiveTitle": "HeroStoryTitle.3",
+		"AttrTypeAtt": 60,
+		"AttrTypeDef": 24,
+		"AttrTypeHp": 360,
+		"Comment": "伊格那",
+		"HeroID": 3002,
+		"ID": 300203,
+		"Level": 3,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.3002_4",
+		"ArchiveTitle": "HeroStoryTitle.4",
+		"AttrTypeAtt": 90,
+		"AttrTypeDef": 36,
+		"AttrTypeHp": 540,
+		"Comment": "伊格那",
+		"HeroID": 3002,
+		"ID": 300204,
+		"Level": 4,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.3002_5",
+		"ArchiveTitle": "HeroStoryTitle.5",
+		"AttrTypeAtt": 120,
+		"AttrTypeDef": 48,
+		"AttrTypeHp": 720,
+		"Comment": "伊格那",
+		"HeroID": 3002,
+		"ID": 300205,
+		"Level": 5,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 150,
+		"AttrTypeDef": 60,
+		"AttrTypeHp": 900,
+		"Comment": "伊格那",
+		"HeroID": 3002,
+		"ID": 300206,
+		"Level": 6,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 180,
+		"AttrTypeDef": 72,
+		"AttrTypeHp": 1080,
+		"Comment": "伊格那",
+		"HeroID": 3002,
+		"ID": 300207,
+		"Level": 7
+	},
+	{
+		"Comment": "皮皮",
+		"HeroID": 3003,
+		"ID": 300301,
+		"Level": 1,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.3003_2",
+		"ArchiveTitle": "HeroStoryTitle.2",
+		"AttrTypeAtt": 30,
+		"AttrTypeDef": 12,
+		"AttrTypeHp": 180,
+		"Comment": "皮皮",
+		"HeroID": 3003,
+		"ID": 300302,
+		"Level": 2,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 60,
+		"AttrTypeDef": 24,
+		"AttrTypeHp": 360,
+		"Comment": "皮皮",
+		"HeroID": 3003,
+		"ID": 300303,
+		"Level": 3,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 90,
+		"AttrTypeDef": 36,
+		"AttrTypeHp": 540,
+		"Comment": "皮皮",
+		"HeroID": 3003,
+		"ID": 300304,
+		"Level": 4,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 120,
+		"AttrTypeDef": 48,
+		"AttrTypeHp": 720,
+		"Comment": "皮皮",
+		"HeroID": 3003,
+		"ID": 300305,
+		"Level": 5,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 150,
+		"AttrTypeDef": 60,
+		"AttrTypeHp": 900,
+		"Comment": "皮皮",
+		"HeroID": 3003,
+		"ID": 300306,
+		"Level": 6,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 180,
+		"AttrTypeDef": 72,
+		"AttrTypeHp": 1080,
+		"Comment": "皮皮",
+		"HeroID": 3003,
+		"ID": 300307,
+		"Level": 7
+	},
+	{
+		"Comment": "急救5号",
+		"HeroID": 3004,
+		"ID": 300401,
+		"Level": 1,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.3004_2",
+		"ArchiveTitle": "HeroStoryTitle.2",
+		"AttrTypeAtt": 30,
+		"AttrTypeDef": 12,
+		"AttrTypeHp": 180,
+		"Comment": "急救5号",
+		"HeroID": 3004,
+		"ID": 300402,
+		"Level": 2,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 60,
+		"AttrTypeDef": 24,
+		"AttrTypeHp": 360,
+		"Comment": "急救5号",
+		"HeroID": 3004,
+		"ID": 300403,
+		"Level": 3,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 90,
+		"AttrTypeDef": 36,
+		"AttrTypeHp": 540,
+		"Comment": "急救5号",
+		"HeroID": 3004,
+		"ID": 300404,
+		"Level": 4,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 120,
+		"AttrTypeDef": 48,
+		"AttrTypeHp": 720,
+		"Comment": "急救5号",
+		"HeroID": 3004,
+		"ID": 300405,
+		"Level": 5,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 150,
+		"AttrTypeDef": 60,
+		"AttrTypeHp": 900,
+		"Comment": "急救5号",
+		"HeroID": 3004,
+		"ID": 300406,
+		"Level": 6,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 180,
+		"AttrTypeDef": 72,
+		"AttrTypeHp": 1080,
+		"Comment": "急救5号",
+		"HeroID": 3004,
+		"ID": 300407,
+		"Level": 7
+	},
+	{
+		"Comment": "主战3号",
+		"HeroID": 3005,
+		"ID": 300501,
+		"Level": 1,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.3005_2",
+		"ArchiveTitle": "HeroStoryTitle.2",
+		"AttrTypeAtt": 30,
+		"AttrTypeDef": 12,
+		"AttrTypeHp": 180,
+		"Comment": "主战3号",
+		"HeroID": 3005,
+		"ID": 300502,
+		"Level": 2,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 60,
+		"AttrTypeDef": 24,
+		"AttrTypeHp": 360,
+		"Comment": "主战3号",
+		"HeroID": 3005,
+		"ID": 300503,
+		"Level": 3,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 90,
+		"AttrTypeDef": 36,
+		"AttrTypeHp": 540,
+		"Comment": "主战3号",
+		"HeroID": 3005,
+		"ID": 300504,
+		"Level": 4,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 120,
+		"AttrTypeDef": 48,
+		"AttrTypeHp": 720,
+		"Comment": "主战3号",
+		"HeroID": 3005,
+		"ID": 300505,
+		"Level": 5,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 150,
+		"AttrTypeDef": 60,
+		"AttrTypeHp": 900,
+		"Comment": "主战3号",
+		"HeroID": 3005,
+		"ID": 300506,
+		"Level": 6,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 180,
+		"AttrTypeDef": 72,
+		"AttrTypeHp": 1080,
+		"Comment": "主战3号",
+		"HeroID": 3005,
+		"ID": 300507,
+		"Level": 7
+	},
+	{
+		"Comment": "安多尼",
+		"Dialogue": 300601,
+		"HeroID": 3006,
+		"ID": 300601,
+		"Level": 1,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "AndoniHobbyLevel0",
+		"StoryTitle": "HobbyStoryTitle.300601"
+	},
+	{
+		"Archive": "HeroStory.3006_2",
+		"ArchiveTitle": "HeroStoryTitle.2",
+		"Comment": "安多尼",
+		"Dialogue": 300604,
+		"HeroID": 3006,
+		"ID": 300602,
+		"Level": 2,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "AndoniHobbyLevel1",
+		"StoryTitle": "HobbyStoryTitle.300604"
+	},
+	{
+		"Archive": "HeroStory.3006_3",
+		"ArchiveTitle": "HeroStoryTitle.3",
+		"Comment": "安多尼",
+		"HeroID": 3006,
+		"ID": 300603,
+		"Level": 3,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.3006_4",
+		"ArchiveTitle": "HeroStoryTitle.4",
+		"Comment": "安多尼",
+		"HeroID": 3006,
+		"ID": 300604,
+		"Level": 4,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.3006_5",
+		"ArchiveTitle": "HeroStoryTitle.5",
+		"Comment": "安多尼",
+		"HeroID": 3006,
+		"ID": 300605,
+		"Level": 5,
+		"RequireExp": 100
+	},
+	{
+		"Comment": "安多尼",
+		"HeroID": 3006,
+		"ID": 300606,
+		"Level": 6,
+		"RequireExp": 100
+	},
+	{
+		"Comment": "安多尼",
+		"HeroID": 3006,
+		"ID": 300607,
+		"Level": 7
+	},
+	{
+		"Comment": "瑟瓦尔",
+		"Dialogue": 400101,
+		"HeroID": 4001,
+		"ID": 400101,
+		"Level": 1,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "ServalHobbyLevel0",
+		"StoryTitle": "HobbyStoryTitle.400101"
+	},
+	{
+		"Archive": "HeroStory.4001_2",
+		"ArchiveTitle": "HeroStoryTitle.2",
+		"AttrTypeAtt": 30,
+		"AttrTypeDef": 12,
+		"AttrTypeHp": 180,
+		"Comment": "瑟瓦尔",
+		"Dialogue": 400104,
+		"HeroID": 4001,
+		"ID": 400102,
+		"Level": 2,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "ServalHobbyLevel1",
+		"StoryTitle": "HobbyStoryTitle.400104"
+	},
+	{
+		"Archive": "HeroStory.4001_3",
+		"ArchiveTitle": "HeroStoryTitle.3",
+		"AttrTypeAtt": 60,
+		"AttrTypeDef": 24,
+		"AttrTypeHp": 360,
+		"Comment": "瑟瓦尔",
+		"HeroID": 4001,
+		"ID": 400103,
+		"Level": 3,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.4001_4",
+		"ArchiveTitle": "HeroStoryTitle.4",
+		"AttrTypeAtt": 90,
+		"AttrTypeDef": 36,
+		"AttrTypeHp": 540,
+		"Comment": "瑟瓦尔",
+		"HeroID": 4001,
+		"ID": 400104,
+		"Level": 4,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.4001_5",
+		"ArchiveTitle": "HeroStoryTitle.5",
+		"AttrTypeAtt": 120,
+		"AttrTypeDef": 48,
+		"AttrTypeHp": 720,
+		"Comment": "瑟瓦尔",
+		"HeroID": 4001,
+		"ID": 400105,
+		"Level": 5,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.4001_6",
+		"ArchiveTitle": "HeroStoryTitle.6",
+		"AttrTypeAtt": 150,
+		"AttrTypeDef": 60,
+		"AttrTypeHp": 900,
+		"Comment": "瑟瓦尔",
+		"HeroID": 4001,
+		"ID": 400106,
+		"Level": 6,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 180,
+		"AttrTypeDef": 72,
+		"AttrTypeHp": 1080,
+		"Comment": "瑟瓦尔",
+		"HeroID": 4001,
+		"ID": 400107,
+		"Level": 7
+	},
+	{
+		"Comment": "奥普雷",
+		"Dialogue": 400201,
+		"HeroID": 4002,
+		"ID": 400201,
+		"Level": 1,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "OprayHobbyLevel0",
+		"StoryTitle": "HobbyStoryTitle.400201"
+	},
+	{
+		"Archive": "HeroStory.4002_2",
+		"ArchiveTitle": "HeroStoryTitle.2",
+		"AttrTypeAtt": 30,
+		"AttrTypeDef": 12,
+		"AttrTypeHp": 180,
+		"Comment": "奥普雷",
+		"Dialogue": 400204,
+		"HeroID": 4002,
+		"ID": 400202,
+		"Level": 2,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "OprayHobbyLevel1",
+		"StoryTitle": "HobbyStoryTitle.400204"
+	},
+	{
+		"Archive": "HeroStory.4002_3",
+		"ArchiveTitle": "HeroStoryTitle.3",
+		"AttrTypeAtt": 60,
+		"AttrTypeDef": 24,
+		"AttrTypeHp": 360,
+		"Comment": "奥普雷",
+		"HeroID": 4002,
+		"ID": 400203,
+		"Level": 3,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.4002_4",
+		"ArchiveTitle": "HeroStoryTitle.4",
+		"AttrTypeAtt": 90,
+		"AttrTypeDef": 36,
+		"AttrTypeHp": 540,
+		"Comment": "奥普雷",
+		"HeroID": 4002,
+		"ID": 400204,
+		"Level": 4,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.4002_5",
+		"ArchiveTitle": "HeroStoryTitle.5",
+		"AttrTypeAtt": 120,
+		"AttrTypeDef": 48,
+		"AttrTypeHp": 720,
+		"Comment": "奥普雷",
+		"HeroID": 4002,
+		"ID": 400205,
+		"Level": 5,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.4002_6",
+		"ArchiveTitle": "HeroStoryTitle.6",
+		"AttrTypeAtt": 150,
+		"AttrTypeDef": 60,
+		"AttrTypeHp": 900,
+		"Comment": "奥普雷",
+		"HeroID": 4002,
+		"ID": 400206,
+		"Level": 6,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 180,
+		"AttrTypeDef": 72,
+		"AttrTypeHp": 1080,
+		"Comment": "奥普雷",
+		"HeroID": 4002,
+		"ID": 400207,
+		"Level": 7
+	},
+	{
+		"Comment": "海冥",
+		"Dialogue": 400301,
+		"HeroID": 4003,
+		"ID": 400301,
+		"Level": 1,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "HemingHobbyLevel0",
+		"StoryTitle": "HobbyStoryTitle.400301"
+	},
+	{
+		"Archive": "HeroStory.4003_2",
+		"ArchiveTitle": "HeroStoryTitle.2",
+		"AttrTypeAtt": 30,
+		"AttrTypeDef": 12,
+		"AttrTypeHp": 180,
+		"Comment": "海冥",
+		"Dialogue": 400304,
+		"HeroID": 4003,
+		"ID": 400302,
+		"Level": 2,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "HemingHobbyLevel1",
+		"StoryTitle": "HobbyStoryTitle.400304"
+	},
+	{
+		"Archive": "HeroStory.4003_3",
+		"ArchiveTitle": "HeroStoryTitle.3",
+		"AttrTypeAtt": 60,
+		"AttrTypeDef": 24,
+		"AttrTypeHp": 360,
+		"Comment": "海冥",
+		"HeroID": 4003,
+		"ID": 400303,
+		"Level": 3,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.4003_4",
+		"ArchiveTitle": "HeroStoryTitle.4",
+		"AttrTypeAtt": 90,
+		"AttrTypeDef": 36,
+		"AttrTypeHp": 540,
+		"Comment": "海冥",
+		"HeroID": 4003,
+		"ID": 400304,
+		"Level": 4,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.4003_5",
+		"ArchiveTitle": "HeroStoryTitle.5",
+		"AttrTypeAtt": 120,
+		"AttrTypeDef": 48,
+		"AttrTypeHp": 720,
+		"Comment": "海冥",
+		"HeroID": 4003,
+		"ID": 400305,
+		"Level": 5,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.4003_6",
+		"ArchiveTitle": "HeroStoryTitle.6",
+		"AttrTypeAtt": 150,
+		"AttrTypeDef": 60,
+		"AttrTypeHp": 900,
+		"Comment": "海冥",
+		"HeroID": 4003,
+		"ID": 400306,
+		"Level": 6,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 180,
+		"AttrTypeDef": 72,
+		"AttrTypeHp": 1080,
+		"Comment": "海冥",
+		"HeroID": 4003,
+		"ID": 400307,
+		"Level": 7
+	},
+	{
+		"Comment": "流烽",
+		"HeroID": 4004,
+		"ID": 400401,
+		"Level": 1,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.4004_2",
+		"ArchiveTitle": "HeroStoryTitle.2",
+		"AttrTypeAtt": 30,
+		"AttrTypeDef": 12,
+		"AttrTypeHp": 180,
+		"Comment": "流烽",
+		"HeroID": 4004,
+		"ID": 400402,
+		"Level": 2,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.4004_3",
+		"ArchiveTitle": "HeroStoryTitle.3",
+		"AttrTypeAtt": 60,
+		"AttrTypeDef": 24,
+		"AttrTypeHp": 360,
+		"Comment": "流烽",
+		"HeroID": 4004,
+		"ID": 400403,
+		"Level": 3,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.4004_4",
+		"ArchiveTitle": "HeroStoryTitle.4",
+		"AttrTypeAtt": 90,
+		"AttrTypeDef": 36,
+		"AttrTypeHp": 540,
+		"Comment": "流烽",
+		"HeroID": 4004,
+		"ID": 400404,
+		"Level": 4,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.4004_5",
+		"ArchiveTitle": "HeroStoryTitle.5",
+		"AttrTypeAtt": 120,
+		"AttrTypeDef": 48,
+		"AttrTypeHp": 720,
+		"Comment": "流烽",
+		"HeroID": 4004,
+		"ID": 400405,
+		"Level": 5,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.4004_6",
+		"ArchiveTitle": "HeroStoryTitle.6",
+		"AttrTypeAtt": 150,
+		"AttrTypeDef": 60,
+		"AttrTypeHp": 900,
+		"Comment": "流烽",
+		"HeroID": 4004,
+		"ID": 400406,
+		"Level": 6,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 180,
+		"AttrTypeDef": 72,
+		"AttrTypeHp": 1080,
+		"Comment": "流烽",
+		"HeroID": 4004,
+		"ID": 400407,
+		"Level": 7
+	},
+	{
+		"Comment": "莱蒙",
+		"Dialogue": 400501,
+		"HeroID": 4005,
+		"ID": 400501,
+		"Level": 1,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "LaimontHobbyLevel0",
+		"StoryTitle": "HobbyStoryTitle.400501"
+	},
+	{
+		"Archive": "HeroStory.4005_2",
+		"ArchiveTitle": "HeroStoryTitle.2",
+		"AttrTypeAtt": 30,
+		"AttrTypeDef": 12,
+		"AttrTypeHp": 180,
+		"Comment": "莱蒙",
+		"Dialogue": 400504,
+		"HeroID": 4005,
+		"ID": 400502,
+		"Level": 2,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "LaimontHobbyLevel1",
+		"StoryTitle": "HobbyStoryTitle.400504"
+	},
+	{
+		"Archive": "HeroStory.4005_3",
+		"ArchiveTitle": "HeroStoryTitle.3",
+		"AttrTypeAtt": 60,
+		"AttrTypeDef": 24,
+		"AttrTypeHp": 360,
+		"Comment": "莱蒙",
+		"HeroID": 4005,
+		"ID": 400503,
+		"Level": 3,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.4005_4",
+		"ArchiveTitle": "HeroStoryTitle.4",
+		"AttrTypeAtt": 90,
+		"AttrTypeDef": 36,
+		"AttrTypeHp": 540,
+		"Comment": "莱蒙",
+		"HeroID": 4005,
+		"ID": 400504,
+		"Level": 4,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.4005_5",
+		"ArchiveTitle": "HeroStoryTitle.5",
+		"AttrTypeAtt": 120,
+		"AttrTypeDef": 48,
+		"AttrTypeHp": 720,
+		"Comment": "莱蒙",
+		"HeroID": 4005,
+		"ID": 400505,
+		"Level": 5,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.4005_6",
+		"ArchiveTitle": "HeroStoryTitle.6",
+		"AttrTypeAtt": 150,
+		"AttrTypeDef": 60,
+		"AttrTypeHp": 900,
+		"Comment": "莱蒙",
+		"HeroID": 4005,
+		"ID": 400506,
+		"Level": 6,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 180,
+		"AttrTypeDef": 72,
+		"AttrTypeHp": 1080,
+		"Comment": "莱蒙",
+		"HeroID": 4005,
+		"ID": 400507,
+		"Level": 7
+	},
+	{
+		"Comment": "约书亚",
+		"Dialogue": 400601,
+		"HeroID": 4006,
+		"ID": 400601,
+		"Level": 1,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "JoshuaHobbyLevel0",
+		"StoryTitle": "HobbyStoryTitle.400601"
+	},
+	{
+		"AttrTypeAtt": 30,
+		"AttrTypeDef": 12,
+		"AttrTypeHp": 180,
+		"Comment": "约书亚",
+		"Dialogue": 400604,
+		"HeroID": 4006,
+		"ID": 400602,
+		"Level": 2,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "JoshuaHobbyLevel1",
+		"StoryTitle": "HobbyStoryTitle.400604"
+	},
+	{
+		"AttrTypeAtt": 60,
+		"AttrTypeDef": 24,
+		"AttrTypeHp": 360,
+		"Comment": "约书亚",
+		"HeroID": 4006,
+		"ID": 400603,
+		"Level": 3,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 90,
+		"AttrTypeDef": 36,
+		"AttrTypeHp": 540,
+		"Comment": "约书亚",
+		"HeroID": 4006,
+		"ID": 400604,
+		"Level": 4,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 120,
+		"AttrTypeDef": 48,
+		"AttrTypeHp": 720,
+		"Comment": "约书亚",
+		"HeroID": 4006,
+		"ID": 400605,
+		"Level": 5,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 150,
+		"AttrTypeDef": 60,
+		"AttrTypeHp": 900,
+		"Comment": "约书亚",
+		"HeroID": 4006,
+		"ID": 400606,
+		"Level": 6,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 180,
+		"AttrTypeDef": 72,
+		"AttrTypeHp": 1080,
+		"Comment": "约书亚",
+		"HeroID": 4006,
+		"ID": 400607,
+		"Level": 7
+	},
+	{
+		"Comment": "零",
+		"Dialogue": 500101,
+		"HeroID": 5001,
+		"ID": 500101,
+		"Level": 1,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "ZeroHobbyLevel0",
+		"StoryTitle": "HobbyStoryTitle.500101"
+	},
+	{
+		"Archive": "HeroStory.5001_2",
+		"ArchiveTitle": "HeroStoryTitle.2",
+		"AttrTypeAtt": 30,
+		"AttrTypeDef": 12,
+		"AttrTypeHp": 180,
+		"Comment": "零",
+		"Dialogue": 500104,
+		"HeroID": 5001,
+		"ID": 500102,
+		"Level": 2,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "ZeroHobbyLevel1",
+		"StoryTitle": "HobbyStoryTitle.500104"
+	},
+	{
+		"Archive": "HeroStory.5001_3",
+		"ArchiveTitle": "HeroStoryTitle.3",
+		"AttrTypeAtt": 60,
+		"AttrTypeDef": 24,
+		"AttrTypeHp": 360,
+		"Comment": "零",
+		"Dialogue": 500107,
+		"HeroID": 5001,
+		"ID": 500103,
+		"Level": 3,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "ZeroHobbyLevel2",
+		"StoryTitle": "HobbyStoryTitle.500107"
+	},
+	{
+		"Archive": "HeroStory.5001_4",
+		"ArchiveTitle": "HeroStoryTitle.4",
+		"AttrTypeAtt": 90,
+		"AttrTypeDef": 36,
+		"AttrTypeHp": 540,
+		"Comment": "零",
+		"HeroID": 5001,
+		"ID": 500104,
+		"Level": 4,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.5001_5",
+		"ArchiveTitle": "HeroStoryTitle.5",
+		"AttrTypeAtt": 120,
+		"AttrTypeDef": 48,
+		"AttrTypeHp": 720,
+		"Comment": "零",
+		"HeroID": 5001,
+		"ID": 500105,
+		"Level": 5,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.5001_6",
+		"ArchiveTitle": "HeroStoryTitle.6",
+		"AttrTypeAtt": 150,
+		"AttrTypeDef": 60,
+		"AttrTypeHp": 900,
+		"Comment": "零",
+		"HeroID": 5001,
+		"ID": 500106,
+		"Level": 6,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 180,
+		"AttrTypeDef": 72,
+		"AttrTypeHp": 1080,
+		"Comment": "零",
+		"HeroID": 5001,
+		"ID": 500107,
+		"Level": 7
+	},
+	{
+		"Comment": "利齿",
+		"Dialogue": 500201,
+		"HeroID": 5002,
+		"ID": 500201,
+		"Level": 1,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "FangHobbyLevel0",
+		"StoryTitle": "HobbyStoryTitle.500201"
+	},
+	{
+		"Archive": "HeroStory.5002_2",
+		"ArchiveTitle": "HeroStoryTitle.2",
+		"AttrTypeAtt": 30,
+		"AttrTypeDef": 12,
+		"AttrTypeHp": 180,
+		"Comment": "利齿",
+		"Dialogue": 500204,
+		"HeroID": 5002,
+		"ID": 500202,
+		"Level": 2,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "FangHobbyLevel1",
+		"StoryTitle": "HobbyStoryTitle.500204"
+	},
+	{
+		"Archive": "HeroStory.5002_3",
+		"ArchiveTitle": "HeroStoryTitle.3",
+		"AttrTypeAtt": 60,
+		"AttrTypeDef": 24,
+		"AttrTypeHp": 360,
+		"Comment": "利齿",
+		"Dialogue": 500207,
+		"HeroID": 5002,
+		"ID": 500203,
+		"Level": 3,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "FangHobbyLevel2",
+		"StoryTitle": "HobbyStoryTitle.500207"
+	},
+	{
+		"Archive": "HeroStory.5002_4",
+		"ArchiveTitle": "HeroStoryTitle.4",
+		"AttrTypeAtt": 90,
+		"AttrTypeDef": 36,
+		"AttrTypeHp": 540,
+		"Comment": "利齿",
+		"HeroID": 5002,
+		"ID": 500204,
+		"Level": 4,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.5002_5",
+		"ArchiveTitle": "HeroStoryTitle.5",
+		"AttrTypeAtt": 120,
+		"AttrTypeDef": 48,
+		"AttrTypeHp": 720,
+		"Comment": "利齿",
+		"HeroID": 5002,
+		"ID": 500205,
+		"Level": 5,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.5002_6",
+		"ArchiveTitle": "HeroStoryTitle.6",
+		"AttrTypeAtt": 150,
+		"AttrTypeDef": 60,
+		"AttrTypeHp": 900,
+		"Comment": "利齿",
+		"HeroID": 5002,
+		"ID": 500206,
+		"Level": 6,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 180,
+		"AttrTypeDef": 72,
+		"AttrTypeHp": 1080,
+		"Comment": "利齿",
+		"HeroID": 5002,
+		"ID": 500207,
+		"Level": 7
+	},
+	{
+		"Comment": "萨卡多",
+		"Dialogue": 500301,
+		"HeroID": 5003,
+		"ID": 500301,
+		"Level": 1,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "SacadorHobbyLevel0",
+		"StoryTitle": "HobbyStoryTitle.500301"
+	},
+	{
+		"AttrTypeAtt": 30,
+		"AttrTypeDef": 12,
+		"AttrTypeHp": 180,
+		"Comment": "萨卡多",
+		"Dialogue": 500304,
+		"HeroID": 5003,
+		"ID": 500302,
+		"Level": 2,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "SacadorHobbyLevel1",
+		"StoryTitle": "HobbyStoryTitle.500304"
+	},
+	{
+		"AttrTypeAtt": 60,
+		"AttrTypeDef": 24,
+		"AttrTypeHp": 360,
+		"Comment": "萨卡多",
+		"Dialogue": 500307,
+		"HeroID": 5003,
+		"ID": 500303,
+		"Level": 3,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "SacadorHobbyLevel2",
+		"StoryTitle": "HobbyStoryTitle.500307"
+	},
+	{
+		"AttrTypeAtt": 90,
+		"AttrTypeDef": 36,
+		"AttrTypeHp": 540,
+		"Comment": "萨卡多",
+		"HeroID": 5003,
+		"ID": 500304,
+		"Level": 4,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 120,
+		"AttrTypeDef": 48,
+		"AttrTypeHp": 720,
+		"Comment": "萨卡多",
+		"HeroID": 5003,
+		"ID": 500305,
+		"Level": 5,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 150,
+		"AttrTypeDef": 60,
+		"AttrTypeHp": 900,
+		"Comment": "萨卡多",
+		"HeroID": 5003,
+		"ID": 500306,
+		"Level": 6,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 180,
+		"AttrTypeDef": 72,
+		"AttrTypeHp": 1080,
+		"Comment": "萨卡多",
+		"HeroID": 5003,
+		"ID": 500307,
+		"Level": 7
+	},
+	{
+		"Comment": "西维林",
+		"Dialogue": 500401,
+		"HeroID": 5004,
+		"ID": 500401,
+		"Level": 1,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "SeverinHobbyLevel0",
+		"StoryTitle": "HobbyStoryTitle.500401"
+	},
+	{
+		"Archive": "HeroStory.5004_2",
+		"ArchiveTitle": "HeroStoryTitle.2",
+		"AttrTypeAtt": 30,
+		"AttrTypeDef": 12,
+		"AttrTypeHp": 180,
+		"Comment": "西维林",
+		"Dialogue": 500404,
+		"HeroID": 5004,
+		"ID": 500402,
+		"Level": 2,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "SeverinHobbyLevel1",
+		"StoryTitle": "HobbyStoryTitle.500404"
+	},
+	{
+		"Archive": "HeroStory.5004_3",
+		"ArchiveTitle": "HeroStoryTitle.3",
+		"AttrTypeAtt": 60,
+		"AttrTypeDef": 24,
+		"AttrTypeHp": 360,
+		"Comment": "西维林",
+		"Dialogue": 500407,
+		"HeroID": 5004,
+		"ID": 500403,
+		"Level": 3,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "SeverinHobbyLevel2",
+		"StoryTitle": "HobbyStoryTitle.500407"
+	},
+	{
+		"Archive": "HeroStory.5004_4",
+		"ArchiveTitle": "HeroStoryTitle.4",
+		"AttrTypeAtt": 90,
+		"AttrTypeDef": 36,
+		"AttrTypeHp": 540,
+		"Comment": "西维林",
+		"HeroID": 5004,
+		"ID": 500404,
+		"Level": 4,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.5004_5",
+		"ArchiveTitle": "HeroStoryTitle.5",
+		"AttrTypeAtt": 120,
+		"AttrTypeDef": 48,
+		"AttrTypeHp": 720,
+		"Comment": "西维林",
+		"HeroID": 5004,
+		"ID": 500405,
+		"Level": 5,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.5004_6",
+		"ArchiveTitle": "HeroStoryTitle.6",
+		"AttrTypeAtt": 150,
+		"AttrTypeDef": 60,
+		"AttrTypeHp": 900,
+		"Comment": "西维林",
+		"HeroID": 5004,
+		"ID": 500406,
+		"Level": 6,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 180,
+		"AttrTypeDef": 72,
+		"AttrTypeHp": 1080,
+		"Comment": "西维林",
+		"HeroID": 5004,
+		"ID": 500407,
+		"Level": 7
+	},
+	{
+		"Comment": "蝎",
+		"Dialogue": 500501,
+		"HeroID": 5005,
+		"ID": 500501,
+		"Level": 1,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "ScorpionHobbyLevel0",
+		"StoryTitle": "HobbyStoryTitle.500501"
+	},
+	{
+		"Archive": "HeroStory.5005_2",
+		"ArchiveTitle": "HeroStoryTitle.2",
+		"AttrTypeAtt": 30,
+		"AttrTypeDef": 12,
+		"AttrTypeHp": 180,
+		"Comment": "蝎",
+		"Dialogue": 500504,
+		"HeroID": 5005,
+		"ID": 500502,
+		"Level": 2,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "ScorpionHobbyLevel1",
+		"StoryTitle": "HobbyStoryTitle.500504"
+	},
+	{
+		"Archive": "HeroStory.5005_3",
+		"ArchiveTitle": "HeroStoryTitle.3",
+		"AttrTypeAtt": 60,
+		"AttrTypeDef": 24,
+		"AttrTypeHp": 360,
+		"Comment": "蝎",
+		"Dialogue": 500507,
+		"HeroID": 5005,
+		"ID": 500503,
+		"Level": 3,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "ScorpionHobbyLevel2",
+		"StoryTitle": "HobbyStoryTitle.500507"
+	},
+	{
+		"Archive": "HeroStory.5005_4",
+		"ArchiveTitle": "HeroStoryTitle.4",
+		"AttrTypeAtt": 90,
+		"AttrTypeDef": 36,
+		"AttrTypeHp": 540,
+		"Comment": "蝎",
+		"HeroID": 5005,
+		"ID": 500504,
+		"Level": 4,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.5005_5",
+		"ArchiveTitle": "HeroStoryTitle.5",
+		"AttrTypeAtt": 120,
+		"AttrTypeDef": 48,
+		"AttrTypeHp": 720,
+		"Comment": "蝎",
+		"HeroID": 5005,
+		"ID": 500505,
+		"Level": 5,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.5005_6",
+		"ArchiveTitle": "HeroStoryTitle.6",
+		"AttrTypeAtt": 150,
+		"AttrTypeDef": 60,
+		"AttrTypeHp": 900,
+		"Comment": "蝎",
+		"HeroID": 5005,
+		"ID": 500506,
+		"Level": 6,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 180,
+		"AttrTypeDef": 72,
+		"AttrTypeHp": 1080,
+		"Comment": "蝎",
+		"HeroID": 5005,
+		"ID": 500507,
+		"Level": 7
+	},
+	{
+		"Comment": "AXE",
+		"HeroID": 5006,
+		"ID": 500601,
+		"Level": 1,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.5006_2",
+		"ArchiveTitle": "HeroStoryTitle.2",
+		"AttrTypeAtt": 30,
+		"AttrTypeDef": 12,
+		"AttrTypeHp": 180,
+		"Comment": "AXE",
+		"HeroID": 5006,
+		"ID": 500602,
+		"Level": 2,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.5006_3",
+		"ArchiveTitle": "HeroStoryTitle.3",
+		"AttrTypeAtt": 60,
+		"AttrTypeDef": 24,
+		"AttrTypeHp": 360,
+		"Comment": "AXE",
+		"HeroID": 5006,
+		"ID": 500603,
+		"Level": 3,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.5006_4",
+		"ArchiveTitle": "HeroStoryTitle.4",
+		"AttrTypeAtt": 90,
+		"AttrTypeDef": 36,
+		"AttrTypeHp": 540,
+		"Comment": "AXE",
+		"HeroID": 5006,
+		"ID": 500604,
+		"Level": 4,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.5006_5",
+		"ArchiveTitle": "HeroStoryTitle.5",
+		"AttrTypeAtt": 120,
+		"AttrTypeDef": 48,
+		"AttrTypeHp": 720,
+		"Comment": "AXE",
+		"HeroID": 5006,
+		"ID": 500605,
+		"Level": 5,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.5006_6",
+		"ArchiveTitle": "HeroStoryTitle.6",
+		"AttrTypeAtt": 150,
+		"AttrTypeDef": 60,
+		"AttrTypeHp": 900,
+		"Comment": "AXE",
+		"HeroID": 5006,
+		"ID": 500606,
+		"Level": 6,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 180,
+		"AttrTypeDef": 72,
+		"AttrTypeHp": 1080,
+		"Comment": "AXE",
+		"HeroID": 5006,
+		"ID": 500607,
+		"Level": 7
+	},
+	{
+		"Comment": "弹痕",
+		"Dialogue": 500701,
+		"HeroID": 5007,
+		"ID": 500701,
+		"Level": 1,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "RicochetHobbyLevel0",
+		"StoryTitle": "HobbyStoryTitle.500701"
+	},
+	{
+		"Archive": "HeroStory.5007_2",
+		"ArchiveTitle": "HeroStoryTitle.2",
+		"AttrTypeAtt": 30,
+		"AttrTypeDef": 12,
+		"AttrTypeHp": 180,
+		"Comment": "弹痕",
+		"Dialogue": 500704,
+		"HeroID": 5007,
+		"ID": 500702,
+		"Level": 2,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "RicochetHobbyLevel1",
+		"StoryTitle": "HobbyStoryTitle.500704"
+	},
+	{
+		"Archive": "HeroStory.5007_3",
+		"ArchiveTitle": "HeroStoryTitle.3",
+		"AttrTypeAtt": 60,
+		"AttrTypeDef": 24,
+		"AttrTypeHp": 360,
+		"Comment": "弹痕",
+		"Dialogue": 500707,
+		"HeroID": 5007,
+		"ID": 500703,
+		"Level": 3,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		],
+		"Story": "RicochetHobbyLevel2",
+		"StoryTitle": "HobbyStoryTitle.500707"
+	},
+	{
+		"Archive": "HeroStory.5007_4",
+		"ArchiveTitle": "HeroStoryTitle.4",
+		"AttrTypeAtt": 90,
+		"AttrTypeDef": 36,
+		"AttrTypeHp": 540,
+		"Comment": "弹痕",
+		"HeroID": 5007,
+		"ID": 500704,
+		"Level": 4,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.5007_5",
+		"ArchiveTitle": "HeroStoryTitle.5",
+		"AttrTypeAtt": 120,
+		"AttrTypeDef": 48,
+		"AttrTypeHp": 720,
+		"Comment": "弹痕",
+		"HeroID": 5007,
+		"ID": 500705,
+		"Level": 5,
+		"RequireExp": 100
+	},
+	{
+		"Archive": "HeroStory.5007_6",
+		"ArchiveTitle": "HeroStoryTitle.6",
+		"AttrTypeAtt": 150,
+		"AttrTypeDef": 60,
+		"AttrTypeHp": 900,
+		"Comment": "弹痕",
+		"HeroID": 5007,
+		"ID": 500706,
+		"Level": 6,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 180,
+		"AttrTypeDef": 72,
+		"AttrTypeHp": 1080,
+		"Comment": "弹痕",
+		"HeroID": 5007,
+		"ID": 500707,
+		"Level": 7
+	},
+	{
+		"Comment": "科维耶洛",
+		"HeroID": 5010,
+		"ID": 501001,
+		"Level": 1,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 30,
+		"AttrTypeDef": 12,
+		"AttrTypeHp": 180,
+		"Comment": "科维耶洛",
+		"HeroID": 5010,
+		"ID": 501002,
+		"Level": 2,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 60,
+		"AttrTypeDef": 24,
+		"AttrTypeHp": 360,
+		"Comment": "科维耶洛",
+		"HeroID": 5010,
+		"ID": 501003,
+		"Level": 3,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 90,
+		"AttrTypeDef": 36,
+		"AttrTypeHp": 540,
+		"Comment": "科维耶洛",
+		"HeroID": 5010,
+		"ID": 501004,
+		"Level": 4,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 120,
+		"AttrTypeDef": 48,
+		"AttrTypeHp": 720,
+		"Comment": "科维耶洛",
+		"HeroID": 5010,
+		"ID": 501005,
+		"Level": 5,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 150,
+		"AttrTypeDef": 60,
+		"AttrTypeHp": 900,
+		"Comment": "科维耶洛",
+		"HeroID": 5010,
+		"ID": 501006,
+		"Level": 6,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 180,
+		"AttrTypeDef": 72,
+		"AttrTypeHp": 1080,
+		"Comment": "科维耶洛",
+		"HeroID": 5010,
+		"ID": 501007,
+		"Level": 7
+	},
+	{
+		"Comment": "咏昼（待策划填写）",
+		"HeroID": 3007,
+		"ID": 300701,
+		"Level": 1,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		]
+	},
+	{
+		"AttrTypeAtt": 30,
+		"AttrTypeDef": 12,
+		"AttrTypeHp": 180,
+		"Comment": "咏昼（待策划填写）",
+		"HeroID": 3007,
+		"ID": 300702,
+		"Level": 2,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		]
+	},
+	{
+		"AttrTypeAtt": 60,
+		"AttrTypeDef": 24,
+		"AttrTypeHp": 360,
+		"Comment": "咏昼（待策划填写）",
+		"HeroID": 3007,
+		"ID": 300703,
+		"Level": 3,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 90,
+		"AttrTypeDef": 36,
+		"AttrTypeHp": 540,
+		"Comment": "咏昼（待策划填写）",
+		"HeroID": 3007,
+		"ID": 300704,
+		"Level": 4,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 120,
+		"AttrTypeDef": 48,
+		"AttrTypeHp": 720,
+		"Comment": "咏昼（待策划填写）",
+		"HeroID": 3007,
+		"ID": 300705,
+		"Level": 5,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 150,
+		"AttrTypeDef": 60,
+		"AttrTypeHp": 900,
+		"Comment": "咏昼（待策划填写）",
+		"HeroID": 3007,
+		"ID": 300706,
+		"Level": 6,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 180,
+		"AttrTypeDef": 72,
+		"AttrTypeHp": 1080,
+		"Comment": "咏昼（待策划填写）",
+		"HeroID": 3007,
+		"ID": 300707,
+		"Level": 7
+	},
+	{
+		"Comment": "米可洛洛（待策划填写）",
+		"HeroID": 5011,
+		"ID": 501101,
+		"Level": 1,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		]
+	},
+	{
+		"AttrTypeAtt": 30,
+		"AttrTypeDef": 12,
+		"AttrTypeHp": 180,
+		"Comment": "米可洛洛（待策划填写）",
+		"HeroID": 5011,
+		"ID": 501102,
+		"Level": 2,
+		"RequireExp": 100,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 400,
+				"Type": 1
+			},
+			{
+				"ID": 7,
+				"Num": 1,
+				"Type": 1
+			}
+		]
+	},
+	{
+		"AttrTypeAtt": 60,
+		"AttrTypeDef": 24,
+		"AttrTypeHp": 360,
+		"Comment": "米可洛洛（待策划填写）",
+		"HeroID": 5011,
+		"ID": 501103,
+		"Level": 3,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 90,
+		"AttrTypeDef": 36,
+		"AttrTypeHp": 540,
+		"Comment": "米可洛洛（待策划填写）",
+		"HeroID": 5011,
+		"ID": 501104,
+		"Level": 4,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 120,
+		"AttrTypeDef": 48,
+		"AttrTypeHp": 720,
+		"Comment": "米可洛洛（待策划填写）",
+		"HeroID": 5011,
+		"ID": 501105,
+		"Level": 5,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 150,
+		"AttrTypeDef": 60,
+		"AttrTypeHp": 900,
+		"Comment": "米可洛洛（待策划填写）",
+		"HeroID": 5011,
+		"ID": 501106,
+		"Level": 6,
+		"RequireExp": 100
+	},
+	{
+		"AttrTypeAtt": 180,
+		"AttrTypeDef": 72,
+		"AttrTypeHp": 1080,
+		"Comment": "米可洛洛（待策划填写）",
+		"HeroID": 5011,
+		"ID": 501107,
+		"Level": 7
+	}
+]

@@ -1,0 +1,30 @@
+[
+	{
+		"ID": 1,
+		"StaminaCap": 10
+	},
+	{
+		"ID": 2,
+		"StaminaCap": 15
+	},
+	{
+		"ID": 3,
+		"StaminaCap": 20
+	},
+	{
+		"ID": 4,
+		"StaminaCap": 25
+	},
+	{
+		"ID": 5,
+		"StaminaCap": 30
+	},
+	{
+		"ID": 6,
+		"StaminaCap": 35
+	},
+	{
+		"ID": 7,
+		"StaminaCap": 40
+	}
+]

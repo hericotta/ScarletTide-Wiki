@@ -1,0 +1,20 @@
+[
+	{
+		"Bg": "Bg_Warrior",
+		"Comment": "职业默认：守护 · 形状 B（背景暂用放大的职业图标）",
+		"ID": 1,
+		"Layout": "Career_Warrior"
+	},
+	{
+		"Bg": "Bg_Output",
+		"Comment": "职业默认：输出 · 形状 C（背景暂用放大的职业图标）",
+		"ID": 2,
+		"Layout": "Career_Output"
+	},
+	{
+		"Bg": "Bg_Support",
+		"Comment": "职业默认：辅助 · 形状 A（背景暂用放大的职业图标）",
+		"ID": 3,
+		"Layout": "Career_Support"
+	}
+]

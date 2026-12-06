@@ -1,0 +1,68 @@
+[
+	{
+		"Comment": "主题4 书架（= 默认摆放）",
+		"DormitoryID": 0,
+		"FurnitureID": 3001,
+		"ID": 1,
+		"PlaneID": 0,
+		"Rotation": 0,
+		"ThemeID": 4,
+		"X": 7,
+		"Y": 8
+	},
+	{
+		"Comment": "主题4 储物箱（= 默认摆放）",
+		"DormitoryID": 0,
+		"FurnitureID": 3002,
+		"ID": 2,
+		"PlaneID": 0,
+		"Rotation": 0,
+		"ThemeID": 4,
+		"X": 2,
+		"Y": 3
+	},
+	{
+		"Comment": "主题4 健身器（= 默认摆放）",
+		"DormitoryID": 0,
+		"FurnitureID": 3003,
+		"ID": 3,
+		"PlaneID": 0,
+		"Rotation": 0,
+		"ThemeID": 4,
+		"X": 10,
+		"Y": 8
+	},
+	{
+		"Comment": "主题4 高尔夫练习器（= 默认摆放）",
+		"DormitoryID": 0,
+		"FurnitureID": 3004,
+		"ID": 4,
+		"PlaneID": 0,
+		"Rotation": 0,
+		"ThemeID": 4,
+		"X": 13,
+		"Y": 2
+	},
+	{
+		"Comment": "主题4 双层床（= 默认摆放）",
+		"DormitoryID": 0,
+		"FurnitureID": 3005,
+		"ID": 5,
+		"PlaneID": 0,
+		"Rotation": 0,
+		"ThemeID": 4,
+		"X": 13,
+		"Y": 14
+	},
+	{
+		"Comment": "主题4 音乐台（= 默认摆放）",
+		"DormitoryID": 0,
+		"FurnitureID": 3006,
+		"ID": 6,
+		"PlaneID": 0,
+		"Rotation": 0,
+		"ThemeID": 4,
+		"X": 0,
+		"Y": 12
+	}
+]

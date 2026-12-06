@@ -1,0 +1,1541 @@
+[
+	{
+		"BaseExp": 1600,
+		"CoinCost": 50,
+		"Comment": "晨日运动帽·头饰（套装 1）",
+		"DeductList": [
+			{
+				"ID": 410002,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 410003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 601016,
+		"Icon": "equip_dawn_cap",
+		"MainAttrs": [
+			1
+		],
+		"MaxLevel": 15,
+		"Position": 8,
+		"Rare": 6,
+		"Star": 5,
+		"StringID": "EquipName.6101",
+		"Suit": 1
+	},
+	{
+		"BaseExp": 1600,
+		"CoinCost": 50,
+		"Comment": "晨日项链·颈饰（套装 1）",
+		"DeductList": [
+			{
+				"ID": 410002,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 410003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 601026,
+		"Icon": "equip_dawn_choker",
+		"MainAttrs": [
+			3
+		],
+		"MaxLevel": 15,
+		"Position": 9,
+		"Rare": 6,
+		"Star": 5,
+		"StringID": "EquipName.6102",
+		"Suit": 1
+	},
+	{
+		"BaseExp": 1600,
+		"CoinCost": 50,
+		"Comment": "晨日上衣·上装（套装 1）",
+		"DeductList": [
+			{
+				"ID": 410002,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 410003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 601036,
+		"Icon": "equip_dawn_top",
+		"MainAttrs": [
+			2
+		],
+		"MaxLevel": 15,
+		"Position": 10,
+		"Rare": 6,
+		"Star": 5,
+		"StringID": "EquipName.6103",
+		"Suit": 1
+	},
+	{
+		"BaseExp": 1600,
+		"CoinCost": 50,
+		"Comment": "晨日下装·下装（套装 1）",
+		"DeductList": [
+			{
+				"ID": 410002,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 410003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 601046,
+		"Icon": "equip_dawn_shorts",
+		"MainAttrs": [
+			14,
+			15,
+			12,
+			13,
+			16,
+			18,
+			17
+		],
+		"MaxLevel": 15,
+		"Position": 11,
+		"Rare": 6,
+		"Star": 5,
+		"StringID": "EquipName.6104",
+		"Suit": 1
+	},
+	{
+		"BaseExp": 1600,
+		"CoinCost": 50,
+		"Comment": "晨日筒袜·腿饰（套装 1）",
+		"DeductList": [
+			{
+				"ID": 410002,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 410003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 601056,
+		"Icon": "equip_dawn_socks",
+		"MainAttrs": [
+			6,
+			10,
+			8,
+			9,
+			19,
+			20
+		],
+		"MaxLevel": 15,
+		"Position": 12,
+		"Rare": 6,
+		"Star": 5,
+		"StringID": "EquipName.6105",
+		"Suit": 1
+	},
+	{
+		"BaseExp": 1600,
+		"CoinCost": 50,
+		"Comment": "晨日便鞋·鞋（套装 1）",
+		"DeductList": [
+			{
+				"ID": 410002,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 410003,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 601066,
+		"Icon": "equip_dawn_shoes",
+		"MainAttrs": [
+			8,
+			9,
+			12,
+			13,
+			16,
+			18,
+			17
+		],
+		"MaxLevel": 15,
+		"Position": 13,
+		"Rare": 6,
+		"Star": 5,
+		"StringID": "EquipName.6106",
+		"Suit": 1
+	},
+	{
+		"BaseExp": 720,
+		"CoinCost": 50,
+		"Comment": "王庭礼帽·头饰（套装 2）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 410002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 602015,
+		"Icon": "equip_royal_cap",
+		"MainAttrs": [
+			1
+		],
+		"MaxLevel": 12,
+		"Position": 8,
+		"Rare": 5,
+		"Star": 4,
+		"StringID": "EquipName.6201",
+		"Suit": 2
+	},
+	{
+		"BaseExp": 720,
+		"CoinCost": 50,
+		"Comment": "王庭项圈·颈饰（套装 2）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 410002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 602025,
+		"Icon": "equip_royal_choker",
+		"MainAttrs": [
+			3
+		],
+		"MaxLevel": 12,
+		"Position": 9,
+		"Rare": 5,
+		"Star": 4,
+		"StringID": "EquipName.6202",
+		"Suit": 2
+	},
+	{
+		"BaseExp": 720,
+		"CoinCost": 50,
+		"Comment": "王庭礼服·上装（套装 2）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 410002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 602035,
+		"Icon": "equip_royal_top",
+		"MainAttrs": [
+			2
+		],
+		"MaxLevel": 12,
+		"Position": 10,
+		"Rare": 5,
+		"Star": 4,
+		"StringID": "EquipName.6203",
+		"Suit": 2
+	},
+	{
+		"BaseExp": 720,
+		"CoinCost": 50,
+		"Comment": "王庭礼裤·下装（套装 2）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 410002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 602045,
+		"Icon": "equip_royal_shorts",
+		"MainAttrs": [
+			14,
+			15,
+			12,
+			13,
+			16,
+			18,
+			17
+		],
+		"MaxLevel": 12,
+		"Position": 11,
+		"Rare": 5,
+		"Star": 4,
+		"StringID": "EquipName.6204",
+		"Suit": 2
+	},
+	{
+		"BaseExp": 720,
+		"CoinCost": 50,
+		"Comment": "王庭饰品·腿饰（套装 2）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 410002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 602055,
+		"Icon": "equip_royal_socks",
+		"MainAttrs": [
+			6,
+			10,
+			8,
+			9,
+			19,
+			20
+		],
+		"MaxLevel": 12,
+		"Position": 12,
+		"Rare": 5,
+		"Star": 4,
+		"StringID": "EquipName.6205",
+		"Suit": 2
+	},
+	{
+		"BaseExp": 720,
+		"CoinCost": 50,
+		"Comment": "王庭礼鞋·鞋（套装 2）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 410002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 602065,
+		"Icon": "equip_royal_shoes",
+		"MainAttrs": [
+			8,
+			9,
+			12,
+			13,
+			16,
+			18,
+			17
+		],
+		"MaxLevel": 12,
+		"Position": 13,
+		"Rare": 5,
+		"Star": 4,
+		"StringID": "EquipName.6206",
+		"Suit": 2
+	},
+	{
+		"BaseExp": 320,
+		"CoinCost": 50,
+		"Comment": "川岚耳坠·头饰（套装 3）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 410002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 603014,
+		"Icon": "equip_cl_cap",
+		"MainAttrs": [
+			1
+		],
+		"MaxLevel": 9,
+		"Position": 8,
+		"Rare": 4,
+		"Star": 3,
+		"StringID": "EquipName.6301",
+		"Suit": 3
+	},
+	{
+		"BaseExp": 320,
+		"CoinCost": 50,
+		"Comment": "川岚项圈·颈饰（套装 3）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 410002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 603024,
+		"Icon": "equip_cl_choker",
+		"MainAttrs": [
+			3
+		],
+		"MaxLevel": 9,
+		"Position": 9,
+		"Rare": 4,
+		"Star": 3,
+		"StringID": "EquipName.6302",
+		"Suit": 3
+	},
+	{
+		"BaseExp": 320,
+		"CoinCost": 50,
+		"Comment": "川岚上衣·上装（套装 3）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 410002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 603034,
+		"Icon": "equip_cl_top",
+		"MainAttrs": [
+			2
+		],
+		"MaxLevel": 9,
+		"Position": 10,
+		"Rare": 4,
+		"Star": 3,
+		"StringID": "EquipName.6303",
+		"Suit": 3
+	},
+	{
+		"BaseExp": 320,
+		"CoinCost": 50,
+		"Comment": "川岚下装·下装（套装 3）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 410002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 603044,
+		"Icon": "equip_cl_shorts",
+		"MainAttrs": [
+			14,
+			15,
+			12,
+			13,
+			16,
+			18,
+			17
+		],
+		"MaxLevel": 9,
+		"Position": 11,
+		"Rare": 4,
+		"Star": 3,
+		"StringID": "EquipName.6304",
+		"Suit": 3
+	},
+	{
+		"BaseExp": 320,
+		"CoinCost": 50,
+		"Comment": "川岚腿饰·腿饰（套装 3）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 410002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 603054,
+		"Icon": "equip_cl_socks",
+		"MainAttrs": [
+			6,
+			10,
+			8,
+			9,
+			19,
+			20
+		],
+		"MaxLevel": 9,
+		"Position": 12,
+		"Rare": 4,
+		"Star": 3,
+		"StringID": "EquipName.6305",
+		"Suit": 3
+	},
+	{
+		"BaseExp": 320,
+		"CoinCost": 50,
+		"Comment": "川岚鞋履·鞋（套装 3）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 410002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 603064,
+		"Icon": "equip_cl_shoes",
+		"MainAttrs": [
+			8,
+			9,
+			12,
+			13,
+			16,
+			18,
+			17
+		],
+		"MaxLevel": 9,
+		"Position": 13,
+		"Rare": 4,
+		"Star": 3,
+		"StringID": "EquipName.6306",
+		"Suit": 3
+	},
+	{
+		"BaseExp": 60,
+		"CoinCost": 50,
+		"Comment": "晨日运动帽·头饰（套装 1·绿）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 601012,
+		"Icon": "equip_dawn_cap",
+		"MainAttrs": [
+			1
+		],
+		"MaxLevel": 3,
+		"Position": 8,
+		"Rare": 2,
+		"Star": 1,
+		"StringID": "EquipName.6101",
+		"Suit": 1
+	},
+	{
+		"BaseExp": 140,
+		"CoinCost": 50,
+		"Comment": "晨日运动帽·头饰（套装 1·蓝）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 601013,
+		"Icon": "equip_dawn_cap",
+		"MainAttrs": [
+			1
+		],
+		"MaxLevel": 6,
+		"Position": 8,
+		"Rare": 3,
+		"Star": 2,
+		"StringID": "EquipName.6101",
+		"Suit": 1
+	},
+	{
+		"BaseExp": 60,
+		"CoinCost": 50,
+		"Comment": "晨日项链·颈饰（套装 1·绿）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 601022,
+		"Icon": "equip_dawn_choker",
+		"MainAttrs": [
+			3
+		],
+		"MaxLevel": 3,
+		"Position": 9,
+		"Rare": 2,
+		"Star": 1,
+		"StringID": "EquipName.6102",
+		"Suit": 1
+	},
+	{
+		"BaseExp": 140,
+		"CoinCost": 50,
+		"Comment": "晨日项链·颈饰（套装 1·蓝）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 601023,
+		"Icon": "equip_dawn_choker",
+		"MainAttrs": [
+			3
+		],
+		"MaxLevel": 6,
+		"Position": 9,
+		"Rare": 3,
+		"Star": 2,
+		"StringID": "EquipName.6102",
+		"Suit": 1
+	},
+	{
+		"BaseExp": 60,
+		"CoinCost": 50,
+		"Comment": "晨日上衣·上装（套装 1·绿）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 601032,
+		"Icon": "equip_dawn_top",
+		"MainAttrs": [
+			2
+		],
+		"MaxLevel": 3,
+		"Position": 10,
+		"Rare": 2,
+		"Star": 1,
+		"StringID": "EquipName.6103",
+		"Suit": 1
+	},
+	{
+		"BaseExp": 140,
+		"CoinCost": 50,
+		"Comment": "晨日上衣·上装（套装 1·蓝）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 601033,
+		"Icon": "equip_dawn_top",
+		"MainAttrs": [
+			2
+		],
+		"MaxLevel": 6,
+		"Position": 10,
+		"Rare": 3,
+		"Star": 2,
+		"StringID": "EquipName.6103",
+		"Suit": 1
+	},
+	{
+		"BaseExp": 60,
+		"CoinCost": 50,
+		"Comment": "晨日下装·下装（套装 1·绿）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 601042,
+		"Icon": "equip_dawn_shorts",
+		"MainAttrs": [
+			14,
+			15,
+			12,
+			13,
+			16,
+			18,
+			17
+		],
+		"MaxLevel": 3,
+		"Position": 11,
+		"Rare": 2,
+		"Star": 1,
+		"StringID": "EquipName.6104",
+		"Suit": 1
+	},
+	{
+		"BaseExp": 140,
+		"CoinCost": 50,
+		"Comment": "晨日下装·下装（套装 1·蓝）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 601043,
+		"Icon": "equip_dawn_shorts",
+		"MainAttrs": [
+			14,
+			15,
+			12,
+			13,
+			16,
+			18,
+			17
+		],
+		"MaxLevel": 6,
+		"Position": 11,
+		"Rare": 3,
+		"Star": 2,
+		"StringID": "EquipName.6104",
+		"Suit": 1
+	},
+	{
+		"BaseExp": 60,
+		"CoinCost": 50,
+		"Comment": "晨日筒袜·腿饰（套装 1·绿）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 601052,
+		"Icon": "equip_dawn_socks",
+		"MainAttrs": [
+			6,
+			10,
+			8,
+			9,
+			19,
+			20
+		],
+		"MaxLevel": 3,
+		"Position": 12,
+		"Rare": 2,
+		"Star": 1,
+		"StringID": "EquipName.6105",
+		"Suit": 1
+	},
+	{
+		"BaseExp": 140,
+		"CoinCost": 50,
+		"Comment": "晨日筒袜·腿饰（套装 1·蓝）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 601053,
+		"Icon": "equip_dawn_socks",
+		"MainAttrs": [
+			6,
+			10,
+			8,
+			9,
+			19,
+			20
+		],
+		"MaxLevel": 6,
+		"Position": 12,
+		"Rare": 3,
+		"Star": 2,
+		"StringID": "EquipName.6105",
+		"Suit": 1
+	},
+	{
+		"BaseExp": 60,
+		"CoinCost": 50,
+		"Comment": "晨日便鞋·鞋（套装 1·绿）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 601062,
+		"Icon": "equip_dawn_shoes",
+		"MainAttrs": [
+			8,
+			9,
+			12,
+			13,
+			16,
+			18,
+			17
+		],
+		"MaxLevel": 3,
+		"Position": 13,
+		"Rare": 2,
+		"Star": 1,
+		"StringID": "EquipName.6106",
+		"Suit": 1
+	},
+	{
+		"BaseExp": 140,
+		"CoinCost": 50,
+		"Comment": "晨日便鞋·鞋（套装 1·蓝）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 601063,
+		"Icon": "equip_dawn_shoes",
+		"MainAttrs": [
+			8,
+			9,
+			12,
+			13,
+			16,
+			18,
+			17
+		],
+		"MaxLevel": 6,
+		"Position": 13,
+		"Rare": 3,
+		"Star": 2,
+		"StringID": "EquipName.6106",
+		"Suit": 1
+	},
+	{
+		"BaseExp": 60,
+		"CoinCost": 50,
+		"Comment": "王庭礼帽·头饰（套装 2·绿）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 602012,
+		"Icon": "equip_royal_cap",
+		"MainAttrs": [
+			1
+		],
+		"MaxLevel": 3,
+		"Position": 8,
+		"Rare": 2,
+		"Star": 1,
+		"StringID": "EquipName.6201",
+		"Suit": 2
+	},
+	{
+		"BaseExp": 140,
+		"CoinCost": 50,
+		"Comment": "王庭礼帽·头饰（套装 2·蓝）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 602013,
+		"Icon": "equip_royal_cap",
+		"MainAttrs": [
+			1
+		],
+		"MaxLevel": 6,
+		"Position": 8,
+		"Rare": 3,
+		"Star": 2,
+		"StringID": "EquipName.6201",
+		"Suit": 2
+	},
+	{
+		"BaseExp": 60,
+		"CoinCost": 50,
+		"Comment": "王庭项圈·颈饰（套装 2·绿）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 602022,
+		"Icon": "equip_royal_choker",
+		"MainAttrs": [
+			3
+		],
+		"MaxLevel": 3,
+		"Position": 9,
+		"Rare": 2,
+		"Star": 1,
+		"StringID": "EquipName.6202",
+		"Suit": 2
+	},
+	{
+		"BaseExp": 140,
+		"CoinCost": 50,
+		"Comment": "王庭项圈·颈饰（套装 2·蓝）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 602023,
+		"Icon": "equip_royal_choker",
+		"MainAttrs": [
+			3
+		],
+		"MaxLevel": 6,
+		"Position": 9,
+		"Rare": 3,
+		"Star": 2,
+		"StringID": "EquipName.6202",
+		"Suit": 2
+	},
+	{
+		"BaseExp": 60,
+		"CoinCost": 50,
+		"Comment": "王庭礼服·上装（套装 2·绿）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 602032,
+		"Icon": "equip_royal_top",
+		"MainAttrs": [
+			2
+		],
+		"MaxLevel": 3,
+		"Position": 10,
+		"Rare": 2,
+		"Star": 1,
+		"StringID": "EquipName.6203",
+		"Suit": 2
+	},
+	{
+		"BaseExp": 140,
+		"CoinCost": 50,
+		"Comment": "王庭礼服·上装（套装 2·蓝）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 602033,
+		"Icon": "equip_royal_top",
+		"MainAttrs": [
+			2
+		],
+		"MaxLevel": 6,
+		"Position": 10,
+		"Rare": 3,
+		"Star": 2,
+		"StringID": "EquipName.6203",
+		"Suit": 2
+	},
+	{
+		"BaseExp": 60,
+		"CoinCost": 50,
+		"Comment": "王庭礼裤·下装（套装 2·绿）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 602042,
+		"Icon": "equip_royal_shorts",
+		"MainAttrs": [
+			14,
+			15,
+			12,
+			13,
+			16,
+			18,
+			17
+		],
+		"MaxLevel": 3,
+		"Position": 11,
+		"Rare": 2,
+		"Star": 1,
+		"StringID": "EquipName.6204",
+		"Suit": 2
+	},
+	{
+		"BaseExp": 140,
+		"CoinCost": 50,
+		"Comment": "王庭礼裤·下装（套装 2·蓝）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 602043,
+		"Icon": "equip_royal_shorts",
+		"MainAttrs": [
+			14,
+			15,
+			12,
+			13,
+			16,
+			18,
+			17
+		],
+		"MaxLevel": 6,
+		"Position": 11,
+		"Rare": 3,
+		"Star": 2,
+		"StringID": "EquipName.6204",
+		"Suit": 2
+	},
+	{
+		"BaseExp": 60,
+		"CoinCost": 50,
+		"Comment": "王庭饰品·腿饰（套装 2·绿）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 602052,
+		"Icon": "equip_royal_socks",
+		"MainAttrs": [
+			6,
+			10,
+			8,
+			9,
+			19,
+			20
+		],
+		"MaxLevel": 3,
+		"Position": 12,
+		"Rare": 2,
+		"Star": 1,
+		"StringID": "EquipName.6205",
+		"Suit": 2
+	},
+	{
+		"BaseExp": 140,
+		"CoinCost": 50,
+		"Comment": "王庭饰品·腿饰（套装 2·蓝）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 602053,
+		"Icon": "equip_royal_socks",
+		"MainAttrs": [
+			6,
+			10,
+			8,
+			9,
+			19,
+			20
+		],
+		"MaxLevel": 6,
+		"Position": 12,
+		"Rare": 3,
+		"Star": 2,
+		"StringID": "EquipName.6205",
+		"Suit": 2
+	},
+	{
+		"BaseExp": 60,
+		"CoinCost": 50,
+		"Comment": "王庭礼鞋·鞋（套装 2·绿）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 602062,
+		"Icon": "equip_royal_shoes",
+		"MainAttrs": [
+			8,
+			9,
+			12,
+			13,
+			16,
+			18,
+			17
+		],
+		"MaxLevel": 3,
+		"Position": 13,
+		"Rare": 2,
+		"Star": 1,
+		"StringID": "EquipName.6206",
+		"Suit": 2
+	},
+	{
+		"BaseExp": 140,
+		"CoinCost": 50,
+		"Comment": "王庭礼鞋·鞋（套装 2·蓝）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 602063,
+		"Icon": "equip_royal_shoes",
+		"MainAttrs": [
+			8,
+			9,
+			12,
+			13,
+			16,
+			18,
+			17
+		],
+		"MaxLevel": 6,
+		"Position": 13,
+		"Rare": 3,
+		"Star": 2,
+		"StringID": "EquipName.6206",
+		"Suit": 2
+	},
+	{
+		"BaseExp": 60,
+		"CoinCost": 50,
+		"Comment": "川岚耳坠·头饰（套装 3·绿）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 603012,
+		"Icon": "equip_cl_cap",
+		"MainAttrs": [
+			1
+		],
+		"MaxLevel": 3,
+		"Position": 8,
+		"Rare": 2,
+		"Star": 1,
+		"StringID": "EquipName.6301",
+		"Suit": 3
+	},
+	{
+		"BaseExp": 140,
+		"CoinCost": 50,
+		"Comment": "川岚耳坠·头饰（套装 3·蓝）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 603013,
+		"Icon": "equip_cl_cap",
+		"MainAttrs": [
+			1
+		],
+		"MaxLevel": 6,
+		"Position": 8,
+		"Rare": 3,
+		"Star": 2,
+		"StringID": "EquipName.6301",
+		"Suit": 3
+	},
+	{
+		"BaseExp": 60,
+		"CoinCost": 50,
+		"Comment": "川岚项圈·颈饰（套装 3·绿）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 603022,
+		"Icon": "equip_cl_choker",
+		"MainAttrs": [
+			3
+		],
+		"MaxLevel": 3,
+		"Position": 9,
+		"Rare": 2,
+		"Star": 1,
+		"StringID": "EquipName.6302",
+		"Suit": 3
+	},
+	{
+		"BaseExp": 140,
+		"CoinCost": 50,
+		"Comment": "川岚项圈·颈饰（套装 3·蓝）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 603023,
+		"Icon": "equip_cl_choker",
+		"MainAttrs": [
+			3
+		],
+		"MaxLevel": 6,
+		"Position": 9,
+		"Rare": 3,
+		"Star": 2,
+		"StringID": "EquipName.6302",
+		"Suit": 3
+	},
+	{
+		"BaseExp": 60,
+		"CoinCost": 50,
+		"Comment": "川岚上衣·上装（套装 3·绿）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 603032,
+		"Icon": "equip_cl_top",
+		"MainAttrs": [
+			2
+		],
+		"MaxLevel": 3,
+		"Position": 10,
+		"Rare": 2,
+		"Star": 1,
+		"StringID": "EquipName.6303",
+		"Suit": 3
+	},
+	{
+		"BaseExp": 140,
+		"CoinCost": 50,
+		"Comment": "川岚上衣·上装（套装 3·蓝）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 603033,
+		"Icon": "equip_cl_top",
+		"MainAttrs": [
+			2
+		],
+		"MaxLevel": 6,
+		"Position": 10,
+		"Rare": 3,
+		"Star": 2,
+		"StringID": "EquipName.6303",
+		"Suit": 3
+	},
+	{
+		"BaseExp": 60,
+		"CoinCost": 50,
+		"Comment": "川岚下装·下装（套装 3·绿）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 603042,
+		"Icon": "equip_cl_shorts",
+		"MainAttrs": [
+			14,
+			15,
+			12,
+			13,
+			16,
+			18,
+			17
+		],
+		"MaxLevel": 3,
+		"Position": 11,
+		"Rare": 2,
+		"Star": 1,
+		"StringID": "EquipName.6304",
+		"Suit": 3
+	},
+	{
+		"BaseExp": 140,
+		"CoinCost": 50,
+		"Comment": "川岚下装·下装（套装 3·蓝）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 603043,
+		"Icon": "equip_cl_shorts",
+		"MainAttrs": [
+			14,
+			15,
+			12,
+			13,
+			16,
+			18,
+			17
+		],
+		"MaxLevel": 6,
+		"Position": 11,
+		"Rare": 3,
+		"Star": 2,
+		"StringID": "EquipName.6304",
+		"Suit": 3
+	},
+	{
+		"BaseExp": 60,
+		"CoinCost": 50,
+		"Comment": "川岚腿饰·腿饰（套装 3·绿）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 603052,
+		"Icon": "equip_cl_socks",
+		"MainAttrs": [
+			6,
+			10,
+			8,
+			9,
+			19,
+			20
+		],
+		"MaxLevel": 3,
+		"Position": 12,
+		"Rare": 2,
+		"Star": 1,
+		"StringID": "EquipName.6305",
+		"Suit": 3
+	},
+	{
+		"BaseExp": 140,
+		"CoinCost": 50,
+		"Comment": "川岚腿饰·腿饰（套装 3·蓝）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 603053,
+		"Icon": "equip_cl_socks",
+		"MainAttrs": [
+			6,
+			10,
+			8,
+			9,
+			19,
+			20
+		],
+		"MaxLevel": 6,
+		"Position": 12,
+		"Rare": 3,
+		"Star": 2,
+		"StringID": "EquipName.6305",
+		"Suit": 3
+	},
+	{
+		"BaseExp": 60,
+		"CoinCost": 50,
+		"Comment": "川岚鞋履·鞋（套装 3·绿）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 603062,
+		"Icon": "equip_cl_shoes",
+		"MainAttrs": [
+			8,
+			9,
+			12,
+			13,
+			16,
+			18,
+			17
+		],
+		"MaxLevel": 3,
+		"Position": 13,
+		"Rare": 2,
+		"Star": 1,
+		"StringID": "EquipName.6306",
+		"Suit": 3
+	},
+	{
+		"BaseExp": 140,
+		"CoinCost": 50,
+		"Comment": "川岚鞋履·鞋（套装 3·蓝）",
+		"DeductList": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"Group": 1,
+		"ID": 603063,
+		"Icon": "equip_cl_shoes",
+		"MainAttrs": [
+			8,
+			9,
+			12,
+			13,
+			16,
+			18,
+			17
+		],
+		"MaxLevel": 6,
+		"Position": 13,
+		"Rare": 3,
+		"Star": 2,
+		"StringID": "EquipName.6306",
+		"Suit": 3
+	}
+]

@@ -1,0 +1,762 @@
+[
+	{
+		"Area": "录入",
+		"Comment": "初次获得",
+		"Group": 1,
+		"ID": 1,
+		"Owner": 1,
+		"Seq": 1,
+		"Tiers": [
+			1,
+			2,
+			3
+		],
+		"Trigger": "抽卡获得后播放",
+		"VoiceType": 1
+	},
+	{
+		"Area": "主页面",
+		"Comment": "打招呼-清晨",
+		"Group": 2,
+		"ID": 2,
+		"Owner": 1,
+		"Param": 5,
+		"Seq": 1,
+		"Tiers": [
+			1,
+			2,
+			3
+		],
+		"Trigger": "5:00~13:00 登录 / 主界面换到该看板角色 / 角色仓库切到该角色",
+		"VoiceType": 2
+	},
+	{
+		"Area": "主页面",
+		"Comment": "打招呼-午后",
+		"Group": 2,
+		"ID": 3,
+		"Owner": 1,
+		"Param": 13,
+		"Seq": 1,
+		"Tiers": [
+			1,
+			2,
+			3
+		],
+		"Trigger": "13:00~21:00 同上",
+		"VoiceType": 3
+	},
+	{
+		"Area": "主页面",
+		"Comment": "打招呼-夜深",
+		"Group": 2,
+		"ID": 4,
+		"Owner": 1,
+		"Param": 21,
+		"Seq": 1,
+		"Tiers": [
+			1,
+			2,
+			3
+		],
+		"Trigger": "21:00~5:00 同上",
+		"VoiceType": 4
+	},
+	{
+		"Area": "主页面，角色仓库，通讯器",
+		"Comment": "闲聊1",
+		"Group": 3,
+		"ID": 5,
+		"Owner": 1,
+		"Seq": 1,
+		"Tiers": [
+			1,
+			2,
+			3
+		],
+		"Trigger": "角色待机时随机播放；家园内随机播放（新需求，要补）",
+		"VoiceType": 25
+	},
+	{
+		"Area": "主页面，角色仓库，通讯器",
+		"Comment": "闲聊2",
+		"Group": 3,
+		"ID": 6,
+		"Owner": 1,
+		"Seq": 2,
+		"Tiers": [
+			2,
+			3
+		],
+		"Trigger": "同上（新需求，要补）",
+		"VoiceType": 26
+	},
+	{
+		"Area": "主页面，角色仓库，通讯器",
+		"Comment": "闲聊3",
+		"Group": 3,
+		"ID": 7,
+		"Owner": 1,
+		"Seq": 3,
+		"Tiers": [
+			3
+		],
+		"Trigger": "同上（新需求，要补）",
+		"VoiceType": 27
+	},
+	{
+		"Area": "主页面，角色仓库，通讯器",
+		"Comment": "角色交互1（原主页交互 = 角色详情互动）",
+		"Group": 4,
+		"ID": 8,
+		"Owner": 1,
+		"Seq": 1,
+		"Tiers": [
+			2,
+			3
+		],
+		"Trigger": "点击角色立绘身体热区触发",
+		"VoiceType": 5
+	},
+	{
+		"Area": "主页面，角色仓库，通讯器",
+		"Comment": "角色交互2（5星常规：原送礼交互 = 配音表 Interaction_02，零 / 利齿；11-20 卡卡按配音表）",
+		"Group": 4,
+		"ID": 9,
+		"Owner": 1,
+		"Seq": 2,
+		"Tiers": [
+			2
+		],
+		"Trigger": "点击角色立绘身体热区触发",
+		"VoiceType": 7
+	},
+	{
+		"Area": "主页面，角色仓库，通讯器",
+		"Comment": "角色交互2（5星限定：原聊天交互 = 配音表 Interaction_02，西维林 / AXE / 米可洛洛；11-20 卡卡按配音表）",
+		"Group": 4,
+		"ID": 10,
+		"Owner": 1,
+		"Seq": 2,
+		"Tiers": [
+			3
+		],
+		"Trigger": "点击角色立绘身体热区触发",
+		"VoiceType": 6
+	},
+	{
+		"Area": "主页面，角色仓库，通讯器",
+		"Comment": "角色交互3（5星限定：原送礼交互 = 配音表 Interaction_03；11-20 卡卡按配音表）",
+		"Group": 4,
+		"ID": 36,
+		"Owner": 1,
+		"Seq": 3,
+		"Tiers": [
+			3
+		],
+		"Trigger": "点击角色立绘身体热区触发",
+		"VoiceType": 7
+	},
+	{
+		"Area": "通讯器",
+		"Comment": "送礼感谢1",
+		"Group": 5,
+		"ID": 11,
+		"Owner": 1,
+		"Seq": 1,
+		"Tiers": [
+			1,
+			2,
+			3
+		],
+		"Trigger": "角色收到礼物后（选句：喜欢的礼物→3，好感档≥2→2，其余→1，制作人定）",
+		"VoiceType": 8
+	},
+	{
+		"Area": "通讯器",
+		"Comment": "送礼感谢2",
+		"Group": 5,
+		"ID": 12,
+		"Owner": 1,
+		"Seq": 2,
+		"Tiers": [
+			1,
+			2,
+			3
+		],
+		"Trigger": "角色收到礼物后（选句：喜欢的礼物→3，好感档≥2→2，其余→1，制作人定）",
+		"VoiceType": 9
+	},
+	{
+		"Area": "通讯器",
+		"Comment": "送礼感谢3",
+		"Group": 5,
+		"ID": 13,
+		"Owner": 1,
+		"Seq": 3,
+		"Tiers": [
+			1,
+			2,
+			3
+		],
+		"Trigger": "角色收到礼物后（选句：喜欢的礼物→3，好感档≥2→2，其余→1，制作人定）",
+		"VoiceType": 10
+	},
+	{
+		"Area": "通讯器",
+		"Comment": "好感度升级1",
+		"Group": 6,
+		"ID": 14,
+		"Owner": 1,
+		"Param": 2,
+		"Seq": 1,
+		"Tiers": [
+			1,
+			2,
+			3
+		],
+		"Trigger": "好感度达到2级",
+		"VoiceType": 11
+	},
+	{
+		"Area": "通讯器",
+		"Comment": "好感度升级2",
+		"Group": 6,
+		"ID": 15,
+		"Owner": 1,
+		"Param": 3,
+		"Seq": 2,
+		"Tiers": [
+			1,
+			2,
+			3
+		],
+		"Trigger": "好感度达到3级",
+		"VoiceType": 12
+	},
+	{
+		"Area": "通讯器",
+		"Comment": "好感度升级3",
+		"Group": 6,
+		"ID": 16,
+		"Owner": 1,
+		"Param": 4,
+		"Seq": 3,
+		"Tiers": [
+			1,
+			2,
+			3
+		],
+		"Trigger": "好感度达到4级",
+		"VoiceType": 13
+	},
+	{
+		"Area": "通讯器",
+		"Comment": "好感度升级4",
+		"Group": 6,
+		"ID": 17,
+		"Owner": 1,
+		"Param": 5,
+		"Seq": 4,
+		"Tiers": [
+			1,
+			2,
+			3
+		],
+		"Trigger": "好感度达到5级",
+		"VoiceType": 14
+	},
+	{
+		"Area": "通讯器",
+		"Comment": "好感度升级5",
+		"Group": 6,
+		"ID": 18,
+		"Owner": 1,
+		"Param": 6,
+		"Seq": 5,
+		"Tiers": [
+			1,
+			2,
+			3
+		],
+		"Trigger": "好感度达到6级",
+		"VoiceType": 15
+	},
+	{
+		"Area": "通讯器",
+		"Comment": "好感度升级6",
+		"Group": 6,
+		"ID": 19,
+		"Owner": 1,
+		"Param": 7,
+		"Seq": 6,
+		"Tiers": [
+			1,
+			2,
+			3
+		],
+		"Trigger": "好感度达到7级",
+		"VoiceType": 16
+	},
+	{
+		"Area": "失序者-协同",
+		"Comment": "突破1",
+		"Group": 7,
+		"ID": 20,
+		"Owner": 1,
+		"Param": 1,
+		"Seq": 1,
+		"Tiers": [
+			2,
+			3
+		],
+		"Trigger": "第1次叠卡（协同1级）后播放",
+		"VoiceType": 17
+	},
+	{
+		"Area": "失序者-协同",
+		"Comment": "突破2",
+		"Group": 7,
+		"ID": 21,
+		"Owner": 1,
+		"Param": 2,
+		"Seq": 2,
+		"Tiers": [
+			1,
+			3
+		],
+		"Trigger": "第2次叠卡（协同2级）后播放",
+		"VoiceType": 18
+	},
+	{
+		"Area": "失序者-协同",
+		"Comment": "突破3",
+		"Group": 7,
+		"ID": 22,
+		"Owner": 1,
+		"Param": 3,
+		"Seq": 3,
+		"Tiers": [
+			2,
+			3
+		],
+		"Trigger": "第3次叠卡（协同3级）后播放",
+		"VoiceType": 28
+	},
+	{
+		"Area": "失序者-协同",
+		"Comment": "突破4",
+		"Group": 7,
+		"ID": 23,
+		"Owner": 1,
+		"Param": 4,
+		"Seq": 4,
+		"Tiers": [
+			1,
+			3
+		],
+		"Trigger": "第4次叠卡（协同4级）后播放",
+		"VoiceType": 29
+	},
+	{
+		"Area": "失序者-协同",
+		"Comment": "突破5",
+		"Group": 7,
+		"ID": 24,
+		"Owner": 1,
+		"Param": 5,
+		"Seq": 5,
+		"Tiers": [
+			2,
+			3
+		],
+		"Trigger": "第5次叠卡（协同5级）后播放",
+		"VoiceType": 30
+	},
+	{
+		"Area": "起航-关卡局内",
+		"Comment": "战斗入场（原派遣战斗）",
+		"Group": 8,
+		"ID": 25,
+		"Owner": 1,
+		"Seq": 1,
+		"Tiers": [
+			1,
+			2,
+			3
+		],
+		"Trigger": "编队入队后（新加入的随机一位）；进入局内战斗后（站位最前的角色）",
+		"VoiceType": 20
+	},
+	{
+		"Area": "起航-关卡局内",
+		"Comment": "释放大招",
+		"Group": 9,
+		"ID": 26,
+		"Owner": 1,
+		"Seq": 1,
+		"Tiers": [
+			1,
+			2,
+			3
+		],
+		"Trigger": "释放大招后",
+		"VoiceType": 21
+	},
+	{
+		"Area": "起航-关卡局内",
+		"Comment": "战斗濒死",
+		"Group": 10,
+		"ID": 27,
+		"Owner": 1,
+		"Seq": 1,
+		"Tiers": [
+			1,
+			2,
+			3
+		],
+		"Trigger": "角色死亡倒地后；战斗失败后播放 MVP 角色",
+		"VoiceType": 22
+	},
+	{
+		"Area": "起航-关卡局内",
+		"Comment": "战斗胜利",
+		"Group": 11,
+		"ID": 28,
+		"Owner": 1,
+		"Seq": 1,
+		"Tiers": [
+			1,
+			2,
+			3
+		],
+		"Trigger": "战斗结算后（仅播放 MVP 角色）",
+		"VoiceType": 23
+	},
+	{
+		"Area": "舱内实况",
+		"Comment": "家园进驻",
+		"Group": 12,
+		"ID": 29,
+		"Owner": 1,
+		"Seq": 1,
+		"Tiers": [
+			1,
+			2,
+			3
+		],
+		"Trigger": "宿舍派人入住时（新入住的随机一位；宿舍从舱内实况进，是唯一能给房间派人的地方）；没录家园进驻的不说（11-20 卡卡：去掉「派遣工作」退回，配音表已废弃）",
+		"VoiceType": 31
+	},
+	{
+		"Area": "主页面",
+		"Comment": "节日1（生日）",
+		"Group": 13,
+		"ID": 30,
+		"Owner": 1,
+		"Seq": 1,
+		"Tiers": [
+			1,
+			2,
+			3
+		],
+		"Trigger": "玩家设置的生日当天，登录时播放；当天每个角色第一次出现在看板时播一次",
+		"VoiceType": 24
+	},
+	{
+		"Area": "主页面",
+		"Comment": "节日2（周年庆）",
+		"Group": 13,
+		"ID": 31,
+		"Owner": 1,
+		"Seq": 2,
+		"Tiers": [
+			1,
+			2,
+			3
+		],
+		"Trigger": "节日期间（VoiceFestival 配时间）登录 / 换看板时播放（新需求，要补）",
+		"VoiceType": 32
+	},
+	{
+		"Area": "主页面",
+		"Comment": "节日3（春节）",
+		"Group": 13,
+		"ID": 32,
+		"Owner": 1,
+		"Seq": 3,
+		"Tiers": [
+			2,
+			3
+		],
+		"Trigger": "节日期间（VoiceFestival 配时间）登录 / 换看板时播放（新需求，要补）",
+		"VoiceType": 33
+	},
+	{
+		"Area": "主页面",
+		"Comment": "节日4（六一）",
+		"Group": 13,
+		"ID": 33,
+		"Owner": 1,
+		"Seq": 4,
+		"Tiers": [
+			2,
+			3
+		],
+		"Trigger": "节日期间（VoiceFestival 配时间）登录 / 换看板时播放（新需求，要补）",
+		"VoiceType": 34
+	},
+	{
+		"Area": "主页面",
+		"Comment": "节日6（圣诞节）",
+		"Group": 13,
+		"ID": 34,
+		"Owner": 1,
+		"Seq": 5,
+		"Tiers": [
+			3
+		],
+		"Trigger": "节日期间（VoiceFestival 配时间）登录 / 换看板时播放（新需求，要补）",
+		"VoiceType": 35
+	},
+	{
+		"Area": "主页面",
+		"Comment": "节日5（情人节）",
+		"Group": 13,
+		"ID": 35,
+		"Owner": 1,
+		"Seq": 6,
+		"Tiers": [
+			3
+		],
+		"Trigger": "节日期间（VoiceFestival 配时间）登录 / 换看板时播放（新需求，要补）",
+		"VoiceType": 36
+	},
+	{
+		"Area": "录入",
+		"Comment": "初次获得（时装）",
+		"Group": 1,
+		"ID": 101,
+		"Owner": 2,
+		"Seq": 1,
+		"Tiers": [
+			2,
+			3
+		],
+		"Trigger": "各功能播放开屏动画时",
+		"VoiceType": 1
+	},
+	{
+		"Area": "主页面，角色仓库，通讯器",
+		"Comment": "闲聊1（时装）",
+		"Group": 3,
+		"ID": 102,
+		"Owner": 2,
+		"Seq": 1,
+		"Tiers": [
+			1,
+			2,
+			3
+		],
+		"Trigger": "角色待机时随机播放（表格：仅4星，5星，5星限定）",
+		"VoiceType": 2
+	},
+	{
+		"Area": "主页面，角色仓库，通讯器",
+		"Comment": "闲聊2（时装）",
+		"Group": 3,
+		"ID": 103,
+		"Owner": 2,
+		"Seq": 2,
+		"Tiers": [
+			3
+		],
+		"Trigger": "角色待机时随机播放",
+		"VoiceType": 3
+	},
+	{
+		"Area": "主页面，通讯器",
+		"Comment": "角色交互1（时装）",
+		"Group": 4,
+		"ID": 104,
+		"Owner": 2,
+		"Seq": 1,
+		"Tiers": [
+			2,
+			3
+		],
+		"Trigger": "点击角色插画身体热区触发（按区的台词/语音配在 HeroTouch 表，立绘 key 用时装/汐痕的）",
+		"VoiceType": 4
+	},
+	{
+		"Area": "主页面，通讯器",
+		"Comment": "角色交互2（时装）",
+		"Group": 4,
+		"ID": 105,
+		"Owner": 2,
+		"Seq": 2,
+		"Tiers": [
+			2,
+			3
+		],
+		"Trigger": "点击角色插画身体热区触发（按区的台词/语音配在 HeroTouch 表，立绘 key 用时装/汐痕的）",
+		"VoiceType": 5
+	},
+	{
+		"Area": "主页面，通讯器",
+		"Comment": "角色交互3（时装）",
+		"Group": 4,
+		"ID": 106,
+		"Owner": 2,
+		"Seq": 3,
+		"Tiers": [
+			2,
+			3
+		],
+		"Trigger": "点击角色插画身体热区触发（按区的台词/语音配在 HeroTouch 表，立绘 key 用时装/汐痕的）",
+		"VoiceType": 6
+	},
+	{
+		"Area": "主页面，通讯器",
+		"Comment": "角色交互4（时装）",
+		"Group": 4,
+		"ID": 107,
+		"Owner": 2,
+		"Seq": 4,
+		"Tiers": [
+			3
+		],
+		"Trigger": "点击角色插画身体热区触发（按区的台词/语音配在 HeroTouch 表，立绘 key 用时装/汐痕的）",
+		"VoiceType": 7
+	},
+	{
+		"Area": "主页面，通讯器",
+		"Comment": "角色交互5（时装）",
+		"Group": 4,
+		"ID": 108,
+		"Owner": 2,
+		"Seq": 5,
+		"Tiers": [
+			3
+		],
+		"Trigger": "点击角色插画身体热区触发（按区的台词/语音配在 HeroTouch 表，立绘 key 用时装/汐痕的）",
+		"VoiceType": 8
+	},
+	{
+		"Area": "主页面，通讯器",
+		"Comment": "角色交互6（时装）",
+		"Group": 4,
+		"ID": 109,
+		"Owner": 2,
+		"Seq": 6,
+		"Tiers": [
+			3
+		],
+		"Trigger": "点击角色插画身体热区触发（按区的台词/语音配在 HeroTouch 表，立绘 key 用时装/汐痕的）",
+		"VoiceType": 9
+	},
+	{
+		"Area": "主页面，通讯器",
+		"Comment": "角色交互7（时装）",
+		"Group": 4,
+		"ID": 110,
+		"Owner": 2,
+		"Seq": 7,
+		"Tiers": [
+			3
+		],
+		"Trigger": "点击角色插画身体热区触发（按区的台词/语音配在 HeroTouch 表，立绘 key 用时装/汐痕的）",
+		"VoiceType": 10
+	},
+	{
+		"Area": "主页面，通讯器",
+		"Comment": "互动游戏（时装）",
+		"Group": 14,
+		"ID": 111,
+		"Owner": 2,
+		"Seq": 1,
+		"Tiers": [
+			3
+		],
+		"Trigger": "功能未做，留接口",
+		"VoiceType": 11
+	},
+	{
+		"Area": "主页面，通讯器",
+		"Comment": "服装交互（时装）",
+		"Group": 15,
+		"ID": 112,
+		"Owner": 2,
+		"Seq": 1,
+		"Tiers": [
+			3
+		],
+		"Trigger": "功能未做，留接口",
+		"VoiceType": 12
+	},
+	{
+		"Area": "失序者",
+		"Comment": "突破（时装）",
+		"Group": 7,
+		"ID": 113,
+		"Owner": 2,
+		"Seq": 1,
+		"Tiers": [
+			3
+		],
+		"Trigger": "汐痕叠卡满层时触发彩蛋语音",
+		"VoiceType": 13
+	},
+	{
+		"Area": "起航-关卡局内",
+		"Comment": "战斗入场（时装）",
+		"Group": 8,
+		"ID": 114,
+		"Owner": 2,
+		"Seq": 1,
+		"Tiers": [
+			3
+		],
+		"Trigger": "编队入队后；进入局内战斗后",
+		"VoiceType": 14
+	},
+	{
+		"Area": "起航-关卡局内",
+		"Comment": "释放大招（时装）",
+		"Group": 9,
+		"ID": 115,
+		"Owner": 2,
+		"Seq": 1,
+		"Tiers": [
+			3
+		],
+		"Trigger": "释放大招后",
+		"VoiceType": 15
+	},
+	{
+		"Area": "起航-关卡局内",
+		"Comment": "战斗濒死（时装）",
+		"Group": 10,
+		"ID": 116,
+		"Owner": 2,
+		"Seq": 1,
+		"Tiers": [
+			3
+		],
+		"Trigger": "角色死亡倒地后；战斗失败后播放 MVP",
+		"VoiceType": 16
+	},
+	{
+		"Area": "起航-关卡局内",
+		"Comment": "战斗胜利（时装）",
+		"Group": 11,
+		"ID": 117,
+		"Owner": 2,
+		"Seq": 1,
+		"Tiers": [
+			3
+		],
+		"Trigger": "战斗结算后（仅播放 MVP 角色）",
+		"VoiceType": 17
+	}
+]

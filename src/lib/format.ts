@@ -1,0 +1,153 @@
+import { t, type Locale } from './i18n';
+
+export type Localized = {
+  key?: string | null;
+  zh?: string | null;
+  vi?: string | null;
+  en?: string | null;
+  viSource?: string | null;
+  enSource?: string | null;
+};
+
+export function translationSourceLabel(locale: Locale, source: string | null | undefined): string {
+  if (!source) return '';
+  const labels: Record<string, Record<Locale, string>> = {
+    crowdin: { vi: 'Crowdin', en: 'Crowdin', zh: 'Crowdin' },
+    secondary: { vi: 'Nguồn thứ cấp', en: 'Secondary source', zh: '次要来源' },
+    'reuse-crowdin': { vi: 'Dùng lại bản dịch Crowdin khớp chính xác', en: 'Reused exact Crowdin translation', zh: '复用完全一致的 Crowdin 译文' },
+    'reuse-secondary': { vi: 'Dùng lại bản dịch thứ cấp khớp chính xác', en: 'Reused exact secondary translation', zh: '复用完全一致的次要译文' },
+    'hero-name': { vi: 'Tên EN từ Hero.NameEng', en: 'Hero.NameEng source', zh: 'Hero.NameEng 来源' }
+  };
+  return labels[source]?.[locale] ?? source;
+}
+
+export type DisplayValue = {
+  text: string | null;
+  fallback: boolean;
+  missing: boolean;
+  locale: Locale;
+};
+
+export function display(value: Localized | null | undefined, locale: Locale): DisplayValue {
+  if (!value) return { text: null, fallback: false, missing: true, locale };
+  const direct = value[locale];
+  if (direct && direct.trim()) return { text: direct, fallback: false, missing: false, locale };
+  const zh = value.zh && value.zh.trim() ? value.zh : null;
+  if (zh) return { text: zh, fallback: locale !== 'zh', missing: false, locale };
+  const vi = value.vi && value.vi.trim() ? value.vi : null;
+  if (vi) return { text: vi, fallback: locale !== 'vi', missing: false, locale };
+  const en = value.en && value.en.trim() ? value.en : null;
+  if (en) return { text: en, fallback: locale !== 'en', missing: false, locale };
+  return { text: null, fallback: false, missing: true, locale };
+}
+
+export function displayName(entity: { name?: Localized | null } | null | undefined, locale: Locale): DisplayValue {
+  return display(entity?.name, locale);
+}
+
+export function displayText(value: Localized | null | undefined, locale: Locale, missingLabel = '—'): string {
+  return display(value, locale).text ?? missingLabel;
+}
+
+export function sourceLabel(entity: { provenance?: { sourceTable?: string; originalId?: unknown } } | null | undefined): string {
+  const table = entity?.provenance?.sourceTable;
+  const id = entity?.provenance?.originalId;
+  if (!table && (id === undefined || id === null)) return '—';
+  return `${table ?? 'source'} #${id ?? '—'}`;
+}
+
+export function formatNumber(value: number | string | null | undefined): string {
+  if (value === null || value === undefined || value === '') return '—';
+  const numeric = typeof value === 'number' ? value : Number(value);
+  if (!Number.isFinite(numeric)) return String(value);
+  return new Intl.NumberFormat('en-US').format(numeric);
+}
+
+export function formatBytes(bytes: number): string {
+  if (!Number.isFinite(bytes) || bytes <= 0) return '0 B';
+  const units = ['B', 'KB', 'MB', 'GB'];
+  const index = Math.min(Math.floor(Math.log(bytes) / Math.log(1024)), units.length - 1);
+  return `${(bytes / 1024 ** index).toFixed(index === 0 ? 0 : 1)} ${units[index]}`;
+}
+
+export function rarityLabel(value: number | string | null | undefined): string {
+  if (value === null || value === undefined || value === '') return '—';
+  return `${value}★`;
+}
+
+export function prettyJson(value: unknown): string {
+  return JSON.stringify(value, null, 2);
+}
+
+export function shortJson(value: unknown, length = 160): string {
+  const text = typeof value === 'string' ? value : JSON.stringify(value);
+  if (!text) return '—';
+  return text.length > length ? `${text.slice(0, length)}…` : text;
+}
+
+const storyKindKeys = {
+  avg: 'story.kind.avg',
+  chapter: 'story.kind.chapter',
+  'crew-topic': 'story.kind.crew-topic',
+  'crew-line': 'story.kind.crew-line',
+  'crew-reply': 'story.kind.crew-reply',
+  hobby: 'story.kind.hobby',
+  letter: 'story.kind.letter',
+  moment: 'story.kind.moment',
+  touch: 'story.kind.touch',
+  voice: 'story.kind.voice',
+  'npc-voice': 'story.kind.npc-voice'
+} as const;
+
+export function storyKindLabel(locale: Locale, kind: string): string {
+  const key = storyKindKeys[kind as keyof typeof storyKindKeys];
+  return key ? t(locale, key) : kind;
+}
+
+export function recipeKindLabel(locale: Locale, kind: string): string {
+  if (kind === 'compose') return t(locale, 'recipes.composeOnly');
+  if (kind === 'recipe') return t(locale, 'recipes.recipeOnly');
+  return kind;
+}
+
+export function typeTone(type: string): string {
+  switch (type) {
+    case 'character':
+      return 'chip-ember';
+    case 'skill':
+      return 'chip-gold';
+    case 'equipment':
+      return 'chip-jade';
+    case 'item':
+    case 'source-item':
+      return 'chip';
+    case 'enemy':
+      return 'chip-ember';
+    case 'buff':
+      return 'chip-gold';
+    case 'drop':
+      return 'chip';
+    case 'recipe':
+      return 'chip-jade';
+    case 'story':
+      return 'chip';
+    default:
+      return 'chip';
+  }
+}
+
+export function typeLabel(locale: Locale, type: string): string {
+  const labels: Record<string, Record<Locale, string>> = {
+    character: { vi: 'Nhân vật', en: 'Character', zh: '角色' },
+    skill: { vi: 'Kỹ năng', en: 'Skill', zh: '技能' },
+    equipment: { vi: 'Trang bị', en: 'Equipment', zh: '装备' },
+    item: { vi: 'Vật phẩm', en: 'Item', zh: '物品' },
+    'source-item': { vi: 'Vật phẩm nguồn', en: 'Source item', zh: '源物品' },
+    enemy: { vi: 'Kẻ địch', en: 'Enemy', zh: '敌人' },
+    buff: { vi: 'Hiệu ứng', en: 'Buff', zh: '增益' },
+    drop: { vi: 'Rơi', en: 'Drop', zh: '掉落' },
+    recipe: { vi: 'Công thức', en: 'Recipe', zh: '配方' },
+    story: { vi: 'Cốt truyện', en: 'Story', zh: '剧情' }
+  };
+  return labels[type]?.[locale] ?? type;
+}

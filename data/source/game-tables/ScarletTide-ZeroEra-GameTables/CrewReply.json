@@ -1,0 +1,201 @@
+[
+	{
+		"Comment": "早间通报 · 插一句 1（待写）",
+		"Hero1": 5001,
+		"Hero2": 4002,
+		"ID": 1010,
+		"Option": 0,
+		"Reply1": "CrewReply.1010.1",
+		"Reply2": "CrewReply.1010.2",
+		"Text": "CrewReply.1010",
+		"TopicId": 101
+	},
+	{
+		"Comment": "早间通报 · 插一句 2（待写）",
+		"Hero1": 4002,
+		"ID": 1011,
+		"Option": 1,
+		"Reply1": "CrewReply.1011.1",
+		"Text": "CrewReply.1011",
+		"TopicId": 101
+	},
+	{
+		"Comment": "早间通报 · 插一句 3（待写）",
+		"Hero1": 4002,
+		"ID": 1012,
+		"Option": 2,
+		"Reply1": "CrewReply.1012.1",
+		"Text": "CrewReply.1012",
+		"TopicId": 101
+	},
+	{
+		"Comment": "例行检查 · 插一句 1（待写）",
+		"Hero1": 5001,
+		"ID": 1050,
+		"Option": 0,
+		"Reply1": "CrewReply.1050.1",
+		"Text": "CrewReply.1050",
+		"TopicId": 105
+	},
+	{
+		"Comment": "例行检查 · 插一句 2（待写）",
+		"Hero1": 5001,
+		"Hero2": 3004,
+		"ID": 1051,
+		"Option": 1,
+		"Reply1": "CrewReply.1051.1",
+		"Reply2": "CrewReply.1051.2",
+		"Text": "CrewReply.1051",
+		"TopicId": 105
+	},
+	{
+		"Comment": "例行检查 · 插一句 3（待写）",
+		"Hero1": 3004,
+		"ID": 1052,
+		"Option": 2,
+		"Reply1": "CrewReply.1052.1",
+		"Text": "CrewReply.1052",
+		"TopicId": 105
+	},
+	{
+		"Comment": "午饭时间 · 插一句 1（待写）",
+		"Hero1": 3004,
+		"ID": 1020,
+		"Option": 0,
+		"Reply1": "CrewReply.1020.1",
+		"Text": "CrewReply.1020",
+		"TopicId": 102
+	},
+	{
+		"Comment": "午饭时间 · 插一句 2（待写）",
+		"Hero1": 3005,
+		"ID": 1021,
+		"Option": 1,
+		"Reply1": "CrewReply.1021.1",
+		"Text": "CrewReply.1021",
+		"TopicId": 102
+	},
+	{
+		"Comment": "午饭时间 · 插一句 3（待写）",
+		"Hero1": 3004,
+		"ID": 1022,
+		"Option": 2,
+		"Reply1": "CrewReply.1022.1",
+		"Text": "CrewReply.1022",
+		"TopicId": 102
+	},
+	{
+		"Comment": "通讯器教学 · 插一句 1（待写）",
+		"Hero1": 5001,
+		"Hero2": 5004,
+		"ID": 1030,
+		"Option": 0,
+		"Reply1": "CrewReply.1030.1",
+		"Reply2": "CrewReply.1030.2",
+		"Text": "CrewReply.1030",
+		"TopicId": 103
+	},
+	{
+		"Comment": "通讯器教学 · 插一句 2（待写）",
+		"Hero1": 5004,
+		"ID": 1031,
+		"Option": 1,
+		"Reply1": "CrewReply.1031.1",
+		"Text": "CrewReply.1031",
+		"TopicId": 103
+	},
+	{
+		"Comment": "通讯器教学 · 插一句 3（待写）",
+		"Hero1": 5004,
+		"ID": 1032,
+		"Option": 2,
+		"Reply1": "CrewReply.1032.1",
+		"Text": "CrewReply.1032",
+		"TopicId": 103
+	},
+	{
+		"Comment": "橘子糖 · 插一句 1（待写）",
+		"Hero1": 5007,
+		"Hero2": 5002,
+		"ID": 1040,
+		"Option": 0,
+		"Reply1": "CrewReply.1040.1",
+		"Reply2": "CrewReply.1040.2",
+		"Text": "CrewReply.1040",
+		"TopicId": 104
+	},
+	{
+		"Comment": "橘子糖 · 插一句 2（待写）",
+		"Hero1": 5002,
+		"ID": 1041,
+		"Option": 1,
+		"Reply1": "CrewReply.1041.1",
+		"Text": "CrewReply.1041",
+		"TopicId": 104
+	},
+	{
+		"Comment": "橘子糖 · 插一句 3（待写）",
+		"Hero1": 5007,
+		"ID": 1042,
+		"Option": 2,
+		"Reply1": "CrewReply.1042.1",
+		"Text": "CrewReply.1042",
+		"TopicId": 104
+	},
+	{
+		"Comment": "第一段航程 · 插一句 1（主线 261028 核对，AI 拟写，待文案策划确认）",
+		"Hero1": 4002,
+		"ID": 2010,
+		"Option": 0,
+		"Reply1": "CrewReply.2010.1",
+		"Text": "CrewReply.2010",
+		"TopicId": 201
+	},
+	{
+		"Comment": "第一段航程 · 插一句 2（主线 261028 核对，AI 拟写，待文案策划确认）",
+		"Hero1": 4002,
+		"Hero2": 5001,
+		"ID": 2011,
+		"Option": 1,
+		"Reply1": "CrewReply.2011.1",
+		"Reply2": "CrewReply.2011.2",
+		"Text": "CrewReply.2011",
+		"TopicId": 201
+	},
+	{
+		"Comment": "第一段航程 · 插一句 3（主线 261028 核对，AI 拟写，待文案策划确认）",
+		"Hero1": 5001,
+		"ID": 2012,
+		"Option": 2,
+		"Reply1": "CrewReply.2012.1",
+		"Text": "CrewReply.2012",
+		"TopicId": 201
+	},
+	{
+		"Comment": "明天的惊喜 · 插一句 1（待写）",
+		"Hero1": 4002,
+		"ID": 2020,
+		"Option": 0,
+		"Reply1": "CrewReply.2020.1",
+		"Text": "CrewReply.2020",
+		"TopicId": 202
+	},
+	{
+		"Comment": "明天的惊喜 · 插一句 2（待写）",
+		"Hero1": 3004,
+		"ID": 2021,
+		"Option": 1,
+		"Reply1": "CrewReply.2021.1",
+		"Text": "CrewReply.2021",
+		"TopicId": 202
+	},
+	{
+		"Comment": "明天的惊喜 · 插一句 3（待写）",
+		"Hero1": 4002,
+		"ID": 2022,
+		"Option": 2,
+		"Reply1": "CrewReply.2022.1",
+		"Text": "CrewReply.2022",
+		"TopicId": 202
+	}
+]

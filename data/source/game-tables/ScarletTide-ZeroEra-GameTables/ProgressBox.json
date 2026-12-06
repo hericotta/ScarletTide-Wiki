@@ -1,0 +1,873 @@
+[
+	{
+		"Activity": 20,
+		"Comment": "日常20活跃奖励（经济表系统产出 / 青山 11-24，econ-import-2b）",
+		"ID": 101,
+		"RewardList": [
+			{
+				"ID": 1,
+				"Num": 30,
+				"Type": 6
+			},
+			{
+				"ID": 300003,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"Type": 1
+	},
+	{
+		"Activity": 40,
+		"Comment": "日常40活跃奖励（经济表系统产出 / 青山 11-24，econ-import-2b）",
+		"ID": 102,
+		"RewardList": [
+			{
+				"ID": 1,
+				"Num": 30,
+				"Type": 6
+			},
+			{
+				"ID": 420002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"Type": 1
+	},
+	{
+		"Activity": 60,
+		"Comment": "日常60活跃奖励（经济表系统产出 / 青山 11-24，econ-import-2b）",
+		"ID": 103,
+		"RewardList": [
+			{
+				"ID": 1,
+				"Num": 30,
+				"Type": 6
+			},
+			{
+				"ID": 300003,
+				"Num": 5,
+				"Type": 2
+			}
+		],
+		"Type": 1
+	},
+	{
+		"Activity": 80,
+		"Comment": "日常80活跃奖励（经济表系统产出 / 青山 11-24，econ-import-2b）",
+		"ID": 104,
+		"RewardList": [
+			{
+				"ID": 1,
+				"Num": 30,
+				"Type": 6
+			},
+			{
+				"ID": 420002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"Type": 1
+	},
+	{
+		"Activity": 100,
+		"Comment": "日常100活跃奖励（经济表系统产出 / 青山 11-24，econ-import-2b）",
+		"ID": 105,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 100,
+				"Type": 1
+			},
+			{
+				"ID": 1,
+				"Num": 60,
+				"Type": 6
+			}
+		],
+		"Type": 1
+	},
+	{
+		"Activity": 7,
+		"Comment": "七日任务7进度奖励（阶段完成奖励，「商业化」第 12–13 行）",
+		"ID": 201,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 500,
+				"Type": 1
+			}
+		],
+		"Type": 2
+	},
+	{
+		"Activity": 14,
+		"Comment": "七日任务14进度奖励（阶段完成奖励，「商业化」第 12–13 行）",
+		"ID": 202,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 500,
+				"Type": 1
+			}
+		],
+		"Type": 2
+	},
+	{
+		"Activity": 21,
+		"Comment": "七日任务21进度奖励（阶段完成奖励，「商业化」第 12–13 行）",
+		"ID": 203,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 500,
+				"Type": 1
+			}
+		],
+		"Type": 2
+	},
+	{
+		"Activity": 28,
+		"Comment": "七日任务28进度奖励（阶段完成奖励，「商业化」第 12–13 行）",
+		"ID": 204,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 500,
+				"Type": 1
+			}
+		],
+		"Type": 2
+	},
+	{
+		"Activity": 35,
+		"Comment": "七日任务35进度奖励（阶段完成奖励，「商业化」第 12–13 行）",
+		"ID": 205,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 500,
+				"Type": 1
+			}
+		],
+		"Type": 2
+	},
+	{
+		"Activity": 42,
+		"Comment": "七日任务42进度奖励（阶段完成奖励，「商业化」第 12–13 行）",
+		"ID": 206,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 500,
+				"Type": 1
+			}
+		],
+		"Type": 2
+	},
+	{
+		"Activity": 49,
+		"Comment": "七日任务49进度奖励（阶段完成奖励，「商业化」第 12–13 行）；最后一档送角色「零」",
+		"ID": 207,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 1500,
+				"Type": 1
+			},
+			{
+				"ID": 5001,
+				"Num": 1,
+				"Type": 3
+			}
+		],
+		"Type": 2
+	},
+	{
+		"Activity": 20,
+		"Comment": "周常20活跃奖励（经济表系统产出 / 青山 11-24，econ-import-2b）",
+		"ID": 301,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 40000,
+				"Type": 1
+			},
+			{
+				"ID": 300003,
+				"Num": 5,
+				"Type": 2
+			}
+		],
+		"Type": 3
+	},
+	{
+		"Activity": 40,
+		"Comment": "周常40活跃奖励（经济表系统产出 / 青山 11-24，econ-import-2b）",
+		"ID": 302,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 40000,
+				"Type": 1
+			},
+			{
+				"ID": 420002,
+				"Num": 6,
+				"Type": 2
+			}
+		],
+		"Type": 3
+	},
+	{
+		"Activity": 60,
+		"Comment": "周常60活跃奖励（经济表系统产出 / 青山 11-24，econ-import-2b）",
+		"ID": 303,
+		"RewardList": [
+			{
+				"ID": 300003,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 420002,
+				"Num": 6,
+				"Type": 2
+			}
+		],
+		"Type": 3
+	},
+	{
+		"Activity": 80,
+		"Comment": "周常80活跃奖励（经济表系统产出 / 青山 11-24，econ-import-2b）",
+		"ID": 304,
+		"RewardList": [
+			{
+				"ID": 250003,
+				"Num": 50,
+				"Type": 2
+			}
+		],
+		"Type": 3
+	},
+	{
+		"Activity": 100,
+		"Comment": "周常100活跃奖励（经济表系统产出 / 青山 11-24，econ-import-2b）",
+		"ID": 305,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 200,
+				"Type": 1
+			},
+			{
+				"ID": 250004,
+				"Num": 20,
+				"Type": 2
+			}
+		],
+		"Type": 3
+	},
+	{
+		"Activity": 2,
+		"Comment": "序章进度奖励 第 1 档（经济表系统产出 r118，11-24 econ-import-2b）",
+		"ID": 30101,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 300003,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"Type": 301
+	},
+	{
+		"Activity": 4,
+		"Comment": "序章进度奖励 第 2 档（经济表系统产出 r119，11-24 econ-import-2b）",
+		"ID": 30102,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 20,
+				"Type": 1
+			}
+		],
+		"Type": 301
+	},
+	{
+		"Activity": 6,
+		"Comment": "序章进度奖励 第 3 档（经济表系统产出 r120，11-24 econ-import-2b）",
+		"ID": 30103,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 420002,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"Type": 301
+	},
+	{
+		"Activity": 8,
+		"Comment": "序章进度奖励 第 4 档（经济表系统产出 r121，11-24 econ-import-2b）",
+		"ID": 30104,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 30,
+				"Type": 1
+			}
+		],
+		"Type": 301
+	},
+	{
+		"Activity": 9,
+		"Comment": "序章进度奖励 第 5 档（经济表系统产出 r122，11-24 econ-import-2b）",
+		"ID": 30105,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			},
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Type": 301
+	},
+	{
+		"Activity": 3,
+		"Comment": "第 1 章进度奖励 第 1 档（经济表系统产出 r123，11-24 econ-import-2b）",
+		"ID": 30201,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			},
+			{
+				"ID": 300003,
+				"Num": 4,
+				"Type": 2
+			}
+		],
+		"Type": 302
+	},
+	{
+		"Activity": 6,
+		"Comment": "第 1 章进度奖励 第 2 档（经济表系统产出 r124，11-24 econ-import-2b）",
+		"ID": 30202,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 30,
+				"Type": 1
+			}
+		],
+		"Type": 302
+	},
+	{
+		"Activity": 9,
+		"Comment": "第 1 章进度奖励 第 3 档（经济表系统产出 r125，11-24 econ-import-2b）",
+		"ID": 30203,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			},
+			{
+				"ID": 420002,
+				"Num": 4,
+				"Type": 2
+			}
+		],
+		"Type": 302
+	},
+	{
+		"Activity": 12,
+		"Comment": "第 1 章进度奖励 第 4 档（经济表系统产出 r126，11-24 econ-import-2b）",
+		"ID": 30204,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 40,
+				"Type": 1
+			}
+		],
+		"Type": 302
+	},
+	{
+		"Activity": 14,
+		"Comment": "第 1 章进度奖励 第 5 档（经济表系统产出 r127，11-24 econ-import-2b）",
+		"ID": 30205,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 80,
+				"Type": 1
+			},
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Type": 302
+	},
+	{
+		"Activity": 3,
+		"Comment": "深渊A塔3星奖励（经济表系统产出 r7，11-24 econ-import-2b）",
+		"ID": 100101,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 20,
+				"Type": 1
+			},
+			{
+				"ID": 5,
+				"Num": 25000,
+				"Type": 1
+			},
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2
+			},
+			{
+				"ID": 300001,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Type": 1001
+	},
+	{
+		"Activity": 6,
+		"Comment": "深渊A塔6星奖励（经济表系统产出 r8，11-24 econ-import-2b）",
+		"ID": 100102,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 20,
+				"Type": 1
+			},
+			{
+				"ID": 5,
+				"Num": 25000,
+				"Type": 1
+			},
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2
+			},
+			{
+				"ID": 300001,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Type": 1001
+	},
+	{
+		"Activity": 9,
+		"Comment": "深渊A塔9星奖励（经济表系统产出 r9，11-24 econ-import-2b）",
+		"ID": 100103,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 20,
+				"Type": 1
+			},
+			{
+				"ID": 5,
+				"Num": 25000,
+				"Type": 1
+			},
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2
+			},
+			{
+				"ID": 300001,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Type": 1001
+	},
+	{
+		"Activity": 12,
+		"Comment": "深渊A塔12星奖励（经济表系统产出 r10，11-24 econ-import-2b）",
+		"ID": 100104,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 20,
+				"Type": 1
+			},
+			{
+				"ID": 5,
+				"Num": 25000,
+				"Type": 1
+			},
+			{
+				"ID": 250001,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 300001,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Type": 1001
+	},
+	{
+		"Activity": 15,
+		"Comment": "深渊A塔15星奖励（经济表系统产出 r11，11-24 econ-import-2b）",
+		"ID": 100105,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 45,
+				"Type": 1
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			},
+			{
+				"ID": 250001,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 300002,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Type": 1001
+	},
+	{
+		"Activity": 18,
+		"Comment": "深渊A塔18星奖励（经济表系统产出 r12，11-24 econ-import-2b）",
+		"ID": 100106,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 20,
+				"Type": 1
+			},
+			{
+				"ID": 5,
+				"Num": 25000,
+				"Type": 1
+			},
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2
+			},
+			{
+				"ID": 300002,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Type": 1001
+	},
+	{
+		"Activity": 21,
+		"Comment": "深渊A塔21星奖励（经济表系统产出 r13，11-24 econ-import-2b）",
+		"ID": 100107,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 20,
+				"Type": 1
+			},
+			{
+				"ID": 5,
+				"Num": 25000,
+				"Type": 1
+			},
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2
+			},
+			{
+				"ID": 300002,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Type": 1001
+	},
+	{
+		"Activity": 24,
+		"Comment": "深渊A塔24星奖励（经济表系统产出 r14，11-24 econ-import-2b）",
+		"ID": 100108,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 20,
+				"Type": 1
+			},
+			{
+				"ID": 5,
+				"Num": 25000,
+				"Type": 1
+			},
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2
+			},
+			{
+				"ID": 300002,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Type": 1001
+	},
+	{
+		"Activity": 27,
+		"Comment": "深渊A塔27星奖励（经济表系统产出 r15，11-24 econ-import-2b）",
+		"ID": 100109,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 20,
+				"Type": 1
+			},
+			{
+				"ID": 5,
+				"Num": 25000,
+				"Type": 1
+			},
+			{
+				"ID": 250001,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 300002,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Type": 1001
+	},
+	{
+		"Activity": 30,
+		"Comment": "深渊A塔30星奖励（经济表系统产出 r16，11-24 econ-import-2b）",
+		"ID": 100110,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 45,
+				"Type": 1
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			},
+			{
+				"ID": 250001,
+				"Num": 5,
+				"Type": 2
+			},
+			{
+				"ID": 300003,
+				"Num": 6,
+				"Type": 2
+			}
+		],
+		"Type": 1001
+	},
+	{
+		"Activity": 4,
+		"Comment": "第 2 章进度奖励 第 1 档（经济表系统产出 r128，11-24 econ-import-2b）",
+		"ID": 30301,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 300003,
+				"Num": 5,
+				"Type": 2
+			}
+		],
+		"Type": 303
+	},
+	{
+		"Activity": 7,
+		"Comment": "第 2 章进度奖励 第 2 档（经济表系统产出 r129，11-24 econ-import-2b）",
+		"ID": 30302,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 40,
+				"Type": 1
+			}
+		],
+		"Type": 303
+	},
+	{
+		"Activity": 10,
+		"Comment": "第 2 章进度奖励 第 3 档（经济表系统产出 r130，11-24 econ-import-2b）",
+		"ID": 30303,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 420002,
+				"Num": 5,
+				"Type": 2
+			}
+		],
+		"Type": 303
+	},
+	{
+		"Activity": 14,
+		"Comment": "第 2 章进度奖励 第 4 档（经济表系统产出 r131，11-24 econ-import-2b）",
+		"ID": 30304,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Type": 303
+	},
+	{
+		"Activity": 17,
+		"Comment": "第 2 章进度奖励 第 5 档（经济表系统产出 r132，11-24 econ-import-2b）",
+		"ID": 30305,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 100,
+				"Type": 1
+			},
+			{
+				"ID": 250001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"Type": 303
+	},
+	{
+		"Activity": 4,
+		"Comment": "第 3 章进度奖励 第 1 档（经济表系统产出 r133，11-24 econ-import-2b）",
+		"ID": 30401,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 25000,
+				"Type": 1
+			},
+			{
+				"ID": 300003,
+				"Num": 6,
+				"Type": 2
+			}
+		],
+		"Type": 304
+	},
+	{
+		"Activity": 8,
+		"Comment": "第 3 章进度奖励 第 2 档（经济表系统产出 r134，11-24 econ-import-2b）",
+		"ID": 30402,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Type": 304
+	},
+	{
+		"Activity": 12,
+		"Comment": "第 3 章进度奖励 第 3 档（经济表系统产出 r135，11-24 econ-import-2b）",
+		"ID": 30403,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 25000,
+				"Type": 1
+			},
+			{
+				"ID": 420002,
+				"Num": 6,
+				"Type": 2
+			}
+		],
+		"Type": 304
+	},
+	{
+		"Activity": 16,
+		"Comment": "第 3 章进度奖励 第 4 档（经济表系统产出 r136，11-24 econ-import-2b）",
+		"ID": 30404,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 60,
+				"Type": 1
+			}
+		],
+		"Type": 304
+	},
+	{
+		"Activity": 21,
+		"Comment": "第 3 章进度奖励 第 5 档（经济表系统产出 r137，11-24 econ-import-2b）",
+		"ID": 30405,
+		"RewardList": [
+			{
+				"ID": 7,
+				"Num": 120,
+				"Type": 1
+			},
+			{
+				"ID": 250001,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"Type": 304
+	}
+]

@@ -1,0 +1,439 @@
+[
+	{
+		"AreaOrdinal": 1,
+		"Class": 3,
+		"Comment": "捕虫1区域1级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 3001,
+				"Weight": 100
+			}
+		],
+		"ID": 300101,
+		"PlayerLevel": 1
+	},
+	{
+		"AreaOrdinal": 1,
+		"Class": 3,
+		"Comment": "捕虫1区域2级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 3006,
+				"Weight": 100
+			}
+		],
+		"ID": 300102,
+		"PlayerLevel": 2
+	},
+	{
+		"AreaOrdinal": 1,
+		"Class": 3,
+		"Comment": "捕虫1区域3级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 3006,
+				"Weight": 100
+			}
+		],
+		"ID": 300103,
+		"PlayerLevel": 3
+	},
+	{
+		"AreaOrdinal": 1,
+		"Class": 3,
+		"Comment": "捕虫1区域4级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 3006,
+				"Weight": 100
+			}
+		],
+		"ID": 300104,
+		"PlayerLevel": 4
+	},
+	{
+		"AreaOrdinal": 1,
+		"Class": 3,
+		"Comment": "捕虫1区域5级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 3006,
+				"Weight": 100
+			}
+		],
+		"ID": 300105,
+		"PlayerLevel": 5
+	},
+	{
+		"AreaOrdinal": 2,
+		"Class": 3,
+		"Comment": "捕虫2区域1级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 3001,
+				"Weight": 50
+			},
+			{
+				"ID": 3006,
+				"Weight": 50
+			}
+		],
+		"ID": 300201,
+		"PlayerLevel": 1
+	},
+	{
+		"AreaOrdinal": 2,
+		"Class": 3,
+		"Comment": "捕虫2区域2级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 3001,
+				"Weight": 100
+			}
+		],
+		"ID": 300202,
+		"PlayerLevel": 2
+	},
+	{
+		"AreaOrdinal": 2,
+		"Class": 3,
+		"Comment": "捕虫2区域3级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 3006,
+				"Weight": 100
+			}
+		],
+		"ID": 300203,
+		"PlayerLevel": 3
+	},
+	{
+		"AreaOrdinal": 2,
+		"Class": 3,
+		"Comment": "捕虫2区域4级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 3006,
+				"Weight": 100
+			}
+		],
+		"ID": 300204,
+		"PlayerLevel": 4
+	},
+	{
+		"AreaOrdinal": 2,
+		"Class": 3,
+		"Comment": "捕虫2区域5级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 3006,
+				"Weight": 100
+			}
+		],
+		"ID": 300205,
+		"PlayerLevel": 5
+	},
+	{
+		"AreaOrdinal": 3,
+		"Class": 3,
+		"Comment": "捕虫3区域1级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 3006,
+				"Weight": 100
+			}
+		],
+		"ID": 300301,
+		"PlayerLevel": 1
+	},
+	{
+		"AreaOrdinal": 3,
+		"Class": 3,
+		"Comment": "捕虫3区域2级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 3006,
+				"Weight": 100
+			}
+		],
+		"ID": 300302,
+		"PlayerLevel": 2
+	},
+	{
+		"AreaOrdinal": 3,
+		"Class": 3,
+		"Comment": "捕虫3区域3级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 3006,
+				"Weight": 100
+			}
+		],
+		"ID": 300303,
+		"PlayerLevel": 3
+	},
+	{
+		"AreaOrdinal": 3,
+		"Class": 3,
+		"Comment": "捕虫3区域4级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 3006,
+				"Weight": 100
+			}
+		],
+		"ID": 300304,
+		"PlayerLevel": 4
+	},
+	{
+		"AreaOrdinal": 3,
+		"Class": 3,
+		"Comment": "捕虫3区域5级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 3006,
+				"Weight": 100
+			}
+		],
+		"ID": 300305,
+		"PlayerLevel": 5
+	},
+	{
+		"AreaOrdinal": 1,
+		"Class": 1,
+		"Comment": "采集1区域1级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 1001,
+				"Weight": 100
+			}
+		],
+		"ID": 100101,
+		"PlayerLevel": 1
+	},
+	{
+		"AreaOrdinal": 1,
+		"Class": 1,
+		"Comment": "采集1区域2级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 1001,
+				"Weight": 50
+			},
+			{
+				"ID": 1002,
+				"Weight": 50
+			}
+		],
+		"ID": 100102,
+		"PlayerLevel": 2
+	},
+	{
+		"AreaOrdinal": 1,
+		"Class": 1,
+		"Comment": "采集1区域3级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 1001,
+				"Weight": 40
+			},
+			{
+				"ID": 1002,
+				"Weight": 30
+			},
+			{
+				"ID": 1004,
+				"Weight": 30
+			}
+		],
+		"ID": 100103,
+		"PlayerLevel": 3
+	},
+	{
+		"AreaOrdinal": 1,
+		"Class": 1,
+		"Comment": "采集1区域4级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 1001,
+				"Weight": 30
+			},
+			{
+				"ID": 1002,
+				"Weight": 30
+			},
+			{
+				"ID": 1004,
+				"Weight": 20
+			},
+			{
+				"ID": 1005,
+				"Weight": 20
+			}
+		],
+		"ID": 100104,
+		"PlayerLevel": 4
+	},
+	{
+		"AreaOrdinal": 1,
+		"Class": 1,
+		"Comment": "采集1区域5级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 1002,
+				"Weight": 25
+			},
+			{
+				"ID": 1004,
+				"Weight": 25
+			},
+			{
+				"ID": 1005,
+				"Weight": 25
+			},
+			{
+				"ID": 1006,
+				"Weight": 25
+			}
+		],
+		"ID": 100105,
+		"PlayerLevel": 5
+	},
+	{
+		"AreaOrdinal": 2,
+		"Class": 1,
+		"Comment": "采集2区域1级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 1002,
+				"Weight": 100
+			}
+		],
+		"ID": 100201,
+		"PlayerLevel": 1
+	},
+	{
+		"AreaOrdinal": 2,
+		"Class": 1,
+		"Comment": "采集2区域2级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 1002,
+				"Weight": 100
+			}
+		],
+		"ID": 100202,
+		"PlayerLevel": 2
+	},
+	{
+		"AreaOrdinal": 2,
+		"Class": 1,
+		"Comment": "采集2区域3级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 1002,
+				"Weight": 100
+			}
+		],
+		"ID": 100203,
+		"PlayerLevel": 3
+	},
+	{
+		"AreaOrdinal": 2,
+		"Class": 1,
+		"Comment": "采集2区域4级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 1002,
+				"Weight": 100
+			}
+		],
+		"ID": 100204,
+		"PlayerLevel": 4
+	},
+	{
+		"AreaOrdinal": 2,
+		"Class": 1,
+		"Comment": "采集2区域5级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 1002,
+				"Weight": 100
+			}
+		],
+		"ID": 100205,
+		"PlayerLevel": 5
+	},
+	{
+		"AreaOrdinal": 3,
+		"Class": 1,
+		"Comment": "采集3区域1级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 1002,
+				"Weight": 100
+			}
+		],
+		"ID": 100301,
+		"PlayerLevel": 1
+	},
+	{
+		"AreaOrdinal": 3,
+		"Class": 1,
+		"Comment": "采集3区域2级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 1002,
+				"Weight": 100
+			}
+		],
+		"ID": 100302,
+		"PlayerLevel": 2
+	},
+	{
+		"AreaOrdinal": 3,
+		"Class": 1,
+		"Comment": "采集3区域3级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 1002,
+				"Weight": 100
+			}
+		],
+		"ID": 100303,
+		"PlayerLevel": 3
+	},
+	{
+		"AreaOrdinal": 3,
+		"Class": 1,
+		"Comment": "采集3区域4级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 1002,
+				"Weight": 100
+			}
+		],
+		"ID": 100304,
+		"PlayerLevel": 4
+	},
+	{
+		"AreaOrdinal": 3,
+		"Class": 1,
+		"Comment": "采集3区域5级",
+		"GatherObjectWeightPools": [
+			{
+				"ID": 1002,
+				"Weight": 100
+			}
+		],
+		"ID": 100305,
+		"PlayerLevel": 5
+	},
+	{
+		"AreaOrdinal": 1,
+		"Class": 2,
+		"Comment": "采矿1区域1级",
+		"ID": 200101,
+		"PlayerLevel": 1
+	}
+]

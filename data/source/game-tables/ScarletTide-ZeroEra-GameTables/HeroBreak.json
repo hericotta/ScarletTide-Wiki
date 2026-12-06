@@ -1,0 +1,5194 @@
+[
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 0,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 1,
+		"Comment": "瑞冬1",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 220013,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220014,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 220015,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3001001",
+		"HeroID": 3001,
+		"HeroLevelUpLimit": 30,
+		"ID": 3001001
+	},
+	{
+		"AttrTypeAtt": 17,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 9,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 262,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 2,
+		"Comment": "瑞冬2",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3001001",
+		"HeroID": 3001,
+		"HeroLevelUpLimit": 40,
+		"ID": 3001002
+	},
+	{
+		"AttrTypeAtt": 34,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 18,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 524,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 3,
+		"Comment": "瑞冬3",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3001001",
+		"HeroID": 3001,
+		"HeroLevelUpLimit": 50,
+		"ID": 3001003
+	},
+	{
+		"AttrTypeAtt": 50,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 27,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 786,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 4,
+		"Comment": "瑞冬4",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 60000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3001001",
+		"HeroID": 3001,
+		"HeroLevelUpLimit": 60,
+		"ID": 3001004
+	},
+	{
+		"AttrTypeAtt": 67,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 36,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1047,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 5,
+		"Comment": "瑞冬5",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 90000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3001001",
+		"HeroID": 3001,
+		"HeroLevelUpLimit": 70,
+		"ID": 3001005
+	},
+	{
+		"AttrTypeAtt": 84,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 45,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1309,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 6,
+		"Comment": "瑞冬6",
+		"Dialog": "BreakSting.dialog3001001",
+		"HeroID": 3001,
+		"HeroLevelUpLimit": 80,
+		"ID": 3001006
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 0,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 1,
+		"Comment": "伊格那1",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 220013,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220014,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 220015,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3002001",
+		"HeroID": 3002,
+		"HeroLevelUpLimit": 30,
+		"ID": 3002001
+	},
+	{
+		"AttrTypeAtt": 16,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 9,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 242,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 2,
+		"Comment": "伊格那2",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3002001",
+		"HeroID": 3002,
+		"HeroLevelUpLimit": 40,
+		"ID": 3002002
+	},
+	{
+		"AttrTypeAtt": 32,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 17,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 484,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 3,
+		"Comment": "伊格那3",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3002001",
+		"HeroID": 3002,
+		"HeroLevelUpLimit": 50,
+		"ID": 3002003
+	},
+	{
+		"AttrTypeAtt": 48,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 26,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 726,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 4,
+		"Comment": "伊格那4",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 60000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3002001",
+		"HeroID": 3002,
+		"HeroLevelUpLimit": 60,
+		"ID": 3002004
+	},
+	{
+		"AttrTypeAtt": 64,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 35,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 968,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 5,
+		"Comment": "伊格那5",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 90000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3002001",
+		"HeroID": 3002,
+		"HeroLevelUpLimit": 70,
+		"ID": 3002005
+	},
+	{
+		"AttrTypeAtt": 80,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 43,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1210,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 6,
+		"Comment": "伊格那6",
+		"Dialog": "BreakSting.dialog3002001",
+		"HeroID": 3002,
+		"HeroLevelUpLimit": 80,
+		"ID": 3002006
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 0,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 1,
+		"Comment": "皮皮1",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 220013,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220014,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 220015,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3003001",
+		"HeroID": 3003,
+		"HeroLevelUpLimit": 30,
+		"ID": 3003001
+	},
+	{
+		"AttrTypeAtt": 18,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 8,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 228,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 2,
+		"Comment": "皮皮2",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3003001",
+		"HeroID": 3003,
+		"HeroLevelUpLimit": 40,
+		"ID": 3003002
+	},
+	{
+		"AttrTypeAtt": 35,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 17,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 457,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 3,
+		"Comment": "皮皮3",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3003001",
+		"HeroID": 3003,
+		"HeroLevelUpLimit": 50,
+		"ID": 3003003
+	},
+	{
+		"AttrTypeAtt": 53,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 25,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 685,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 4,
+		"Comment": "皮皮4",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 60000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3003001",
+		"HeroID": 3003,
+		"HeroLevelUpLimit": 60,
+		"ID": 3003004
+	},
+	{
+		"AttrTypeAtt": 70,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 33,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 913,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 5,
+		"Comment": "皮皮5",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 90000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3003001",
+		"HeroID": 3003,
+		"HeroLevelUpLimit": 70,
+		"ID": 3003005
+	},
+	{
+		"AttrTypeAtt": 88,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 41,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1142,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 6,
+		"Comment": "皮皮6",
+		"Dialog": "BreakSting.dialog3003001",
+		"HeroID": 3003,
+		"HeroLevelUpLimit": 80,
+		"ID": 3003006
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 0,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 1,
+		"Comment": "RTW-51",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 220013,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220014,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 220015,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3004001",
+		"HeroID": 3004,
+		"HeroLevelUpLimit": 30,
+		"ID": 3004001
+	},
+	{
+		"AttrTypeAtt": 14,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 9,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 230,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 2,
+		"Comment": "RTW-52",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3004001",
+		"HeroID": 3004,
+		"HeroLevelUpLimit": 40,
+		"ID": 3004002
+	},
+	{
+		"AttrTypeAtt": 29,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 18,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 460,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 3,
+		"Comment": "RTW-53",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3004001",
+		"HeroID": 3004,
+		"HeroLevelUpLimit": 50,
+		"ID": 3004003
+	},
+	{
+		"AttrTypeAtt": 43,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 27,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 691,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 4,
+		"Comment": "RTW-54",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 60000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3004001",
+		"HeroID": 3004,
+		"HeroLevelUpLimit": 60,
+		"ID": 3004004
+	},
+	{
+		"AttrTypeAtt": 57,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 36,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 921,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 5,
+		"Comment": "RTW-55",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 90000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3004001",
+		"HeroID": 3004,
+		"HeroLevelUpLimit": 70,
+		"ID": 3004005
+	},
+	{
+		"AttrTypeAtt": 71,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 45,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1151,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 6,
+		"Comment": "RTW-56",
+		"Dialog": "BreakSting.dialog3004001",
+		"HeroID": 3004,
+		"HeroLevelUpLimit": 80,
+		"ID": 3004006
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 0,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 1,
+		"Comment": "KPW-31",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 220001,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220002,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 220003,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3005001",
+		"HeroID": 3005,
+		"HeroLevelUpLimit": 30,
+		"ID": 3005001
+	},
+	{
+		"AttrTypeAtt": 12,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 10,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 239,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 2,
+		"Comment": "KPW-32",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 220004,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220005,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220006,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3005001",
+		"HeroID": 3005,
+		"HeroLevelUpLimit": 40,
+		"ID": 3005002
+	},
+	{
+		"AttrTypeAtt": 24,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 20,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 478,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 3,
+		"Comment": "KPW-33",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			},
+			{
+				"ID": 220004,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220005,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220006,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3005001",
+		"HeroID": 3005,
+		"HeroLevelUpLimit": 50,
+		"ID": 3005003
+	},
+	{
+		"AttrTypeAtt": 36,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 29,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 717,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 4,
+		"Comment": "KPW-34",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 60000,
+				"Type": 1
+			},
+			{
+				"ID": 220004,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220005,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220006,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3005001",
+		"HeroID": 3005,
+		"HeroLevelUpLimit": 60,
+		"ID": 3005004
+	},
+	{
+		"AttrTypeAtt": 48,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 39,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 956,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 5,
+		"Comment": "KPW-35",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 90000,
+				"Type": 1
+			},
+			{
+				"ID": 220004,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220005,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220006,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3005001",
+		"HeroID": 3005,
+		"HeroLevelUpLimit": 70,
+		"ID": 3005005
+	},
+	{
+		"AttrTypeAtt": 60,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 49,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1195,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 6,
+		"Comment": "KPW-36",
+		"Dialog": "BreakSting.dialog3005001",
+		"HeroID": 3005,
+		"HeroLevelUpLimit": 80,
+		"ID": 3005006
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 0,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 1,
+		"Comment": "瑟瓦尔1",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 220007,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220008,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 220009,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4001001",
+		"HeroID": 4001,
+		"HeroLevelUpLimit": 30,
+		"ID": 4001001
+	},
+	{
+		"AttrTypeAtt": 20,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 12,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 230,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 2,
+		"Comment": "瑟瓦尔2",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4001002",
+		"HeroID": 4001,
+		"HeroLevelUpLimit": 40,
+		"ID": 4001002
+	},
+	{
+		"AttrTypeAtt": 39,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 24,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 460,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 3,
+		"Comment": "瑟瓦尔3",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4001002",
+		"HeroID": 4001,
+		"HeroLevelUpLimit": 50,
+		"ID": 4001003
+	},
+	{
+		"AttrTypeAtt": 59,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 36,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 690,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 4,
+		"Comment": "瑟瓦尔4",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 60000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4001002",
+		"HeroID": 4001,
+		"HeroLevelUpLimit": 60,
+		"ID": 4001004
+	},
+	{
+		"AttrTypeAtt": 78,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 48,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 919,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 5,
+		"Comment": "瑟瓦尔5",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 90000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4001002",
+		"HeroID": 4001,
+		"HeroLevelUpLimit": 70,
+		"ID": 4001005
+	},
+	{
+		"AttrTypeAtt": 98,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 60,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1149,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 6,
+		"Comment": "瑟瓦尔6",
+		"Dialog": "BreakSting.dialog4001002",
+		"HeroID": 4001,
+		"HeroLevelUpLimit": 80,
+		"ID": 4001006
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 0,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 1,
+		"Comment": "奥普雷1",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 220013,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220014,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 220015,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4002001",
+		"HeroID": 4002,
+		"HeroLevelUpLimit": 30,
+		"ID": 4002001
+	},
+	{
+		"AttrTypeAtt": 18,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 10,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 267,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 2,
+		"Comment": "奥普雷2",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4002002",
+		"HeroID": 4002,
+		"HeroLevelUpLimit": 40,
+		"ID": 4002002
+	},
+	{
+		"AttrTypeAtt": 37,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 20,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 535,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 3,
+		"Comment": "奥普雷3",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4002002",
+		"HeroID": 4002,
+		"HeroLevelUpLimit": 50,
+		"ID": 4002003
+	},
+	{
+		"AttrTypeAtt": 55,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 29,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 802,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 4,
+		"Comment": "奥普雷4",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 60000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4002002",
+		"HeroID": 4002,
+		"HeroLevelUpLimit": 60,
+		"ID": 4002004
+	},
+	{
+		"AttrTypeAtt": 73,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 39,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1069,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 5,
+		"Comment": "奥普雷5",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 90000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4002002",
+		"HeroID": 4002,
+		"HeroLevelUpLimit": 70,
+		"ID": 4002005
+	},
+	{
+		"AttrTypeAtt": 91,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 49,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1337,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 6,
+		"Comment": "奥普雷6",
+		"Dialog": "BreakSting.dialog4002002",
+		"HeroID": 4002,
+		"HeroLevelUpLimit": 80,
+		"ID": 4002006
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 0,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 1,
+		"Comment": "海冥1",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 220013,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220014,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 220015,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4003001",
+		"HeroID": 4003,
+		"HeroLevelUpLimit": 30,
+		"ID": 4003001
+	},
+	{
+		"AttrTypeAtt": 16,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 9,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 271,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 2,
+		"Comment": "海冥2",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4003002",
+		"HeroID": 4003,
+		"HeroLevelUpLimit": 40,
+		"ID": 4003002
+	},
+	{
+		"AttrTypeAtt": 33,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 18,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 542,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 3,
+		"Comment": "海冥3",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4003002",
+		"HeroID": 4003,
+		"HeroLevelUpLimit": 50,
+		"ID": 4003003
+	},
+	{
+		"AttrTypeAtt": 49,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 27,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 813,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 4,
+		"Comment": "海冥4",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 60000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4003002",
+		"HeroID": 4003,
+		"HeroLevelUpLimit": 60,
+		"ID": 4003004
+	},
+	{
+		"AttrTypeAtt": 65,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 36,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1084,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 5,
+		"Comment": "海冥5",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 90000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4003002",
+		"HeroID": 4003,
+		"HeroLevelUpLimit": 70,
+		"ID": 4003005
+	},
+	{
+		"AttrTypeAtt": 82,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 45,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1355,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 6,
+		"Comment": "海冥6",
+		"Dialog": "BreakSting.dialog4003002",
+		"HeroID": 4003,
+		"HeroLevelUpLimit": 80,
+		"ID": 4003006
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 0,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 1,
+		"Comment": "流烽1",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 220007,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220008,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 220009,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4004001",
+		"HeroID": 4004,
+		"HeroLevelUpLimit": 30,
+		"ID": 4004001
+	},
+	{
+		"AttrTypeAtt": 20,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 12,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 237,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 2,
+		"Comment": "流烽2",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4004002",
+		"HeroID": 4004,
+		"HeroLevelUpLimit": 40,
+		"ID": 4004002
+	},
+	{
+		"AttrTypeAtt": 40,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 24,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 474,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 3,
+		"Comment": "流烽3",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4004002",
+		"HeroID": 4004,
+		"HeroLevelUpLimit": 50,
+		"ID": 4004003
+	},
+	{
+		"AttrTypeAtt": 61,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 36,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 711,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 4,
+		"Comment": "流烽4",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 60000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4004002",
+		"HeroID": 4004,
+		"HeroLevelUpLimit": 60,
+		"ID": 4004004
+	},
+	{
+		"AttrTypeAtt": 81,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 49,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 949,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 5,
+		"Comment": "流烽5",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 90000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4004002",
+		"HeroID": 4004,
+		"HeroLevelUpLimit": 70,
+		"ID": 4004005
+	},
+	{
+		"AttrTypeAtt": 101,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 61,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1186,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 6,
+		"Comment": "流烽6",
+		"Dialog": "BreakSting.dialog4004002",
+		"HeroID": 4004,
+		"HeroLevelUpLimit": 80,
+		"ID": 4004006
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 0,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 1,
+		"Comment": "莱蒙1",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 220013,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220014,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 220015,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4005001",
+		"HeroID": 4005,
+		"HeroLevelUpLimit": 30,
+		"ID": 4005001
+	},
+	{
+		"AttrTypeAtt": 18,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 9,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 302,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 2,
+		"Comment": "莱蒙2",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4005002",
+		"HeroID": 4005,
+		"HeroLevelUpLimit": 40,
+		"ID": 4005002
+	},
+	{
+		"AttrTypeAtt": 36,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 19,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 604,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 3,
+		"Comment": "莱蒙3",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4005002",
+		"HeroID": 4005,
+		"HeroLevelUpLimit": 50,
+		"ID": 4005003
+	},
+	{
+		"AttrTypeAtt": 53,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 28,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 906,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 4,
+		"Comment": "莱蒙4",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 60000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4005002",
+		"HeroID": 4005,
+		"HeroLevelUpLimit": 60,
+		"ID": 4005004
+	},
+	{
+		"AttrTypeAtt": 71,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 38,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1208,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 5,
+		"Comment": "莱蒙5",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 90000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4005002",
+		"HeroID": 4005,
+		"HeroLevelUpLimit": 70,
+		"ID": 4005005
+	},
+	{
+		"AttrTypeAtt": 89,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 47,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1510,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 6,
+		"Comment": "莱蒙6",
+		"Dialog": "BreakSting.dialog4005002",
+		"HeroID": 4005,
+		"HeroLevelUpLimit": 80,
+		"ID": 4005006
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 0,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 1,
+		"Comment": "约书亚1",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 220007,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220008,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 220009,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4006001",
+		"HeroID": 4006,
+		"HeroLevelUpLimit": 30,
+		"ID": 4006001
+	},
+	{
+		"AttrTypeAtt": 19,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 12,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 213,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 2,
+		"Comment": "约书亚2",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4006002",
+		"HeroID": 4006,
+		"HeroLevelUpLimit": 40,
+		"ID": 4006002
+	},
+	{
+		"AttrTypeAtt": 39,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 23,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 425,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 3,
+		"Comment": "约书亚3",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4006002",
+		"HeroID": 4006,
+		"HeroLevelUpLimit": 50,
+		"ID": 4006003
+	},
+	{
+		"AttrTypeAtt": 58,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 35,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 638,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 4,
+		"Comment": "约书亚4",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 60000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4006002",
+		"HeroID": 4006,
+		"HeroLevelUpLimit": 60,
+		"ID": 4006004
+	},
+	{
+		"AttrTypeAtt": 77,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 46,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 850,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 5,
+		"Comment": "约书亚5",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 90000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog4006002",
+		"HeroID": 4006,
+		"HeroLevelUpLimit": 70,
+		"ID": 4006005
+	},
+	{
+		"AttrTypeAtt": 97,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 58,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1063,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 6,
+		"Comment": "约书亚6",
+		"Dialog": "BreakSting.dialog4006002",
+		"HeroID": 4006,
+		"HeroLevelUpLimit": 80,
+		"ID": 4006006
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 0,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 1,
+		"Comment": "零1",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 220007,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220008,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 220009,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5001001",
+		"HeroID": 5001,
+		"HeroLevelUpLimit": 30,
+		"ID": 5001001
+	},
+	{
+		"AttrTypeAtt": 22,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 12,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 226,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 2,
+		"Comment": "零2",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5001002",
+		"HeroID": 5001,
+		"HeroLevelUpLimit": 40,
+		"ID": 5001002
+	},
+	{
+		"AttrTypeAtt": 43,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 23,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 451,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 3,
+		"Comment": "零3",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5001002",
+		"HeroID": 5001,
+		"HeroLevelUpLimit": 50,
+		"ID": 5001003
+	},
+	{
+		"AttrTypeAtt": 65,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 35,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 677,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 4,
+		"Comment": "零4",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 60000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5001002",
+		"HeroID": 5001,
+		"HeroLevelUpLimit": 60,
+		"ID": 5001004
+	},
+	{
+		"AttrTypeAtt": 87,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 46,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 902,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 5,
+		"Comment": "零5",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 90000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5001002",
+		"HeroID": 5001,
+		"HeroLevelUpLimit": 70,
+		"ID": 5001005
+	},
+	{
+		"AttrTypeAtt": 108,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 58,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1128,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 6,
+		"Comment": "零6",
+		"Dialog": "BreakSting.dialog5001002",
+		"HeroID": 5001,
+		"HeroLevelUpLimit": 80,
+		"ID": 5001006
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 0,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 1,
+		"Comment": "利齿1",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 220001,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220002,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 220003,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5002001",
+		"HeroID": 5002,
+		"HeroLevelUpLimit": 30,
+		"ID": 5002001
+	},
+	{
+		"AttrTypeAtt": 18,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 12,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 273,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 2,
+		"Comment": "利齿2",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 220004,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220005,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220006,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5002002",
+		"HeroID": 5002,
+		"HeroLevelUpLimit": 40,
+		"ID": 5002002
+	},
+	{
+		"AttrTypeAtt": 35,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 24,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 545,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 3,
+		"Comment": "利齿3",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			},
+			{
+				"ID": 220004,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220005,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220006,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5002002",
+		"HeroID": 5002,
+		"HeroLevelUpLimit": 50,
+		"ID": 5002003
+	},
+	{
+		"AttrTypeAtt": 53,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 36,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 818,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 4,
+		"Comment": "利齿4",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 60000,
+				"Type": 1
+			},
+			{
+				"ID": 220004,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220005,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220006,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5002002",
+		"HeroID": 5002,
+		"HeroLevelUpLimit": 60,
+		"ID": 5002004
+	},
+	{
+		"AttrTypeAtt": 71,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 48,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1091,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 5,
+		"Comment": "利齿5",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 90000,
+				"Type": 1
+			},
+			{
+				"ID": 220004,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220005,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220006,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5002002",
+		"HeroID": 5002,
+		"HeroLevelUpLimit": 70,
+		"ID": 5002005
+	},
+	{
+		"AttrTypeAtt": 88,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 60,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1364,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 6,
+		"Comment": "利齿6",
+		"Dialog": "BreakSting.dialog5002002",
+		"HeroID": 5002,
+		"HeroLevelUpLimit": 80,
+		"ID": 5002006
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 0,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 1,
+		"Comment": "萨卡多1",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 220013,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220014,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 220015,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5003001",
+		"HeroID": 5003,
+		"HeroLevelUpLimit": 30,
+		"ID": 5003001
+	},
+	{
+		"AttrTypeAtt": 20,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 11,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 270,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 2,
+		"Comment": "萨卡多2",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5003002",
+		"HeroID": 5003,
+		"HeroLevelUpLimit": 40,
+		"ID": 5003002
+	},
+	{
+		"AttrTypeAtt": 40,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 22,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 540,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 3,
+		"Comment": "萨卡多3",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5003002",
+		"HeroID": 5003,
+		"HeroLevelUpLimit": 50,
+		"ID": 5003003
+	},
+	{
+		"AttrTypeAtt": 60,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 33,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 809,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 4,
+		"Comment": "萨卡多4",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 60000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5003002",
+		"HeroID": 5003,
+		"HeroLevelUpLimit": 60,
+		"ID": 5003004
+	},
+	{
+		"AttrTypeAtt": 81,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 44,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1079,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 5,
+		"Comment": "萨卡多5",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 90000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5003002",
+		"HeroID": 5003,
+		"HeroLevelUpLimit": 70,
+		"ID": 5003005
+	},
+	{
+		"AttrTypeAtt": 101,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 55,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1349,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 6,
+		"Comment": "萨卡多6",
+		"Dialog": "BreakSting.dialog5003002",
+		"HeroID": 5003,
+		"HeroLevelUpLimit": 80,
+		"ID": 5003006
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 0,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 1,
+		"Comment": "西维林1",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 220007,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220008,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 220009,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5004001",
+		"HeroID": 5004,
+		"HeroLevelUpLimit": 30,
+		"ID": 5004001
+	},
+	{
+		"AttrTypeAtt": 19,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 11,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 240,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 2,
+		"Comment": "西维林2",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5004002",
+		"HeroID": 5004,
+		"HeroLevelUpLimit": 40,
+		"ID": 5004002
+	},
+	{
+		"AttrTypeAtt": 38,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 22,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 480,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 3,
+		"Comment": "西维林3",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5004002",
+		"HeroID": 5004,
+		"HeroLevelUpLimit": 50,
+		"ID": 5004003
+	},
+	{
+		"AttrTypeAtt": 57,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 33,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 721,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 4,
+		"Comment": "西维林4",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 60000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5004002",
+		"HeroID": 5004,
+		"HeroLevelUpLimit": 60,
+		"ID": 5004004
+	},
+	{
+		"AttrTypeAtt": 76,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 44,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 961,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 5,
+		"Comment": "西维林5",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 90000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5004002",
+		"HeroID": 5004,
+		"HeroLevelUpLimit": 70,
+		"ID": 5004005
+	},
+	{
+		"AttrTypeAtt": 95,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 56,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1201,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 6,
+		"Comment": "西维林6",
+		"Dialog": "BreakSting.dialog5004002",
+		"HeroID": 5004,
+		"HeroLevelUpLimit": 80,
+		"ID": 5004006
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 0,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 1,
+		"Comment": "蝎1",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 220007,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220008,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 220009,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5005001",
+		"HeroID": 5005,
+		"HeroLevelUpLimit": 30,
+		"ID": 5005001
+	},
+	{
+		"AttrTypeAtt": 18,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 11,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 262,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 2,
+		"Comment": "蝎2",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5005002",
+		"HeroID": 5005,
+		"HeroLevelUpLimit": 40,
+		"ID": 5005002
+	},
+	{
+		"AttrTypeAtt": 36,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 23,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 525,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 3,
+		"Comment": "蝎3",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5005002",
+		"HeroID": 5005,
+		"HeroLevelUpLimit": 50,
+		"ID": 5005003
+	},
+	{
+		"AttrTypeAtt": 54,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 34,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 787,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 4,
+		"Comment": "蝎4",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 60000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5005002",
+		"HeroID": 5005,
+		"HeroLevelUpLimit": 60,
+		"ID": 5005004
+	},
+	{
+		"AttrTypeAtt": 72,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 46,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1049,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 5,
+		"Comment": "蝎5",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 90000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5005002",
+		"HeroID": 5005,
+		"HeroLevelUpLimit": 70,
+		"ID": 5005005
+	},
+	{
+		"AttrTypeAtt": 90,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 57,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1312,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 6,
+		"Comment": "蝎6",
+		"Dialog": "BreakSting.dialog5005002",
+		"HeroID": 5005,
+		"HeroLevelUpLimit": 80,
+		"ID": 5005006
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 0,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 1,
+		"Comment": "AXE1",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 220001,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220002,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 220003,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5006001",
+		"HeroID": 5006,
+		"HeroLevelUpLimit": 30,
+		"ID": 5006001
+	},
+	{
+		"AttrTypeAtt": 15,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 13,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 265,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 2,
+		"Comment": "AXE2",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 220004,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220005,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220006,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5006002",
+		"HeroID": 5006,
+		"HeroLevelUpLimit": 40,
+		"ID": 5006002
+	},
+	{
+		"AttrTypeAtt": 31,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 27,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 530,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 3,
+		"Comment": "AXE3",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			},
+			{
+				"ID": 220004,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220005,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220006,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5006002",
+		"HeroID": 5006,
+		"HeroLevelUpLimit": 50,
+		"ID": 5006003
+	},
+	{
+		"AttrTypeAtt": 46,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 40,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 796,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 4,
+		"Comment": "AXE4",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 60000,
+				"Type": 1
+			},
+			{
+				"ID": 220004,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220005,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220006,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5006002",
+		"HeroID": 5006,
+		"HeroLevelUpLimit": 60,
+		"ID": 5006004
+	},
+	{
+		"AttrTypeAtt": 62,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 54,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1061,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 5,
+		"Comment": "AXE5",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 90000,
+				"Type": 1
+			},
+			{
+				"ID": 220004,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220005,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220006,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5006002",
+		"HeroID": 5006,
+		"HeroLevelUpLimit": 70,
+		"ID": 5006005
+	},
+	{
+		"AttrTypeAtt": 77,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 67,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1326,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 6,
+		"Comment": "AXE6",
+		"Dialog": "BreakSting.dialog5006002",
+		"HeroID": 5006,
+		"HeroLevelUpLimit": 80,
+		"ID": 5006006
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 0,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 1,
+		"Comment": "弹痕1",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 220013,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220014,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 220015,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5007001",
+		"HeroID": 5007,
+		"HeroLevelUpLimit": 30,
+		"ID": 5007001
+	},
+	{
+		"AttrTypeAtt": 21,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 10,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 264,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 2,
+		"Comment": "弹痕2",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5007002",
+		"HeroID": 5007,
+		"HeroLevelUpLimit": 40,
+		"ID": 5007002
+	},
+	{
+		"AttrTypeAtt": 41,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 20,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 529,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 3,
+		"Comment": "弹痕3",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5007002",
+		"HeroID": 5007,
+		"HeroLevelUpLimit": 50,
+		"ID": 5007003
+	},
+	{
+		"AttrTypeAtt": 62,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 30,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 793,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 4,
+		"Comment": "弹痕4",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 60000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5007002",
+		"HeroID": 5007,
+		"HeroLevelUpLimit": 60,
+		"ID": 5007004
+	},
+	{
+		"AttrTypeAtt": 82,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 40,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1057,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 5,
+		"Comment": "弹痕5",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 90000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5007002",
+		"HeroID": 5007,
+		"HeroLevelUpLimit": 70,
+		"ID": 5007005
+	},
+	{
+		"AttrTypeAtt": 103,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 50,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1321,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 6,
+		"Comment": "弹痕6",
+		"Dialog": "BreakSting.dialog5007002",
+		"HeroID": 5007,
+		"HeroLevelUpLimit": 80,
+		"ID": 5007006
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 0,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 1,
+		"Comment": "科维耶洛1",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 220007,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220008,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 220009,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5010001",
+		"HeroID": 5010,
+		"HeroLevelUpLimit": 30,
+		"ID": 5010001
+	},
+	{
+		"AttrTypeAtt": 19,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 12,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 272,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 2,
+		"Comment": "科维耶洛2",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5010002",
+		"HeroID": 5010,
+		"HeroLevelUpLimit": 40,
+		"ID": 5010002
+	},
+	{
+		"AttrTypeAtt": 38,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 25,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 544,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 3,
+		"Comment": "科维耶洛3",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5010002",
+		"HeroID": 5010,
+		"HeroLevelUpLimit": 50,
+		"ID": 5010003
+	},
+	{
+		"AttrTypeAtt": 56,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 37,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 817,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 4,
+		"Comment": "科维耶洛4",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 60000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5010002",
+		"HeroID": 5010,
+		"HeroLevelUpLimit": 60,
+		"ID": 5010004
+	},
+	{
+		"AttrTypeAtt": 75,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 49,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1089,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 5,
+		"Comment": "科维耶洛5",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 90000,
+				"Type": 1
+			},
+			{
+				"ID": 220010,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220011,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220012,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5010002",
+		"HeroID": 5010,
+		"HeroLevelUpLimit": 70,
+		"ID": 5010005
+	},
+	{
+		"AttrTypeAtt": 94,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 62,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1361,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 6,
+		"Comment": "科维耶洛6",
+		"Dialog": "BreakSting.dialog5010002",
+		"HeroID": 5010,
+		"HeroLevelUpLimit": 80,
+		"ID": 5010006
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 0,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 1,
+		"Comment": "安多尼1（照抄瑞冬，待策划填写）",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 220013,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220014,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 220015,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3006001",
+		"HeroID": 3006,
+		"HeroLevelUpLimit": 30,
+		"ID": 3006001
+	},
+	{
+		"AttrTypeAtt": 16,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 9,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 241,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 2,
+		"Comment": "安多尼2（照抄瑞冬，待策划填写）",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3006001",
+		"HeroID": 3006,
+		"HeroLevelUpLimit": 40,
+		"ID": 3006002
+	},
+	{
+		"AttrTypeAtt": 33,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 18,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 481,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 3,
+		"Comment": "安多尼3",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3006001",
+		"HeroID": 3006,
+		"HeroLevelUpLimit": 50,
+		"ID": 3006003
+	},
+	{
+		"AttrTypeAtt": 49,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 27,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 722,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 4,
+		"Comment": "安多尼4",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 60000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3006001",
+		"HeroID": 3006,
+		"HeroLevelUpLimit": 60,
+		"ID": 3006004
+	},
+	{
+		"AttrTypeAtt": 65,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 37,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 963,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 5,
+		"Comment": "安多尼5",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 90000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3006001",
+		"HeroID": 3006,
+		"HeroLevelUpLimit": 70,
+		"ID": 3006005
+	},
+	{
+		"AttrTypeAtt": 82,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 46,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1204,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 6,
+		"Comment": "安多尼6",
+		"Dialog": "BreakSting.dialog3006001",
+		"HeroID": 3006,
+		"HeroLevelUpLimit": 80,
+		"ID": 3006006
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 0,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 1,
+		"Comment": "咏昼1（照抄莱蒙，待策划填写）",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 220013,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220014,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 220015,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3007001",
+		"HeroID": 3007,
+		"HeroLevelUpLimit": 30,
+		"ID": 3007001
+	},
+	{
+		"AttrTypeAtt": 18,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 9,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 256,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 2,
+		"Comment": "咏昼2（照抄莱蒙，待策划填写）",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3007002",
+		"HeroID": 3007,
+		"HeroLevelUpLimit": 40,
+		"ID": 3007002
+	},
+	{
+		"AttrTypeAtt": 37,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 18,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 511,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 3,
+		"Comment": "咏昼3（照抄莱蒙，待策划填写）",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3007002",
+		"HeroID": 3007,
+		"HeroLevelUpLimit": 50,
+		"ID": 3007003
+	},
+	{
+		"AttrTypeAtt": 55,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 27,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 767,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 4,
+		"Comment": "咏昼4",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 60000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3007002",
+		"HeroID": 3007,
+		"HeroLevelUpLimit": 60,
+		"ID": 3007004
+	},
+	{
+		"AttrTypeAtt": 74,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 36,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1022,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 5,
+		"Comment": "咏昼5",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 90000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog3007002",
+		"HeroID": 3007,
+		"HeroLevelUpLimit": 70,
+		"ID": 3007005
+	},
+	{
+		"AttrTypeAtt": 92,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 45,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1278,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 6,
+		"Comment": "咏昼6",
+		"Dialog": "BreakSting.dialog3007002",
+		"HeroID": 3007,
+		"HeroLevelUpLimit": 80,
+		"ID": 3007006
+	},
+	{
+		"AttrTypeAtt": 0,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 0,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 0,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 1,
+		"Comment": "米可洛洛1（照抄萨卡多，待策划填写）",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 220013,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220014,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 220015,
+				"Num": 10,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5011001",
+		"HeroID": 5011,
+		"HeroLevelUpLimit": 30,
+		"ID": 5011001
+	},
+	{
+		"AttrTypeAtt": 17,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 10,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 293,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 2,
+		"Comment": "米可洛洛2",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5011002",
+		"HeroID": 5011,
+		"HeroLevelUpLimit": 40,
+		"ID": 5011002
+	},
+	{
+		"AttrTypeAtt": 34,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 19,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 585,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 3,
+		"Comment": "米可洛洛3",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5011003",
+		"HeroID": 5011,
+		"HeroLevelUpLimit": 50,
+		"ID": 5011003
+	},
+	{
+		"AttrTypeAtt": 52,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 29,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 878,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 4,
+		"Comment": "米可洛洛4",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 60000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 8,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5011003",
+		"HeroID": 5011,
+		"HeroLevelUpLimit": 60,
+		"ID": 5011004
+	},
+	{
+		"AttrTypeAtt": 69,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 39,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1171,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 5,
+		"Comment": "米可洛洛5",
+		"DeductList": [
+			{
+				"ID": 5,
+				"Num": 90000,
+				"Type": 1
+			},
+			{
+				"ID": 220016,
+				"Num": 9,
+				"Type": 2
+			},
+			{
+				"ID": 220017,
+				"Num": 16,
+				"Type": 2
+			},
+			{
+				"ID": 220018,
+				"Num": 16,
+				"Type": 2
+			}
+		],
+		"Dialog": "BreakSting.dialog5011003",
+		"HeroID": 5011,
+		"HeroLevelUpLimit": 70,
+		"ID": 5011005
+	},
+	{
+		"AttrTypeAtt": 86,
+		"AttrTypeBlockMil": 0,
+		"AttrTypeBlockStrMil": 0,
+		"AttrTypeCriDmgMil": 0,
+		"AttrTypeCriDmgRedMil": 0,
+		"AttrTypeCriMil": 0,
+		"AttrTypeCriResMil": 0,
+		"AttrTypeDef": 48,
+		"AttrTypeEvaMil": 0,
+		"AttrTypeHitMil": 0,
+		"AttrTypeHp": 1463,
+		"AttrTypePierceMil": 0,
+		"AttrTypePierceStrMil": 0,
+		"BreakLevel": 6,
+		"Comment": "米可洛洛6",
+		"Dialog": "BreakSting.dialog5011003",
+		"HeroID": 5011,
+		"HeroLevelUpLimit": 80,
+		"ID": 5011006
+	}
+]

@@ -1,0 +1,135 @@
+[
+	{
+		"Comment": "瑞冬 · 旧斜向；背后棺盾算进包围盒但不高出头顶（Q 版 Rydon__Rydon）",
+		"ID": 3001,
+		"NoWatch": 0,
+		"OffShip": 0,
+		"Scale": 10300
+	},
+	{
+		"Comment": "伊格那 · 旧斜向；斧头横向不影响高度（Q 版 Igna__Igna）",
+		"ID": 3002,
+		"NoWatch": 0,
+		"OffShip": 0,
+		"Scale": 10000
+	},
+	{
+		"Comment": "皮皮 · 猫坐纸箱，比人矮一截；船宠不值夜（Q 版 Piece__piece）",
+		"ID": 3003,
+		"NoWatch": 1,
+		"OffShip": 0,
+		"Scale": 6200
+	},
+	{
+		"Comment": "医疗5号 · 医疗推车机器人，整体压矮（3b 实测建议 0.7）；机器人可以值夜（Q 版 RTW-5__RTW-5）",
+		"ID": 3004,
+		"NoWatch": 0,
+		"OffShip": 0,
+		"Scale": 7000
+	},
+	{
+		"Comment": "防卫3号 · 保险柜机器人+举起的机械臂，比人矮一点（3b 建议 0.8）（Q 版 KPW-3__KPW-3）",
+		"ID": 3005,
+		"NoWatch": 0,
+		"OffShip": 0,
+		"Scale": 8500
+	},
+	{
+		"Comment": "瑟瓦尔 · 猫耳不算身高（Q 版 Serval__Serval）",
+		"ID": 4001,
+		"NoWatch": 0,
+		"OffShip": 0,
+		"Scale": 10900
+	},
+	{
+		"Comment": "奥普雷 · 基准（Q 版 Opray__Opray）",
+		"ID": 4002,
+		"NoWatch": 0,
+		"OffShip": 0,
+		"Scale": 10000
+	},
+	{
+		"Comment": "海冥 · 头顶角饰不算身高（Q 版 Heming__Heming）",
+		"ID": 4003,
+		"NoWatch": 0,
+		"OffShip": 0,
+		"Scale": 10400
+	},
+	{
+		"Comment": "流烽 · 没有 Q 版：场景里不画，左下「也在这里」头像",
+		"ID": 4004,
+		"NoWatch": 0,
+		"OffShip": 0,
+		"Scale": 10000
+	},
+	{
+		"Comment": "莱蒙 · 用 Laimont_new；帽子羽毛不算身高（Q 版 Laimont_new__Laimont）",
+		"ID": 4005,
+		"NoWatch": 0,
+		"OffShip": 0,
+		"Scale": 10300
+	},
+	{
+		"Comment": "约书亚 · 高礼帽不算身高；SkinData 待 #11 补（Q 版 Trophy__Trophy）",
+		"ID": 4006,
+		"NoWatch": 0,
+		"OffShip": 0,
+		"Scale": 12000
+	},
+	{
+		"Comment": "零 · 呆毛、护目镜不算身高（Q 版 Zero__Zero）",
+		"ID": 5001,
+		"NoWatch": 0,
+		"OffShip": 0,
+		"Scale": 10500
+	},
+	{
+		"Comment": "利齿 · 狼耳不算身高（Q 版 Fang__lichi）",
+		"ID": 5002,
+		"NoWatch": 0,
+		"OffShip": 0,
+		"Scale": 10800
+	},
+	{
+		"Comment": "萨卡多 · 头饰枝叶不算身高；SkinData 待 #11 补（Q 版 Sacador__Sacador）",
+		"ID": 5003,
+		"NoWatch": 0,
+		"OffShip": 0,
+		"Scale": 10800
+	},
+	{
+		"Comment": "西维林 · 王冠、角不算身高（Q 版 Serverin__Severin）",
+		"ID": 5004,
+		"NoWatch": 0,
+		"OffShip": 0,
+		"Scale": 11500
+	},
+	{
+		"Comment": "蝎 · 兜帽角不算身高（Q 版 Scorpion__xie）；不是船员（10-28 按主线 261028 D7）：舱内实况里在齐零科技，不在船上、不值夜",
+		"ID": 5005,
+		"NoWatch": 1,
+		"OffShip": 1,
+		"Scale": 10800
+	},
+	{
+		"Comment": "AXE · 没有 Q 版；不是船员（10-28 按主线 261028 D7）：舱内实况里在片场，不在船上、不值夜",
+		"ID": 5006,
+		"NoWatch": 1,
+		"OffShip": 1,
+		"Scale": 10000
+	},
+	{
+		"Comment": "弹痕 · 狼耳不算身高；没有 walk（Q 版 Ricochet__danhen）",
+		"ID": 5007,
+		"NoWatch": 0,
+		"OffShip": 0,
+		"Scale": 10700
+	},
+	{
+		"Comment": "科维耶洛 · 没有 Q 版；不是船员（10-28 按主线 261028 D7）：舱内实况里在巡演，不在船上、不值夜",
+		"ID": 5010,
+		"NoWatch": 1,
+		"OffShip": 1,
+		"Scale": 10000
+	}
+]

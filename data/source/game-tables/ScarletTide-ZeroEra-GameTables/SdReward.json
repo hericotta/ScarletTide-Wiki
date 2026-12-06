@@ -1,0 +1,222 @@
+[
+	{
+		"Comment": "每日首胜：贝里20000 + 馆藏档案·一级×3",
+		"DescKey": "UI.SDeck.Reward.FirstWin",
+		"ID": 1,
+		"Level": 1,
+		"Need": 1,
+		"Rewards": [
+			{
+				"ID": 5,
+				"Num": 20000,
+				"Type": 1
+			},
+			{
+				"ID": 300003,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"Type": 1
+	},
+	{
+		"Comment": "每日对局 1 局：贝里5000 + 馆藏档案·二级×3",
+		"DescKey": "UI.SDeck.Reward.Play1",
+		"ID": 2,
+		"Level": 1,
+		"Need": 1,
+		"Rewards": [
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			},
+			{
+				"ID": 300002,
+				"Num": 3,
+				"Type": 2
+			}
+		],
+		"Type": 2
+	},
+	{
+		"Comment": "每日对局 3 局：基础强化匣×2 + 精神力回复试剂×1",
+		"DescKey": "UI.SDeck.Reward.Play3",
+		"ID": 3,
+		"Level": 1,
+		"Need": 3,
+		"Rewards": [
+			{
+				"ID": 410001,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 100001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Type": 2
+	},
+	{
+		"Comment": "每日对局 5 局：副卡升级道具（小）×5",
+		"DescKey": "UI.SDeck.Reward.Play5",
+		"ID": 4,
+		"Level": 1,
+		"Need": 5,
+		"Rewards": [
+			{
+				"ID": 420001,
+				"Num": 5,
+				"Type": 2
+			}
+		],
+		"Type": 2
+	},
+	{
+		"Comment": "每日胜场 3 胜：进阶锻造箱×1",
+		"DescKey": "UI.SDeck.Reward.Win3",
+		"ID": 5,
+		"Level": 1,
+		"Need": 3,
+		"Rewards": [
+			{
+				"ID": 410002,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Type": 3
+	},
+	{
+		"Comment": "每日胜场 5 胜：经典名柬×1",
+		"DescKey": "UI.SDeck.Reward.Win5",
+		"ID": 6,
+		"Level": 1,
+		"Need": 5,
+		"Rewards": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Type": 3
+	},
+	{
+		"Comment": "【贵重】每日首胜：赤晶100",
+		"DescKey": "UI.SDeck.Reward.FirstWin",
+		"ID": 11,
+		"Level": 2,
+		"Need": 1,
+		"Rewards": [
+			{
+				"ID": 7,
+				"Num": 100,
+				"Type": 1
+			}
+		],
+		"Type": 1
+	},
+	{
+		"Comment": "【贵重】每日对局 3 局：赤晶50",
+		"DescKey": "UI.SDeck.Reward.Play3",
+		"ID": 13,
+		"Level": 2,
+		"Need": 3,
+		"Rewards": [
+			{
+				"ID": 7,
+				"Num": 50,
+				"Type": 1
+			}
+		],
+		"Type": 2
+	},
+	{
+		"Comment": "【贵重】每日对局 5 局：恒光密钥×1（idea/item-economy：250005 已删，换恒光密钥）",
+		"DescKey": "UI.SDeck.Reward.Play5",
+		"ID": 14,
+		"Level": 2,
+		"Need": 5,
+		"Rewards": [
+			{
+				"ID": 250001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Type": 2
+	},
+	{
+		"Comment": "【贵重】每日胜场 3 胜：赤晶100",
+		"DescKey": "UI.SDeck.Reward.Win3",
+		"ID": 15,
+		"Level": 2,
+		"Need": 3,
+		"Rewards": [
+			{
+				"ID": 7,
+				"Num": 100,
+				"Type": 1
+			}
+		],
+		"Type": 3
+	},
+	{
+		"Comment": "【贵重】每日胜场 5 胜：赤晶150",
+		"DescKey": "UI.SDeck.Reward.Win5",
+		"ID": 16,
+		"Level": 2,
+		"Need": 5,
+		"Rewards": [
+			{
+				"ID": 7,
+				"Num": 150,
+				"Type": 1
+			}
+		],
+		"Type": 3
+	},
+	{
+		"Comment": "新手教程（普通模式）一次性奖励：贝里10000 + 馆藏档案·二级×2",
+		"DescKey": "UI.SDeck.Reward.Tutorial",
+		"ID": 101,
+		"Level": 1,
+		"Need": 1,
+		"Rewards": [
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			},
+			{
+				"ID": 300002,
+				"Num": 2,
+				"Type": 2
+			}
+		],
+		"Type": 10
+	},
+	{
+		"Comment": "新手教程（赤潮风波）一次性奖励：贝里5000 + 基础强化匣×1",
+		"DescKey": "UI.SDeck.Reward.TutorialStorm",
+		"ID": 102,
+		"Level": 1,
+		"Need": 1,
+		"Rewards": [
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			},
+			{
+				"ID": 410001,
+				"Num": 1,
+				"Type": 2
+			}
+		],
+		"Type": 11
+	}
+]

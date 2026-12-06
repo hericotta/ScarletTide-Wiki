@@ -1,0 +1,67 @@
+[
+	{
+		"Comment": "攻击",
+		"ID": 1,
+		"Power": 21
+	},
+	{
+		"Comment": "防御",
+		"ID": 2,
+		"Power": 16
+	},
+	{
+		"Comment": "血量",
+		"ID": 3,
+		"Power": 2
+	},
+	{
+		"Comment": "命中千分比",
+		"ID": 4,
+		"Power": 14
+	},
+	{
+		"Comment": "闪避千分比",
+		"ID": 5,
+		"Power": 14
+	},
+	{
+		"Comment": "暴击千分比",
+		"ID": 6,
+		"Power": 13
+	},
+	{
+		"Comment": "抗暴击千分比",
+		"ID": 7,
+		"Power": 13
+	},
+	{
+		"Comment": "格挡千分比",
+		"ID": 8,
+		"Power": 7
+	},
+	{
+		"Comment": "穿透千分比",
+		"ID": 9,
+		"Power": 7
+	},
+	{
+		"Comment": "暴击伤害千分比",
+		"ID": 10,
+		"Power": 4
+	},
+	{
+		"Comment": "暴击减伤千分比",
+		"ID": 11,
+		"Power": 4
+	},
+	{
+		"Comment": "格挡强度千分比",
+		"ID": 12,
+		"Power": 4
+	},
+	{
+		"Comment": "穿透强度千分比",
+		"ID": 13,
+		"Power": 4
+	}
+]

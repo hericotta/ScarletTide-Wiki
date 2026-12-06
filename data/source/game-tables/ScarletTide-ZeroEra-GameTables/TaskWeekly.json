@@ -1,0 +1,114 @@
+[
+	{
+		"Comment": "和任意5个伙伴聊天",
+		"FinishEvent": {
+			"EventType": 29,
+			"Num": 5
+		},
+		"ID": 2,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 500,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_310002",
+		"TaskTitle": "TaskTitle_310002",
+		"URL": "FavorabilityView"
+	},
+	{
+		"Comment": "任意花费50000金币",
+		"Cond": "B_Shop==true",
+		"FinishEvent": {
+			"Cond1": 5,
+			"EventType": 31,
+			"Num": 50000
+		},
+		"ID": 3,
+		"InvalidKey": "ShopLocked",
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 500,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_310003",
+		"TaskTitle": "TaskTitle_310003",
+		"URL": "ShopWindow?id=3"
+	},
+	{
+		"Comment": "消耗300精神力",
+		"FinishEvent": {
+			"Cond1": 8,
+			"EventType": 31,
+			"Num": 300
+		},
+		"ID": 4,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 500,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_310004",
+		"TaskTitle": "TaskTitle_310004",
+		"URL": "StageSelectionWindow"
+	},
+	{
+		"Comment": "和任意1个伙伴约会",
+		"FinishEvent": {
+			"EventType": 1032,
+			"Num": 1
+		},
+		"ID": 1,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 500,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_310001",
+		"TaskTitle": "TaskTitle_310001",
+		"URL": "FavorabilityView"
+	},
+	{
+		"Comment": "在舱内实况探班10次",
+		"FinishEvent": {
+			"EventType": 1031,
+			"Num": 10
+		},
+		"ID": 5,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 500,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_310005",
+		"TaskTitle": "TaskTitle_310005",
+		"URL": "@Dormitory"
+	},
+	{
+		"Comment": "通关任意关卡共计15次",
+		"FinishEvent": {
+			"EventType": 1017,
+			"Num": 15
+		},
+		"ID": 6,
+		"RewardList": [
+			{
+				"ID": 5,
+				"Num": 500,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_310006",
+		"TaskTitle": "TaskTitle_310006",
+		"URL": "StageWindow"
+	}
+]

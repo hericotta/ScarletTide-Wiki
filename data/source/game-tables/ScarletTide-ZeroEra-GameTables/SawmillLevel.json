@@ -1,0 +1,52 @@
+[
+	{
+		"Comment": "伐木场等级1",
+		"ID": 1,
+		"MaxWood": 1000
+	},
+	{
+		"Comment": "伐木场等级2",
+		"ID": 2,
+		"MaxWood": 2500
+	},
+	{
+		"Comment": "伐木场等级3",
+		"ID": 3,
+		"MaxWood": 3500
+	},
+	{
+		"Comment": "伐木场等级4",
+		"ID": 4,
+		"MaxWood": 5000
+	},
+	{
+		"Comment": "伐木场等级5",
+		"ID": 5,
+		"MaxWood": 7000
+	},
+	{
+		"Comment": "伐木场等级6",
+		"ID": 6,
+		"MaxWood": 9000
+	},
+	{
+		"Comment": "伐木场等级7",
+		"ID": 7,
+		"MaxWood": 11000
+	},
+	{
+		"Comment": "伐木场等级8",
+		"ID": 8,
+		"MaxWood": 13000
+	},
+	{
+		"Comment": "伐木场等级9",
+		"ID": 9,
+		"MaxWood": 15000
+	},
+	{
+		"Comment": "伐木场等级10",
+		"ID": 10,
+		"MaxWood": 18000
+	}
+]

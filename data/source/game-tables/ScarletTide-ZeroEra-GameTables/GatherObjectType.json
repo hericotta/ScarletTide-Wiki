@@ -1,0 +1,37 @@
+[
+	{
+		"Comment": "野外植物",
+		"ConstName": "GatherObjectTypePlant",
+		"ExpID": 1,
+		"ID": 1
+	},
+	{
+		"Comment": "矿",
+		"ConstName": "GatherObjectTypeOre",
+		"ExpID": 1,
+		"ID": 2
+	},
+	{
+		"Comment": "虫",
+		"ConstName": "GatherObjectTypeInsect",
+		"ExpID": 1,
+		"ID": 3
+	},
+	{
+		"Comment": "农田作物",
+		"ConstName": "GatherObjectTypeCrop",
+		"ExpID": 2,
+		"ID": 4
+	},
+	{
+		"Comment": "暴食虫",
+		"ConstName": "GatherObjectTypeGluttonyWorm",
+		"ExpID": 1,
+		"ID": 5
+	},
+	{
+		"Comment": "木材",
+		"ConstName": "GatherObejctTypeWood",
+		"ID": 6
+	}
+]

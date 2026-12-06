@@ -1,0 +1,317 @@
+[
+	{
+		"Comment": "稀有度2 +0→+1",
+		"ID": 200,
+		"Level": 0,
+		"Rare": 2,
+		"RequireExp": 58
+	},
+	{
+		"Comment": "稀有度2 +1→+2",
+		"ID": 201,
+		"Level": 1,
+		"Rare": 2,
+		"RequireExp": 72
+	},
+	{
+		"Comment": "稀有度2 +2→+3",
+		"ID": 202,
+		"Level": 2,
+		"Rare": 2,
+		"RequireExp": 86
+	},
+	{
+		"Comment": "稀有度3 +0→+1",
+		"ID": 300,
+		"Level": 0,
+		"Rare": 3,
+		"RequireExp": 124
+	},
+	{
+		"Comment": "稀有度3 +1→+2",
+		"ID": 301,
+		"Level": 1,
+		"Rare": 3,
+		"RequireExp": 155
+	},
+	{
+		"Comment": "稀有度3 +2→+3",
+		"ID": 302,
+		"Level": 2,
+		"Rare": 3,
+		"RequireExp": 186
+	},
+	{
+		"Comment": "稀有度3 +3→+4",
+		"ID": 303,
+		"Level": 3,
+		"Rare": 3,
+		"RequireExp": 217
+	},
+	{
+		"Comment": "稀有度3 +4→+5",
+		"ID": 304,
+		"Level": 4,
+		"Rare": 3,
+		"RequireExp": 248
+	},
+	{
+		"Comment": "稀有度3 +5→+6",
+		"ID": 305,
+		"Level": 5,
+		"Rare": 3,
+		"RequireExp": 279
+	},
+	{
+		"Comment": "稀有度4 +0→+1",
+		"ID": 400,
+		"Level": 0,
+		"Rare": 4,
+		"RequireExp": 283
+	},
+	{
+		"Comment": "稀有度4 +1→+2",
+		"ID": 401,
+		"Level": 1,
+		"Rare": 4,
+		"RequireExp": 353
+	},
+	{
+		"Comment": "稀有度4 +2→+3",
+		"ID": 402,
+		"Level": 2,
+		"Rare": 4,
+		"RequireExp": 424
+	},
+	{
+		"Comment": "稀有度4 +3→+4",
+		"ID": 403,
+		"Level": 3,
+		"Rare": 4,
+		"RequireExp": 495
+	},
+	{
+		"Comment": "稀有度4 +4→+5",
+		"ID": 404,
+		"Level": 4,
+		"Rare": 4,
+		"RequireExp": 566
+	},
+	{
+		"Comment": "稀有度4 +5→+6",
+		"ID": 405,
+		"Level": 5,
+		"Rare": 4,
+		"RequireExp": 636
+	},
+	{
+		"Comment": "稀有度4 +6→+7",
+		"ID": 406,
+		"Level": 6,
+		"Rare": 4,
+		"RequireExp": 707
+	},
+	{
+		"Comment": "稀有度4 +7→+8",
+		"ID": 407,
+		"Level": 7,
+		"Rare": 4,
+		"RequireExp": 848
+	},
+	{
+		"Comment": "稀有度4 +8→+9",
+		"ID": 408,
+		"Level": 8,
+		"Rare": 4,
+		"RequireExp": 1131
+	},
+	{
+		"Comment": "稀有度5 +0→+1",
+		"ID": 500,
+		"Level": 0,
+		"Rare": 5,
+		"RequireExp": 670
+	},
+	{
+		"Comment": "稀有度5 +1→+2",
+		"ID": 501,
+		"Level": 1,
+		"Rare": 5,
+		"RequireExp": 838
+	},
+	{
+		"Comment": "稀有度5 +2→+3",
+		"ID": 502,
+		"Level": 2,
+		"Rare": 5,
+		"RequireExp": 1005
+	},
+	{
+		"Comment": "稀有度5 +3→+4",
+		"ID": 503,
+		"Level": 3,
+		"Rare": 5,
+		"RequireExp": 1173
+	},
+	{
+		"Comment": "稀有度5 +4→+5",
+		"ID": 504,
+		"Level": 4,
+		"Rare": 5,
+		"RequireExp": 1341
+	},
+	{
+		"Comment": "稀有度5 +5→+6",
+		"ID": 505,
+		"Level": 5,
+		"Rare": 5,
+		"RequireExp": 1508
+	},
+	{
+		"Comment": "稀有度5 +6→+7",
+		"ID": 506,
+		"Level": 6,
+		"Rare": 5,
+		"RequireExp": 1676
+	},
+	{
+		"Comment": "稀有度5 +7→+8",
+		"ID": 507,
+		"Level": 7,
+		"Rare": 5,
+		"RequireExp": 2011
+	},
+	{
+		"Comment": "稀有度5 +8→+9",
+		"ID": 508,
+		"Level": 8,
+		"Rare": 5,
+		"RequireExp": 2681
+	},
+	{
+		"Comment": "稀有度5 +9→+10",
+		"ID": 509,
+		"Level": 9,
+		"Rare": 5,
+		"RequireExp": 3351
+	},
+	{
+		"Comment": "稀有度5 +10→+11",
+		"ID": 510,
+		"Level": 10,
+		"Rare": 5,
+		"RequireExp": 3686
+	},
+	{
+		"Comment": "稀有度5 +11→+12",
+		"ID": 511,
+		"Level": 11,
+		"Rare": 5,
+		"RequireExp": 4022
+	},
+	{
+		"Comment": "稀有度6 +0→+1",
+		"ID": 600,
+		"Level": 0,
+		"Rare": 6,
+		"RequireExp": 1577
+	},
+	{
+		"Comment": "稀有度6 +1→+2",
+		"ID": 601,
+		"Level": 1,
+		"Rare": 6,
+		"RequireExp": 1971
+	},
+	{
+		"Comment": "稀有度6 +2→+3",
+		"ID": 602,
+		"Level": 2,
+		"Rare": 6,
+		"RequireExp": 2365
+	},
+	{
+		"Comment": "稀有度6 +3→+4",
+		"ID": 603,
+		"Level": 3,
+		"Rare": 6,
+		"RequireExp": 2760
+	},
+	{
+		"Comment": "稀有度6 +4→+5",
+		"ID": 604,
+		"Level": 4,
+		"Rare": 6,
+		"RequireExp": 3154
+	},
+	{
+		"Comment": "稀有度6 +5→+6",
+		"ID": 605,
+		"Level": 5,
+		"Rare": 6,
+		"RequireExp": 3548
+	},
+	{
+		"Comment": "稀有度6 +6→+7",
+		"ID": 606,
+		"Level": 6,
+		"Rare": 6,
+		"RequireExp": 3942
+	},
+	{
+		"Comment": "稀有度6 +7→+8",
+		"ID": 607,
+		"Level": 7,
+		"Rare": 6,
+		"RequireExp": 4731
+	},
+	{
+		"Comment": "稀有度6 +8→+9",
+		"ID": 608,
+		"Level": 8,
+		"Rare": 6,
+		"RequireExp": 6308
+	},
+	{
+		"Comment": "稀有度6 +9→+10",
+		"ID": 609,
+		"Level": 9,
+		"Rare": 6,
+		"RequireExp": 7884
+	},
+	{
+		"Comment": "稀有度6 +10→+11",
+		"ID": 610,
+		"Level": 10,
+		"Rare": 6,
+		"RequireExp": 8673
+	},
+	{
+		"Comment": "稀有度6 +11→+12",
+		"ID": 611,
+		"Level": 11,
+		"Rare": 6,
+		"RequireExp": 9461
+	},
+	{
+		"Comment": "稀有度6 +12→+13",
+		"ID": 612,
+		"Level": 12,
+		"Rare": 6,
+		"RequireExp": 12615
+	},
+	{
+		"Comment": "稀有度6 +13→+14",
+		"ID": 613,
+		"Level": 13,
+		"Rare": 6,
+		"RequireExp": 15769
+	},
+	{
+		"Comment": "稀有度6 +14→+15",
+		"ID": 614,
+		"Level": 14,
+		"Rare": 6,
+		"RequireExp": 18923
+	}
+]

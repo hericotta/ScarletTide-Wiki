@@ -1,0 +1,53 @@
+[
+	{
+		"Background": "AbyssTowerBg_1001",
+		"Banner": "AbyssTower_1001",
+		"BuffPool": [
+			90001,
+			90002,
+			90003,
+			90004,
+			90005,
+			90006
+		],
+		"Comment": "深渊A塔(常驻)-二测爬塔10关",
+		"Des": "AbyssTowerDes.1001",
+		"Detail": "AbyssTowerDetail.1001",
+		"EndTime": 0,
+		"ID": 1001,
+		"Name": "AbyssTowerName.1001",
+		"PreviewList": [
+			{
+				"ID": 7,
+				"Num": 0,
+				"Type": 1
+			},
+			{
+				"ID": 5,
+				"Num": 0,
+				"Type": 1
+			},
+			{
+				"ID": 300003,
+				"Num": 0,
+				"Type": 2
+			}
+		],
+		"StageList": [
+			100101,
+			100102,
+			100103,
+			100104,
+			100105,
+			100106,
+			100107,
+			100108,
+			100109,
+			100110
+		],
+		"StartTime": 0,
+		"Type": 1,
+		"UnlockFtueStep": 9999,
+		"UnlockTower": 0
+	}
+]

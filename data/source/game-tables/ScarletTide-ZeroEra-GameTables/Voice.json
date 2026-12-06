@@ -1,0 +1,5305 @@
+[
+	{
+		"Comment": "初次获得",
+		"FileName": "(HeroVoices_Rydon)Rydon_Encounter",
+		"HeroID": 3001,
+		"ID": 300101,
+		"VoiceDes": "VoiceDes.300101",
+		"VoiceName": "VoiceName.300101"
+	},
+	{
+		"Comment": "打招呼-白天",
+		"FileName": "(HeroVoices_Rydon)Rydon_Greet_Day",
+		"HeroID": 3001,
+		"ID": 300102,
+		"VoiceDes": "VoiceDes.300102",
+		"VoiceName": "VoiceName.300102"
+	},
+	{
+		"Comment": "打招呼-晚上",
+		"FileName": "(HeroVoices_Rydon)Rydon_Greet_Night",
+		"HeroID": 3001,
+		"ID": 300103,
+		"VoiceDes": "VoiceDes.300103",
+		"VoiceName": "VoiceName.300103"
+	},
+	{
+		"Comment": "打招呼-深夜",
+		"FileName": "(HeroVoices_Rydon)Rydon_Greet_Midnight",
+		"HeroID": 3001,
+		"ID": 300104,
+		"VoiceDes": "VoiceDes.300104",
+		"VoiceName": "VoiceName.300104"
+	},
+	{
+		"Comment": "角色详情互动",
+		"FileName": "(HeroVoices_Rydon)Rydon_Profile_Interaction",
+		"HeroID": 3001,
+		"ID": 300105,
+		"VoiceDes": "VoiceDes.300105",
+		"VoiceName": "VoiceName.300105"
+	},
+	{
+		"Comment": "聊天界面互动",
+		"FileName": "(HeroVoices_Rydon)Rydon_Chat_Interaction",
+		"HeroID": 3001,
+		"ID": 300106,
+		"VoiceDes": "VoiceDes.300106",
+		"VoiceName": "VoiceName.300106"
+	},
+	{
+		"Comment": "送礼界面互动",
+		"FileName": "(HeroVoices_Rydon)Rydon_Gift_Interaction",
+		"HeroID": 3001,
+		"ID": 300107,
+		"VoiceDes": "VoiceDes.300107",
+		"VoiceName": "VoiceName.300107"
+	},
+	{
+		"Comment": "送礼感谢1",
+		"FileName": "(HeroVoices_Rydon)Rydon_Gift_Thanks_01",
+		"HeroID": 3001,
+		"ID": 300108,
+		"VoiceDes": "VoiceDes.300108",
+		"VoiceName": "VoiceName.300108"
+	},
+	{
+		"Comment": "送礼感谢2",
+		"FileName": "(HeroVoices_Rydon)Rydon_Gift_Thanks_02",
+		"HeroID": 3001,
+		"ID": 300109,
+		"VoiceDes": "VoiceDes.300109",
+		"VoiceName": "VoiceName.300109"
+	},
+	{
+		"Comment": "送礼感谢3",
+		"FileName": "(HeroVoices_Rydon)Rydon_Gift_Thanks_03",
+		"HeroID": 3001,
+		"ID": 300110,
+		"VoiceDes": "VoiceDes.300110",
+		"VoiceName": "VoiceName.300110"
+	},
+	{
+		"Comment": "好感度升级1",
+		"FileName": "(HeroVoices_Rydon)Rydon_Affinity_Up_01",
+		"FinishEvent": {
+			"Cond1": 3001,
+			"EventType": 4,
+			"Num": 2
+		},
+		"HeroID": 3001,
+		"ID": 300111,
+		"UnlockDes": "VoiceUnlockHobbyLevel2",
+		"VoiceDes": "VoiceDes.300111",
+		"VoiceName": "VoiceName.300111"
+	},
+	{
+		"Comment": "好感度升级2",
+		"FileName": "(HeroVoices_Rydon)Rydon_Affinity_Up_02",
+		"FinishEvent": {
+			"Cond1": 3001,
+			"EventType": 4,
+			"Num": 3
+		},
+		"HeroID": 3001,
+		"ID": 300112,
+		"UnlockDes": "VoiceUnlockHobbyLevel3",
+		"VoiceDes": "VoiceDes.300112",
+		"VoiceName": "VoiceName.300112"
+	},
+	{
+		"Comment": "好感度升级3",
+		"FileName": "(HeroVoices_Rydon)Rydon_Affinity_Up_03",
+		"FinishEvent": {
+			"Cond1": 3001,
+			"EventType": 4,
+			"Num": 4
+		},
+		"HeroID": 3001,
+		"ID": 300113,
+		"UnlockDes": "VoiceUnlockHobbyLevel4",
+		"VoiceDes": "VoiceDes.300113",
+		"VoiceName": "VoiceName.300113"
+	},
+	{
+		"Comment": "好感度升级4",
+		"FileName": "(HeroVoices_Rydon)Rydon_Affinity_Up_04",
+		"FinishEvent": {
+			"Cond1": 3001,
+			"EventType": 4,
+			"Num": 5
+		},
+		"HeroID": 3001,
+		"ID": 300114,
+		"UnlockDes": "VoiceUnlockHobbyLevel5",
+		"VoiceDes": "VoiceDes.300114",
+		"VoiceName": "VoiceName.300114"
+	},
+	{
+		"Comment": "好感度升级5",
+		"FileName": "(HeroVoices_Rydon)Rydon_Affinity_Up_05",
+		"FinishEvent": {
+			"Cond1": 3001,
+			"EventType": 4,
+			"Num": 6
+		},
+		"HeroID": 3001,
+		"ID": 300115,
+		"UnlockDes": "VoiceUnlockHobbyLevel6",
+		"VoiceDes": "VoiceDes.300115",
+		"VoiceName": "VoiceName.300115"
+	},
+	{
+		"Comment": "好感度升级6",
+		"FileName": "(HeroVoices_Rydon)Rydon_Affinity_Up_06",
+		"FinishEvent": {
+			"Cond1": 3001,
+			"EventType": 4,
+			"Num": 7
+		},
+		"HeroID": 3001,
+		"ID": 300116,
+		"UnlockDes": "VoiceUnlockHobbyLevel7",
+		"VoiceDes": "VoiceDes.300116",
+		"VoiceName": "VoiceName.300116"
+	},
+	{
+		"Comment": "突破1",
+		"FileName": "(HeroVoices_Rydon)Rydon_Ascend_01",
+		"FinishEvent": {
+			"Cond1": 3001,
+			"EventType": 38,
+			"Num": 1
+		},
+		"HeroID": 3001,
+		"ID": 300117,
+		"UnlockDes": "VoiceUnlockStar1",
+		"VoiceDes": "VoiceDes.300117",
+		"VoiceName": "VoiceName.300117"
+	},
+	{
+		"Comment": "突破2",
+		"FileName": "(HeroVoices_Rydon)Rydon_Ascend_02",
+		"FinishEvent": {
+			"Cond1": 3001,
+			"EventType": 38,
+			"Num": 2
+		},
+		"HeroID": 3001,
+		"ID": 300118,
+		"UnlockDes": "VoiceUnlockStar2",
+		"VoiceDes": "VoiceDes.300118",
+		"VoiceName": "VoiceName.300118"
+	},
+	{
+		"Comment": "派遣工作",
+		"FileName": "(HeroVoices_Rydon)Rydon_Dispatch_Work",
+		"HeroID": 3001,
+		"ID": 300119,
+		"VoiceDes": "VoiceDes.300119",
+		"VoiceName": "VoiceName.300119"
+	},
+	{
+		"Comment": "派遣战斗",
+		"FileName": "(HeroVoices_Rydon)Rydon_Dispatch_Battle",
+		"HeroID": 3001,
+		"ID": 300120,
+		"VoiceDes": "VoiceDes.300120",
+		"VoiceName": "VoiceName.300120"
+	},
+	{
+		"Comment": "释放大招",
+		"FileName": "(BattleVoice_Rydon)Rydon_Ultimate_Cast",
+		"HeroID": 3001,
+		"ID": 300121,
+		"VoiceDes": "VoiceDes.300121",
+		"VoiceName": "VoiceName.300121"
+	},
+	{
+		"Comment": "战斗濒死",
+		"FileName": "(BattleVoice_Rydon)Rydon_Combat_NearDeath",
+		"HeroID": 3001,
+		"ID": 300122,
+		"VoiceDes": "VoiceDes.300122",
+		"VoiceName": "VoiceName.300122"
+	},
+	{
+		"Comment": "战斗胜利",
+		"FileName": "(BattleVoice_Rydon)Rydon_Combat_Victory",
+		"HeroID": 3001,
+		"ID": 300123,
+		"VoiceDes": "VoiceDes.300123",
+		"VoiceName": "VoiceName.300123"
+	},
+	{
+		"Comment": "生日",
+		"FileName": "(HeroVoices_Rydon)Rydon_Birthday",
+		"HeroID": 3001,
+		"ID": 300124,
+		"VoiceDes": "VoiceDes.300124",
+		"VoiceName": "VoiceName.300124"
+	},
+	{
+		"Comment": "_Encounter",
+		"FileName": "(HeroVoices_Igna)Igna_Encounter",
+		"HeroID": 3002,
+		"ID": 300201,
+		"VoiceDes": "VoiceDes.300201",
+		"VoiceName": "VoiceName.300201"
+	},
+	{
+		"Comment": "_Greet_Day",
+		"FileName": "(HeroVoices_Igna)Igna_Greet_Day",
+		"HeroID": 3002,
+		"ID": 300202,
+		"VoiceDes": "VoiceDes.300202",
+		"VoiceName": "VoiceName.300202"
+	},
+	{
+		"Comment": "_Greet_Night",
+		"FileName": "(HeroVoices_Igna)Igna_Greet_Night",
+		"HeroID": 3002,
+		"ID": 300203,
+		"VoiceDes": "VoiceDes.300203",
+		"VoiceName": "VoiceName.300203"
+	},
+	{
+		"Comment": "_Greet_Midnight",
+		"FileName": "(HeroVoices_Igna)Igna_Greet_Midnight",
+		"HeroID": 3002,
+		"ID": 300204,
+		"VoiceDes": "VoiceDes.300204",
+		"VoiceName": "VoiceName.300204"
+	},
+	{
+		"Comment": "_Profile_Interaction",
+		"FileName": "(HeroVoices_Igna)Igna_Profile_Interaction",
+		"HeroID": 3002,
+		"ID": 300205,
+		"VoiceDes": "VoiceDes.300205",
+		"VoiceName": "VoiceName.300205"
+	},
+	{
+		"Comment": "_Chat_Interaction",
+		"FileName": "(HeroVoices_Igna)Igna_Chat_Interaction",
+		"HeroID": 3002,
+		"ID": 300206,
+		"VoiceDes": "VoiceDes.300206",
+		"VoiceName": "VoiceName.300206"
+	},
+	{
+		"Comment": "_Gift_Interaction",
+		"FileName": "(HeroVoices_Igna)Igna_Gift_Interaction",
+		"HeroID": 3002,
+		"ID": 300207,
+		"VoiceDes": "VoiceDes.300207",
+		"VoiceName": "VoiceName.300207"
+	},
+	{
+		"Comment": "_Gift_Thanks_01",
+		"FileName": "(HeroVoices_Igna)Igna_Gift_Thanks_01",
+		"HeroID": 3002,
+		"ID": 300208,
+		"VoiceDes": "VoiceDes.300208",
+		"VoiceName": "VoiceName.300208"
+	},
+	{
+		"Comment": "_Gift_Thanks_02",
+		"FileName": "(HeroVoices_Igna)Igna_Gift_Thanks_02",
+		"HeroID": 3002,
+		"ID": 300209,
+		"VoiceDes": "VoiceDes.300209",
+		"VoiceName": "VoiceName.300209"
+	},
+	{
+		"Comment": "_Gift_Thanks_03",
+		"FileName": "(HeroVoices_Igna)Igna_Gift_Thanks_03",
+		"HeroID": 3002,
+		"ID": 300210,
+		"VoiceDes": "VoiceDes.300210",
+		"VoiceName": "VoiceName.300210"
+	},
+	{
+		"Comment": "_Affinity_Up_01",
+		"FileName": "(HeroVoices_Igna)Igna_Affinity_Up_01",
+		"FinishEvent": {
+			"Cond1": 3002,
+			"EventType": 4,
+			"Num": 2
+		},
+		"HeroID": 3002,
+		"ID": 300211,
+		"UnlockDes": "VoiceUnlockHobbyLevel2",
+		"VoiceDes": "VoiceDes.300211",
+		"VoiceName": "VoiceName.300211"
+	},
+	{
+		"Comment": "_Affinity_Up_02",
+		"FileName": "(HeroVoices_Igna)Igna_Affinity_Up_02",
+		"FinishEvent": {
+			"Cond1": 3002,
+			"EventType": 4,
+			"Num": 3
+		},
+		"HeroID": 3002,
+		"ID": 300212,
+		"UnlockDes": "VoiceUnlockHobbyLevel3",
+		"VoiceDes": "VoiceDes.300212",
+		"VoiceName": "VoiceName.300212"
+	},
+	{
+		"Comment": "_Affinity_Up_03",
+		"FileName": "(HeroVoices_Igna)Igna_Affinity_Up_03",
+		"FinishEvent": {
+			"Cond1": 3002,
+			"EventType": 4,
+			"Num": 4
+		},
+		"HeroID": 3002,
+		"ID": 300213,
+		"UnlockDes": "VoiceUnlockHobbyLevel4",
+		"VoiceDes": "VoiceDes.300213",
+		"VoiceName": "VoiceName.300213"
+	},
+	{
+		"Comment": "_Affinity_Up_04",
+		"FileName": "(HeroVoices_Igna)Igna_Affinity_Up_04",
+		"FinishEvent": {
+			"Cond1": 3002,
+			"EventType": 4,
+			"Num": 5
+		},
+		"HeroID": 3002,
+		"ID": 300214,
+		"UnlockDes": "VoiceUnlockHobbyLevel5",
+		"VoiceDes": "VoiceDes.300214",
+		"VoiceName": "VoiceName.300214"
+	},
+	{
+		"Comment": "_Affinity_Up_05",
+		"FileName": "(HeroVoices_Igna)Igna_Affinity_Up_05",
+		"FinishEvent": {
+			"Cond1": 3002,
+			"EventType": 4,
+			"Num": 6
+		},
+		"HeroID": 3002,
+		"ID": 300215,
+		"UnlockDes": "VoiceUnlockHobbyLevel6",
+		"VoiceDes": "VoiceDes.300215",
+		"VoiceName": "VoiceName.300215"
+	},
+	{
+		"Comment": "_Affinity_Up_06",
+		"FileName": "(HeroVoices_Igna)Igna_Affinity_Up_06",
+		"FinishEvent": {
+			"Cond1": 3002,
+			"EventType": 4,
+			"Num": 7
+		},
+		"HeroID": 3002,
+		"ID": 300216,
+		"UnlockDes": "VoiceUnlockHobbyLevel7",
+		"VoiceDes": "VoiceDes.300216",
+		"VoiceName": "VoiceName.300216"
+	},
+	{
+		"Comment": "_Ascend_01",
+		"FileName": "(HeroVoices_Igna)Igna_Ascend_01",
+		"FinishEvent": {
+			"Cond1": 3002,
+			"EventType": 38,
+			"Num": 1
+		},
+		"HeroID": 3002,
+		"ID": 300217,
+		"UnlockDes": "VoiceUnlockStar1",
+		"VoiceDes": "VoiceDes.300217",
+		"VoiceName": "VoiceName.300217"
+	},
+	{
+		"Comment": "_Ascend_02",
+		"FileName": "(HeroVoices_Igna)Igna_Ascend_02",
+		"FinishEvent": {
+			"Cond1": 3002,
+			"EventType": 38,
+			"Num": 2
+		},
+		"HeroID": 3002,
+		"ID": 300218,
+		"UnlockDes": "VoiceUnlockStar2",
+		"VoiceDes": "VoiceDes.300218",
+		"VoiceName": "VoiceName.300218"
+	},
+	{
+		"Comment": "_Dispatch_Work",
+		"FileName": "(HeroVoices_Igna)Igna_Dispatch_Work",
+		"HeroID": 3002,
+		"ID": 300219,
+		"VoiceDes": "VoiceDes.300219",
+		"VoiceName": "VoiceName.300219"
+	},
+	{
+		"Comment": "_Dispatch_Battle",
+		"FileName": "(HeroVoices_Igna)Igna_Dispatch_Battle",
+		"HeroID": 3002,
+		"ID": 300220,
+		"VoiceDes": "VoiceDes.300220",
+		"VoiceName": "VoiceName.300220"
+	},
+	{
+		"Comment": "_Ultimate_Cast",
+		"FileName": "(BattleVoice_Igna)Igna_Ultimate_Cast",
+		"HeroID": 3002,
+		"ID": 300221,
+		"VoiceDes": "VoiceDes.300221",
+		"VoiceName": "VoiceName.300221"
+	},
+	{
+		"Comment": "_Combat_NearDeath",
+		"FileName": "(BattleVoice_Igna)Igna_Combat_NearDeath",
+		"HeroID": 3002,
+		"ID": 300222,
+		"VoiceDes": "VoiceDes.300222",
+		"VoiceName": "VoiceName.300222"
+	},
+	{
+		"Comment": "_Combat_Victory",
+		"FileName": "(BattleVoice_Igna)Igna_Combat_Victory",
+		"HeroID": 3002,
+		"ID": 300223,
+		"VoiceDes": "VoiceDes.300223",
+		"VoiceName": "VoiceName.300223"
+	},
+	{
+		"Comment": "_Birthday",
+		"FileName": "(HeroVoices_Igna)Igna_Birthday",
+		"HeroID": 3002,
+		"ID": 300224,
+		"VoiceDes": "VoiceDes.300224",
+		"VoiceName": "VoiceName.300224"
+	},
+	{
+		"Comment": "Piece",
+		"FileName": "(HeroVoices_Piece)Piece_Encounter",
+		"HeroID": 3003,
+		"ID": 300301,
+		"VoiceDes": "VoiceDes.300301",
+		"VoiceName": "VoiceName.300301"
+	},
+	{
+		"Comment": "Piece",
+		"FileName": "(HeroVoices_Piece)Piece_Greet_Day",
+		"HeroID": 3003,
+		"ID": 300302,
+		"VoiceDes": "VoiceDes.300302",
+		"VoiceName": "VoiceName.300302"
+	},
+	{
+		"Comment": "Piece",
+		"FileName": "(HeroVoices_Piece)Piece_Greet_Night",
+		"HeroID": 3003,
+		"ID": 300303,
+		"VoiceDes": "VoiceDes.300303",
+		"VoiceName": "VoiceName.300303"
+	},
+	{
+		"Comment": "Piece",
+		"FileName": "(HeroVoices_Piece)Piece_Greet_Midnight",
+		"HeroID": 3003,
+		"ID": 300304,
+		"VoiceDes": "VoiceDes.300304",
+		"VoiceName": "VoiceName.300304"
+	},
+	{
+		"Comment": "Piece",
+		"FileName": "(HeroVoices_Piece)Piece_Profile_Interaction",
+		"HeroID": 3003,
+		"ID": 300305,
+		"VoiceDes": "VoiceDes.300305",
+		"VoiceName": "VoiceName.300305"
+	},
+	{
+		"Comment": "Piece",
+		"FileName": "(HeroVoices_Piece)Piece_Chat_Interaction",
+		"HeroID": 3003,
+		"ID": 300306,
+		"VoiceDes": "VoiceDes.300306",
+		"VoiceName": "VoiceName.300306"
+	},
+	{
+		"Comment": "Piece",
+		"FileName": "(HeroVoices_Piece)Piece_Gift_Interaction",
+		"HeroID": 3003,
+		"ID": 300307,
+		"VoiceDes": "VoiceDes.300307",
+		"VoiceName": "VoiceName.300307"
+	},
+	{
+		"Comment": "Piece",
+		"FileName": "(HeroVoices_Piece)Piece_Gift_Thanks_01",
+		"HeroID": 3003,
+		"ID": 300308,
+		"VoiceDes": "VoiceDes.300308",
+		"VoiceName": "VoiceName.300308"
+	},
+	{
+		"Comment": "Piece",
+		"FileName": "(HeroVoices_Piece)Piece_Gift_Thanks_02",
+		"HeroID": 3003,
+		"ID": 300309,
+		"VoiceDes": "VoiceDes.300309",
+		"VoiceName": "VoiceName.300309"
+	},
+	{
+		"Comment": "Piece",
+		"FileName": "(HeroVoices_Piece)Piece_Gift_Thanks_03",
+		"HeroID": 3003,
+		"ID": 300310,
+		"VoiceDes": "VoiceDes.300310",
+		"VoiceName": "VoiceName.300310"
+	},
+	{
+		"Comment": "Piece",
+		"FileName": "(HeroVoices_Piece)Piece_Affinity_Up_01",
+		"FinishEvent": {
+			"Cond1": 3003,
+			"EventType": 4,
+			"Num": 2
+		},
+		"HeroID": 3003,
+		"ID": 300311,
+		"UnlockDes": "VoiceUnlockHobbyLevel2",
+		"VoiceDes": "VoiceDes.300311",
+		"VoiceName": "VoiceName.300311"
+	},
+	{
+		"Comment": "Piece",
+		"FileName": "(HeroVoices_Piece)Piece_Affinity_Up_02",
+		"FinishEvent": {
+			"Cond1": 3003,
+			"EventType": 4,
+			"Num": 3
+		},
+		"HeroID": 3003,
+		"ID": 300312,
+		"UnlockDes": "VoiceUnlockHobbyLevel3",
+		"VoiceDes": "VoiceDes.300312",
+		"VoiceName": "VoiceName.300312"
+	},
+	{
+		"Comment": "Piece",
+		"FileName": "(HeroVoices_Piece)Piece_Affinity_Up_03",
+		"FinishEvent": {
+			"Cond1": 3003,
+			"EventType": 4,
+			"Num": 4
+		},
+		"HeroID": 3003,
+		"ID": 300313,
+		"UnlockDes": "VoiceUnlockHobbyLevel4",
+		"VoiceDes": "VoiceDes.300313",
+		"VoiceName": "VoiceName.300313"
+	},
+	{
+		"Comment": "Piece",
+		"FileName": "(HeroVoices_Piece)Piece_Affinity_Up_04",
+		"FinishEvent": {
+			"Cond1": 3003,
+			"EventType": 4,
+			"Num": 5
+		},
+		"HeroID": 3003,
+		"ID": 300314,
+		"UnlockDes": "VoiceUnlockHobbyLevel5",
+		"VoiceDes": "VoiceDes.300314",
+		"VoiceName": "VoiceName.300314"
+	},
+	{
+		"Comment": "Piece",
+		"FileName": "(HeroVoices_Piece)Piece_Affinity_Up_05",
+		"FinishEvent": {
+			"Cond1": 3003,
+			"EventType": 4,
+			"Num": 6
+		},
+		"HeroID": 3003,
+		"ID": 300315,
+		"UnlockDes": "VoiceUnlockHobbyLevel6",
+		"VoiceDes": "VoiceDes.300315",
+		"VoiceName": "VoiceName.300315"
+	},
+	{
+		"Comment": "Piece",
+		"FileName": "(HeroVoices_Piece)Piece_Affinity_Up_06",
+		"FinishEvent": {
+			"Cond1": 3003,
+			"EventType": 4,
+			"Num": 7
+		},
+		"HeroID": 3003,
+		"ID": 300316,
+		"UnlockDes": "VoiceUnlockHobbyLevel7",
+		"VoiceDes": "VoiceDes.300316",
+		"VoiceName": "VoiceName.300316"
+	},
+	{
+		"Comment": "Piece",
+		"FileName": "(HeroVoices_Piece)Piece_Ascend_01",
+		"FinishEvent": {
+			"Cond1": 3003,
+			"EventType": 38,
+			"Num": 1
+		},
+		"HeroID": 3003,
+		"ID": 300317,
+		"UnlockDes": "VoiceUnlockStar1",
+		"VoiceDes": "VoiceDes.300317",
+		"VoiceName": "VoiceName.300317"
+	},
+	{
+		"Comment": "Piece",
+		"FileName": "(HeroVoices_Piece)Piece_Ascend_02",
+		"FinishEvent": {
+			"Cond1": 3003,
+			"EventType": 38,
+			"Num": 2
+		},
+		"HeroID": 3003,
+		"ID": 300318,
+		"UnlockDes": "VoiceUnlockStar2",
+		"VoiceDes": "VoiceDes.300318",
+		"VoiceName": "VoiceName.300318"
+	},
+	{
+		"Comment": "Piece",
+		"FileName": "(HeroVoices_Piece)Piece_Dispatch_Work",
+		"HeroID": 3003,
+		"ID": 300319,
+		"VoiceDes": "VoiceDes.300319",
+		"VoiceName": "VoiceName.300319"
+	},
+	{
+		"Comment": "Piece",
+		"FileName": "(HeroVoices_Piece)Piece_Dispatch_Battle",
+		"HeroID": 3003,
+		"ID": 300320,
+		"VoiceDes": "VoiceDes.300320",
+		"VoiceName": "VoiceName.300320"
+	},
+	{
+		"Comment": "Piece",
+		"FileName": "(BattleVoice_Piece)Piece_Ultimate_Cast",
+		"HeroID": 3003,
+		"ID": 300321,
+		"VoiceDes": "VoiceDes.300321",
+		"VoiceName": "VoiceName.300321"
+	},
+	{
+		"Comment": "Piece",
+		"FileName": "(BattleVoice_Piece)Piece_Combat_NearDeath",
+		"HeroID": 3003,
+		"ID": 300322,
+		"VoiceDes": "VoiceDes.300322",
+		"VoiceName": "VoiceName.300322"
+	},
+	{
+		"Comment": "Piece",
+		"FileName": "(BattleVoice_Piece)Piece_Combat_Victory",
+		"HeroID": 3003,
+		"ID": 300323,
+		"VoiceDes": "VoiceDes.300323",
+		"VoiceName": "VoiceName.300323"
+	},
+	{
+		"Comment": "Piece",
+		"FileName": "(HeroVoices_Piece)Piece_Birthday",
+		"HeroID": 3003,
+		"ID": 300324,
+		"VoiceDes": "VoiceDes.300324",
+		"VoiceName": "VoiceName.300324"
+	},
+	{
+		"Comment": "RTW-5",
+		"FileName": "(HeroVoices_RTW-5)RTW-5_Encounter",
+		"HeroID": 3004,
+		"ID": 300401,
+		"VoiceDes": "VoiceDes.300401",
+		"VoiceName": "VoiceName.300401"
+	},
+	{
+		"Comment": "RTW-5",
+		"FileName": "(HeroVoices_RTW-5)RTW-5_Greet_Day",
+		"HeroID": 3004,
+		"ID": 300402,
+		"VoiceDes": "VoiceDes.300402",
+		"VoiceName": "VoiceName.300402"
+	},
+	{
+		"Comment": "RTW-5",
+		"FileName": "(HeroVoices_RTW-5)RTW-5_Greet_Night",
+		"HeroID": 3004,
+		"ID": 300403,
+		"VoiceDes": "VoiceDes.300403",
+		"VoiceName": "VoiceName.300403"
+	},
+	{
+		"Comment": "RTW-5",
+		"FileName": "(HeroVoices_RTW-5)RTW-5_Greet_Midnight",
+		"HeroID": 3004,
+		"ID": 300404,
+		"VoiceDes": "VoiceDes.300404",
+		"VoiceName": "VoiceName.300404"
+	},
+	{
+		"Comment": "RTW-5",
+		"FileName": "(HeroVoices_RTW-5)RTW-5_Profile_Interaction",
+		"HeroID": 3004,
+		"ID": 300405,
+		"VoiceDes": "VoiceDes.300405",
+		"VoiceName": "VoiceName.300405"
+	},
+	{
+		"Comment": "RTW-5",
+		"FileName": "(HeroVoices_RTW-5)RTW-5_Chat_Interaction",
+		"HeroID": 3004,
+		"ID": 300406,
+		"VoiceDes": "VoiceDes.300406",
+		"VoiceName": "VoiceName.300406"
+	},
+	{
+		"Comment": "RTW-5",
+		"FileName": "(HeroVoices_RTW-5)RTW-5_Gift_Interaction",
+		"HeroID": 3004,
+		"ID": 300407,
+		"VoiceDes": "VoiceDes.300407",
+		"VoiceName": "VoiceName.300407"
+	},
+	{
+		"Comment": "RTW-5",
+		"FileName": "(HeroVoices_RTW-5)RTW-5_Gift_Thanks_01",
+		"HeroID": 3004,
+		"ID": 300408,
+		"VoiceDes": "VoiceDes.300408",
+		"VoiceName": "VoiceName.300408"
+	},
+	{
+		"Comment": "RTW-5",
+		"FileName": "(HeroVoices_RTW-5)RTW-5_Gift_Thanks_02",
+		"HeroID": 3004,
+		"ID": 300409,
+		"VoiceDes": "VoiceDes.300409",
+		"VoiceName": "VoiceName.300409"
+	},
+	{
+		"Comment": "RTW-5",
+		"FileName": "(HeroVoices_RTW-5)RTW-5_Gift_Thanks_03",
+		"HeroID": 3004,
+		"ID": 300410,
+		"VoiceDes": "VoiceDes.300410",
+		"VoiceName": "VoiceName.300410"
+	},
+	{
+		"Comment": "RTW-5",
+		"FileName": "(HeroVoices_RTW-5)RTW-5_Affinity_Up_01",
+		"FinishEvent": {
+			"Cond1": 3004,
+			"EventType": 4,
+			"Num": 2
+		},
+		"HeroID": 3004,
+		"ID": 300411,
+		"UnlockDes": "VoiceUnlockHobbyLevel2",
+		"VoiceDes": "VoiceDes.300411",
+		"VoiceName": "VoiceName.300411"
+	},
+	{
+		"Comment": "RTW-5",
+		"FileName": "(HeroVoices_RTW-5)RTW-5_Affinity_Up_02",
+		"FinishEvent": {
+			"Cond1": 3004,
+			"EventType": 4,
+			"Num": 3
+		},
+		"HeroID": 3004,
+		"ID": 300412,
+		"UnlockDes": "VoiceUnlockHobbyLevel3",
+		"VoiceDes": "VoiceDes.300412",
+		"VoiceName": "VoiceName.300412"
+	},
+	{
+		"Comment": "RTW-5",
+		"FileName": "(HeroVoices_RTW-5)RTW-5_Affinity_Up_03",
+		"FinishEvent": {
+			"Cond1": 3004,
+			"EventType": 4,
+			"Num": 4
+		},
+		"HeroID": 3004,
+		"ID": 300413,
+		"UnlockDes": "VoiceUnlockHobbyLevel4",
+		"VoiceDes": "VoiceDes.300413",
+		"VoiceName": "VoiceName.300413"
+	},
+	{
+		"Comment": "RTW-5",
+		"FileName": "(HeroVoices_RTW-5)RTW-5_Affinity_Up_04",
+		"FinishEvent": {
+			"Cond1": 3004,
+			"EventType": 4,
+			"Num": 5
+		},
+		"HeroID": 3004,
+		"ID": 300414,
+		"UnlockDes": "VoiceUnlockHobbyLevel5",
+		"VoiceDes": "VoiceDes.300414",
+		"VoiceName": "VoiceName.300414"
+	},
+	{
+		"Comment": "RTW-5",
+		"FileName": "(HeroVoices_RTW-5)RTW-5_Affinity_Up_05",
+		"FinishEvent": {
+			"Cond1": 3004,
+			"EventType": 4,
+			"Num": 6
+		},
+		"HeroID": 3004,
+		"ID": 300415,
+		"UnlockDes": "VoiceUnlockHobbyLevel6",
+		"VoiceDes": "VoiceDes.300415",
+		"VoiceName": "VoiceName.300415"
+	},
+	{
+		"Comment": "RTW-5",
+		"FileName": "(HeroVoices_RTW-5)RTW-5_Affinity_Up_06",
+		"FinishEvent": {
+			"Cond1": 3004,
+			"EventType": 4,
+			"Num": 7
+		},
+		"HeroID": 3004,
+		"ID": 300416,
+		"UnlockDes": "VoiceUnlockHobbyLevel7",
+		"VoiceDes": "VoiceDes.300416",
+		"VoiceName": "VoiceName.300416"
+	},
+	{
+		"Comment": "RTW-5",
+		"FileName": "(HeroVoices_RTW-5)RTW-5_Ascend_01",
+		"FinishEvent": {
+			"Cond1": 3004,
+			"EventType": 38,
+			"Num": 1
+		},
+		"HeroID": 3004,
+		"ID": 300417,
+		"UnlockDes": "VoiceUnlockStar1",
+		"VoiceDes": "VoiceDes.300417",
+		"VoiceName": "VoiceName.300417"
+	},
+	{
+		"Comment": "RTW-5",
+		"FileName": "(HeroVoices_RTW-5)RTW-5_Ascend_02",
+		"FinishEvent": {
+			"Cond1": 3004,
+			"EventType": 38,
+			"Num": 2
+		},
+		"HeroID": 3004,
+		"ID": 300418,
+		"UnlockDes": "VoiceUnlockStar2",
+		"VoiceDes": "VoiceDes.300418",
+		"VoiceName": "VoiceName.300418"
+	},
+	{
+		"Comment": "RTW-5",
+		"FileName": "(HeroVoices_RTW-5)RTW-5_Dispatch_Work",
+		"HeroID": 3004,
+		"ID": 300419,
+		"VoiceDes": "VoiceDes.300419",
+		"VoiceName": "VoiceName.300419"
+	},
+	{
+		"Comment": "RTW-5",
+		"FileName": "(HeroVoices_RTW-5)RTW-5_Dispatch_Battle",
+		"HeroID": 3004,
+		"ID": 300420,
+		"VoiceDes": "VoiceDes.300420",
+		"VoiceName": "VoiceName.300420"
+	},
+	{
+		"Comment": "RTW-5",
+		"FileName": "(BattleVoice_RTW-5)RTW-5_Ultimate_Cast",
+		"HeroID": 3004,
+		"ID": 300421,
+		"VoiceDes": "VoiceDes.300421",
+		"VoiceName": "VoiceName.300421"
+	},
+	{
+		"Comment": "RTW-5",
+		"FileName": "(BattleVoice_RTW-5)RTW-5_Combat_NearDeath",
+		"HeroID": 3004,
+		"ID": 300422,
+		"VoiceDes": "VoiceDes.300422",
+		"VoiceName": "VoiceName.300422"
+	},
+	{
+		"Comment": "RTW-5",
+		"FileName": "(BattleVoice_RTW-5)RTW-5_Combat_Victory",
+		"HeroID": 3004,
+		"ID": 300423,
+		"VoiceDes": "VoiceDes.300423",
+		"VoiceName": "VoiceName.300423"
+	},
+	{
+		"Comment": "RTW-5",
+		"FileName": "(HeroVoices_RTW-5)RTW-5_Birthday",
+		"HeroID": 3004,
+		"ID": 300424,
+		"VoiceDes": "VoiceDes.300424",
+		"VoiceName": "VoiceName.300424"
+	},
+	{
+		"Comment": "KPW-3",
+		"FileName": "(HeroVoices_KPW-3)KPW-3_Encounter",
+		"HeroID": 3005,
+		"ID": 300501,
+		"VoiceDes": "VoiceDes.300501",
+		"VoiceName": "VoiceName.300501"
+	},
+	{
+		"Comment": "KPW-3",
+		"FileName": "(HeroVoices_KPW-3)KPW-3_Greet_Day",
+		"HeroID": 3005,
+		"ID": 300502,
+		"VoiceDes": "VoiceDes.300502",
+		"VoiceName": "VoiceName.300502"
+	},
+	{
+		"Comment": "KPW-3",
+		"FileName": "(HeroVoices_KPW-3)KPW-3_Greet_Night",
+		"HeroID": 3005,
+		"ID": 300503,
+		"VoiceDes": "VoiceDes.300503",
+		"VoiceName": "VoiceName.300503"
+	},
+	{
+		"Comment": "KPW-3",
+		"FileName": "(HeroVoices_KPW-3)KPW-3_Greet_Midnight",
+		"HeroID": 3005,
+		"ID": 300504,
+		"VoiceDes": "VoiceDes.300504",
+		"VoiceName": "VoiceName.300504"
+	},
+	{
+		"Comment": "KPW-3",
+		"FileName": "(HeroVoices_KPW-3)KPW-3_Profile_Interaction",
+		"HeroID": 3005,
+		"ID": 300505,
+		"VoiceDes": "VoiceDes.300505",
+		"VoiceName": "VoiceName.300505"
+	},
+	{
+		"Comment": "KPW-3",
+		"FileName": "(HeroVoices_KPW-3)KPW-3_Chat_Interaction",
+		"HeroID": 3005,
+		"ID": 300506,
+		"VoiceDes": "VoiceDes.300506",
+		"VoiceName": "VoiceName.300506"
+	},
+	{
+		"Comment": "KPW-3",
+		"FileName": "(HeroVoices_KPW-3)KPW-3_Gift_Interaction",
+		"HeroID": 3005,
+		"ID": 300507,
+		"VoiceDes": "VoiceDes.300507",
+		"VoiceName": "VoiceName.300507"
+	},
+	{
+		"Comment": "KPW-3",
+		"FileName": "(HeroVoices_KPW-3)KPW-3_Gift_Thanks_01",
+		"HeroID": 3005,
+		"ID": 300508,
+		"VoiceDes": "VoiceDes.300508",
+		"VoiceName": "VoiceName.300508"
+	},
+	{
+		"Comment": "KPW-3",
+		"FileName": "(HeroVoices_KPW-3)KPW-3_Gift_Thanks_02",
+		"HeroID": 3005,
+		"ID": 300509,
+		"VoiceDes": "VoiceDes.300509",
+		"VoiceName": "VoiceName.300509"
+	},
+	{
+		"Comment": "KPW-3",
+		"FileName": "(HeroVoices_KPW-3)KPW-3_Gift_Thanks_03",
+		"HeroID": 3005,
+		"ID": 300510,
+		"VoiceDes": "VoiceDes.300510",
+		"VoiceName": "VoiceName.300510"
+	},
+	{
+		"Comment": "KPW-3",
+		"FileName": "(HeroVoices_KPW-3)KPW-3_Affinity_Up_01",
+		"FinishEvent": {
+			"Cond1": 3005,
+			"EventType": 4,
+			"Num": 2
+		},
+		"HeroID": 3005,
+		"ID": 300511,
+		"UnlockDes": "VoiceUnlockHobbyLevel2",
+		"VoiceDes": "VoiceDes.300511",
+		"VoiceName": "VoiceName.300511"
+	},
+	{
+		"Comment": "KPW-3",
+		"FileName": "(HeroVoices_KPW-3)KPW-3_Affinity_Up_02",
+		"FinishEvent": {
+			"Cond1": 3005,
+			"EventType": 4,
+			"Num": 3
+		},
+		"HeroID": 3005,
+		"ID": 300512,
+		"UnlockDes": "VoiceUnlockHobbyLevel3",
+		"VoiceDes": "VoiceDes.300512",
+		"VoiceName": "VoiceName.300512"
+	},
+	{
+		"Comment": "KPW-3",
+		"FileName": "(HeroVoices_KPW-3)KPW-3_Affinity_Up_03",
+		"FinishEvent": {
+			"Cond1": 3005,
+			"EventType": 4,
+			"Num": 4
+		},
+		"HeroID": 3005,
+		"ID": 300513,
+		"UnlockDes": "VoiceUnlockHobbyLevel4",
+		"VoiceDes": "VoiceDes.300513",
+		"VoiceName": "VoiceName.300513"
+	},
+	{
+		"Comment": "KPW-3",
+		"FileName": "(HeroVoices_KPW-3)KPW-3_Affinity_Up_04",
+		"FinishEvent": {
+			"Cond1": 3005,
+			"EventType": 4,
+			"Num": 5
+		},
+		"HeroID": 3005,
+		"ID": 300514,
+		"UnlockDes": "VoiceUnlockHobbyLevel5",
+		"VoiceDes": "VoiceDes.300514",
+		"VoiceName": "VoiceName.300514"
+	},
+	{
+		"Comment": "KPW-3",
+		"FileName": "(HeroVoices_KPW-3)KPW-3_Affinity_Up_05",
+		"FinishEvent": {
+			"Cond1": 3005,
+			"EventType": 4,
+			"Num": 6
+		},
+		"HeroID": 3005,
+		"ID": 300515,
+		"UnlockDes": "VoiceUnlockHobbyLevel6",
+		"VoiceDes": "VoiceDes.300515",
+		"VoiceName": "VoiceName.300515"
+	},
+	{
+		"Comment": "KPW-3",
+		"FileName": "(HeroVoices_KPW-3)KPW-3_Affinity_Up_06",
+		"FinishEvent": {
+			"Cond1": 3005,
+			"EventType": 4,
+			"Num": 7
+		},
+		"HeroID": 3005,
+		"ID": 300516,
+		"UnlockDes": "VoiceUnlockHobbyLevel7",
+		"VoiceDes": "VoiceDes.300516",
+		"VoiceName": "VoiceName.300516"
+	},
+	{
+		"Comment": "KPW-3",
+		"FileName": "(HeroVoices_KPW-3)KPW-3_Ascend_01",
+		"FinishEvent": {
+			"Cond1": 3005,
+			"EventType": 38,
+			"Num": 1
+		},
+		"HeroID": 3005,
+		"ID": 300517,
+		"UnlockDes": "VoiceUnlockStar1",
+		"VoiceDes": "VoiceDes.300517",
+		"VoiceName": "VoiceName.300517"
+	},
+	{
+		"Comment": "KPW-3",
+		"FileName": "(HeroVoices_KPW-3)KPW-3_Ascend_02",
+		"FinishEvent": {
+			"Cond1": 3005,
+			"EventType": 38,
+			"Num": 2
+		},
+		"HeroID": 3005,
+		"ID": 300518,
+		"UnlockDes": "VoiceUnlockStar2",
+		"VoiceDes": "VoiceDes.300518",
+		"VoiceName": "VoiceName.300518"
+	},
+	{
+		"Comment": "KPW-3",
+		"FileName": "(HeroVoices_KPW-3)KPW-3_Dispatch_Work",
+		"HeroID": 3005,
+		"ID": 300519,
+		"VoiceDes": "VoiceDes.300519",
+		"VoiceName": "VoiceName.300519"
+	},
+	{
+		"Comment": "KPW-3",
+		"FileName": "(HeroVoices_KPW-3)KPW-3_Dispatch_Battle",
+		"HeroID": 3005,
+		"ID": 300520,
+		"VoiceDes": "VoiceDes.300520",
+		"VoiceName": "VoiceName.300520"
+	},
+	{
+		"Comment": "KPW-3",
+		"FileName": "(BattleVoice_KPW-3)KPW-3_Ultimate_Cast",
+		"HeroID": 3005,
+		"ID": 300521,
+		"VoiceDes": "VoiceDes.300521",
+		"VoiceName": "VoiceName.300521"
+	},
+	{
+		"Comment": "KPW-3",
+		"FileName": "(BattleVoice_KPW-3)KPW-3_Combat_NearDeath",
+		"HeroID": 3005,
+		"ID": 300522,
+		"VoiceDes": "VoiceDes.300522",
+		"VoiceName": "VoiceName.300522"
+	},
+	{
+		"Comment": "KPW-3",
+		"FileName": "(BattleVoice_KPW-3)KPW-3_Combat_Victory",
+		"HeroID": 3005,
+		"ID": 300523,
+		"VoiceDes": "VoiceDes.300523",
+		"VoiceName": "VoiceName.300523"
+	},
+	{
+		"Comment": "KPW-3",
+		"FileName": "(HeroVoices_KPW-3)KPW-3_Birthday",
+		"HeroID": 3005,
+		"ID": 300524,
+		"VoiceDes": "VoiceDes.300524",
+		"VoiceName": "VoiceName.300524"
+	},
+	{
+		"Comment": "Serval",
+		"FileName": "(HeroVoices_Serval)Serval_Encounter",
+		"HeroID": 4001,
+		"ID": 400101,
+		"VoiceDes": "VoiceDes.400101",
+		"VoiceName": "VoiceName.400101"
+	},
+	{
+		"Comment": "Serval",
+		"FileName": "(HeroVoices_Serval)Serval_Greet_Day",
+		"HeroID": 4001,
+		"ID": 400102,
+		"VoiceDes": "VoiceDes.400102",
+		"VoiceName": "VoiceName.400102"
+	},
+	{
+		"Comment": "Serval",
+		"FileName": "(HeroVoices_Serval)Serval_Greet_Night",
+		"HeroID": 4001,
+		"ID": 400103,
+		"VoiceDes": "VoiceDes.400103",
+		"VoiceName": "VoiceName.400103"
+	},
+	{
+		"Comment": "Serval",
+		"FileName": "(HeroVoices_Serval)Serval_Greet_Midnight",
+		"HeroID": 4001,
+		"ID": 400104,
+		"VoiceDes": "VoiceDes.400104",
+		"VoiceName": "VoiceName.400104"
+	},
+	{
+		"Comment": "Serval",
+		"FileName": "(HeroVoices_Serval)Serval_Profile_Interaction",
+		"HeroID": 4001,
+		"ID": 400105,
+		"VoiceDes": "VoiceDes.400105",
+		"VoiceName": "VoiceName.400105"
+	},
+	{
+		"Comment": "Serval",
+		"FileName": "(HeroVoices_Serval)Serval_Chat_Interaction",
+		"HeroID": 4001,
+		"ID": 400106,
+		"VoiceDes": "VoiceDes.400106",
+		"VoiceName": "VoiceName.400106"
+	},
+	{
+		"Comment": "Serval",
+		"FileName": "(HeroVoices_Serval)Serval_Gift_Interaction",
+		"HeroID": 4001,
+		"ID": 400107,
+		"VoiceDes": "VoiceDes.400107",
+		"VoiceName": "VoiceName.400107"
+	},
+	{
+		"Comment": "Serval",
+		"FileName": "(HeroVoices_Serval)Serval_Gift_Thanks_01",
+		"HeroID": 4001,
+		"ID": 400108,
+		"VoiceDes": "VoiceDes.400108",
+		"VoiceName": "VoiceName.400108"
+	},
+	{
+		"Comment": "Serval",
+		"FileName": "(HeroVoices_Serval)Serval_Gift_Thanks_02",
+		"HeroID": 4001,
+		"ID": 400109,
+		"VoiceDes": "VoiceDes.400109",
+		"VoiceName": "VoiceName.400109"
+	},
+	{
+		"Comment": "Serval",
+		"FileName": "(HeroVoices_Serval)Serval_Gift_Thanks_03",
+		"HeroID": 4001,
+		"ID": 400110,
+		"VoiceDes": "VoiceDes.400110",
+		"VoiceName": "VoiceName.400110"
+	},
+	{
+		"Comment": "Serval",
+		"FileName": "(HeroVoices_Serval)Serval_Affinity_Up_01",
+		"FinishEvent": {
+			"Cond1": 4001,
+			"EventType": 4,
+			"Num": 2
+		},
+		"HeroID": 4001,
+		"ID": 400111,
+		"UnlockDes": "VoiceUnlockHobbyLevel2",
+		"VoiceDes": "VoiceDes.400111",
+		"VoiceName": "VoiceName.400111"
+	},
+	{
+		"Comment": "Serval",
+		"FileName": "(HeroVoices_Serval)Serval_Affinity_Up_02",
+		"FinishEvent": {
+			"Cond1": 4001,
+			"EventType": 4,
+			"Num": 3
+		},
+		"HeroID": 4001,
+		"ID": 400112,
+		"UnlockDes": "VoiceUnlockHobbyLevel3",
+		"VoiceDes": "VoiceDes.400112",
+		"VoiceName": "VoiceName.400112"
+	},
+	{
+		"Comment": "Serval",
+		"FileName": "(HeroVoices_Serval)Serval_Affinity_Up_03",
+		"FinishEvent": {
+			"Cond1": 4001,
+			"EventType": 4,
+			"Num": 4
+		},
+		"HeroID": 4001,
+		"ID": 400113,
+		"UnlockDes": "VoiceUnlockHobbyLevel4",
+		"VoiceDes": "VoiceDes.400113",
+		"VoiceName": "VoiceName.400113"
+	},
+	{
+		"Comment": "Serval",
+		"FileName": "(HeroVoices_Serval)Serval_Affinity_Up_04",
+		"FinishEvent": {
+			"Cond1": 4001,
+			"EventType": 4,
+			"Num": 5
+		},
+		"HeroID": 4001,
+		"ID": 400114,
+		"UnlockDes": "VoiceUnlockHobbyLevel5",
+		"VoiceDes": "VoiceDes.400114",
+		"VoiceName": "VoiceName.400114"
+	},
+	{
+		"Comment": "Serval",
+		"FileName": "(HeroVoices_Serval)Serval_Affinity_Up_05",
+		"FinishEvent": {
+			"Cond1": 4001,
+			"EventType": 4,
+			"Num": 6
+		},
+		"HeroID": 4001,
+		"ID": 400115,
+		"UnlockDes": "VoiceUnlockHobbyLevel6",
+		"VoiceDes": "VoiceDes.400115",
+		"VoiceName": "VoiceName.400115"
+	},
+	{
+		"Comment": "Serval",
+		"FileName": "(HeroVoices_Serval)Serval_Affinity_Up_06",
+		"FinishEvent": {
+			"Cond1": 4001,
+			"EventType": 4,
+			"Num": 7
+		},
+		"HeroID": 4001,
+		"ID": 400116,
+		"UnlockDes": "VoiceUnlockHobbyLevel7",
+		"VoiceDes": "VoiceDes.400116",
+		"VoiceName": "VoiceName.400116"
+	},
+	{
+		"Comment": "Serval",
+		"FileName": "(HeroVoices_Serval)Serval_Ascend_01",
+		"FinishEvent": {
+			"Cond1": 4001,
+			"EventType": 38,
+			"Num": 1
+		},
+		"HeroID": 4001,
+		"ID": 400117,
+		"UnlockDes": "VoiceUnlockStar1",
+		"VoiceDes": "VoiceDes.400117",
+		"VoiceName": "VoiceName.400117"
+	},
+	{
+		"Comment": "Serval",
+		"FileName": "(HeroVoices_Serval)Serval_Ascend_02",
+		"FinishEvent": {
+			"Cond1": 4001,
+			"EventType": 38,
+			"Num": 2
+		},
+		"HeroID": 4001,
+		"ID": 400118,
+		"UnlockDes": "VoiceUnlockStar2",
+		"VoiceDes": "VoiceDes.400118",
+		"VoiceName": "VoiceName.400118"
+	},
+	{
+		"Comment": "Serval",
+		"FileName": "(HeroVoices_Serval)Serval_Dispatch_Work",
+		"HeroID": 4001,
+		"ID": 400119,
+		"VoiceDes": "VoiceDes.400119",
+		"VoiceName": "VoiceName.400119"
+	},
+	{
+		"Comment": "Serval",
+		"FileName": "(HeroVoices_Serval)Serval_Dispatch_Battle",
+		"HeroID": 4001,
+		"ID": 400120,
+		"VoiceDes": "VoiceDes.400120",
+		"VoiceName": "VoiceName.400120"
+	},
+	{
+		"Comment": "Serval",
+		"FileName": "(BattleVoice_Serval)Serval_Ultimate_Cast",
+		"HeroID": 4001,
+		"ID": 400121,
+		"VoiceDes": "VoiceDes.400121",
+		"VoiceName": "VoiceName.400121"
+	},
+	{
+		"Comment": "Serval",
+		"FileName": "(BattleVoice_Serval)Serval_Combat_NearDeath",
+		"HeroID": 4001,
+		"ID": 400122,
+		"VoiceDes": "VoiceDes.400122",
+		"VoiceName": "VoiceName.400122"
+	},
+	{
+		"Comment": "Serval",
+		"FileName": "(BattleVoice_Serval)Serval_Combat_Victory",
+		"HeroID": 4001,
+		"ID": 400123,
+		"VoiceDes": "VoiceDes.400123",
+		"VoiceName": "VoiceName.400123"
+	},
+	{
+		"Comment": "Serval",
+		"FileName": "(HeroVoices_Serval)Serval_Birthday",
+		"HeroID": 4001,
+		"ID": 400124,
+		"VoiceDes": "VoiceDes.400124",
+		"VoiceName": "VoiceName.400124"
+	},
+	{
+		"Comment": "Opray",
+		"FileName": "(HeroVoices_Opray)Opray_Encounter",
+		"HeroID": 4002,
+		"ID": 400201,
+		"VoiceDes": "VoiceDes.400201",
+		"VoiceName": "VoiceName.400201"
+	},
+	{
+		"Comment": "Opray",
+		"FileName": "(HeroVoices_Opray)Opray_Greet_Day",
+		"HeroID": 4002,
+		"ID": 400202,
+		"VoiceDes": "VoiceDes.400202",
+		"VoiceName": "VoiceName.400202"
+	},
+	{
+		"Comment": "Opray",
+		"FileName": "(HeroVoices_Opray)Opray_Greet_Night",
+		"HeroID": 4002,
+		"ID": 400203,
+		"VoiceDes": "VoiceDes.400203",
+		"VoiceName": "VoiceName.400203"
+	},
+	{
+		"Comment": "Opray",
+		"FileName": "(HeroVoices_Opray)Opray_Greet_Midnight",
+		"HeroID": 4002,
+		"ID": 400204,
+		"VoiceDes": "VoiceDes.400204",
+		"VoiceName": "VoiceName.400204"
+	},
+	{
+		"Comment": "Opray",
+		"FileName": "(HeroVoices_Opray)Opray_Profile_Interaction",
+		"HeroID": 4002,
+		"ID": 400205,
+		"VoiceDes": "VoiceDes.400205",
+		"VoiceName": "VoiceName.400205"
+	},
+	{
+		"Comment": "Opray",
+		"FileName": "(HeroVoices_Opray)Opray_Chat_Interaction",
+		"HeroID": 4002,
+		"ID": 400206,
+		"VoiceDes": "VoiceDes.400206",
+		"VoiceName": "VoiceName.400206"
+	},
+	{
+		"Comment": "Opray",
+		"FileName": "(HeroVoices_Opray)Opray_Gift_Interaction",
+		"HeroID": 4002,
+		"ID": 400207,
+		"VoiceDes": "VoiceDes.400207",
+		"VoiceName": "VoiceName.400207"
+	},
+	{
+		"Comment": "Opray",
+		"FileName": "(HeroVoices_Opray)Opray_Gift_Thanks_01",
+		"HeroID": 4002,
+		"ID": 400208,
+		"VoiceDes": "VoiceDes.400208",
+		"VoiceName": "VoiceName.400208"
+	},
+	{
+		"Comment": "Opray",
+		"FileName": "(HeroVoices_Opray)Opray_Gift_Thanks_02",
+		"HeroID": 4002,
+		"ID": 400209,
+		"VoiceDes": "VoiceDes.400209",
+		"VoiceName": "VoiceName.400209"
+	},
+	{
+		"Comment": "Opray",
+		"FileName": "(HeroVoices_Opray)Opray_Gift_Thanks_03",
+		"HeroID": 4002,
+		"ID": 400210,
+		"VoiceDes": "VoiceDes.400210",
+		"VoiceName": "VoiceName.400210"
+	},
+	{
+		"Comment": "Opray",
+		"FileName": "(HeroVoices_Opray)Opray_Affinity_Up_01",
+		"FinishEvent": {
+			"Cond1": 4002,
+			"EventType": 4,
+			"Num": 2
+		},
+		"HeroID": 4002,
+		"ID": 400211,
+		"UnlockDes": "VoiceUnlockHobbyLevel2",
+		"VoiceDes": "VoiceDes.400211",
+		"VoiceName": "VoiceName.400211"
+	},
+	{
+		"Comment": "Opray",
+		"FileName": "(HeroVoices_Opray)Opray_Affinity_Up_02",
+		"FinishEvent": {
+			"Cond1": 4002,
+			"EventType": 4,
+			"Num": 3
+		},
+		"HeroID": 4002,
+		"ID": 400212,
+		"UnlockDes": "VoiceUnlockHobbyLevel3",
+		"VoiceDes": "VoiceDes.400212",
+		"VoiceName": "VoiceName.400212"
+	},
+	{
+		"Comment": "Opray",
+		"FileName": "(HeroVoices_Opray)Opray_Affinity_Up_03",
+		"FinishEvent": {
+			"Cond1": 4002,
+			"EventType": 4,
+			"Num": 4
+		},
+		"HeroID": 4002,
+		"ID": 400213,
+		"UnlockDes": "VoiceUnlockHobbyLevel4",
+		"VoiceDes": "VoiceDes.400213",
+		"VoiceName": "VoiceName.400213"
+	},
+	{
+		"Comment": "Opray",
+		"FileName": "(HeroVoices_Opray)Opray_Affinity_Up_04",
+		"FinishEvent": {
+			"Cond1": 4002,
+			"EventType": 4,
+			"Num": 5
+		},
+		"HeroID": 4002,
+		"ID": 400214,
+		"UnlockDes": "VoiceUnlockHobbyLevel5",
+		"VoiceDes": "VoiceDes.400214",
+		"VoiceName": "VoiceName.400214"
+	},
+	{
+		"Comment": "Opray",
+		"FileName": "(HeroVoices_Opray)Opray_Affinity_Up_05",
+		"FinishEvent": {
+			"Cond1": 4002,
+			"EventType": 4,
+			"Num": 6
+		},
+		"HeroID": 4002,
+		"ID": 400215,
+		"UnlockDes": "VoiceUnlockHobbyLevel6",
+		"VoiceDes": "VoiceDes.400215",
+		"VoiceName": "VoiceName.400215"
+	},
+	{
+		"Comment": "Opray",
+		"FileName": "(HeroVoices_Opray)Opray_Affinity_Up_06",
+		"FinishEvent": {
+			"Cond1": 4002,
+			"EventType": 4,
+			"Num": 7
+		},
+		"HeroID": 4002,
+		"ID": 400216,
+		"UnlockDes": "VoiceUnlockHobbyLevel7",
+		"VoiceDes": "VoiceDes.400216",
+		"VoiceName": "VoiceName.400216"
+	},
+	{
+		"Comment": "Opray",
+		"FileName": "(HeroVoices_Opray)Opray_Ascend_01",
+		"FinishEvent": {
+			"Cond1": 4002,
+			"EventType": 38,
+			"Num": 1
+		},
+		"HeroID": 4002,
+		"ID": 400217,
+		"UnlockDes": "VoiceUnlockStar1",
+		"VoiceDes": "VoiceDes.400217",
+		"VoiceName": "VoiceName.400217"
+	},
+	{
+		"Comment": "Opray",
+		"FileName": "(HeroVoices_Opray)Opray_Ascend_02",
+		"FinishEvent": {
+			"Cond1": 4002,
+			"EventType": 38,
+			"Num": 2
+		},
+		"HeroID": 4002,
+		"ID": 400218,
+		"UnlockDes": "VoiceUnlockStar2",
+		"VoiceDes": "VoiceDes.400218",
+		"VoiceName": "VoiceName.400218"
+	},
+	{
+		"Comment": "Opray",
+		"FileName": "(HeroVoices_Opray)Opray_Dispatch_Work",
+		"HeroID": 4002,
+		"ID": 400219,
+		"VoiceDes": "VoiceDes.400219",
+		"VoiceName": "VoiceName.400219"
+	},
+	{
+		"Comment": "Opray",
+		"FileName": "(HeroVoices_Opray)Opray_Dispatch_Battle",
+		"HeroID": 4002,
+		"ID": 400220,
+		"VoiceDes": "VoiceDes.400220",
+		"VoiceName": "VoiceName.400220"
+	},
+	{
+		"Comment": "Opray",
+		"FileName": "(BattleVoice_Opray)Opray_Ultimate_Cast",
+		"HeroID": 4002,
+		"ID": 400221,
+		"VoiceDes": "VoiceDes.400221",
+		"VoiceName": "VoiceName.400221"
+	},
+	{
+		"Comment": "Opray",
+		"FileName": "(BattleVoice_Opray)Opray_Combat_NearDeath",
+		"HeroID": 4002,
+		"ID": 400222,
+		"VoiceDes": "VoiceDes.400222",
+		"VoiceName": "VoiceName.400222"
+	},
+	{
+		"Comment": "Opray",
+		"FileName": "(BattleVoice_Opray)Opray_Combat_Victory",
+		"HeroID": 4002,
+		"ID": 400223,
+		"VoiceDes": "VoiceDes.400223",
+		"VoiceName": "VoiceName.400223"
+	},
+	{
+		"Comment": "Opray",
+		"FileName": "(HeroVoices_Opray)Opray_Birthday",
+		"HeroID": 4002,
+		"ID": 400224,
+		"VoiceDes": "VoiceDes.400224",
+		"VoiceName": "VoiceName.400224"
+	},
+	{
+		"Comment": "Heming",
+		"FileName": "(HeroVoices_Heming)Heming_Encounter",
+		"HeroID": 4003,
+		"ID": 400301,
+		"VoiceDes": "VoiceDes.400301",
+		"VoiceName": "VoiceName.400301"
+	},
+	{
+		"Comment": "Heming",
+		"FileName": "(HeroVoices_Heming)Heming_Greet_Day",
+		"HeroID": 4003,
+		"ID": 400302,
+		"VoiceDes": "VoiceDes.400302",
+		"VoiceName": "VoiceName.400302"
+	},
+	{
+		"Comment": "Heming",
+		"FileName": "(HeroVoices_Heming)Heming_Greet_Night",
+		"HeroID": 4003,
+		"ID": 400303,
+		"VoiceDes": "VoiceDes.400303",
+		"VoiceName": "VoiceName.400303"
+	},
+	{
+		"Comment": "Heming",
+		"FileName": "(HeroVoices_Heming)Heming_Greet_Midnight",
+		"HeroID": 4003,
+		"ID": 400304,
+		"VoiceDes": "VoiceDes.400304",
+		"VoiceName": "VoiceName.400304"
+	},
+	{
+		"Comment": "Heming",
+		"FileName": "(HeroVoices_Heming)Heming_Profile_Interaction",
+		"HeroID": 4003,
+		"ID": 400305,
+		"VoiceDes": "VoiceDes.400305",
+		"VoiceName": "VoiceName.400305"
+	},
+	{
+		"Comment": "Heming",
+		"FileName": "(HeroVoices_Heming)Heming_Chat_Interaction",
+		"HeroID": 4003,
+		"ID": 400306,
+		"VoiceDes": "VoiceDes.400306",
+		"VoiceName": "VoiceName.400306"
+	},
+	{
+		"Comment": "Heming",
+		"FileName": "(HeroVoices_Heming)Heming_Gift_Interaction",
+		"HeroID": 4003,
+		"ID": 400307,
+		"VoiceDes": "VoiceDes.400307",
+		"VoiceName": "VoiceName.400307"
+	},
+	{
+		"Comment": "Heming",
+		"FileName": "(HeroVoices_Heming)Heming_Gift_Thanks_01",
+		"HeroID": 4003,
+		"ID": 400308,
+		"VoiceDes": "VoiceDes.400308",
+		"VoiceName": "VoiceName.400308"
+	},
+	{
+		"Comment": "Heming",
+		"FileName": "(HeroVoices_Heming)Heming_Gift_Thanks_02",
+		"HeroID": 4003,
+		"ID": 400309,
+		"VoiceDes": "VoiceDes.400309",
+		"VoiceName": "VoiceName.400309"
+	},
+	{
+		"Comment": "Heming",
+		"FileName": "(HeroVoices_Heming)Heming_Gift_Thanks_03",
+		"HeroID": 4003,
+		"ID": 400310,
+		"VoiceDes": "VoiceDes.400310",
+		"VoiceName": "VoiceName.400310"
+	},
+	{
+		"Comment": "Heming",
+		"FileName": "(HeroVoices_Heming)Heming_Affinity_Up_01",
+		"FinishEvent": {
+			"Cond1": 4003,
+			"EventType": 4,
+			"Num": 2
+		},
+		"HeroID": 4003,
+		"ID": 400311,
+		"UnlockDes": "VoiceUnlockHobbyLevel2",
+		"VoiceDes": "VoiceDes.400311",
+		"VoiceName": "VoiceName.400311"
+	},
+	{
+		"Comment": "Heming",
+		"FileName": "(HeroVoices_Heming)Heming_Affinity_Up_02",
+		"FinishEvent": {
+			"Cond1": 4003,
+			"EventType": 4,
+			"Num": 3
+		},
+		"HeroID": 4003,
+		"ID": 400312,
+		"UnlockDes": "VoiceUnlockHobbyLevel3",
+		"VoiceDes": "VoiceDes.400312",
+		"VoiceName": "VoiceName.400312"
+	},
+	{
+		"Comment": "Heming",
+		"FileName": "(HeroVoices_Heming)Heming_Affinity_Up_03",
+		"FinishEvent": {
+			"Cond1": 4003,
+			"EventType": 4,
+			"Num": 4
+		},
+		"HeroID": 4003,
+		"ID": 400313,
+		"UnlockDes": "VoiceUnlockHobbyLevel4",
+		"VoiceDes": "VoiceDes.400313",
+		"VoiceName": "VoiceName.400313"
+	},
+	{
+		"Comment": "Heming",
+		"FileName": "(HeroVoices_Heming)Heming_Affinity_Up_04",
+		"FinishEvent": {
+			"Cond1": 4003,
+			"EventType": 4,
+			"Num": 5
+		},
+		"HeroID": 4003,
+		"ID": 400314,
+		"UnlockDes": "VoiceUnlockHobbyLevel5",
+		"VoiceDes": "VoiceDes.400314",
+		"VoiceName": "VoiceName.400314"
+	},
+	{
+		"Comment": "Heming",
+		"FileName": "(HeroVoices_Heming)Heming_Affinity_Up_05",
+		"FinishEvent": {
+			"Cond1": 4003,
+			"EventType": 4,
+			"Num": 6
+		},
+		"HeroID": 4003,
+		"ID": 400315,
+		"UnlockDes": "VoiceUnlockHobbyLevel6",
+		"VoiceDes": "VoiceDes.400315",
+		"VoiceName": "VoiceName.400315"
+	},
+	{
+		"Comment": "Heming",
+		"FileName": "(HeroVoices_Heming)Heming_Affinity_Up_06",
+		"FinishEvent": {
+			"Cond1": 4003,
+			"EventType": 4,
+			"Num": 7
+		},
+		"HeroID": 4003,
+		"ID": 400316,
+		"UnlockDes": "VoiceUnlockHobbyLevel7",
+		"VoiceDes": "VoiceDes.400316",
+		"VoiceName": "VoiceName.400316"
+	},
+	{
+		"Comment": "Heming",
+		"FileName": "(HeroVoices_Heming)Heming_Ascend_01",
+		"FinishEvent": {
+			"Cond1": 4003,
+			"EventType": 38,
+			"Num": 1
+		},
+		"HeroID": 4003,
+		"ID": 400317,
+		"UnlockDes": "VoiceUnlockStar1",
+		"VoiceDes": "VoiceDes.400317",
+		"VoiceName": "VoiceName.400317"
+	},
+	{
+		"Comment": "Heming",
+		"FileName": "(HeroVoices_Heming)Heming_Ascend_02",
+		"FinishEvent": {
+			"Cond1": 4003,
+			"EventType": 38,
+			"Num": 2
+		},
+		"HeroID": 4003,
+		"ID": 400318,
+		"UnlockDes": "VoiceUnlockStar2",
+		"VoiceDes": "VoiceDes.400318",
+		"VoiceName": "VoiceName.400318"
+	},
+	{
+		"Comment": "Heming",
+		"FileName": "(HeroVoices_Heming)Heming_Dispatch_Work",
+		"HeroID": 4003,
+		"ID": 400319,
+		"VoiceDes": "VoiceDes.400319",
+		"VoiceName": "VoiceName.400319"
+	},
+	{
+		"Comment": "Heming",
+		"FileName": "(HeroVoices_Heming)Heming_Dispatch_Battle",
+		"HeroID": 4003,
+		"ID": 400320,
+		"VoiceDes": "VoiceDes.400320",
+		"VoiceName": "VoiceName.400320"
+	},
+	{
+		"Comment": "Heming",
+		"FileName": "(BattleVoice_Heming)Heming_Ultimate_Cast",
+		"HeroID": 4003,
+		"ID": 400321,
+		"VoiceDes": "VoiceDes.400321",
+		"VoiceName": "VoiceName.400321"
+	},
+	{
+		"Comment": "Heming",
+		"FileName": "(BattleVoice_Heming)Heming_Combat_NearDeath",
+		"HeroID": 4003,
+		"ID": 400322,
+		"VoiceDes": "VoiceDes.400322",
+		"VoiceName": "VoiceName.400322"
+	},
+	{
+		"Comment": "Heming",
+		"FileName": "(BattleVoice_Heming)Heming_Combat_Victory",
+		"HeroID": 4003,
+		"ID": 400323,
+		"VoiceDes": "VoiceDes.400323",
+		"VoiceName": "VoiceName.400323"
+	},
+	{
+		"Comment": "Heming",
+		"FileName": "(HeroVoices_Heming)Heming_Birthday",
+		"HeroID": 4003,
+		"ID": 400324,
+		"VoiceDes": "VoiceDes.400324",
+		"VoiceName": "VoiceName.400324"
+	},
+	{
+		"Comment": "Liufeng",
+		"FileName": "(HeroVoices_Liufeng)Liufeng_Encounter",
+		"HeroID": 4004,
+		"ID": 400401,
+		"VoiceDes": "VoiceDes.400401",
+		"VoiceName": "VoiceName.400401"
+	},
+	{
+		"Comment": "Liufeng",
+		"FileName": "(HeroVoices_Liufeng)Liufeng_Greet_Day",
+		"HeroID": 4004,
+		"ID": 400402,
+		"VoiceDes": "VoiceDes.400402",
+		"VoiceName": "VoiceName.400402"
+	},
+	{
+		"Comment": "Liufeng",
+		"FileName": "(HeroVoices_Liufeng)Liufeng_Greet_Night",
+		"HeroID": 4004,
+		"ID": 400403,
+		"VoiceDes": "VoiceDes.400403",
+		"VoiceName": "VoiceName.400403"
+	},
+	{
+		"Comment": "Liufeng",
+		"FileName": "(HeroVoices_Liufeng)Liufeng_Greet_Midnight",
+		"HeroID": 4004,
+		"ID": 400404,
+		"VoiceDes": "VoiceDes.400404",
+		"VoiceName": "VoiceName.400404"
+	},
+	{
+		"Comment": "Liufeng",
+		"FileName": "(HeroVoices_Liufeng)Liufeng_Profile_Interaction",
+		"HeroID": 4004,
+		"ID": 400405,
+		"VoiceDes": "VoiceDes.400405",
+		"VoiceName": "VoiceName.400405"
+	},
+	{
+		"Comment": "Liufeng",
+		"FileName": "(HeroVoices_Liufeng)Liufeng_Chat_Interaction",
+		"HeroID": 4004,
+		"ID": 400406,
+		"VoiceDes": "VoiceDes.400406",
+		"VoiceName": "VoiceName.400406"
+	},
+	{
+		"Comment": "Liufeng",
+		"FileName": "(HeroVoices_Liufeng)Liufeng_Gift_Interaction",
+		"HeroID": 4004,
+		"ID": 400407,
+		"VoiceDes": "VoiceDes.400407",
+		"VoiceName": "VoiceName.400407"
+	},
+	{
+		"Comment": "Liufeng",
+		"FileName": "(HeroVoices_Liufeng)Liufeng_Gift_Thanks_01",
+		"HeroID": 4004,
+		"ID": 400408,
+		"VoiceDes": "VoiceDes.400408",
+		"VoiceName": "VoiceName.400408"
+	},
+	{
+		"Comment": "Liufeng",
+		"FileName": "(HeroVoices_Liufeng)Liufeng_Gift_Thanks_02",
+		"HeroID": 4004,
+		"ID": 400409,
+		"VoiceDes": "VoiceDes.400409",
+		"VoiceName": "VoiceName.400409"
+	},
+	{
+		"Comment": "Liufeng",
+		"FileName": "(HeroVoices_Liufeng)Liufeng_Gift_Thanks_03",
+		"HeroID": 4004,
+		"ID": 400410,
+		"VoiceDes": "VoiceDes.400410",
+		"VoiceName": "VoiceName.400410"
+	},
+	{
+		"Comment": "Liufeng",
+		"FileName": "(HeroVoices_Liufeng)Liufeng_Affinity_Up_01",
+		"FinishEvent": {
+			"Cond1": 4004,
+			"EventType": 4,
+			"Num": 2
+		},
+		"HeroID": 4004,
+		"ID": 400411,
+		"UnlockDes": "VoiceUnlockHobbyLevel2",
+		"VoiceDes": "VoiceDes.400411",
+		"VoiceName": "VoiceName.400411"
+	},
+	{
+		"Comment": "Liufeng",
+		"FileName": "(HeroVoices_Liufeng)Liufeng_Affinity_Up_02",
+		"FinishEvent": {
+			"Cond1": 4004,
+			"EventType": 4,
+			"Num": 3
+		},
+		"HeroID": 4004,
+		"ID": 400412,
+		"UnlockDes": "VoiceUnlockHobbyLevel3",
+		"VoiceDes": "VoiceDes.400412",
+		"VoiceName": "VoiceName.400412"
+	},
+	{
+		"Comment": "Liufeng",
+		"FileName": "(HeroVoices_Liufeng)Liufeng_Affinity_Up_03",
+		"FinishEvent": {
+			"Cond1": 4004,
+			"EventType": 4,
+			"Num": 4
+		},
+		"HeroID": 4004,
+		"ID": 400413,
+		"UnlockDes": "VoiceUnlockHobbyLevel4",
+		"VoiceDes": "VoiceDes.400413",
+		"VoiceName": "VoiceName.400413"
+	},
+	{
+		"Comment": "Liufeng",
+		"FileName": "(HeroVoices_Liufeng)Liufeng_Affinity_Up_04",
+		"FinishEvent": {
+			"Cond1": 4004,
+			"EventType": 4,
+			"Num": 5
+		},
+		"HeroID": 4004,
+		"ID": 400414,
+		"UnlockDes": "VoiceUnlockHobbyLevel5",
+		"VoiceDes": "VoiceDes.400414",
+		"VoiceName": "VoiceName.400414"
+	},
+	{
+		"Comment": "Liufeng",
+		"FileName": "(HeroVoices_Liufeng)Liufeng_Affinity_Up_05",
+		"FinishEvent": {
+			"Cond1": 4004,
+			"EventType": 4,
+			"Num": 6
+		},
+		"HeroID": 4004,
+		"ID": 400415,
+		"UnlockDes": "VoiceUnlockHobbyLevel6",
+		"VoiceDes": "VoiceDes.400415",
+		"VoiceName": "VoiceName.400415"
+	},
+	{
+		"Comment": "Liufeng",
+		"FileName": "(HeroVoices_Liufeng)Liufeng_Affinity_Up_06",
+		"FinishEvent": {
+			"Cond1": 4004,
+			"EventType": 4,
+			"Num": 7
+		},
+		"HeroID": 4004,
+		"ID": 400416,
+		"UnlockDes": "VoiceUnlockHobbyLevel7",
+		"VoiceDes": "VoiceDes.400416",
+		"VoiceName": "VoiceName.400416"
+	},
+	{
+		"Comment": "Liufeng",
+		"FileName": "(HeroVoices_Liufeng)Liufeng_Ascend_01",
+		"FinishEvent": {
+			"Cond1": 4004,
+			"EventType": 38,
+			"Num": 1
+		},
+		"HeroID": 4004,
+		"ID": 400417,
+		"UnlockDes": "VoiceUnlockStar1",
+		"VoiceDes": "VoiceDes.400417",
+		"VoiceName": "VoiceName.400417"
+	},
+	{
+		"Comment": "Liufeng",
+		"FileName": "(HeroVoices_Liufeng)Liufeng_Ascend_02",
+		"FinishEvent": {
+			"Cond1": 4004,
+			"EventType": 38,
+			"Num": 2
+		},
+		"HeroID": 4004,
+		"ID": 400418,
+		"UnlockDes": "VoiceUnlockStar2",
+		"VoiceDes": "VoiceDes.400418",
+		"VoiceName": "VoiceName.400418"
+	},
+	{
+		"Comment": "Liufeng",
+		"FileName": "(HeroVoices_Liufeng)Liufeng_Dispatch_Work",
+		"HeroID": 4004,
+		"ID": 400419,
+		"VoiceDes": "VoiceDes.400419",
+		"VoiceName": "VoiceName.400419"
+	},
+	{
+		"Comment": "Liufeng",
+		"FileName": "(HeroVoices_Liufeng)Liufeng_Dispatch_Battle",
+		"HeroID": 4004,
+		"ID": 400420,
+		"VoiceDes": "VoiceDes.400420",
+		"VoiceName": "VoiceName.400420"
+	},
+	{
+		"Comment": "Liufeng",
+		"FileName": "(BattleVoice_Liufeng)Liufeng_Ultimate_Cast",
+		"HeroID": 4004,
+		"ID": 400421,
+		"VoiceDes": "VoiceDes.400421",
+		"VoiceName": "VoiceName.400421"
+	},
+	{
+		"Comment": "Liufeng",
+		"FileName": "(BattleVoice_Liufeng)Liufeng_Combat_NearDeath",
+		"HeroID": 4004,
+		"ID": 400422,
+		"VoiceDes": "VoiceDes.400422",
+		"VoiceName": "VoiceName.400422"
+	},
+	{
+		"Comment": "Liufeng",
+		"FileName": "(BattleVoice_Liufeng)Liufeng_Combat_Victory",
+		"HeroID": 4004,
+		"ID": 400423,
+		"VoiceDes": "VoiceDes.400423",
+		"VoiceName": "VoiceName.400423"
+	},
+	{
+		"Comment": "Liufeng",
+		"FileName": "(HeroVoices_Liufeng)Liufeng_Birthday",
+		"HeroID": 4004,
+		"ID": 400424,
+		"VoiceDes": "VoiceDes.400424",
+		"VoiceName": "VoiceName.400424"
+	},
+	{
+		"Comment": "Laimont",
+		"FileName": "(HeroVoices_Laimont)Laimont_Encounter",
+		"HeroID": 4005,
+		"ID": 400501,
+		"VoiceDes": "VoiceDes.400501",
+		"VoiceName": "VoiceName.400501"
+	},
+	{
+		"Comment": "Laimont",
+		"FileName": "(HeroVoices_Laimont)Laimont_Greet_Day",
+		"HeroID": 4005,
+		"ID": 400502,
+		"VoiceDes": "VoiceDes.400502",
+		"VoiceName": "VoiceName.400502"
+	},
+	{
+		"Comment": "Laimont",
+		"FileName": "(HeroVoices_Laimont)Laimont_Greet_Night",
+		"HeroID": 4005,
+		"ID": 400503,
+		"VoiceDes": "VoiceDes.400503",
+		"VoiceName": "VoiceName.400503"
+	},
+	{
+		"Comment": "Laimont",
+		"FileName": "(HeroVoices_Laimont)Laimont_Greet_Midnight",
+		"HeroID": 4005,
+		"ID": 400504,
+		"VoiceDes": "VoiceDes.400504",
+		"VoiceName": "VoiceName.400504"
+	},
+	{
+		"Comment": "Laimont",
+		"FileName": "(HeroVoices_Laimont)Laimont_Profile_Interaction",
+		"HeroID": 4005,
+		"ID": 400505,
+		"VoiceDes": "VoiceDes.400505",
+		"VoiceName": "VoiceName.400505"
+	},
+	{
+		"Comment": "Laimont",
+		"FileName": "(HeroVoices_Laimont)Laimont_Chat_Interaction",
+		"HeroID": 4005,
+		"ID": 400506,
+		"VoiceDes": "VoiceDes.400506",
+		"VoiceName": "VoiceName.400506"
+	},
+	{
+		"Comment": "Laimont",
+		"FileName": "(HeroVoices_Laimont)Laimont_Gift_Interaction",
+		"HeroID": 4005,
+		"ID": 400507,
+		"VoiceDes": "VoiceDes.400507",
+		"VoiceName": "VoiceName.400507"
+	},
+	{
+		"Comment": "Laimont",
+		"FileName": "(HeroVoices_Laimont)Laimont_Gift_Thanks_01",
+		"HeroID": 4005,
+		"ID": 400508,
+		"VoiceDes": "VoiceDes.400508",
+		"VoiceName": "VoiceName.400508"
+	},
+	{
+		"Comment": "Laimont",
+		"FileName": "(HeroVoices_Laimont)Laimont_Gift_Thanks_02",
+		"HeroID": 4005,
+		"ID": 400509,
+		"VoiceDes": "VoiceDes.400509",
+		"VoiceName": "VoiceName.400509"
+	},
+	{
+		"Comment": "Laimont",
+		"FileName": "(HeroVoices_Laimont)Laimont_Gift_Thanks_03",
+		"HeroID": 4005,
+		"ID": 400510,
+		"VoiceDes": "VoiceDes.400510",
+		"VoiceName": "VoiceName.400510"
+	},
+	{
+		"Comment": "Laimont",
+		"FileName": "(HeroVoices_Laimont)Laimont_Affinity_Up_01",
+		"FinishEvent": {
+			"Cond1": 4005,
+			"EventType": 4,
+			"Num": 2
+		},
+		"HeroID": 4005,
+		"ID": 400511,
+		"UnlockDes": "VoiceUnlockHobbyLevel2",
+		"VoiceDes": "VoiceDes.400511",
+		"VoiceName": "VoiceName.400511"
+	},
+	{
+		"Comment": "Laimont",
+		"FileName": "(HeroVoices_Laimont)Laimont_Affinity_Up_02",
+		"FinishEvent": {
+			"Cond1": 4005,
+			"EventType": 4,
+			"Num": 3
+		},
+		"HeroID": 4005,
+		"ID": 400512,
+		"UnlockDes": "VoiceUnlockHobbyLevel3",
+		"VoiceDes": "VoiceDes.400512",
+		"VoiceName": "VoiceName.400512"
+	},
+	{
+		"Comment": "Laimont",
+		"FileName": "(HeroVoices_Laimont)Laimont_Affinity_Up_03",
+		"FinishEvent": {
+			"Cond1": 4005,
+			"EventType": 4,
+			"Num": 4
+		},
+		"HeroID": 4005,
+		"ID": 400513,
+		"UnlockDes": "VoiceUnlockHobbyLevel4",
+		"VoiceDes": "VoiceDes.400513",
+		"VoiceName": "VoiceName.400513"
+	},
+	{
+		"Comment": "Laimont",
+		"FileName": "(HeroVoices_Laimont)Laimont_Affinity_Up_04",
+		"FinishEvent": {
+			"Cond1": 4005,
+			"EventType": 4,
+			"Num": 5
+		},
+		"HeroID": 4005,
+		"ID": 400514,
+		"UnlockDes": "VoiceUnlockHobbyLevel5",
+		"VoiceDes": "VoiceDes.400514",
+		"VoiceName": "VoiceName.400514"
+	},
+	{
+		"Comment": "Laimont",
+		"FileName": "(HeroVoices_Laimont)Laimont_Affinity_Up_05",
+		"FinishEvent": {
+			"Cond1": 4005,
+			"EventType": 4,
+			"Num": 6
+		},
+		"HeroID": 4005,
+		"ID": 400515,
+		"UnlockDes": "VoiceUnlockHobbyLevel6",
+		"VoiceDes": "VoiceDes.400515",
+		"VoiceName": "VoiceName.400515"
+	},
+	{
+		"Comment": "Laimont",
+		"FileName": "(HeroVoices_Laimont)Laimont_Affinity_Up_06",
+		"FinishEvent": {
+			"Cond1": 4005,
+			"EventType": 4,
+			"Num": 7
+		},
+		"HeroID": 4005,
+		"ID": 400516,
+		"UnlockDes": "VoiceUnlockHobbyLevel7",
+		"VoiceDes": "VoiceDes.400516",
+		"VoiceName": "VoiceName.400516"
+	},
+	{
+		"Comment": "Laimont",
+		"FileName": "(HeroVoices_Laimont)Laimont_Ascend_01",
+		"FinishEvent": {
+			"Cond1": 4005,
+			"EventType": 38,
+			"Num": 1
+		},
+		"HeroID": 4005,
+		"ID": 400517,
+		"UnlockDes": "VoiceUnlockStar1",
+		"VoiceDes": "VoiceDes.400517",
+		"VoiceName": "VoiceName.400517"
+	},
+	{
+		"Comment": "Laimont",
+		"FileName": "(HeroVoices_Laimont)Laimont_Ascend_02",
+		"FinishEvent": {
+			"Cond1": 4005,
+			"EventType": 38,
+			"Num": 2
+		},
+		"HeroID": 4005,
+		"ID": 400518,
+		"UnlockDes": "VoiceUnlockStar2",
+		"VoiceDes": "VoiceDes.400518",
+		"VoiceName": "VoiceName.400518"
+	},
+	{
+		"Comment": "Laimont",
+		"FileName": "(HeroVoices_Laimont)Laimont_Dispatch_Work",
+		"HeroID": 4005,
+		"ID": 400519,
+		"VoiceDes": "VoiceDes.400519",
+		"VoiceName": "VoiceName.400519"
+	},
+	{
+		"Comment": "Laimont",
+		"FileName": "(HeroVoices_Laimont)Laimont_Dispatch_Battle",
+		"HeroID": 4005,
+		"ID": 400520,
+		"VoiceDes": "VoiceDes.400520",
+		"VoiceName": "VoiceName.400520"
+	},
+	{
+		"Comment": "Laimont",
+		"FileName": "(BattleVoice_Laimont)Laimont_Ultimate_Cast",
+		"HeroID": 4005,
+		"ID": 400521,
+		"VoiceDes": "VoiceDes.400521",
+		"VoiceName": "VoiceName.400521"
+	},
+	{
+		"Comment": "Laimont",
+		"FileName": "(BattleVoice_Laimont)Laimont_Combat_NearDeath",
+		"HeroID": 4005,
+		"ID": 400522,
+		"VoiceDes": "VoiceDes.400522",
+		"VoiceName": "VoiceName.400522"
+	},
+	{
+		"Comment": "Laimont",
+		"FileName": "(BattleVoice_Laimont)Laimont_Combat_Victory",
+		"HeroID": 4005,
+		"ID": 400523,
+		"VoiceDes": "VoiceDes.400523",
+		"VoiceName": "VoiceName.400523"
+	},
+	{
+		"Comment": "Laimont",
+		"FileName": "(HeroVoices_Laimont)Laimont_Birthday",
+		"HeroID": 4005,
+		"ID": 400524,
+		"VoiceDes": "VoiceDes.400524",
+		"VoiceName": "VoiceName.400524"
+	},
+	{
+		"Comment": "Joshua",
+		"FileName": "(HeroVoices_Joshua)Joshua_Encounter",
+		"HeroID": 4006,
+		"ID": 400601,
+		"VoiceDes": "VoiceDes.400601",
+		"VoiceName": "VoiceName.400601"
+	},
+	{
+		"Comment": "Joshua",
+		"FileName": "(HeroVoices_Joshua)Joshua_Greet_Day",
+		"HeroID": 4006,
+		"ID": 400602,
+		"VoiceDes": "VoiceDes.400602",
+		"VoiceName": "VoiceName.400602"
+	},
+	{
+		"Comment": "Joshua",
+		"FileName": "(HeroVoices_Joshua)Joshua_Greet_Night",
+		"HeroID": 4006,
+		"ID": 400603,
+		"VoiceDes": "VoiceDes.400603",
+		"VoiceName": "VoiceName.400603"
+	},
+	{
+		"Comment": "Joshua",
+		"FileName": "(HeroVoices_Joshua)Joshua_Greet_Midnight",
+		"HeroID": 4006,
+		"ID": 400604,
+		"VoiceDes": "VoiceDes.400604",
+		"VoiceName": "VoiceName.400604"
+	},
+	{
+		"Comment": "Joshua",
+		"FileName": "(HeroVoices_Joshua)Joshua_Profile_Interaction",
+		"HeroID": 4006,
+		"ID": 400605,
+		"VoiceDes": "VoiceDes.400605",
+		"VoiceName": "VoiceName.400605"
+	},
+	{
+		"Comment": "Joshua",
+		"FileName": "(HeroVoices_Joshua)Joshua_Chat_Interaction",
+		"HeroID": 4006,
+		"ID": 400606,
+		"VoiceDes": "VoiceDes.400606",
+		"VoiceName": "VoiceName.400606"
+	},
+	{
+		"Comment": "Joshua",
+		"FileName": "(HeroVoices_Joshua)Joshua_Gift_Interaction",
+		"HeroID": 4006,
+		"ID": 400607,
+		"VoiceDes": "VoiceDes.400607",
+		"VoiceName": "VoiceName.400607"
+	},
+	{
+		"Comment": "Joshua",
+		"FileName": "(HeroVoices_Joshua)Joshua_Gift_Thanks_01",
+		"HeroID": 4006,
+		"ID": 400608,
+		"VoiceDes": "VoiceDes.400608",
+		"VoiceName": "VoiceName.400608"
+	},
+	{
+		"Comment": "Joshua",
+		"FileName": "(HeroVoices_Joshua)Joshua_Gift_Thanks_02",
+		"HeroID": 4006,
+		"ID": 400609,
+		"VoiceDes": "VoiceDes.400609",
+		"VoiceName": "VoiceName.400609"
+	},
+	{
+		"Comment": "Joshua",
+		"FileName": "(HeroVoices_Joshua)Joshua_Gift_Thanks_03",
+		"HeroID": 4006,
+		"ID": 400610,
+		"VoiceDes": "VoiceDes.400610",
+		"VoiceName": "VoiceName.400610"
+	},
+	{
+		"Comment": "Joshua",
+		"FileName": "(HeroVoices_Joshua)Joshua_Affinity_Up_01",
+		"FinishEvent": {
+			"Cond1": 4006,
+			"EventType": 4,
+			"Num": 2
+		},
+		"HeroID": 4006,
+		"ID": 400611,
+		"UnlockDes": "VoiceUnlockHobbyLevel2",
+		"VoiceDes": "VoiceDes.400611",
+		"VoiceName": "VoiceName.400611"
+	},
+	{
+		"Comment": "Joshua",
+		"FileName": "(HeroVoices_Joshua)Joshua_Affinity_Up_02",
+		"FinishEvent": {
+			"Cond1": 4006,
+			"EventType": 4,
+			"Num": 3
+		},
+		"HeroID": 4006,
+		"ID": 400612,
+		"UnlockDes": "VoiceUnlockHobbyLevel3",
+		"VoiceDes": "VoiceDes.400612",
+		"VoiceName": "VoiceName.400612"
+	},
+	{
+		"Comment": "Joshua",
+		"FileName": "(HeroVoices_Joshua)Joshua_Affinity_Up_03",
+		"FinishEvent": {
+			"Cond1": 4006,
+			"EventType": 4,
+			"Num": 4
+		},
+		"HeroID": 4006,
+		"ID": 400613,
+		"UnlockDes": "VoiceUnlockHobbyLevel4",
+		"VoiceDes": "VoiceDes.400613",
+		"VoiceName": "VoiceName.400613"
+	},
+	{
+		"Comment": "Joshua",
+		"FileName": "(HeroVoices_Joshua)Joshua_Affinity_Up_04",
+		"FinishEvent": {
+			"Cond1": 4006,
+			"EventType": 4,
+			"Num": 5
+		},
+		"HeroID": 4006,
+		"ID": 400614,
+		"UnlockDes": "VoiceUnlockHobbyLevel5",
+		"VoiceDes": "VoiceDes.400614",
+		"VoiceName": "VoiceName.400614"
+	},
+	{
+		"Comment": "Joshua",
+		"FileName": "(HeroVoices_Joshua)Joshua_Affinity_Up_05",
+		"FinishEvent": {
+			"Cond1": 4006,
+			"EventType": 4,
+			"Num": 6
+		},
+		"HeroID": 4006,
+		"ID": 400615,
+		"UnlockDes": "VoiceUnlockHobbyLevel6",
+		"VoiceDes": "VoiceDes.400615",
+		"VoiceName": "VoiceName.400615"
+	},
+	{
+		"Comment": "Joshua",
+		"FileName": "(HeroVoices_Joshua)Joshua_Affinity_Up_06",
+		"FinishEvent": {
+			"Cond1": 4006,
+			"EventType": 4,
+			"Num": 7
+		},
+		"HeroID": 4006,
+		"ID": 400616,
+		"UnlockDes": "VoiceUnlockHobbyLevel7",
+		"VoiceDes": "VoiceDes.400616",
+		"VoiceName": "VoiceName.400616"
+	},
+	{
+		"Comment": "Joshua",
+		"FileName": "(HeroVoices_Joshua)Joshua_Ascend_01",
+		"FinishEvent": {
+			"Cond1": 4006,
+			"EventType": 38,
+			"Num": 1
+		},
+		"HeroID": 4006,
+		"ID": 400617,
+		"UnlockDes": "VoiceUnlockStar1",
+		"VoiceDes": "VoiceDes.400617",
+		"VoiceName": "VoiceName.400617"
+	},
+	{
+		"Comment": "Joshua",
+		"FileName": "(HeroVoices_Joshua)Joshua_Ascend_02",
+		"FinishEvent": {
+			"Cond1": 4006,
+			"EventType": 38,
+			"Num": 2
+		},
+		"HeroID": 4006,
+		"ID": 400618,
+		"UnlockDes": "VoiceUnlockStar2",
+		"VoiceDes": "VoiceDes.400618",
+		"VoiceName": "VoiceName.400618"
+	},
+	{
+		"Comment": "Joshua",
+		"FileName": "(HeroVoices_Joshua)Joshua_Dispatch_Work",
+		"HeroID": 4006,
+		"ID": 400619,
+		"VoiceDes": "VoiceDes.400619",
+		"VoiceName": "VoiceName.400619"
+	},
+	{
+		"Comment": "Joshua",
+		"FileName": "(HeroVoices_Joshua)Joshua_Dispatch_Battle",
+		"HeroID": 4006,
+		"ID": 400620,
+		"VoiceDes": "VoiceDes.400620",
+		"VoiceName": "VoiceName.400620"
+	},
+	{
+		"Comment": "Joshua",
+		"FileName": "(BattleVoice_Joshua)Joshua_Ultimate_Cast",
+		"HeroID": 4006,
+		"ID": 400621,
+		"VoiceDes": "VoiceDes.400621",
+		"VoiceName": "VoiceName.400621"
+	},
+	{
+		"Comment": "Joshua",
+		"FileName": "(BattleVoice_Joshua)Joshua_Combat_NearDeath",
+		"HeroID": 4006,
+		"ID": 400622,
+		"VoiceDes": "VoiceDes.400622",
+		"VoiceName": "VoiceName.400622"
+	},
+	{
+		"Comment": "Joshua",
+		"FileName": "(BattleVoice_Joshua)Joshua_Combat_Victory",
+		"HeroID": 4006,
+		"ID": 400623,
+		"VoiceDes": "VoiceDes.400623",
+		"VoiceName": "VoiceName.400623"
+	},
+	{
+		"Comment": "Joshua",
+		"FileName": "(HeroVoices_Joshua)Joshua_Birthday",
+		"HeroID": 4006,
+		"ID": 400624,
+		"VoiceDes": "VoiceDes.400624",
+		"VoiceName": "VoiceName.400624"
+	},
+	{
+		"Comment": "Zero",
+		"FileName": "(HeroVoices_Zero)Zero_Encounter",
+		"HeroID": 5001,
+		"ID": 500101,
+		"VoiceDes": "VoiceDes.500101",
+		"VoiceName": "VoiceName.500101"
+	},
+	{
+		"Comment": "Zero",
+		"FileName": "(HeroVoices_Zero)Zero_Greet_Day",
+		"HeroID": 5001,
+		"ID": 500102,
+		"VoiceDes": "VoiceDes.500102",
+		"VoiceName": "VoiceName.500102"
+	},
+	{
+		"Comment": "Zero",
+		"FileName": "(HeroVoices_Zero)Zero_Greet_Night",
+		"HeroID": 5001,
+		"ID": 500103,
+		"VoiceDes": "VoiceDes.500103",
+		"VoiceName": "VoiceName.500103"
+	},
+	{
+		"Comment": "Zero",
+		"FileName": "(HeroVoices_Zero)Zero_Greet_Midnight",
+		"HeroID": 5001,
+		"ID": 500104,
+		"VoiceDes": "VoiceDes.500104",
+		"VoiceName": "VoiceName.500104"
+	},
+	{
+		"Comment": "Zero",
+		"FileName": "(HeroVoices_Zero)Zero_Profile_Interaction",
+		"HeroID": 5001,
+		"ID": 500105,
+		"VoiceDes": "VoiceDes.500105",
+		"VoiceName": "VoiceName.500105"
+	},
+	{
+		"Comment": "Zero",
+		"FileName": "(HeroVoices_Zero)Zero_Chat_Interaction",
+		"HeroID": 5001,
+		"ID": 500106,
+		"VoiceDes": "VoiceDes.500106",
+		"VoiceName": "VoiceName.500106"
+	},
+	{
+		"Comment": "Zero",
+		"FileName": "(HeroVoices_Zero)Zero_Gift_Interaction",
+		"HeroID": 5001,
+		"ID": 500107,
+		"VoiceDes": "VoiceDes.500107",
+		"VoiceName": "VoiceName.500107"
+	},
+	{
+		"Comment": "Zero",
+		"FileName": "(HeroVoices_Zero)Zero_Gift_Thanks_01",
+		"HeroID": 5001,
+		"ID": 500108,
+		"VoiceDes": "VoiceDes.500108",
+		"VoiceName": "VoiceName.500108"
+	},
+	{
+		"Comment": "Zero",
+		"FileName": "(HeroVoices_Zero)Zero_Gift_Thanks_02",
+		"HeroID": 5001,
+		"ID": 500109,
+		"VoiceDes": "VoiceDes.500109",
+		"VoiceName": "VoiceName.500109"
+	},
+	{
+		"Comment": "Zero",
+		"FileName": "(HeroVoices_Zero)Zero_Gift_Thanks_03",
+		"HeroID": 5001,
+		"ID": 500110,
+		"VoiceDes": "VoiceDes.500110",
+		"VoiceName": "VoiceName.500110"
+	},
+	{
+		"Comment": "Zero",
+		"FileName": "(HeroVoices_Zero)Zero_Affinity_Up_01",
+		"FinishEvent": {
+			"Cond1": 5001,
+			"EventType": 4,
+			"Num": 2
+		},
+		"HeroID": 5001,
+		"ID": 500111,
+		"UnlockDes": "VoiceUnlockHobbyLevel2",
+		"VoiceDes": "VoiceDes.500111",
+		"VoiceName": "VoiceName.500111"
+	},
+	{
+		"Comment": "Zero",
+		"FileName": "(HeroVoices_Zero)Zero_Affinity_Up_02",
+		"FinishEvent": {
+			"Cond1": 5001,
+			"EventType": 4,
+			"Num": 3
+		},
+		"HeroID": 5001,
+		"ID": 500112,
+		"UnlockDes": "VoiceUnlockHobbyLevel3",
+		"VoiceDes": "VoiceDes.500112",
+		"VoiceName": "VoiceName.500112"
+	},
+	{
+		"Comment": "Zero",
+		"FileName": "(HeroVoices_Zero)Zero_Affinity_Up_03",
+		"FinishEvent": {
+			"Cond1": 5001,
+			"EventType": 4,
+			"Num": 4
+		},
+		"HeroID": 5001,
+		"ID": 500113,
+		"UnlockDes": "VoiceUnlockHobbyLevel4",
+		"VoiceDes": "VoiceDes.500113",
+		"VoiceName": "VoiceName.500113"
+	},
+	{
+		"Comment": "Zero",
+		"FileName": "(HeroVoices_Zero)Zero_Affinity_Up_04",
+		"FinishEvent": {
+			"Cond1": 5001,
+			"EventType": 4,
+			"Num": 5
+		},
+		"HeroID": 5001,
+		"ID": 500114,
+		"UnlockDes": "VoiceUnlockHobbyLevel5",
+		"VoiceDes": "VoiceDes.500114",
+		"VoiceName": "VoiceName.500114"
+	},
+	{
+		"Comment": "Zero",
+		"FileName": "(HeroVoices_Zero)Zero_Affinity_Up_05",
+		"FinishEvent": {
+			"Cond1": 5001,
+			"EventType": 4,
+			"Num": 6
+		},
+		"HeroID": 5001,
+		"ID": 500115,
+		"UnlockDes": "VoiceUnlockHobbyLevel6",
+		"VoiceDes": "VoiceDes.500115",
+		"VoiceName": "VoiceName.500115"
+	},
+	{
+		"Comment": "Zero",
+		"FileName": "(HeroVoices_Zero)Zero_Affinity_Up_06",
+		"FinishEvent": {
+			"Cond1": 5001,
+			"EventType": 4,
+			"Num": 7
+		},
+		"HeroID": 5001,
+		"ID": 500116,
+		"UnlockDes": "VoiceUnlockHobbyLevel7",
+		"VoiceDes": "VoiceDes.500116",
+		"VoiceName": "VoiceName.500116"
+	},
+	{
+		"Comment": "Zero",
+		"FileName": "(HeroVoices_Zero)Zero_Ascend_01",
+		"FinishEvent": {
+			"Cond1": 5001,
+			"EventType": 38,
+			"Num": 1
+		},
+		"HeroID": 5001,
+		"ID": 500117,
+		"UnlockDes": "VoiceUnlockStar1",
+		"VoiceDes": "VoiceDes.500117",
+		"VoiceName": "VoiceName.500117"
+	},
+	{
+		"Comment": "Zero",
+		"FileName": "(HeroVoices_Zero)Zero_Ascend_02",
+		"FinishEvent": {
+			"Cond1": 5001,
+			"EventType": 38,
+			"Num": 2
+		},
+		"HeroID": 5001,
+		"ID": 500118,
+		"UnlockDes": "VoiceUnlockStar2",
+		"VoiceDes": "VoiceDes.500118",
+		"VoiceName": "VoiceName.500118"
+	},
+	{
+		"Comment": "Zero",
+		"FileName": "(HeroVoices_Zero)Zero_Dispatch_Work",
+		"HeroID": 5001,
+		"ID": 500119,
+		"VoiceDes": "VoiceDes.500119",
+		"VoiceName": "VoiceName.500119"
+	},
+	{
+		"Comment": "Zero",
+		"FileName": "(HeroVoices_Zero)Zero_Dispatch_Battle",
+		"HeroID": 5001,
+		"ID": 500120,
+		"VoiceDes": "VoiceDes.500120",
+		"VoiceName": "VoiceName.500120"
+	},
+	{
+		"Comment": "Zero",
+		"FileName": "(BattleVoice_Zero)Zero_Ultimate_Cast",
+		"HeroID": 5001,
+		"ID": 500121,
+		"VoiceDes": "VoiceDes.500121",
+		"VoiceName": "VoiceName.500121"
+	},
+	{
+		"Comment": "Zero",
+		"FileName": "(BattleVoice_Zero)Zero_Combat_NearDeath",
+		"HeroID": 5001,
+		"ID": 500122,
+		"VoiceDes": "VoiceDes.500122",
+		"VoiceName": "VoiceName.500122"
+	},
+	{
+		"Comment": "Zero",
+		"FileName": "(BattleVoice_Zero)Zero_Combat_Victory",
+		"HeroID": 5001,
+		"ID": 500123,
+		"VoiceDes": "VoiceDes.500123",
+		"VoiceName": "VoiceName.500123"
+	},
+	{
+		"Comment": "Zero",
+		"FileName": "(HeroVoices_Zero)Zero_Birthday",
+		"HeroID": 5001,
+		"ID": 500124,
+		"VoiceDes": "VoiceDes.500124",
+		"VoiceName": "VoiceName.500124"
+	},
+	{
+		"Comment": "Fang",
+		"FileName": "(HeroVoices_Fang)Fang_Encounter",
+		"HeroID": 5002,
+		"ID": 500201,
+		"VoiceDes": "VoiceDes.500201",
+		"VoiceName": "VoiceName.500201"
+	},
+	{
+		"Comment": "Fang",
+		"FileName": "(HeroVoices_Fang)Fang_Greet_Day",
+		"HeroID": 5002,
+		"ID": 500202,
+		"VoiceDes": "VoiceDes.500202",
+		"VoiceName": "VoiceName.500202"
+	},
+	{
+		"Comment": "Fang",
+		"FileName": "(HeroVoices_Fang)Fang_Greet_Night",
+		"HeroID": 5002,
+		"ID": 500203,
+		"VoiceDes": "VoiceDes.500203",
+		"VoiceName": "VoiceName.500203"
+	},
+	{
+		"Comment": "Fang",
+		"FileName": "(HeroVoices_Fang)Fang_Greet_Midnight",
+		"HeroID": 5002,
+		"ID": 500204,
+		"VoiceDes": "VoiceDes.500204",
+		"VoiceName": "VoiceName.500204"
+	},
+	{
+		"Comment": "Fang",
+		"FileName": "(HeroVoices_Fang)Fang_Profile_Interaction",
+		"HeroID": 5002,
+		"ID": 500205,
+		"VoiceDes": "VoiceDes.500205",
+		"VoiceName": "VoiceName.500205"
+	},
+	{
+		"Comment": "Fang",
+		"FileName": "(HeroVoices_Fang)Fang_Chat_Interaction",
+		"HeroID": 5002,
+		"ID": 500206,
+		"VoiceDes": "VoiceDes.500206",
+		"VoiceName": "VoiceName.500206"
+	},
+	{
+		"Comment": "Fang",
+		"FileName": "(HeroVoices_Fang)Fang_Gift_Interaction",
+		"HeroID": 5002,
+		"ID": 500207,
+		"VoiceDes": "VoiceDes.500207",
+		"VoiceName": "VoiceName.500207"
+	},
+	{
+		"Comment": "Fang",
+		"FileName": "(HeroVoices_Fang)Fang_Gift_Thanks_01",
+		"HeroID": 5002,
+		"ID": 500208,
+		"VoiceDes": "VoiceDes.500208",
+		"VoiceName": "VoiceName.500208"
+	},
+	{
+		"Comment": "Fang",
+		"FileName": "(HeroVoices_Fang)Fang_Gift_Thanks_02",
+		"HeroID": 5002,
+		"ID": 500209,
+		"VoiceDes": "VoiceDes.500209",
+		"VoiceName": "VoiceName.500209"
+	},
+	{
+		"Comment": "Fang",
+		"FileName": "(HeroVoices_Fang)Fang_Gift_Thanks_03",
+		"HeroID": 5002,
+		"ID": 500210,
+		"VoiceDes": "VoiceDes.500210",
+		"VoiceName": "VoiceName.500210"
+	},
+	{
+		"Comment": "Fang",
+		"FileName": "(HeroVoices_Fang)Fang_Affinity_Up_01",
+		"FinishEvent": {
+			"Cond1": 5002,
+			"EventType": 4,
+			"Num": 2
+		},
+		"HeroID": 5002,
+		"ID": 500211,
+		"UnlockDes": "VoiceUnlockHobbyLevel2",
+		"VoiceDes": "VoiceDes.500211",
+		"VoiceName": "VoiceName.500211"
+	},
+	{
+		"Comment": "Fang",
+		"FileName": "(HeroVoices_Fang)Fang_Affinity_Up_02",
+		"FinishEvent": {
+			"Cond1": 5002,
+			"EventType": 4,
+			"Num": 3
+		},
+		"HeroID": 5002,
+		"ID": 500212,
+		"UnlockDes": "VoiceUnlockHobbyLevel3",
+		"VoiceDes": "VoiceDes.500212",
+		"VoiceName": "VoiceName.500212"
+	},
+	{
+		"Comment": "Fang",
+		"FileName": "(HeroVoices_Fang)Fang_Affinity_Up_03",
+		"FinishEvent": {
+			"Cond1": 5002,
+			"EventType": 4,
+			"Num": 4
+		},
+		"HeroID": 5002,
+		"ID": 500213,
+		"UnlockDes": "VoiceUnlockHobbyLevel4",
+		"VoiceDes": "VoiceDes.500213",
+		"VoiceName": "VoiceName.500213"
+	},
+	{
+		"Comment": "Fang",
+		"FileName": "(HeroVoices_Fang)Fang_Affinity_Up_04",
+		"FinishEvent": {
+			"Cond1": 5002,
+			"EventType": 4,
+			"Num": 5
+		},
+		"HeroID": 5002,
+		"ID": 500214,
+		"UnlockDes": "VoiceUnlockHobbyLevel5",
+		"VoiceDes": "VoiceDes.500214",
+		"VoiceName": "VoiceName.500214"
+	},
+	{
+		"Comment": "Fang",
+		"FileName": "(HeroVoices_Fang)Fang_Affinity_Up_05",
+		"FinishEvent": {
+			"Cond1": 5002,
+			"EventType": 4,
+			"Num": 6
+		},
+		"HeroID": 5002,
+		"ID": 500215,
+		"UnlockDes": "VoiceUnlockHobbyLevel6",
+		"VoiceDes": "VoiceDes.500215",
+		"VoiceName": "VoiceName.500215"
+	},
+	{
+		"Comment": "Fang",
+		"FileName": "(HeroVoices_Fang)Fang_Affinity_Up_06",
+		"FinishEvent": {
+			"Cond1": 5002,
+			"EventType": 4,
+			"Num": 7
+		},
+		"HeroID": 5002,
+		"ID": 500216,
+		"UnlockDes": "VoiceUnlockHobbyLevel7",
+		"VoiceDes": "VoiceDes.500216",
+		"VoiceName": "VoiceName.500216"
+	},
+	{
+		"Comment": "Fang",
+		"FileName": "(HeroVoices_Fang)Fang_Ascend_01",
+		"FinishEvent": {
+			"Cond1": 5002,
+			"EventType": 38,
+			"Num": 1
+		},
+		"HeroID": 5002,
+		"ID": 500217,
+		"UnlockDes": "VoiceUnlockStar1",
+		"VoiceDes": "VoiceDes.500217",
+		"VoiceName": "VoiceName.500217"
+	},
+	{
+		"Comment": "Fang",
+		"FileName": "(HeroVoices_Fang)Fang_Ascend_02",
+		"FinishEvent": {
+			"Cond1": 5002,
+			"EventType": 38,
+			"Num": 2
+		},
+		"HeroID": 5002,
+		"ID": 500218,
+		"UnlockDes": "VoiceUnlockStar2",
+		"VoiceDes": "VoiceDes.500218",
+		"VoiceName": "VoiceName.500218"
+	},
+	{
+		"Comment": "Fang",
+		"FileName": "(HeroVoices_Fang)Fang_Dispatch_Work",
+		"HeroID": 5002,
+		"ID": 500219,
+		"VoiceDes": "VoiceDes.500219",
+		"VoiceName": "VoiceName.500219"
+	},
+	{
+		"Comment": "Fang",
+		"FileName": "(HeroVoices_Fang)Fang_Dispatch_Battle",
+		"HeroID": 5002,
+		"ID": 500220,
+		"VoiceDes": "VoiceDes.500220",
+		"VoiceName": "VoiceName.500220"
+	},
+	{
+		"Comment": "Fang",
+		"FileName": "(BattleVoice_Fang)Fang_Ultimate_Cast",
+		"HeroID": 5002,
+		"ID": 500221,
+		"VoiceDes": "VoiceDes.500221",
+		"VoiceName": "VoiceName.500221"
+	},
+	{
+		"Comment": "Fang",
+		"FileName": "(BattleVoice_Fang)Fang_Combat_NearDeath",
+		"HeroID": 5002,
+		"ID": 500222,
+		"VoiceDes": "VoiceDes.500222",
+		"VoiceName": "VoiceName.500222"
+	},
+	{
+		"Comment": "Fang",
+		"FileName": "(BattleVoice_Fang)Fang_Combat_Victory",
+		"HeroID": 5002,
+		"ID": 500223,
+		"VoiceDes": "VoiceDes.500223",
+		"VoiceName": "VoiceName.500223"
+	},
+	{
+		"Comment": "Fang",
+		"FileName": "(HeroVoices_Fang)Fang_Birthday",
+		"HeroID": 5002,
+		"ID": 500224,
+		"VoiceDes": "VoiceDes.500224",
+		"VoiceName": "VoiceName.500224"
+	},
+	{
+		"Comment": "Sacador",
+		"FileName": "(HeroVoices_Sacador)Sacador_Encounter",
+		"HeroID": 5003,
+		"ID": 500301,
+		"VoiceDes": "VoiceDes.500301",
+		"VoiceName": "VoiceName.500301"
+	},
+	{
+		"Comment": "Sacador",
+		"FileName": "(HeroVoices_Sacador)Sacador_Greet_Day",
+		"HeroID": 5003,
+		"ID": 500302,
+		"VoiceDes": "VoiceDes.500302",
+		"VoiceName": "VoiceName.500302"
+	},
+	{
+		"Comment": "Sacador",
+		"FileName": "(HeroVoices_Sacador)Sacador_Greet_Night",
+		"HeroID": 5003,
+		"ID": 500303,
+		"VoiceDes": "VoiceDes.500303",
+		"VoiceName": "VoiceName.500303"
+	},
+	{
+		"Comment": "Sacador",
+		"FileName": "(HeroVoices_Sacador)Sacador_Greet_Midnight",
+		"HeroID": 5003,
+		"ID": 500304,
+		"VoiceDes": "VoiceDes.500304",
+		"VoiceName": "VoiceName.500304"
+	},
+	{
+		"Comment": "Sacador",
+		"FileName": "(HeroVoices_Sacador)Sacador_Profile_Interaction",
+		"HeroID": 5003,
+		"ID": 500305,
+		"VoiceDes": "VoiceDes.500305",
+		"VoiceName": "VoiceName.500305"
+	},
+	{
+		"Comment": "Sacador",
+		"FileName": "(HeroVoices_Sacador)Sacador_Chat_Interaction",
+		"HeroID": 5003,
+		"ID": 500306,
+		"VoiceDes": "VoiceDes.500306",
+		"VoiceName": "VoiceName.500306"
+	},
+	{
+		"Comment": "Sacador",
+		"FileName": "(HeroVoices_Sacador)Sacador_Gift_Interaction",
+		"HeroID": 5003,
+		"ID": 500307,
+		"VoiceDes": "VoiceDes.500307",
+		"VoiceName": "VoiceName.500307"
+	},
+	{
+		"Comment": "Sacador",
+		"FileName": "(HeroVoices_Sacador)Sacador_Gift_Thanks_01",
+		"HeroID": 5003,
+		"ID": 500308,
+		"VoiceDes": "VoiceDes.500308",
+		"VoiceName": "VoiceName.500308"
+	},
+	{
+		"Comment": "Sacador",
+		"FileName": "(HeroVoices_Sacador)Sacador_Gift_Thanks_02",
+		"HeroID": 5003,
+		"ID": 500309,
+		"VoiceDes": "VoiceDes.500309",
+		"VoiceName": "VoiceName.500309"
+	},
+	{
+		"Comment": "Sacador",
+		"FileName": "(HeroVoices_Sacador)Sacador_Gift_Thanks_03",
+		"HeroID": 5003,
+		"ID": 500310,
+		"VoiceDes": "VoiceDes.500310",
+		"VoiceName": "VoiceName.500310"
+	},
+	{
+		"Comment": "Sacador",
+		"FileName": "(HeroVoices_Sacador)Sacador_Affinity_Up_01",
+		"FinishEvent": {
+			"Cond1": 5003,
+			"EventType": 4,
+			"Num": 2
+		},
+		"HeroID": 5003,
+		"ID": 500311,
+		"UnlockDes": "VoiceUnlockHobbyLevel2",
+		"VoiceDes": "VoiceDes.500311",
+		"VoiceName": "VoiceName.500311"
+	},
+	{
+		"Comment": "Sacador",
+		"FileName": "(HeroVoices_Sacador)Sacador_Affinity_Up_02",
+		"FinishEvent": {
+			"Cond1": 5003,
+			"EventType": 4,
+			"Num": 3
+		},
+		"HeroID": 5003,
+		"ID": 500312,
+		"UnlockDes": "VoiceUnlockHobbyLevel3",
+		"VoiceDes": "VoiceDes.500312",
+		"VoiceName": "VoiceName.500312"
+	},
+	{
+		"Comment": "Sacador",
+		"FileName": "(HeroVoices_Sacador)Sacador_Affinity_Up_03",
+		"FinishEvent": {
+			"Cond1": 5003,
+			"EventType": 4,
+			"Num": 4
+		},
+		"HeroID": 5003,
+		"ID": 500313,
+		"UnlockDes": "VoiceUnlockHobbyLevel4",
+		"VoiceDes": "VoiceDes.500313",
+		"VoiceName": "VoiceName.500313"
+	},
+	{
+		"Comment": "Sacador",
+		"FileName": "(HeroVoices_Sacador)Sacador_Affinity_Up_04",
+		"FinishEvent": {
+			"Cond1": 5003,
+			"EventType": 4,
+			"Num": 5
+		},
+		"HeroID": 5003,
+		"ID": 500314,
+		"UnlockDes": "VoiceUnlockHobbyLevel5",
+		"VoiceDes": "VoiceDes.500314",
+		"VoiceName": "VoiceName.500314"
+	},
+	{
+		"Comment": "Sacador",
+		"FileName": "(HeroVoices_Sacador)Sacador_Affinity_Up_05",
+		"FinishEvent": {
+			"Cond1": 5003,
+			"EventType": 4,
+			"Num": 6
+		},
+		"HeroID": 5003,
+		"ID": 500315,
+		"UnlockDes": "VoiceUnlockHobbyLevel6",
+		"VoiceDes": "VoiceDes.500315",
+		"VoiceName": "VoiceName.500315"
+	},
+	{
+		"Comment": "Sacador",
+		"FileName": "(HeroVoices_Sacador)Sacador_Affinity_Up_06",
+		"FinishEvent": {
+			"Cond1": 5003,
+			"EventType": 4,
+			"Num": 7
+		},
+		"HeroID": 5003,
+		"ID": 500316,
+		"UnlockDes": "VoiceUnlockHobbyLevel7",
+		"VoiceDes": "VoiceDes.500316",
+		"VoiceName": "VoiceName.500316"
+	},
+	{
+		"Comment": "Sacador",
+		"FileName": "(HeroVoices_Sacador)Sacador_Ascend_01",
+		"FinishEvent": {
+			"Cond1": 5003,
+			"EventType": 38,
+			"Num": 1
+		},
+		"HeroID": 5003,
+		"ID": 500317,
+		"UnlockDes": "VoiceUnlockStar1",
+		"VoiceDes": "VoiceDes.500317",
+		"VoiceName": "VoiceName.500317"
+	},
+	{
+		"Comment": "Sacador",
+		"FileName": "(HeroVoices_Sacador)Sacador_Ascend_02",
+		"FinishEvent": {
+			"Cond1": 5003,
+			"EventType": 38,
+			"Num": 2
+		},
+		"HeroID": 5003,
+		"ID": 500318,
+		"UnlockDes": "VoiceUnlockStar2",
+		"VoiceDes": "VoiceDes.500318",
+		"VoiceName": "VoiceName.500318"
+	},
+	{
+		"Comment": "Sacador",
+		"FileName": "(HeroVoices_Sacador)Sacador_Dispatch_Work",
+		"HeroID": 5003,
+		"ID": 500319,
+		"VoiceDes": "VoiceDes.500319",
+		"VoiceName": "VoiceName.500319"
+	},
+	{
+		"Comment": "Sacador",
+		"FileName": "(HeroVoices_Sacador)Sacador_Dispatch_Battle",
+		"HeroID": 5003,
+		"ID": 500320,
+		"VoiceDes": "VoiceDes.500320",
+		"VoiceName": "VoiceName.500320"
+	},
+	{
+		"Comment": "Sacador",
+		"FileName": "(BattleVoice_Sacador)Sacador_Ultimate_Cast",
+		"HeroID": 5003,
+		"ID": 500321,
+		"VoiceDes": "VoiceDes.500321",
+		"VoiceName": "VoiceName.500321"
+	},
+	{
+		"Comment": "Sacador",
+		"FileName": "(BattleVoice_Sacador)Sacador_Combat_NearDeath",
+		"HeroID": 5003,
+		"ID": 500322,
+		"VoiceDes": "VoiceDes.500322",
+		"VoiceName": "VoiceName.500322"
+	},
+	{
+		"Comment": "Sacador",
+		"FileName": "(BattleVoice_Sacador)Sacador_Combat_Victory",
+		"HeroID": 5003,
+		"ID": 500323,
+		"VoiceDes": "VoiceDes.500323",
+		"VoiceName": "VoiceName.500323"
+	},
+	{
+		"Comment": "Sacador",
+		"FileName": "(HeroVoices_Sacador)Sacador_Birthday",
+		"HeroID": 5003,
+		"ID": 500324,
+		"VoiceDes": "VoiceDes.500324",
+		"VoiceName": "VoiceName.500324"
+	},
+	{
+		"Comment": "Severin",
+		"FileName": "(HeroVoices_Severin)Severin_Encounter",
+		"HeroID": 5004,
+		"ID": 500401,
+		"VoiceDes": "VoiceDes.500401",
+		"VoiceName": "VoiceName.500401"
+	},
+	{
+		"Comment": "Severin",
+		"FileName": "(HeroVoices_Severin)Severin_Greet_Day",
+		"HeroID": 5004,
+		"ID": 500402,
+		"VoiceDes": "VoiceDes.500402",
+		"VoiceName": "VoiceName.500402"
+	},
+	{
+		"Comment": "Severin",
+		"FileName": "(HeroVoices_Severin)Severin_Greet_Night",
+		"HeroID": 5004,
+		"ID": 500403,
+		"VoiceDes": "VoiceDes.500403",
+		"VoiceName": "VoiceName.500403"
+	},
+	{
+		"Comment": "Severin",
+		"FileName": "(HeroVoices_Severin)Severin_Greet_Midnight",
+		"HeroID": 5004,
+		"ID": 500404,
+		"VoiceDes": "VoiceDes.500404",
+		"VoiceName": "VoiceName.500404"
+	},
+	{
+		"Comment": "Severin",
+		"FileName": "(HeroVoices_Severin)Severin_Profile_Interaction",
+		"HeroID": 5004,
+		"ID": 500405,
+		"VoiceDes": "VoiceDes.500405",
+		"VoiceName": "VoiceName.500405"
+	},
+	{
+		"Comment": "Severin",
+		"FileName": "(HeroVoices_Severin)Severin_Chat_Interaction",
+		"HeroID": 5004,
+		"ID": 500406,
+		"VoiceDes": "VoiceDes.500406",
+		"VoiceName": "VoiceName.500406"
+	},
+	{
+		"Comment": "Severin",
+		"FileName": "(HeroVoices_Severin)Severin_Gift_Interaction",
+		"HeroID": 5004,
+		"ID": 500407,
+		"VoiceDes": "VoiceDes.500407",
+		"VoiceName": "VoiceName.500407"
+	},
+	{
+		"Comment": "Severin",
+		"FileName": "(HeroVoices_Severin)Severin_Gift_Thanks_01",
+		"HeroID": 5004,
+		"ID": 500408,
+		"VoiceDes": "VoiceDes.500408",
+		"VoiceName": "VoiceName.500408"
+	},
+	{
+		"Comment": "Severin",
+		"FileName": "(HeroVoices_Severin)Severin_Gift_Thanks_02",
+		"HeroID": 5004,
+		"ID": 500409,
+		"VoiceDes": "VoiceDes.500409",
+		"VoiceName": "VoiceName.500409"
+	},
+	{
+		"Comment": "Severin",
+		"FileName": "(HeroVoices_Severin)Severin_Gift_Thanks_03",
+		"HeroID": 5004,
+		"ID": 500410,
+		"VoiceDes": "VoiceDes.500410",
+		"VoiceName": "VoiceName.500410"
+	},
+	{
+		"Comment": "Severin",
+		"FileName": "(HeroVoices_Severin)Severin_Affinity_Up_01",
+		"FinishEvent": {
+			"Cond1": 5004,
+			"EventType": 4,
+			"Num": 2
+		},
+		"HeroID": 5004,
+		"ID": 500411,
+		"UnlockDes": "VoiceUnlockHobbyLevel2",
+		"VoiceDes": "VoiceDes.500411",
+		"VoiceName": "VoiceName.500411"
+	},
+	{
+		"Comment": "Severin",
+		"FileName": "(HeroVoices_Severin)Severin_Affinity_Up_02",
+		"FinishEvent": {
+			"Cond1": 5004,
+			"EventType": 4,
+			"Num": 3
+		},
+		"HeroID": 5004,
+		"ID": 500412,
+		"UnlockDes": "VoiceUnlockHobbyLevel3",
+		"VoiceDes": "VoiceDes.500412",
+		"VoiceName": "VoiceName.500412"
+	},
+	{
+		"Comment": "Severin",
+		"FileName": "(HeroVoices_Severin)Severin_Affinity_Up_03",
+		"FinishEvent": {
+			"Cond1": 5004,
+			"EventType": 4,
+			"Num": 4
+		},
+		"HeroID": 5004,
+		"ID": 500413,
+		"UnlockDes": "VoiceUnlockHobbyLevel4",
+		"VoiceDes": "VoiceDes.500413",
+		"VoiceName": "VoiceName.500413"
+	},
+	{
+		"Comment": "Severin",
+		"FileName": "(HeroVoices_Severin)Severin_Affinity_Up_04",
+		"FinishEvent": {
+			"Cond1": 5004,
+			"EventType": 4,
+			"Num": 5
+		},
+		"HeroID": 5004,
+		"ID": 500414,
+		"UnlockDes": "VoiceUnlockHobbyLevel5",
+		"VoiceDes": "VoiceDes.500414",
+		"VoiceName": "VoiceName.500414"
+	},
+	{
+		"Comment": "Severin",
+		"FileName": "(HeroVoices_Severin)Severin_Affinity_Up_05",
+		"FinishEvent": {
+			"Cond1": 5004,
+			"EventType": 4,
+			"Num": 6
+		},
+		"HeroID": 5004,
+		"ID": 500415,
+		"UnlockDes": "VoiceUnlockHobbyLevel6",
+		"VoiceDes": "VoiceDes.500415",
+		"VoiceName": "VoiceName.500415"
+	},
+	{
+		"Comment": "Severin",
+		"FileName": "(HeroVoices_Severin)Severin_Affinity_Up_06",
+		"FinishEvent": {
+			"Cond1": 5004,
+			"EventType": 4,
+			"Num": 7
+		},
+		"HeroID": 5004,
+		"ID": 500416,
+		"UnlockDes": "VoiceUnlockHobbyLevel7",
+		"VoiceDes": "VoiceDes.500416",
+		"VoiceName": "VoiceName.500416"
+	},
+	{
+		"Comment": "Severin",
+		"FileName": "(HeroVoices_Severin)Severin_Ascend_01",
+		"FinishEvent": {
+			"Cond1": 5004,
+			"EventType": 38,
+			"Num": 1
+		},
+		"HeroID": 5004,
+		"ID": 500417,
+		"UnlockDes": "VoiceUnlockStar1",
+		"VoiceDes": "VoiceDes.500417",
+		"VoiceName": "VoiceName.500417"
+	},
+	{
+		"Comment": "Severin",
+		"FileName": "(HeroVoices_Severin)Severin_Ascend_02",
+		"FinishEvent": {
+			"Cond1": 5004,
+			"EventType": 38,
+			"Num": 2
+		},
+		"HeroID": 5004,
+		"ID": 500418,
+		"UnlockDes": "VoiceUnlockStar2",
+		"VoiceDes": "VoiceDes.500418",
+		"VoiceName": "VoiceName.500418"
+	},
+	{
+		"Comment": "Severin",
+		"FileName": "(HeroVoices_Severin)Severin_Dispatch_Work",
+		"HeroID": 5004,
+		"ID": 500419,
+		"VoiceDes": "VoiceDes.500419",
+		"VoiceName": "VoiceName.500419"
+	},
+	{
+		"Comment": "Severin",
+		"FileName": "(HeroVoices_Severin)Severin_Dispatch_Battle",
+		"HeroID": 5004,
+		"ID": 500420,
+		"VoiceDes": "VoiceDes.500420",
+		"VoiceName": "VoiceName.500420"
+	},
+	{
+		"Comment": "Severin",
+		"FileName": "(BattleVoice_Severin)Severin_Ultimate_Cast",
+		"HeroID": 5004,
+		"ID": 500421,
+		"VoiceDes": "VoiceDes.500421",
+		"VoiceName": "VoiceName.500421"
+	},
+	{
+		"Comment": "Severin",
+		"FileName": "(BattleVoice_Severin)Severin_Combat_NearDeath",
+		"HeroID": 5004,
+		"ID": 500422,
+		"VoiceDes": "VoiceDes.500422",
+		"VoiceName": "VoiceName.500422"
+	},
+	{
+		"Comment": "Severin",
+		"FileName": "(BattleVoice_Severin)Severin_Combat_Victory",
+		"HeroID": 5004,
+		"ID": 500423,
+		"VoiceDes": "VoiceDes.500423",
+		"VoiceName": "VoiceName.500423"
+	},
+	{
+		"Comment": "Severin",
+		"FileName": "(HeroVoices_Severin)Severin_Birthday",
+		"HeroID": 5004,
+		"ID": 500424,
+		"VoiceDes": "VoiceDes.500424",
+		"VoiceName": "VoiceName.500424"
+	},
+	{
+		"Comment": "Scorpion",
+		"FileName": "(HeroVoices_Scorpion)Scorpion_Encounter",
+		"HeroID": 5005,
+		"ID": 500501,
+		"VoiceDes": "VoiceDes.500501",
+		"VoiceName": "VoiceName.500501"
+	},
+	{
+		"Comment": "Scorpion",
+		"FileName": "(HeroVoices_Scorpion)Scorpion_Greet_Day",
+		"HeroID": 5005,
+		"ID": 500502,
+		"VoiceDes": "VoiceDes.500502",
+		"VoiceName": "VoiceName.500502"
+	},
+	{
+		"Comment": "Scorpion",
+		"FileName": "(HeroVoices_Scorpion)Scorpion_Greet_Night",
+		"HeroID": 5005,
+		"ID": 500503,
+		"VoiceDes": "VoiceDes.500503",
+		"VoiceName": "VoiceName.500503"
+	},
+	{
+		"Comment": "Scorpion",
+		"FileName": "(HeroVoices_Scorpion)Scorpion_Greet_Midnight",
+		"HeroID": 5005,
+		"ID": 500504,
+		"VoiceDes": "VoiceDes.500504",
+		"VoiceName": "VoiceName.500504"
+	},
+	{
+		"Comment": "Scorpion",
+		"FileName": "(HeroVoices_Scorpion)Scorpion_Profile_Interaction",
+		"HeroID": 5005,
+		"ID": 500505,
+		"VoiceDes": "VoiceDes.500505",
+		"VoiceName": "VoiceName.500505"
+	},
+	{
+		"Comment": "Scorpion",
+		"FileName": "(HeroVoices_Scorpion)Scorpion_Chat_Interaction",
+		"HeroID": 5005,
+		"ID": 500506,
+		"VoiceDes": "VoiceDes.500506",
+		"VoiceName": "VoiceName.500506"
+	},
+	{
+		"Comment": "Scorpion",
+		"FileName": "(HeroVoices_Scorpion)Scorpion_Gift_Interaction",
+		"HeroID": 5005,
+		"ID": 500507,
+		"VoiceDes": "VoiceDes.500507",
+		"VoiceName": "VoiceName.500507"
+	},
+	{
+		"Comment": "Scorpion",
+		"FileName": "(HeroVoices_Scorpion)Scorpion_Gift_Thanks_01",
+		"HeroID": 5005,
+		"ID": 500508,
+		"VoiceDes": "VoiceDes.500508",
+		"VoiceName": "VoiceName.500508"
+	},
+	{
+		"Comment": "Scorpion",
+		"FileName": "(HeroVoices_Scorpion)Scorpion_Gift_Thanks_02",
+		"HeroID": 5005,
+		"ID": 500509,
+		"VoiceDes": "VoiceDes.500509",
+		"VoiceName": "VoiceName.500509"
+	},
+	{
+		"Comment": "Scorpion",
+		"FileName": "(HeroVoices_Scorpion)Scorpion_Gift_Thanks_03",
+		"HeroID": 5005,
+		"ID": 500510,
+		"VoiceDes": "VoiceDes.500510",
+		"VoiceName": "VoiceName.500510"
+	},
+	{
+		"Comment": "Scorpion",
+		"FileName": "(HeroVoices_Scorpion)Scorpion_Affinity_Up_01",
+		"FinishEvent": {
+			"Cond1": 5005,
+			"EventType": 4,
+			"Num": 2
+		},
+		"HeroID": 5005,
+		"ID": 500511,
+		"UnlockDes": "VoiceUnlockHobbyLevel2",
+		"VoiceDes": "VoiceDes.500511",
+		"VoiceName": "VoiceName.500511"
+	},
+	{
+		"Comment": "Scorpion",
+		"FileName": "(HeroVoices_Scorpion)Scorpion_Affinity_Up_02",
+		"FinishEvent": {
+			"Cond1": 5005,
+			"EventType": 4,
+			"Num": 3
+		},
+		"HeroID": 5005,
+		"ID": 500512,
+		"UnlockDes": "VoiceUnlockHobbyLevel3",
+		"VoiceDes": "VoiceDes.500512",
+		"VoiceName": "VoiceName.500512"
+	},
+	{
+		"Comment": "Scorpion",
+		"FileName": "(HeroVoices_Scorpion)Scorpion_Affinity_Up_03",
+		"FinishEvent": {
+			"Cond1": 5005,
+			"EventType": 4,
+			"Num": 4
+		},
+		"HeroID": 5005,
+		"ID": 500513,
+		"UnlockDes": "VoiceUnlockHobbyLevel4",
+		"VoiceDes": "VoiceDes.500513",
+		"VoiceName": "VoiceName.500513"
+	},
+	{
+		"Comment": "Scorpion",
+		"FileName": "(HeroVoices_Scorpion)Scorpion_Affinity_Up_04",
+		"FinishEvent": {
+			"Cond1": 5005,
+			"EventType": 4,
+			"Num": 5
+		},
+		"HeroID": 5005,
+		"ID": 500514,
+		"UnlockDes": "VoiceUnlockHobbyLevel5",
+		"VoiceDes": "VoiceDes.500514",
+		"VoiceName": "VoiceName.500514"
+	},
+	{
+		"Comment": "Scorpion",
+		"FileName": "(HeroVoices_Scorpion)Scorpion_Affinity_Up_05",
+		"FinishEvent": {
+			"Cond1": 5005,
+			"EventType": 4,
+			"Num": 6
+		},
+		"HeroID": 5005,
+		"ID": 500515,
+		"UnlockDes": "VoiceUnlockHobbyLevel6",
+		"VoiceDes": "VoiceDes.500515",
+		"VoiceName": "VoiceName.500515"
+	},
+	{
+		"Comment": "Scorpion",
+		"FileName": "(HeroVoices_Scorpion)Scorpion_Affinity_Up_06",
+		"FinishEvent": {
+			"Cond1": 5005,
+			"EventType": 4,
+			"Num": 7
+		},
+		"HeroID": 5005,
+		"ID": 500516,
+		"UnlockDes": "VoiceUnlockHobbyLevel7",
+		"VoiceDes": "VoiceDes.500516",
+		"VoiceName": "VoiceName.500516"
+	},
+	{
+		"Comment": "Scorpion",
+		"FileName": "(HeroVoices_Scorpion)Scorpion_Ascend_01",
+		"FinishEvent": {
+			"Cond1": 5005,
+			"EventType": 38,
+			"Num": 1
+		},
+		"HeroID": 5005,
+		"ID": 500517,
+		"UnlockDes": "VoiceUnlockStar1",
+		"VoiceDes": "VoiceDes.500517",
+		"VoiceName": "VoiceName.500517"
+	},
+	{
+		"Comment": "Scorpion",
+		"FileName": "(HeroVoices_Scorpion)Scorpion_Ascend_02",
+		"FinishEvent": {
+			"Cond1": 5005,
+			"EventType": 38,
+			"Num": 2
+		},
+		"HeroID": 5005,
+		"ID": 500518,
+		"UnlockDes": "VoiceUnlockStar2",
+		"VoiceDes": "VoiceDes.500518",
+		"VoiceName": "VoiceName.500518"
+	},
+	{
+		"Comment": "Scorpion",
+		"FileName": "(HeroVoices_Scorpion)Scorpion_Dispatch_Work",
+		"HeroID": 5005,
+		"ID": 500519,
+		"VoiceDes": "VoiceDes.500519",
+		"VoiceName": "VoiceName.500519"
+	},
+	{
+		"Comment": "Scorpion",
+		"FileName": "(HeroVoices_Scorpion)Scorpion_Dispatch_Battle",
+		"HeroID": 5005,
+		"ID": 500520,
+		"VoiceDes": "VoiceDes.500520",
+		"VoiceName": "VoiceName.500520"
+	},
+	{
+		"Comment": "Scorpion",
+		"FileName": "(BattleVoice_Scorpion)Scorpion_Ultimate_Cast",
+		"HeroID": 5005,
+		"ID": 500521,
+		"VoiceDes": "VoiceDes.500521",
+		"VoiceName": "VoiceName.500521"
+	},
+	{
+		"Comment": "Scorpion",
+		"FileName": "(BattleVoice_Scorpion)Scorpion_Combat_NearDeath",
+		"HeroID": 5005,
+		"ID": 500522,
+		"VoiceDes": "VoiceDes.500522",
+		"VoiceName": "VoiceName.500522"
+	},
+	{
+		"Comment": "Scorpion",
+		"FileName": "(BattleVoice_Scorpion)Scorpion_Combat_Victory",
+		"HeroID": 5005,
+		"ID": 500523,
+		"VoiceDes": "VoiceDes.500523",
+		"VoiceName": "VoiceName.500523"
+	},
+	{
+		"Comment": "Scorpion",
+		"FileName": "(HeroVoices_Scorpion)Scorpion_Birthday",
+		"HeroID": 5005,
+		"ID": 500524,
+		"VoiceDes": "VoiceDes.500524",
+		"VoiceName": "VoiceName.500524"
+	},
+	{
+		"Comment": "AXE",
+		"FileName": "(HeroVoices_AXE)AXE_Encounter",
+		"HeroID": 5006,
+		"ID": 500601,
+		"VoiceDes": "VoiceDes.500601",
+		"VoiceName": "VoiceName.500601"
+	},
+	{
+		"Comment": "AXE",
+		"FileName": "(HeroVoices_AXE)AXE_Greet_Day",
+		"HeroID": 5006,
+		"ID": 500602,
+		"VoiceDes": "VoiceDes.500602",
+		"VoiceName": "VoiceName.500602"
+	},
+	{
+		"Comment": "AXE",
+		"FileName": "(HeroVoices_AXE)AXE_Greet_Night",
+		"HeroID": 5006,
+		"ID": 500603,
+		"VoiceDes": "VoiceDes.500603",
+		"VoiceName": "VoiceName.500603"
+	},
+	{
+		"Comment": "AXE",
+		"FileName": "(HeroVoices_AXE)AXE_Greet_Midnight",
+		"HeroID": 5006,
+		"ID": 500604,
+		"VoiceDes": "VoiceDes.500604",
+		"VoiceName": "VoiceName.500604"
+	},
+	{
+		"Comment": "AXE",
+		"FileName": "(HeroVoices_AXE)AXE_Profile_Interaction",
+		"HeroID": 5006,
+		"ID": 500605,
+		"VoiceDes": "VoiceDes.500605",
+		"VoiceName": "VoiceName.500605"
+	},
+	{
+		"Comment": "AXE",
+		"FileName": "(HeroVoices_AXE)AXE_Chat_Interaction",
+		"HeroID": 5006,
+		"ID": 500606,
+		"VoiceDes": "VoiceDes.500606",
+		"VoiceName": "VoiceName.500606"
+	},
+	{
+		"Comment": "AXE",
+		"FileName": "(HeroVoices_AXE)AXE_Gift_Interaction",
+		"HeroID": 5006,
+		"ID": 500607,
+		"VoiceDes": "VoiceDes.500607",
+		"VoiceName": "VoiceName.500607"
+	},
+	{
+		"Comment": "AXE",
+		"FileName": "(HeroVoices_AXE)AXE_Gift_Thanks_01",
+		"HeroID": 5006,
+		"ID": 500608,
+		"VoiceDes": "VoiceDes.500608",
+		"VoiceName": "VoiceName.500608"
+	},
+	{
+		"Comment": "AXE",
+		"FileName": "(HeroVoices_AXE)AXE_Gift_Thanks_02",
+		"HeroID": 5006,
+		"ID": 500609,
+		"VoiceDes": "VoiceDes.500609",
+		"VoiceName": "VoiceName.500609"
+	},
+	{
+		"Comment": "AXE",
+		"FileName": "(HeroVoices_AXE)AXE_Gift_Thanks_03",
+		"HeroID": 5006,
+		"ID": 500610,
+		"VoiceDes": "VoiceDes.500610",
+		"VoiceName": "VoiceName.500610"
+	},
+	{
+		"Comment": "AXE",
+		"FileName": "(HeroVoices_AXE)AXE_Affinity_Up_01",
+		"FinishEvent": {
+			"Cond1": 5006,
+			"EventType": 4,
+			"Num": 2
+		},
+		"HeroID": 5006,
+		"ID": 500611,
+		"UnlockDes": "VoiceUnlockHobbyLevel2",
+		"VoiceDes": "VoiceDes.500611",
+		"VoiceName": "VoiceName.500611"
+	},
+	{
+		"Comment": "AXE",
+		"FileName": "(HeroVoices_AXE)AXE_Affinity_Up_02",
+		"FinishEvent": {
+			"Cond1": 5006,
+			"EventType": 4,
+			"Num": 3
+		},
+		"HeroID": 5006,
+		"ID": 500612,
+		"UnlockDes": "VoiceUnlockHobbyLevel3",
+		"VoiceDes": "VoiceDes.500612",
+		"VoiceName": "VoiceName.500612"
+	},
+	{
+		"Comment": "AXE",
+		"FileName": "(HeroVoices_AXE)AXE_Affinity_Up_03",
+		"FinishEvent": {
+			"Cond1": 5006,
+			"EventType": 4,
+			"Num": 4
+		},
+		"HeroID": 5006,
+		"ID": 500613,
+		"UnlockDes": "VoiceUnlockHobbyLevel4",
+		"VoiceDes": "VoiceDes.500613",
+		"VoiceName": "VoiceName.500613"
+	},
+	{
+		"Comment": "AXE",
+		"FileName": "(HeroVoices_AXE)AXE_Affinity_Up_04",
+		"FinishEvent": {
+			"Cond1": 5006,
+			"EventType": 4,
+			"Num": 5
+		},
+		"HeroID": 5006,
+		"ID": 500614,
+		"UnlockDes": "VoiceUnlockHobbyLevel5",
+		"VoiceDes": "VoiceDes.500614",
+		"VoiceName": "VoiceName.500614"
+	},
+	{
+		"Comment": "AXE",
+		"FileName": "(HeroVoices_AXE)AXE_Affinity_Up_05",
+		"FinishEvent": {
+			"Cond1": 5006,
+			"EventType": 4,
+			"Num": 6
+		},
+		"HeroID": 5006,
+		"ID": 500615,
+		"UnlockDes": "VoiceUnlockHobbyLevel6",
+		"VoiceDes": "VoiceDes.500615",
+		"VoiceName": "VoiceName.500615"
+	},
+	{
+		"Comment": "AXE",
+		"FileName": "(HeroVoices_AXE)AXE_Affinity_Up_06",
+		"FinishEvent": {
+			"Cond1": 5006,
+			"EventType": 4,
+			"Num": 7
+		},
+		"HeroID": 5006,
+		"ID": 500616,
+		"UnlockDes": "VoiceUnlockHobbyLevel7",
+		"VoiceDes": "VoiceDes.500616",
+		"VoiceName": "VoiceName.500616"
+	},
+	{
+		"Comment": "AXE",
+		"FileName": "(HeroVoices_AXE)AXE_Ascend_01",
+		"FinishEvent": {
+			"Cond1": 5006,
+			"EventType": 38,
+			"Num": 1
+		},
+		"HeroID": 5006,
+		"ID": 500617,
+		"UnlockDes": "VoiceUnlockStar1",
+		"VoiceDes": "VoiceDes.500617",
+		"VoiceName": "VoiceName.500617"
+	},
+	{
+		"Comment": "AXE",
+		"FileName": "(HeroVoices_AXE)AXE_Ascend_02",
+		"FinishEvent": {
+			"Cond1": 5006,
+			"EventType": 38,
+			"Num": 2
+		},
+		"HeroID": 5006,
+		"ID": 500618,
+		"UnlockDes": "VoiceUnlockStar2",
+		"VoiceDes": "VoiceDes.500618",
+		"VoiceName": "VoiceName.500618"
+	},
+	{
+		"Comment": "AXE",
+		"FileName": "(HeroVoices_AXE)AXE_Dispatch_Work",
+		"HeroID": 5006,
+		"ID": 500619,
+		"VoiceDes": "VoiceDes.500619",
+		"VoiceName": "VoiceName.500619"
+	},
+	{
+		"Comment": "AXE",
+		"FileName": "(HeroVoices_AXE)AXE_Dispatch_Battle",
+		"HeroID": 5006,
+		"ID": 500620,
+		"VoiceDes": "VoiceDes.500620",
+		"VoiceName": "VoiceName.500620"
+	},
+	{
+		"Comment": "AXE",
+		"FileName": "(BattleVoice_AXE)AXE_Ultimate_Cast",
+		"HeroID": 5006,
+		"ID": 500621,
+		"VoiceDes": "VoiceDes.500621",
+		"VoiceName": "VoiceName.500621"
+	},
+	{
+		"Comment": "AXE",
+		"FileName": "(BattleVoice_AXE)AXE_Combat_NearDeath",
+		"HeroID": 5006,
+		"ID": 500622,
+		"VoiceDes": "VoiceDes.500622",
+		"VoiceName": "VoiceName.500622"
+	},
+	{
+		"Comment": "AXE",
+		"FileName": "(BattleVoice_AXE)AXE_Combat_Victory",
+		"HeroID": 5006,
+		"ID": 500623,
+		"VoiceDes": "VoiceDes.500623",
+		"VoiceName": "VoiceName.500623"
+	},
+	{
+		"Comment": "AXE",
+		"FileName": "(HeroVoices_AXE)AXE_Birthday",
+		"HeroID": 5006,
+		"ID": 500624,
+		"VoiceDes": "VoiceDes.500624",
+		"VoiceName": "VoiceName.500624"
+	},
+	{
+		"Comment": "Ricochet",
+		"FileName": "(HeroVoices_Ricochet)Ricochet_Encounter",
+		"HeroID": 5007,
+		"ID": 500701,
+		"VoiceDes": "VoiceDes.500701",
+		"VoiceName": "VoiceName.500701"
+	},
+	{
+		"Comment": "Ricochet",
+		"FileName": "(HeroVoices_Ricochet)Ricochet_Greet_Day",
+		"HeroID": 5007,
+		"ID": 500702,
+		"VoiceDes": "VoiceDes.500702",
+		"VoiceName": "VoiceName.500702"
+	},
+	{
+		"Comment": "Ricochet",
+		"FileName": "(HeroVoices_Ricochet)Ricochet_Greet_Night",
+		"HeroID": 5007,
+		"ID": 500703,
+		"VoiceDes": "VoiceDes.500703",
+		"VoiceName": "VoiceName.500703"
+	},
+	{
+		"Comment": "Ricochet",
+		"FileName": "(HeroVoices_Ricochet)Ricochet_Greet_Midnight",
+		"HeroID": 5007,
+		"ID": 500704,
+		"VoiceDes": "VoiceDes.500704",
+		"VoiceName": "VoiceName.500704"
+	},
+	{
+		"Comment": "Ricochet",
+		"FileName": "(HeroVoices_Ricochet)Ricochet_Profile_Interaction",
+		"HeroID": 5007,
+		"ID": 500705,
+		"VoiceDes": "VoiceDes.500705",
+		"VoiceName": "VoiceName.500705"
+	},
+	{
+		"Comment": "Ricochet",
+		"FileName": "(HeroVoices_Ricochet)Ricochet_Chat_Interaction",
+		"HeroID": 5007,
+		"ID": 500706,
+		"VoiceDes": "VoiceDes.500706",
+		"VoiceName": "VoiceName.500706"
+	},
+	{
+		"Comment": "Ricochet",
+		"FileName": "(HeroVoices_Ricochet)Ricochet_Chat_Interaction",
+		"HeroID": 5007,
+		"ID": 500707,
+		"VoiceDes": "VoiceDes.500707",
+		"VoiceName": "VoiceName.500707"
+	},
+	{
+		"Comment": "Ricochet",
+		"FileName": "(HeroVoices_Ricochet)Ricochet_Gift_Thanks_01",
+		"HeroID": 5007,
+		"ID": 500708,
+		"VoiceDes": "VoiceDes.500708",
+		"VoiceName": "VoiceName.500708"
+	},
+	{
+		"Comment": "Ricochet",
+		"FileName": "(HeroVoices_Ricochet)Ricochet_Gift_Thanks_02",
+		"HeroID": 5007,
+		"ID": 500709,
+		"VoiceDes": "VoiceDes.500709",
+		"VoiceName": "VoiceName.500709"
+	},
+	{
+		"Comment": "Ricochet",
+		"FileName": "(HeroVoices_Ricochet)Ricochet_Gift_Thanks_03",
+		"HeroID": 5007,
+		"ID": 500710,
+		"VoiceDes": "VoiceDes.500710",
+		"VoiceName": "VoiceName.500710"
+	},
+	{
+		"Comment": "Ricochet",
+		"FileName": "(HeroVoices_Ricochet)Ricochet_Affinity_Up_01",
+		"FinishEvent": {
+			"Cond1": 5007,
+			"EventType": 4,
+			"Num": 2
+		},
+		"HeroID": 5007,
+		"ID": 500711,
+		"UnlockDes": "VoiceUnlockHobbyLevel2",
+		"VoiceDes": "VoiceDes.500711",
+		"VoiceName": "VoiceName.500711"
+	},
+	{
+		"Comment": "Ricochet",
+		"FileName": "(HeroVoices_Ricochet)Ricochet_Affinity_Up_02",
+		"FinishEvent": {
+			"Cond1": 5007,
+			"EventType": 4,
+			"Num": 3
+		},
+		"HeroID": 5007,
+		"ID": 500712,
+		"UnlockDes": "VoiceUnlockHobbyLevel3",
+		"VoiceDes": "VoiceDes.500712",
+		"VoiceName": "VoiceName.500712"
+	},
+	{
+		"Comment": "Ricochet",
+		"FileName": "(HeroVoices_Ricochet)Ricochet_Affinity_Up_03",
+		"FinishEvent": {
+			"Cond1": 5007,
+			"EventType": 4,
+			"Num": 4
+		},
+		"HeroID": 5007,
+		"ID": 500713,
+		"UnlockDes": "VoiceUnlockHobbyLevel4",
+		"VoiceDes": "VoiceDes.500713",
+		"VoiceName": "VoiceName.500713"
+	},
+	{
+		"Comment": "Ricochet",
+		"FileName": "(HeroVoices_Ricochet)Ricochet_Affinity_Up_04",
+		"FinishEvent": {
+			"Cond1": 5007,
+			"EventType": 4,
+			"Num": 5
+		},
+		"HeroID": 5007,
+		"ID": 500714,
+		"UnlockDes": "VoiceUnlockHobbyLevel5",
+		"VoiceDes": "VoiceDes.500714",
+		"VoiceName": "VoiceName.500714"
+	},
+	{
+		"Comment": "Ricochet",
+		"FileName": "(HeroVoices_Ricochet)Ricochet_Affinity_Up_05",
+		"FinishEvent": {
+			"Cond1": 5007,
+			"EventType": 4,
+			"Num": 6
+		},
+		"HeroID": 5007,
+		"ID": 500715,
+		"UnlockDes": "VoiceUnlockHobbyLevel6",
+		"VoiceDes": "VoiceDes.500715",
+		"VoiceName": "VoiceName.500715"
+	},
+	{
+		"Comment": "Ricochet",
+		"FileName": "(HeroVoices_Ricochet)Ricochet_Affinity_Up_06",
+		"FinishEvent": {
+			"Cond1": 5007,
+			"EventType": 4,
+			"Num": 7
+		},
+		"HeroID": 5007,
+		"ID": 500716,
+		"UnlockDes": "VoiceUnlockHobbyLevel7",
+		"VoiceDes": "VoiceDes.500716",
+		"VoiceName": "VoiceName.500716"
+	},
+	{
+		"Comment": "Ricochet",
+		"FileName": "(HeroVoices_Ricochet)Ricochet_Ascend_01",
+		"FinishEvent": {
+			"Cond1": 5007,
+			"EventType": 38,
+			"Num": 1
+		},
+		"HeroID": 5007,
+		"ID": 500717,
+		"UnlockDes": "VoiceUnlockStar1",
+		"VoiceDes": "VoiceDes.500717",
+		"VoiceName": "VoiceName.500717"
+	},
+	{
+		"Comment": "Ricochet",
+		"FileName": "(HeroVoices_Ricochet)Ricochet_Ascend_02",
+		"FinishEvent": {
+			"Cond1": 5007,
+			"EventType": 38,
+			"Num": 2
+		},
+		"HeroID": 5007,
+		"ID": 500718,
+		"UnlockDes": "VoiceUnlockStar2",
+		"VoiceDes": "VoiceDes.500718",
+		"VoiceName": "VoiceName.500718"
+	},
+	{
+		"Comment": "Ricochet",
+		"FileName": "(HeroVoices_Ricochet)Ricochet_Dispatch_Work",
+		"HeroID": 5007,
+		"ID": 500719,
+		"VoiceDes": "VoiceDes.500719",
+		"VoiceName": "VoiceName.500719"
+	},
+	{
+		"Comment": "Ricochet",
+		"FileName": "(HeroVoices_Ricochet)Ricochet_Dispatch_Battle",
+		"HeroID": 5007,
+		"ID": 500720,
+		"VoiceDes": "VoiceDes.500720",
+		"VoiceName": "VoiceName.500720"
+	},
+	{
+		"Comment": "Ricochet",
+		"FileName": "(BattleVoice_Ricochet)Ricochet_Ultimate_Cast",
+		"HeroID": 5007,
+		"ID": 500721,
+		"VoiceDes": "VoiceDes.500721",
+		"VoiceName": "VoiceName.500721"
+	},
+	{
+		"Comment": "Ricochet",
+		"FileName": "(BattleVoice_Ricochet)Ricochet_Combat_NearDeath",
+		"HeroID": 5007,
+		"ID": 500722,
+		"VoiceDes": "VoiceDes.500722",
+		"VoiceName": "VoiceName.500722"
+	},
+	{
+		"Comment": "Ricochet",
+		"FileName": "(BattleVoice_Ricochet)Ricochet_Combat_Victory",
+		"HeroID": 5007,
+		"ID": 500723,
+		"VoiceDes": "VoiceDes.500723",
+		"VoiceName": "VoiceName.500723"
+	},
+	{
+		"Comment": "Ricochet",
+		"FileName": "(HeroVoices_Ricochet)Ricochet_Birthday",
+		"HeroID": 5007,
+		"ID": 500724,
+		"VoiceDes": "VoiceDes.500724",
+		"VoiceName": "VoiceName.500724"
+	},
+	{
+		"Comment": "Coviello",
+		"FileName": "(HeroVoices_Coviello)Coviello_Encounter",
+		"HeroID": 5010,
+		"ID": 501001,
+		"VoiceDes": "VoiceDes.501001",
+		"VoiceName": "VoiceName.501001"
+	},
+	{
+		"Comment": "Coviello",
+		"FileName": "(HeroVoices_Coviello)Coviello_Greet_Day",
+		"HeroID": 5010,
+		"ID": 501002,
+		"VoiceDes": "VoiceDes.501002",
+		"VoiceName": "VoiceName.501002"
+	},
+	{
+		"Comment": "Coviello",
+		"FileName": "(HeroVoices_Coviello)Coviello_Greet_Night",
+		"HeroID": 5010,
+		"ID": 501003,
+		"VoiceDes": "VoiceDes.501003",
+		"VoiceName": "VoiceName.501003"
+	},
+	{
+		"Comment": "Coviello",
+		"FileName": "(HeroVoices_Coviello)Coviello_Greet_Midnight",
+		"HeroID": 5010,
+		"ID": 501004,
+		"VoiceDes": "VoiceDes.501004",
+		"VoiceName": "VoiceName.501004"
+	},
+	{
+		"Comment": "Coviello",
+		"FileName": "(HeroVoices_Coviello)Coviello_Interaction_01",
+		"HeroID": 5010,
+		"ID": 501005,
+		"VoiceDes": "VoiceDes.501005",
+		"VoiceName": "VoiceName.501005"
+	},
+	{
+		"Comment": "Coviello",
+		"FileName": "(HeroVoices_Coviello)Coviello_Interaction_02",
+		"HeroID": 5010,
+		"ID": 501006,
+		"VoiceDes": "VoiceDes.501006",
+		"VoiceName": "VoiceName.501006"
+	},
+	{
+		"Comment": "Coviello",
+		"FileName": "(HeroVoices_Coviello)Coviello_Interaction_03",
+		"HeroID": 5010,
+		"ID": 501007,
+		"VoiceDes": "VoiceDes.501007",
+		"VoiceName": "VoiceName.501007"
+	},
+	{
+		"Comment": "Coviello",
+		"FileName": "(HeroVoices_Coviello)Coviello_Gift_Thanks_01",
+		"HeroID": 5010,
+		"ID": 501008,
+		"VoiceDes": "VoiceDes.501008",
+		"VoiceName": "VoiceName.501008"
+	},
+	{
+		"Comment": "Coviello",
+		"FileName": "(HeroVoices_Coviello)Coviello_Gift_Thanks_02",
+		"HeroID": 5010,
+		"ID": 501009,
+		"VoiceDes": "VoiceDes.501009",
+		"VoiceName": "VoiceName.501009"
+	},
+	{
+		"Comment": "Coviello",
+		"FileName": "(HeroVoices_Coviello)Coviello_Gift_Thanks_03",
+		"HeroID": 5010,
+		"ID": 501010,
+		"VoiceDes": "VoiceDes.501010",
+		"VoiceName": "VoiceName.501010"
+	},
+	{
+		"Comment": "Coviello",
+		"FileName": "(HeroVoices_Coviello)Coviello_Affinity_Up_01",
+		"FinishEvent": {
+			"Cond1": 5010,
+			"EventType": 4,
+			"Num": 2
+		},
+		"HeroID": 5010,
+		"ID": 501011,
+		"UnlockDes": "VoiceUnlockHobbyLevel2",
+		"VoiceDes": "VoiceDes.501011",
+		"VoiceName": "VoiceName.501011"
+	},
+	{
+		"Comment": "Coviello",
+		"FileName": "(HeroVoices_Coviello)Coviello_Affinity_Up_02",
+		"FinishEvent": {
+			"Cond1": 5010,
+			"EventType": 4,
+			"Num": 3
+		},
+		"HeroID": 5010,
+		"ID": 501012,
+		"UnlockDes": "VoiceUnlockHobbyLevel3",
+		"VoiceDes": "VoiceDes.501012",
+		"VoiceName": "VoiceName.501012"
+	},
+	{
+		"Comment": "Coviello",
+		"FileName": "(HeroVoices_Coviello)Coviello_Affinity_Up_03",
+		"FinishEvent": {
+			"Cond1": 5010,
+			"EventType": 4,
+			"Num": 4
+		},
+		"HeroID": 5010,
+		"ID": 501013,
+		"UnlockDes": "VoiceUnlockHobbyLevel4",
+		"VoiceDes": "VoiceDes.501013",
+		"VoiceName": "VoiceName.501013"
+	},
+	{
+		"Comment": "Coviello",
+		"FileName": "(HeroVoices_Coviello)Coviello_Affinity_Up_04",
+		"FinishEvent": {
+			"Cond1": 5010,
+			"EventType": 4,
+			"Num": 5
+		},
+		"HeroID": 5010,
+		"ID": 501014,
+		"UnlockDes": "VoiceUnlockHobbyLevel5",
+		"VoiceDes": "VoiceDes.501014",
+		"VoiceName": "VoiceName.501014"
+	},
+	{
+		"Comment": "Coviello",
+		"FileName": "(HeroVoices_Coviello)Coviello_Affinity_Up_05",
+		"FinishEvent": {
+			"Cond1": 5010,
+			"EventType": 4,
+			"Num": 6
+		},
+		"HeroID": 5010,
+		"ID": 501015,
+		"UnlockDes": "VoiceUnlockHobbyLevel6",
+		"VoiceDes": "VoiceDes.501015",
+		"VoiceName": "VoiceName.501015"
+	},
+	{
+		"Comment": "Coviello",
+		"FileName": "(HeroVoices_Coviello)Coviello_Affinity_Up_06",
+		"FinishEvent": {
+			"Cond1": 5010,
+			"EventType": 4,
+			"Num": 7
+		},
+		"HeroID": 5010,
+		"ID": 501016,
+		"UnlockDes": "VoiceUnlockHobbyLevel7",
+		"VoiceDes": "VoiceDes.501016",
+		"VoiceName": "VoiceName.501016"
+	},
+	{
+		"Comment": "Coviello",
+		"FileName": "(HeroVoices_Coviello)Coviello_Ascend_01",
+		"FinishEvent": {
+			"Cond1": 5010,
+			"EventType": 38,
+			"Num": 1
+		},
+		"HeroID": 5010,
+		"ID": 501017,
+		"UnlockDes": "VoiceUnlockStar1",
+		"VoiceDes": "VoiceDes.501017",
+		"VoiceName": "VoiceName.501017"
+	},
+	{
+		"Comment": "Coviello",
+		"FileName": "(HeroVoices_Coviello)Coviello_Ascend_02",
+		"FinishEvent": {
+			"Cond1": 5010,
+			"EventType": 38,
+			"Num": 2
+		},
+		"HeroID": 5010,
+		"ID": 501018,
+		"UnlockDes": "VoiceUnlockStar2",
+		"VoiceDes": "VoiceDes.501018",
+		"VoiceName": "VoiceName.501018"
+	},
+	{
+		"Comment": "Coviello",
+		"HeroID": 5010,
+		"ID": 501019,
+		"VoiceDes": "VoiceDes.501019",
+		"VoiceName": "VoiceName.501019"
+	},
+	{
+		"Comment": "Coviello",
+		"FileName": "(HeroVoices_Coviello)Coviello_Combat_Enter",
+		"HeroID": 5010,
+		"ID": 501020,
+		"VoiceDes": "VoiceDes.501020",
+		"VoiceName": "VoiceName.501020"
+	},
+	{
+		"Comment": "Coviello",
+		"FileName": "(BattleVoice_Coviello)Coviello_Ultimate_Cast",
+		"HeroID": 5010,
+		"ID": 501021,
+		"VoiceDes": "VoiceDes.501021",
+		"VoiceName": "VoiceName.501021"
+	},
+	{
+		"Comment": "Coviello",
+		"FileName": "(BattleVoice_Coviello)Coviello_Combat_NearDeath",
+		"HeroID": 5010,
+		"ID": 501022,
+		"VoiceDes": "VoiceDes.501022",
+		"VoiceName": "VoiceName.501022"
+	},
+	{
+		"Comment": "Coviello",
+		"FileName": "(BattleVoice_Coviello)Coviello_Combat_Victory",
+		"HeroID": 5010,
+		"ID": 501023,
+		"VoiceDes": "VoiceDes.501023",
+		"VoiceName": "VoiceName.501023"
+	},
+	{
+		"Comment": "Coviello",
+		"FileName": "(HeroVoices_Coviello)Coviello_Birthday",
+		"HeroID": 5010,
+		"ID": 501024,
+		"VoiceDes": "VoiceDes.501024",
+		"VoiceName": "VoiceName.501024"
+	},
+	{
+		"Comment": "Mikololo",
+		"FileName": "(HeroVoices_Mikololo)Mikololo_Encounter",
+		"HeroID": 5011,
+		"ID": 501101,
+		"VoiceDes": "VoiceDes.501101",
+		"VoiceName": "VoiceName.501101"
+	},
+	{
+		"Comment": "Mikololo",
+		"FileName": "(HeroVoices_Mikololo)Mikololo_Greet_Day",
+		"HeroID": 5011,
+		"ID": 501102,
+		"VoiceDes": "VoiceDes.501102",
+		"VoiceName": "VoiceName.501102"
+	},
+	{
+		"Comment": "Mikololo",
+		"FileName": "(HeroVoices_Mikololo)Mikololo_Greet_Night",
+		"HeroID": 5011,
+		"ID": 501103,
+		"VoiceDes": "VoiceDes.501103",
+		"VoiceName": "VoiceName.501103"
+	},
+	{
+		"Comment": "Mikololo",
+		"FileName": "(HeroVoices_Mikololo)Mikololo_Greet_Midnight",
+		"HeroID": 5011,
+		"ID": 501104,
+		"VoiceDes": "VoiceDes.501104",
+		"VoiceName": "VoiceName.501104"
+	},
+	{
+		"Comment": "Mikololo",
+		"FileName": "(HeroVoices_Mikololo)Mikololo_Profile_Interaction",
+		"HeroID": 5011,
+		"ID": 501105,
+		"VoiceDes": "VoiceDes.501105",
+		"VoiceName": "VoiceName.501105"
+	},
+	{
+		"Comment": "Mikololo",
+		"FileName": "(HeroVoices_Mikololo)Mikololo_Chat_Interaction",
+		"HeroID": 5011,
+		"ID": 501106,
+		"VoiceDes": "VoiceDes.501106",
+		"VoiceName": "VoiceName.501106"
+	},
+	{
+		"Comment": "Mikololo",
+		"FileName": "(HeroVoices_Mikololo)Mikololo_Gift_Interaction",
+		"HeroID": 5011,
+		"ID": 501107,
+		"VoiceDes": "VoiceDes.501107",
+		"VoiceName": "VoiceName.501107"
+	},
+	{
+		"Comment": "Mikololo",
+		"FileName": "(HeroVoices_Mikololo)Mikololo_Gift_Thanks_01",
+		"HeroID": 5011,
+		"ID": 501108,
+		"VoiceDes": "VoiceDes.501108",
+		"VoiceName": "VoiceName.501108"
+	},
+	{
+		"Comment": "Mikololo",
+		"FileName": "(HeroVoices_Mikololo)Mikololo_Gift_Thanks_02",
+		"HeroID": 5011,
+		"ID": 501109,
+		"VoiceDes": "VoiceDes.501109",
+		"VoiceName": "VoiceName.501109"
+	},
+	{
+		"Comment": "Mikololo",
+		"FileName": "(HeroVoices_Mikololo)Mikololo_Gift_Thanks_03",
+		"HeroID": 5011,
+		"ID": 501110,
+		"VoiceDes": "VoiceDes.501110",
+		"VoiceName": "VoiceName.501110"
+	},
+	{
+		"Comment": "Mikololo",
+		"FileName": "(HeroVoices_Mikololo)Mikololo_Affinity_Up_01",
+		"FinishEvent": {
+			"Cond1": 5011,
+			"EventType": 4,
+			"Num": 2
+		},
+		"HeroID": 5011,
+		"ID": 501111,
+		"UnlockDes": "VoiceUnlockHobbyLevel2",
+		"VoiceDes": "VoiceDes.501111",
+		"VoiceName": "VoiceName.501111"
+	},
+	{
+		"Comment": "Mikololo",
+		"FileName": "(HeroVoices_Mikololo)Mikololo_Affinity_Up_02",
+		"FinishEvent": {
+			"Cond1": 5011,
+			"EventType": 4,
+			"Num": 3
+		},
+		"HeroID": 5011,
+		"ID": 501112,
+		"UnlockDes": "VoiceUnlockHobbyLevel3",
+		"VoiceDes": "VoiceDes.501112",
+		"VoiceName": "VoiceName.501112"
+	},
+	{
+		"Comment": "Mikololo",
+		"FileName": "(HeroVoices_Mikololo)Mikololo_Affinity_Up_03",
+		"FinishEvent": {
+			"Cond1": 5011,
+			"EventType": 4,
+			"Num": 4
+		},
+		"HeroID": 5011,
+		"ID": 501113,
+		"UnlockDes": "VoiceUnlockHobbyLevel4",
+		"VoiceDes": "VoiceDes.501113",
+		"VoiceName": "VoiceName.501113"
+	},
+	{
+		"Comment": "Mikololo",
+		"FileName": "(HeroVoices_Mikololo)Mikololo_Affinity_Up_04",
+		"FinishEvent": {
+			"Cond1": 5011,
+			"EventType": 4,
+			"Num": 5
+		},
+		"HeroID": 5011,
+		"ID": 501114,
+		"UnlockDes": "VoiceUnlockHobbyLevel5",
+		"VoiceDes": "VoiceDes.501114",
+		"VoiceName": "VoiceName.501114"
+	},
+	{
+		"Comment": "Mikololo",
+		"FileName": "(HeroVoices_Mikololo)Mikololo_Affinity_Up_05",
+		"FinishEvent": {
+			"Cond1": 5011,
+			"EventType": 4,
+			"Num": 6
+		},
+		"HeroID": 5011,
+		"ID": 501115,
+		"UnlockDes": "VoiceUnlockHobbyLevel6",
+		"VoiceDes": "VoiceDes.501115",
+		"VoiceName": "VoiceName.501115"
+	},
+	{
+		"Comment": "Mikololo",
+		"FileName": "(HeroVoices_Mikololo)Mikololo_Affinity_Up_06",
+		"FinishEvent": {
+			"Cond1": 5011,
+			"EventType": 4,
+			"Num": 7
+		},
+		"HeroID": 5011,
+		"ID": 501116,
+		"UnlockDes": "VoiceUnlockHobbyLevel7",
+		"VoiceDes": "VoiceDes.501116",
+		"VoiceName": "VoiceName.501116"
+	},
+	{
+		"Comment": "Mikololo",
+		"FileName": "(HeroVoices_Mikololo)Mikololo_Ascend_01",
+		"FinishEvent": {
+			"Cond1": 5011,
+			"EventType": 38,
+			"Num": 1
+		},
+		"HeroID": 5011,
+		"ID": 501117,
+		"UnlockDes": "VoiceUnlockStar1",
+		"VoiceDes": "VoiceDes.501117",
+		"VoiceName": "VoiceName.501117"
+	},
+	{
+		"Comment": "Mikololo",
+		"FileName": "(HeroVoices_Mikololo)Mikololo_Ascend_02",
+		"FinishEvent": {
+			"Cond1": 5011,
+			"EventType": 38,
+			"Num": 2
+		},
+		"HeroID": 5011,
+		"ID": 501118,
+		"UnlockDes": "VoiceUnlockStar2",
+		"VoiceDes": "VoiceDes.501118",
+		"VoiceName": "VoiceName.501118"
+	},
+	{
+		"Comment": "Mikololo",
+		"FileName": "(HeroVoices_Mikololo)Mikololo_Dispatch_Work",
+		"HeroID": 5011,
+		"ID": 501119,
+		"VoiceDes": "VoiceDes.501119",
+		"VoiceName": "VoiceName.501119"
+	},
+	{
+		"Comment": "Mikololo",
+		"FileName": "(HeroVoices_Mikololo)Mikololo_Dispatch_Battle",
+		"HeroID": 5011,
+		"ID": 501120,
+		"VoiceDes": "VoiceDes.501120",
+		"VoiceName": "VoiceName.501120"
+	},
+	{
+		"Comment": "Mikololo",
+		"FileName": "(BattleVoice_Mikololo)Mikololo_Ultimate_Cast",
+		"HeroID": 5011,
+		"ID": 501121,
+		"VoiceDes": "VoiceDes.501121",
+		"VoiceName": "VoiceName.501121"
+	},
+	{
+		"Comment": "Mikololo",
+		"FileName": "(BattleVoice_Mikololo)Mikololo_Combat_NearDeath",
+		"HeroID": 5011,
+		"ID": 501122,
+		"VoiceDes": "VoiceDes.501122",
+		"VoiceName": "VoiceName.501122"
+	},
+	{
+		"Comment": "Mikololo",
+		"FileName": "(BattleVoice_Mikololo)Mikololo_Combat_Victory",
+		"HeroID": 5011,
+		"ID": 501123,
+		"VoiceDes": "VoiceDes.501123",
+		"VoiceName": "VoiceName.501123"
+	},
+	{
+		"Comment": "Mikololo",
+		"FileName": "(HeroVoices_Mikololo)Mikololo_Birthday",
+		"HeroID": 5011,
+		"ID": 501124,
+		"VoiceDes": "VoiceDes.501124",
+		"VoiceName": "VoiceName.501124"
+	},
+	{
+		"Comment": "Oday",
+		"FileName": "(HeroVoices_Oday)Oday_Encounter",
+		"HeroID": 3007,
+		"ID": 300701,
+		"VoiceDes": "VoiceDes.300701",
+		"VoiceName": "VoiceName.300701"
+	},
+	{
+		"Comment": "Oday",
+		"FileName": "(HeroVoices_Oday)Oday_Greet_Day",
+		"HeroID": 3007,
+		"ID": 300702,
+		"VoiceDes": "VoiceDes.300702",
+		"VoiceName": "VoiceName.300702"
+	},
+	{
+		"Comment": "Oday",
+		"FileName": "(HeroVoices_Oday)Oday_Greet_Night",
+		"HeroID": 3007,
+		"ID": 300703,
+		"VoiceDes": "VoiceDes.300703",
+		"VoiceName": "VoiceName.300703"
+	},
+	{
+		"Comment": "Oday",
+		"FileName": "(HeroVoices_Oday)Oday_Greet_Midnight",
+		"HeroID": 3007,
+		"ID": 300704,
+		"VoiceDes": "VoiceDes.300704",
+		"VoiceName": "VoiceName.300704"
+	},
+	{
+		"Comment": "Oday",
+		"FileName": "(HeroVoices_Oday)Oday_Profile_Interaction",
+		"HeroID": 3007,
+		"ID": 300705,
+		"VoiceDes": "VoiceDes.300705",
+		"VoiceName": "VoiceName.300705"
+	},
+	{
+		"Comment": "Oday",
+		"FileName": "(HeroVoices_Oday)Oday_Chat_Interaction",
+		"HeroID": 3007,
+		"ID": 300706,
+		"VoiceDes": "VoiceDes.300706",
+		"VoiceName": "VoiceName.300706"
+	},
+	{
+		"Comment": "Oday",
+		"FileName": "(HeroVoices_Oday)Oday_Gift_Interaction",
+		"HeroID": 3007,
+		"ID": 300707,
+		"VoiceDes": "VoiceDes.300707",
+		"VoiceName": "VoiceName.300707"
+	},
+	{
+		"Comment": "Oday",
+		"FileName": "(HeroVoices_Oday)Oday_Gift_Thanks_01",
+		"HeroID": 3007,
+		"ID": 300708,
+		"VoiceDes": "VoiceDes.300708",
+		"VoiceName": "VoiceName.300708"
+	},
+	{
+		"Comment": "Oday",
+		"FileName": "(HeroVoices_Oday)Oday_Gift_Thanks_02",
+		"HeroID": 3007,
+		"ID": 300709,
+		"VoiceDes": "VoiceDes.300709",
+		"VoiceName": "VoiceName.300709"
+	},
+	{
+		"Comment": "Oday",
+		"FileName": "(HeroVoices_Oday)Oday_Gift_Thanks_03",
+		"HeroID": 3007,
+		"ID": 300710,
+		"VoiceDes": "VoiceDes.300710",
+		"VoiceName": "VoiceName.300710"
+	},
+	{
+		"Comment": "Oday",
+		"FileName": "(HeroVoices_Oday)Oday_Affinity_Up_01",
+		"FinishEvent": {
+			"Cond1": 3007,
+			"EventType": 4,
+			"Num": 2
+		},
+		"HeroID": 3007,
+		"ID": 300711,
+		"UnlockDes": "VoiceUnlockHobbyLevel2",
+		"VoiceDes": "VoiceDes.300711",
+		"VoiceName": "VoiceName.300711"
+	},
+	{
+		"Comment": "Oday",
+		"FileName": "(HeroVoices_Oday)Oday_Affinity_Up_02",
+		"FinishEvent": {
+			"Cond1": 3007,
+			"EventType": 4,
+			"Num": 3
+		},
+		"HeroID": 3007,
+		"ID": 300712,
+		"UnlockDes": "VoiceUnlockHobbyLevel3",
+		"VoiceDes": "VoiceDes.300712",
+		"VoiceName": "VoiceName.300712"
+	},
+	{
+		"Comment": "Oday",
+		"FileName": "(HeroVoices_Oday)Oday_Affinity_Up_03",
+		"FinishEvent": {
+			"Cond1": 3007,
+			"EventType": 4,
+			"Num": 4
+		},
+		"HeroID": 3007,
+		"ID": 300713,
+		"UnlockDes": "VoiceUnlockHobbyLevel4",
+		"VoiceDes": "VoiceDes.300713",
+		"VoiceName": "VoiceName.300713"
+	},
+	{
+		"Comment": "Oday",
+		"FileName": "(HeroVoices_Oday)Oday_Affinity_Up_04",
+		"FinishEvent": {
+			"Cond1": 3007,
+			"EventType": 4,
+			"Num": 5
+		},
+		"HeroID": 3007,
+		"ID": 300714,
+		"UnlockDes": "VoiceUnlockHobbyLevel5",
+		"VoiceDes": "VoiceDes.300714",
+		"VoiceName": "VoiceName.300714"
+	},
+	{
+		"Comment": "Oday",
+		"FileName": "(HeroVoices_Oday)Oday_Affinity_Up_05",
+		"FinishEvent": {
+			"Cond1": 3007,
+			"EventType": 4,
+			"Num": 6
+		},
+		"HeroID": 3007,
+		"ID": 300715,
+		"UnlockDes": "VoiceUnlockHobbyLevel6",
+		"VoiceDes": "VoiceDes.300715",
+		"VoiceName": "VoiceName.300715"
+	},
+	{
+		"Comment": "Oday",
+		"FileName": "(HeroVoices_Oday)Oday_Affinity_Up_06",
+		"FinishEvent": {
+			"Cond1": 3007,
+			"EventType": 4,
+			"Num": 7
+		},
+		"HeroID": 3007,
+		"ID": 300716,
+		"UnlockDes": "VoiceUnlockHobbyLevel7",
+		"VoiceDes": "VoiceDes.300716",
+		"VoiceName": "VoiceName.300716"
+	},
+	{
+		"Comment": "Oday",
+		"FileName": "(HeroVoices_Oday)Oday_Ascend_01",
+		"FinishEvent": {
+			"Cond1": 3007,
+			"EventType": 38,
+			"Num": 1
+		},
+		"HeroID": 3007,
+		"ID": 300717,
+		"UnlockDes": "VoiceUnlockStar1",
+		"VoiceDes": "VoiceDes.300717",
+		"VoiceName": "VoiceName.300717"
+	},
+	{
+		"Comment": "Oday",
+		"FileName": "(HeroVoices_Oday)Oday_Ascend_02",
+		"FinishEvent": {
+			"Cond1": 3007,
+			"EventType": 38,
+			"Num": 2
+		},
+		"HeroID": 3007,
+		"ID": 300718,
+		"UnlockDes": "VoiceUnlockStar2",
+		"VoiceDes": "VoiceDes.300718",
+		"VoiceName": "VoiceName.300718"
+	},
+	{
+		"Comment": "Oday",
+		"FileName": "(HeroVoices_Oday)Oday_Dispatch_Work",
+		"HeroID": 3007,
+		"ID": 300719,
+		"VoiceDes": "VoiceDes.300719",
+		"VoiceName": "VoiceName.300719"
+	},
+	{
+		"Comment": "Oday",
+		"FileName": "(HeroVoices_Oday)Oday_Dispatch_Battle",
+		"HeroID": 3007,
+		"ID": 300720,
+		"VoiceDes": "VoiceDes.300720",
+		"VoiceName": "VoiceName.300720"
+	},
+	{
+		"Comment": "Oday",
+		"FileName": "(BattleVoice_Oday)Oday_Ultimate_Cast",
+		"HeroID": 3007,
+		"ID": 300721,
+		"VoiceDes": "VoiceDes.300721",
+		"VoiceName": "VoiceName.300721"
+	},
+	{
+		"Comment": "Oday",
+		"FileName": "(BattleVoice_Oday)Oday_Combat_NearDeath",
+		"HeroID": 3007,
+		"ID": 300722,
+		"VoiceDes": "VoiceDes.300722",
+		"VoiceName": "VoiceName.300722"
+	},
+	{
+		"Comment": "Oday",
+		"FileName": "(BattleVoice_Oday)Oday_Combat_Victory",
+		"HeroID": 3007,
+		"ID": 300723,
+		"VoiceDes": "VoiceDes.300723",
+		"VoiceName": "VoiceName.300723"
+	},
+	{
+		"Comment": "Oday",
+		"FileName": "(HeroVoices_Oday)Oday_Birthday",
+		"HeroID": 3007,
+		"ID": 300724,
+		"VoiceDes": "VoiceDes.300724",
+		"VoiceName": "VoiceName.300724"
+	},
+	{
+		"Comment": "Andoni",
+		"FileName": "(HeroVoices_Andoni)Andoni_Encounter",
+		"HeroID": 3006,
+		"ID": 300601,
+		"VoiceDes": "VoiceDes.300601",
+		"VoiceName": "VoiceName.300601"
+	},
+	{
+		"Comment": "Andoni",
+		"FileName": "(HeroVoices_Andoni)Andoni_Greet_Day",
+		"HeroID": 3006,
+		"ID": 300602,
+		"VoiceDes": "VoiceDes.300602",
+		"VoiceName": "VoiceName.300602"
+	},
+	{
+		"Comment": "Andoni",
+		"FileName": "(HeroVoices_Andoni)Andoni_Greet_Night",
+		"HeroID": 3006,
+		"ID": 300603,
+		"VoiceDes": "VoiceDes.300603",
+		"VoiceName": "VoiceName.300603"
+	},
+	{
+		"Comment": "Andoni",
+		"FileName": "(HeroVoices_Andoni)Andoni_Greet_Midnight",
+		"HeroID": 3006,
+		"ID": 300604,
+		"VoiceDes": "VoiceDes.300604",
+		"VoiceName": "VoiceName.300604"
+	},
+	{
+		"Comment": "Andoni",
+		"FileName": "(HeroVoices_Andoni)Andoni_Profile_Interaction",
+		"HeroID": 3006,
+		"ID": 300605,
+		"VoiceDes": "VoiceDes.300605",
+		"VoiceName": "VoiceName.300605"
+	},
+	{
+		"Comment": "Andoni",
+		"FileName": "(HeroVoices_Andoni)Andoni_Chat_Interaction",
+		"HeroID": 3006,
+		"ID": 300606,
+		"VoiceDes": "VoiceDes.300606",
+		"VoiceName": "VoiceName.300606"
+	},
+	{
+		"Comment": "Andoni",
+		"FileName": "(HeroVoices_Andoni)Andoni_Gift_Interaction",
+		"HeroID": 3006,
+		"ID": 300607,
+		"VoiceDes": "VoiceDes.300607",
+		"VoiceName": "VoiceName.300607"
+	},
+	{
+		"Comment": "Andoni",
+		"FileName": "(HeroVoices_Andoni)Andoni_Gift_Thanks_01",
+		"HeroID": 3006,
+		"ID": 300608,
+		"VoiceDes": "VoiceDes.300608",
+		"VoiceName": "VoiceName.300608"
+	},
+	{
+		"Comment": "Andoni",
+		"FileName": "(HeroVoices_Andoni)Andoni_Gift_Thanks_02",
+		"HeroID": 3006,
+		"ID": 300609,
+		"VoiceDes": "VoiceDes.300609",
+		"VoiceName": "VoiceName.300609"
+	},
+	{
+		"Comment": "Andoni",
+		"FileName": "(HeroVoices_Andoni)Andoni_Gift_Thanks_03",
+		"HeroID": 3006,
+		"ID": 300610,
+		"VoiceDes": "VoiceDes.300610",
+		"VoiceName": "VoiceName.300610"
+	},
+	{
+		"Comment": "Andoni",
+		"FileName": "(HeroVoices_Andoni)Andoni_Affinity_Up_01",
+		"FinishEvent": {
+			"Cond1": 3006,
+			"EventType": 4,
+			"Num": 2
+		},
+		"HeroID": 3006,
+		"ID": 300611,
+		"UnlockDes": "VoiceUnlockHobbyLevel2",
+		"VoiceDes": "VoiceDes.300611",
+		"VoiceName": "VoiceName.300611"
+	},
+	{
+		"Comment": "Andoni",
+		"FileName": "(HeroVoices_Andoni)Andoni_Affinity_Up_02",
+		"FinishEvent": {
+			"Cond1": 3006,
+			"EventType": 4,
+			"Num": 3
+		},
+		"HeroID": 3006,
+		"ID": 300612,
+		"UnlockDes": "VoiceUnlockHobbyLevel3",
+		"VoiceDes": "VoiceDes.300612",
+		"VoiceName": "VoiceName.300612"
+	},
+	{
+		"Comment": "Andoni",
+		"FileName": "(HeroVoices_Andoni)Andoni_Affinity_Up_03",
+		"FinishEvent": {
+			"Cond1": 3006,
+			"EventType": 4,
+			"Num": 4
+		},
+		"HeroID": 3006,
+		"ID": 300613,
+		"UnlockDes": "VoiceUnlockHobbyLevel4",
+		"VoiceDes": "VoiceDes.300613",
+		"VoiceName": "VoiceName.300613"
+	},
+	{
+		"Comment": "Andoni",
+		"FileName": "(HeroVoices_Andoni)Andoni_Affinity_Up_04",
+		"FinishEvent": {
+			"Cond1": 3006,
+			"EventType": 4,
+			"Num": 5
+		},
+		"HeroID": 3006,
+		"ID": 300614,
+		"UnlockDes": "VoiceUnlockHobbyLevel5",
+		"VoiceDes": "VoiceDes.300614",
+		"VoiceName": "VoiceName.300614"
+	},
+	{
+		"Comment": "Andoni",
+		"FileName": "(HeroVoices_Andoni)Andoni_Affinity_Up_05",
+		"FinishEvent": {
+			"Cond1": 3006,
+			"EventType": 4,
+			"Num": 6
+		},
+		"HeroID": 3006,
+		"ID": 300615,
+		"UnlockDes": "VoiceUnlockHobbyLevel6",
+		"VoiceDes": "VoiceDes.300615",
+		"VoiceName": "VoiceName.300615"
+	},
+	{
+		"Comment": "Andoni",
+		"FileName": "(HeroVoices_Andoni)Andoni_Affinity_Up_06",
+		"FinishEvent": {
+			"Cond1": 3006,
+			"EventType": 4,
+			"Num": 7
+		},
+		"HeroID": 3006,
+		"ID": 300616,
+		"UnlockDes": "VoiceUnlockHobbyLevel7",
+		"VoiceDes": "VoiceDes.300616",
+		"VoiceName": "VoiceName.300616"
+	},
+	{
+		"Comment": "Andoni",
+		"FileName": "(HeroVoices_Andoni)Andoni_Ascend_01",
+		"FinishEvent": {
+			"Cond1": 3006,
+			"EventType": 38,
+			"Num": 1
+		},
+		"HeroID": 3006,
+		"ID": 300617,
+		"UnlockDes": "VoiceUnlockStar1",
+		"VoiceDes": "VoiceDes.300617",
+		"VoiceName": "VoiceName.300617"
+	},
+	{
+		"Comment": "Andoni",
+		"FileName": "(HeroVoices_Andoni)Andoni_Ascend_02",
+		"FinishEvent": {
+			"Cond1": 3006,
+			"EventType": 38,
+			"Num": 2
+		},
+		"HeroID": 3006,
+		"ID": 300618,
+		"UnlockDes": "VoiceUnlockStar2",
+		"VoiceDes": "VoiceDes.300618",
+		"VoiceName": "VoiceName.300618"
+	},
+	{
+		"Comment": "Andoni",
+		"FileName": "(HeroVoices_Andoni)Andoni_Dispatch_Work",
+		"HeroID": 3006,
+		"ID": 300619,
+		"VoiceDes": "VoiceDes.300619",
+		"VoiceName": "VoiceName.300619"
+	},
+	{
+		"Comment": "Andoni",
+		"FileName": "(HeroVoices_Andoni)Andoni_Dispatch_Battle",
+		"HeroID": 3006,
+		"ID": 300620,
+		"VoiceDes": "VoiceDes.300620",
+		"VoiceName": "VoiceName.300620"
+	},
+	{
+		"Comment": "Andoni",
+		"FileName": "(BattleVoice_Andoni)Andoni_Ultimate_Cast",
+		"HeroID": 3006,
+		"ID": 300621,
+		"VoiceDes": "VoiceDes.300621",
+		"VoiceName": "VoiceName.300621"
+	},
+	{
+		"Comment": "Andoni",
+		"FileName": "(BattleVoice_Andoni)Andoni_Combat_NearDeath",
+		"HeroID": 3006,
+		"ID": 300622,
+		"VoiceDes": "VoiceDes.300622",
+		"VoiceName": "VoiceName.300622"
+	},
+	{
+		"Comment": "Andoni",
+		"FileName": "(BattleVoice_Andoni)Andoni_Combat_Victory",
+		"HeroID": 3006,
+		"ID": 300623,
+		"VoiceDes": "VoiceDes.300623",
+		"VoiceName": "VoiceName.300623"
+	},
+	{
+		"Comment": "Andoni",
+		"FileName": "(HeroVoices_Andoni)Andoni_Birthday",
+		"HeroID": 3006,
+		"ID": 300624,
+		"VoiceDes": "VoiceDes.300624",
+		"VoiceName": "VoiceName.300624"
+	},
+	{
+		"Comment": "闲聊1（零：配音表 Zero_Talk_01 = 原聊天界面互动录音；11-20 卡卡按配音表）",
+		"FileName": "(HeroVoices_Zero)Zero_Chat_Interaction",
+		"HeroID": 5001,
+		"ID": 500125,
+		"VoiceDes": "VoiceDes.500106",
+		"VoiceName": "VoiceName.500106"
+	},
+	{
+		"Comment": "闲聊1（利齿：配音表 Fang_Talk_01 = 原聊天界面互动录音；11-20 卡卡按配音表）",
+		"FileName": "(HeroVoices_Fang)Fang_Chat_Interaction",
+		"HeroID": 5002,
+		"ID": 500225,
+		"VoiceDes": "VoiceDes.500206",
+		"VoiceName": "VoiceName.500206"
+	},
+	{
+		"Comment": "闲聊2（利齿：配音表 Fang_Talk_02，原来只在 TouchLine 500220；11-20 卡卡按配音表）",
+		"FileName": "(HeroVoices_Fang)Fang_Talk_02",
+		"HeroID": 5002,
+		"ID": 500226,
+		"VoiceDes": "TouchLine.500220",
+		"VoiceName": "VoiceName.500226"
+	}
+]

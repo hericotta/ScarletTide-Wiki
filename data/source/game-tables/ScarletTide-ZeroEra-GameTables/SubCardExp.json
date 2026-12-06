@@ -1,0 +1,397 @@
+[
+	{
+		"Comment": "Lv.1→2（经济表配表辅助拆法，红色基准）",
+		"ID": 1,
+		"RequireExp": 108
+	},
+	{
+		"Comment": "Lv.2→3（经济表配表辅助拆法，红色基准）",
+		"ID": 2,
+		"RequireExp": 118
+	},
+	{
+		"Comment": "Lv.3→4（经济表配表辅助拆法，红色基准）",
+		"ID": 3,
+		"RequireExp": 130
+	},
+	{
+		"Comment": "Lv.4→5（经济表配表辅助拆法，红色基准）",
+		"ID": 4,
+		"RequireExp": 143
+	},
+	{
+		"Comment": "Lv.5→6（经济表配表辅助拆法，红色基准）",
+		"ID": 5,
+		"RequireExp": 158
+	},
+	{
+		"Comment": "Lv.6→7（经济表配表辅助拆法，红色基准）",
+		"ID": 6,
+		"RequireExp": 173
+	},
+	{
+		"Comment": "Lv.7→8（经济表配表辅助拆法，红色基准）",
+		"ID": 7,
+		"RequireExp": 191
+	},
+	{
+		"Comment": "Lv.8→9（经济表配表辅助拆法，红色基准）",
+		"ID": 8,
+		"RequireExp": 210
+	},
+	{
+		"Comment": "Lv.9→10（经济表配表辅助拆法，红色基准）",
+		"ID": 9,
+		"RequireExp": 231
+	},
+	{
+		"Comment": "Lv.10→11（经济表配表辅助拆法，红色基准）",
+		"ID": 10,
+		"RequireExp": 254
+	},
+	{
+		"Comment": "Lv.11→12（经济表配表辅助拆法，红色基准）",
+		"ID": 11,
+		"RequireExp": 279
+	},
+	{
+		"Comment": "Lv.12→13（经济表配表辅助拆法，红色基准）",
+		"ID": 12,
+		"RequireExp": 307
+	},
+	{
+		"Comment": "Lv.13→14（经济表配表辅助拆法，红色基准）",
+		"ID": 13,
+		"RequireExp": 338
+	},
+	{
+		"Comment": "Lv.14→15（经济表配表辅助拆法，红色基准）",
+		"ID": 14,
+		"RequireExp": 372
+	},
+	{
+		"Comment": "Lv.15→16（经济表配表辅助拆法，红色基准）",
+		"ID": 15,
+		"RequireExp": 409
+	},
+	{
+		"Comment": "Lv.16→17（经济表配表辅助拆法，红色基准）",
+		"ID": 16,
+		"RequireExp": 450
+	},
+	{
+		"Comment": "Lv.17→18（经济表配表辅助拆法，红色基准）",
+		"ID": 17,
+		"RequireExp": 495
+	},
+	{
+		"Comment": "Lv.18→19（经济表配表辅助拆法，红色基准）",
+		"ID": 18,
+		"RequireExp": 544
+	},
+	{
+		"Comment": "Lv.19→20（经济表配表辅助拆法，红色基准）",
+		"ID": 19,
+		"RequireExp": 599
+	},
+	{
+		"Comment": "Lv.20→21（经济表配表辅助拆法，红色基准）",
+		"ID": 20,
+		"RequireExp": 658
+	},
+	{
+		"Comment": "Lv.21→22（经济表配表辅助拆法，红色基准）",
+		"ID": 21,
+		"RequireExp": 724
+	},
+	{
+		"Comment": "Lv.22→23（经济表配表辅助拆法，红色基准）",
+		"ID": 22,
+		"RequireExp": 797
+	},
+	{
+		"Comment": "Lv.23→24（经济表配表辅助拆法，红色基准）",
+		"ID": 23,
+		"RequireExp": 876
+	},
+	{
+		"Comment": "Lv.24→25（经济表配表辅助拆法，红色基准）",
+		"ID": 24,
+		"RequireExp": 964
+	},
+	{
+		"Comment": "Lv.25→26（经济表配表辅助拆法，红色基准）",
+		"ID": 25,
+		"RequireExp": 1060
+	},
+	{
+		"Comment": "Lv.26→27（经济表配表辅助拆法，红色基准）",
+		"ID": 26,
+		"RequireExp": 1166
+	},
+	{
+		"Comment": "Lv.27→28（经济表配表辅助拆法，红色基准）",
+		"ID": 27,
+		"RequireExp": 1283
+	},
+	{
+		"Comment": "Lv.28→29（经济表配表辅助拆法，红色基准）",
+		"ID": 28,
+		"RequireExp": 1411
+	},
+	{
+		"Comment": "Lv.29→30（经济表配表辅助拆法，红色基准）",
+		"ID": 29,
+		"RequireExp": 1552
+	},
+	{
+		"Comment": "Lv.30→31（经济表配表辅助拆法，红色基准）",
+		"ID": 30,
+		"RequireExp": 1657
+	},
+	{
+		"Comment": "Lv.31→32（经济表配表辅助拆法，红色基准）",
+		"ID": 31,
+		"RequireExp": 1789
+	},
+	{
+		"Comment": "Lv.32→33（经济表配表辅助拆法，红色基准）",
+		"ID": 32,
+		"RequireExp": 1932
+	},
+	{
+		"Comment": "Lv.33→34（经济表配表辅助拆法，红色基准）",
+		"ID": 33,
+		"RequireExp": 2087
+	},
+	{
+		"Comment": "Lv.34→35（经济表配表辅助拆法，红色基准）",
+		"ID": 34,
+		"RequireExp": 2254
+	},
+	{
+		"Comment": "Lv.35→36（经济表配表辅助拆法，红色基准）",
+		"ID": 35,
+		"RequireExp": 2434
+	},
+	{
+		"Comment": "Lv.36→37（经济表配表辅助拆法，红色基准）",
+		"ID": 36,
+		"RequireExp": 2629
+	},
+	{
+		"Comment": "Lv.37→38（经济表配表辅助拆法，红色基准）",
+		"ID": 37,
+		"RequireExp": 2839
+	},
+	{
+		"Comment": "Lv.38→39（经济表配表辅助拆法，红色基准）",
+		"ID": 38,
+		"RequireExp": 3066
+	},
+	{
+		"Comment": "Lv.39→40（经济表配表辅助拆法，红色基准）",
+		"ID": 39,
+		"RequireExp": 3312
+	},
+	{
+		"Comment": "Lv.40→41（经济表配表辅助拆法，红色基准）",
+		"ID": 40,
+		"RequireExp": 3313
+	},
+	{
+		"Comment": "Lv.41→42（经济表配表辅助拆法，红色基准）",
+		"ID": 41,
+		"RequireExp": 3578
+	},
+	{
+		"Comment": "Lv.42→43（经济表配表辅助拆法，红色基准）",
+		"ID": 42,
+		"RequireExp": 3865
+	},
+	{
+		"Comment": "Lv.43→44（经济表配表辅助拆法，红色基准）",
+		"ID": 43,
+		"RequireExp": 4174
+	},
+	{
+		"Comment": "Lv.44→45（经济表配表辅助拆法，红色基准）",
+		"ID": 44,
+		"RequireExp": 4508
+	},
+	{
+		"Comment": "Lv.45→46（经济表配表辅助拆法，红色基准）",
+		"ID": 45,
+		"RequireExp": 4868
+	},
+	{
+		"Comment": "Lv.46→47（经济表配表辅助拆法，红色基准）",
+		"ID": 46,
+		"RequireExp": 5258
+	},
+	{
+		"Comment": "Lv.47→48（经济表配表辅助拆法，红色基准）",
+		"ID": 47,
+		"RequireExp": 5679
+	},
+	{
+		"Comment": "Lv.48→49（经济表配表辅助拆法，红色基准）",
+		"ID": 48,
+		"RequireExp": 6133
+	},
+	{
+		"Comment": "Lv.49→50（经济表配表辅助拆法，红色基准）",
+		"ID": 49,
+		"RequireExp": 6624
+	},
+	{
+		"Comment": "Lv.50→51（经济表配表辅助拆法，红色基准）",
+		"ID": 50,
+		"RequireExp": 6627
+	},
+	{
+		"Comment": "Lv.51→52（经济表配表辅助拆法，红色基准）",
+		"ID": 51,
+		"RequireExp": 7157
+	},
+	{
+		"Comment": "Lv.52→53（经济表配表辅助拆法，红色基准）",
+		"ID": 52,
+		"RequireExp": 7730
+	},
+	{
+		"Comment": "Lv.53→54（经济表配表辅助拆法，红色基准）",
+		"ID": 53,
+		"RequireExp": 8348
+	},
+	{
+		"Comment": "Lv.54→55（经济表配表辅助拆法，红色基准）",
+		"ID": 54,
+		"RequireExp": 9016
+	},
+	{
+		"Comment": "Lv.55→56（经济表配表辅助拆法，红色基准）",
+		"ID": 55,
+		"RequireExp": 9737
+	},
+	{
+		"Comment": "Lv.56→57（经济表配表辅助拆法，红色基准）",
+		"ID": 56,
+		"RequireExp": 10516
+	},
+	{
+		"Comment": "Lv.57→58（经济表配表辅助拆法，红色基准）",
+		"ID": 57,
+		"RequireExp": 11357
+	},
+	{
+		"Comment": "Lv.58→59（经济表配表辅助拆法，红色基准）",
+		"ID": 58,
+		"RequireExp": 12266
+	},
+	{
+		"Comment": "Lv.59→60（经济表配表辅助拆法，红色基准）",
+		"ID": 59,
+		"RequireExp": 13247
+	},
+	{
+		"Comment": "Lv.60→61（经济表配表辅助拆法，红色基准）",
+		"ID": 60,
+		"RequireExp": 13254
+	},
+	{
+		"Comment": "Lv.61→62（经济表配表辅助拆法，红色基准）",
+		"ID": 61,
+		"RequireExp": 14314
+	},
+	{
+		"Comment": "Lv.62→63（经济表配表辅助拆法，红色基准）",
+		"ID": 62,
+		"RequireExp": 15459
+	},
+	{
+		"Comment": "Lv.63→64（经济表配表辅助拆法，红色基准）",
+		"ID": 63,
+		"RequireExp": 16696
+	},
+	{
+		"Comment": "Lv.64→65（经济表配表辅助拆法，红色基准）",
+		"ID": 64,
+		"RequireExp": 18031
+	},
+	{
+		"Comment": "Lv.65→66（经济表配表辅助拆法，红色基准）",
+		"ID": 65,
+		"RequireExp": 19474
+	},
+	{
+		"Comment": "Lv.66→67（经济表配表辅助拆法，红色基准）",
+		"ID": 66,
+		"RequireExp": 21032
+	},
+	{
+		"Comment": "Lv.67→68（经济表配表辅助拆法，红色基准）",
+		"ID": 67,
+		"RequireExp": 22714
+	},
+	{
+		"Comment": "Lv.68→69（经济表配表辅助拆法，红色基准）",
+		"ID": 68,
+		"RequireExp": 24532
+	},
+	{
+		"Comment": "Lv.69→70（经济表配表辅助拆法，红色基准）",
+		"ID": 69,
+		"RequireExp": 26494
+	},
+	{
+		"Comment": "Lv.70→71（经济表配表辅助拆法，红色基准）",
+		"ID": 70,
+		"RequireExp": 26507
+	},
+	{
+		"Comment": "Lv.71→72（经济表配表辅助拆法，红色基准）",
+		"ID": 71,
+		"RequireExp": 28628
+	},
+	{
+		"Comment": "Lv.72→73（经济表配表辅助拆法，红色基准）",
+		"ID": 72,
+		"RequireExp": 30918
+	},
+	{
+		"Comment": "Lv.73→74（经济表配表辅助拆法，红色基准）",
+		"ID": 73,
+		"RequireExp": 33392
+	},
+	{
+		"Comment": "Lv.74→75（经济表配表辅助拆法，红色基准）",
+		"ID": 74,
+		"RequireExp": 36063
+	},
+	{
+		"Comment": "Lv.75→76（经济表配表辅助拆法，红色基准）",
+		"ID": 75,
+		"RequireExp": 38948
+	},
+	{
+		"Comment": "Lv.76→77（经济表配表辅助拆法，红色基准）",
+		"ID": 76,
+		"RequireExp": 42064
+	},
+	{
+		"Comment": "Lv.77→78（经济表配表辅助拆法，红色基准）",
+		"ID": 77,
+		"RequireExp": 45429
+	},
+	{
+		"Comment": "Lv.78→79（经济表配表辅助拆法，红色基准）",
+		"ID": 78,
+		"RequireExp": 49063
+	},
+	{
+		"Comment": "Lv.79→80（经济表配表辅助拆法，红色基准）",
+		"ID": 79,
+		"RequireExp": 52988
+	}
+]

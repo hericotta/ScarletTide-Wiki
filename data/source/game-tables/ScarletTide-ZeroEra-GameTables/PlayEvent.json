@@ -1,0 +1,36 @@
+[
+	{
+		"Comment": "关卡第一次打通：MVP 来一句",
+		"Cooldown": 30,
+		"Enabled": 1,
+		"ID": 1,
+		"RedDot": 1
+	},
+	{
+		"Comment": "角色升级：等级跨过 Param 的整数倍时来一句",
+		"Cooldown": 60,
+		"Enabled": 1,
+		"ID": 2,
+		"Param": 10,
+		"RedDot": 0
+	},
+	{
+		"Comment": "角色突破",
+		"Enabled": 1,
+		"ID": 3,
+		"RedDot": 1
+	},
+	{
+		"Comment": "换上新皮肤（换回默认皮肤不发）",
+		"Cooldown": 1440,
+		"Enabled": 1,
+		"ID": 4,
+		"RedDot": 0
+	},
+	{
+		"Comment": "获得新汐痕：这张汐痕的角色来一句",
+		"Enabled": 1,
+		"ID": 5,
+		"RedDot": 1
+	}
+]

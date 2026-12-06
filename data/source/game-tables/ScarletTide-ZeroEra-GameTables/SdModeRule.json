@@ -1,0 +1,177 @@
+[
+	{
+		"Comment": "赤潮风波总开关（0 = 维护中：弹窗里卡片灰掉，服务端拒绝这个模式的匹配和开房；etcd sdeck.mode2.enabled 可覆盖）",
+		"ID": 1,
+		"Key": "ModeEnabled",
+		"Mode": 2,
+		"Value": 1
+	},
+	{
+		"Comment": "赤潮风波要求的客户端功能版本（低于它只能玩普通模式；11-23 领航者技能大改 2 → 3，没更新的客户端不认识新技能）",
+		"ID": 2,
+		"Key": "ModeFeatureVer",
+		"Mode": 2,
+		"Value": 3
+	},
+	{
+		"Comment": "赤潮风波：进攻方开局赤潮因子（单独调平衡；不写 = 沿用 SdRule。11-19 第四批奥普雷改近身音波后 325→420；430 起 AI 开局打法变了、胜率断崖下降）",
+		"ID": 3,
+		"Key": "AtkStartEnergy",
+		"Mode": 2,
+		"Value": 420
+	},
+	{
+		"Comment": "赤潮风波：进攻方第 2 阶段收入（11-19 第四批 50→55；11-25 雾截到警戒线后的补偿 55→62）",
+		"ID": 4,
+		"Key": "AtkIncome2",
+		"Mode": 2,
+		"Value": 62
+	},
+	{
+		"Comment": "赤潮风波：进攻方最后阶段收入（11-19 第四批 100→110；第八批「最后 2 分钟猛攻」110→125，普通模式 150）",
+		"ID": 5,
+		"Key": "AtkIncome3",
+		"Mode": 2,
+		"Value": 125
+	},
+	{
+		"Comment": "赤潮风波：防守方开局赤晶（第八批平衡 228→365：防守方经济增长放慢、缓冲区 / 雾里远程打不到之后，靠开局能量守住前期；普通模式 400）",
+		"ID": 6,
+		"Key": "DefStartEnergy",
+		"Mode": 2,
+		"Value": 365
+	},
+	{
+		"Comment": "指挥官选择限时（毫秒；VS 画面之后。11-23 大改版大面板 10 → 15 秒）",
+		"ID": 7,
+		"Key": "CommanderPickMs",
+		"Mode": 2,
+		"Value": 15000
+	},
+	{
+		"Comment": "选完后公开双方技能（毫秒；11-23 大改版「双方战术揭晓」2 → 3 秒）",
+		"ID": 8,
+		"Key": "CommanderRevealMs",
+		"Mode": 2,
+		"Value": 3000
+	},
+	{
+		"Comment": "本局档位权重：大招局（用户 Q16 = B 本局同档，服务端用对局种子按权重抽）",
+		"ID": 9,
+		"Key": "CommanderTierW1",
+		"Mode": 2,
+		"Value": 25
+	},
+	{
+		"Comment": "本局档位权重：常规局",
+		"ID": 10,
+		"Key": "CommanderTierW2",
+		"Mode": 2,
+		"Value": 50
+	},
+	{
+		"Comment": "本局档位权重：小技局",
+		"ID": 11,
+		"Key": "CommanderTierW3",
+		"Mode": 2,
+		"Value": 25
+	},
+	{
+		"Comment": "迷雾从第几列开始（从扶梯数，1 起；9 = 缓冲区第 9–10 列 + 传送门口，正好截止在警戒线；11-25 用户：雾只到警戒线，8 → 9，和普通模式一样）",
+		"ID": 12,
+		"Key": "FogFromCol",
+		"Mode": 2,
+		"Value": 9
+	},
+	{
+		"Comment": "照明弹：舰能花费（汇总平衡 50→30；第八批 30→20：被照亮的雾里远程能打到，照明弹更重要，便宜点让防守方常用）",
+		"ID": 13,
+		"Key": "ScoutCost",
+		"Mode": 2,
+		"Value": 20
+	},
+	{
+		"Comment": "照明弹：冷却（毫秒）",
+		"ID": 14,
+		"Key": "ScoutCdMs",
+		"Mode": 2,
+		"Value": 25000
+	},
+	{
+		"Comment": "照明弹：开局冷却（毫秒，从开战算）",
+		"ID": 15,
+		"Key": "ScoutInitCdMs",
+		"Mode": 2,
+		"Value": 15000
+	},
+	{
+		"Comment": "照明弹：照亮持续（毫秒；第八批 10→15 秒）",
+		"ID": 16,
+		"Key": "ScoutDurMs",
+		"Mode": 2,
+		"Value": 15000
+	},
+	{
+		"Comment": "照明弹：照亮上下各几行（1 = 共 3 行）",
+		"ID": 17,
+		"Key": "ScoutHalfRows",
+		"Mode": 2,
+		"Value": 1
+	},
+	{
+		"Comment": "11-19 第四批：潜伏中的瑟瓦尔灾祸（进攻方）完全看不见、灾祸 AI 也不知道（1 开 / 0 关 = 和普通模式一样双方都看到半透明）",
+		"ID": 18,
+		"Key": "ServalCloak",
+		"Mode": 2,
+		"Value": 1
+	},
+	{
+		"Comment": "事件 1 生效（对局秒；1:15）",
+		"ID": 19,
+		"Key": "EventAt1Sec",
+		"Mode": 2,
+		"Value": 75
+	},
+	{
+		"Comment": "事件 2 生效（对局秒；2:45）",
+		"ID": 20,
+		"Key": "EventAt2Sec",
+		"Mode": 2,
+		"Value": 165
+	},
+	{
+		"Comment": "事件 3 生效（对局秒；4:15）",
+		"ID": 21,
+		"Key": "EventAt3Sec",
+		"Mode": 2,
+		"Value": 255
+	},
+	{
+		"Comment": "领航者技能玩法：2 = 大改版（1 主动 + 1 被动，主动按冷却反复用）；1 = 旧版（本局同档三选一）。回滚改 1",
+		"ID": 22,
+		"Key": "CommanderMode",
+		"Mode": 2,
+		"Value": 2
+	},
+	{
+		"Comment": "大改版：开局每类亮几个（主动 / 被动各亮这么多，各选 1）",
+		"ID": 23,
+		"Key": "Cmd2Show",
+		"Mode": 2,
+		"Value": 3
+	},
+	{
+		"Comment": "大改版：AI 选技能时契合分之外的随机浮动（%，0–N）",
+		"ID": 24,
+		"Key": "Cmd2PickRandPct",
+		"Mode": 2,
+		"Value": 15
+	},
+	{
+		"Comment": "大改版：主动技就绪多少秒还没用，顶栏再提醒一次",
+		"ID": 25,
+		"Key": "Cmd2RemindSec",
+		"Mode": 2,
+		"Value": 20
+	}
+]

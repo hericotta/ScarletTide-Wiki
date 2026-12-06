@@ -1,0 +1,323 @@
+[
+	{
+		"CardPoolList": [
+			{
+				"CardWeight": 1000
+			}
+		],
+		"Comment": "全2星角色",
+		"ID": 2000,
+		"PoolRareLevel": 2,
+		"RewardType": 3
+	},
+	{
+		"CardPoolList": [
+			{
+				"CardIDList": [
+					3005,
+					3003,
+					3004,
+					3001,
+					3002,
+					3006,
+					3007
+				],
+				"CardWeight": 1000
+			}
+		],
+		"Comment": "全3星角色池",
+		"ID": 3000,
+		"PoolRareLevel": 3,
+		"RewardType": 3
+	},
+	{
+		"CardPoolList": [
+			{
+				"CardIDList": [
+					4001,
+					4002,
+					4003,
+					4004,
+					4005,
+					4006
+				],
+				"CardWeight": 1000
+			}
+		],
+		"Comment": "全4星角色池",
+		"ID": 4000,
+		"PoolRareLevel": 4,
+		"RewardType": 3
+	},
+	{
+		"CardPoolList": [
+			{
+				"CardIDList": [
+					5001,
+					5002,
+					5003,
+					5005,
+					5007
+				],
+				"CardWeight": 1000
+			}
+		],
+		"Comment": "全5星角色池",
+		"ID": 5000,
+		"PoolRareLevel": 5,
+		"RewardType": 3
+	},
+	{
+		"CardPoolList": [
+			{
+				"CardIDList": [
+					300101,
+					300201,
+					300301,
+					300401,
+					300501,
+					300601
+				],
+				"CardWeight": 1000
+			}
+		],
+		"Comment": "副卡3星角色池",
+		"ID": 6000,
+		"PoolRareLevel": 3,
+		"RewardType": 8
+	},
+	{
+		"CardPoolList": [
+			{
+				"CardIDList": [
+					400101,
+					400201,
+					400301,
+					400401,
+					400501,
+					400601,
+					400701,
+					400801
+				],
+				"CardWeight": 1000
+			}
+		],
+		"Comment": "副卡4星角色池",
+		"ID": 7000,
+		"PoolRareLevel": 4,
+		"RewardType": 8
+	},
+	{
+		"CardPoolList": [
+			{
+				"CardIDList": [
+					500101,
+					500201,
+					500301,
+					500401,
+					500501,
+					500601
+				],
+				"CardWeight": 1000
+			}
+		],
+		"Comment": "副卡5星角色池",
+		"ID": 8000,
+		"PoolRareLevel": 5,
+		"RewardType": 8
+	},
+	{
+		"CardPoolList": [
+			{
+				"CardIDList": [
+					500601
+				],
+				"CardWeight": 1000
+			}
+		],
+		"Comment": "副卡5星角色UP池",
+		"ID": 8001,
+		"PoolRareLevel": 5,
+		"RewardType": 8
+	},
+	{
+		"CardPoolList": [
+			{
+				"CardIDList": [
+					3005,
+					3003,
+					3004,
+					3001,
+					3002,
+					3006,
+					3007
+				],
+				"CardWeight": 1000,
+				"RewardType": 3
+			},
+			{
+				"CardIDList": [
+					300101,
+					300201,
+					300301,
+					300401,
+					300501,
+					300601
+				],
+				"CardWeight": 1000,
+				"RewardType": 8
+			}
+		],
+		"Comment": "混池3星（占位，待策划）",
+		"ID": 3100,
+		"PoolRareLevel": 3,
+		"RewardType": 3
+	},
+	{
+		"CardPoolList": [
+			{
+				"CardIDList": [
+					4001,
+					4002,
+					4003,
+					4004,
+					4005,
+					4006
+				],
+				"CardWeight": 1000,
+				"RewardType": 3
+			},
+			{
+				"CardIDList": [
+					400101,
+					400201,
+					400301,
+					400401,
+					400501,
+					400601,
+					400701,
+					400801
+				],
+				"CardWeight": 1000,
+				"RewardType": 8
+			}
+		],
+		"Comment": "混池4星（占位，待策划）",
+		"ID": 4100,
+		"PoolRareLevel": 4,
+		"RewardType": 3
+	},
+	{
+		"CardPoolList": [
+			{
+				"CardIDList": [
+					5001,
+					5002,
+					5003,
+					5005,
+					5007
+				],
+				"CardWeight": 1000,
+				"RewardType": 3
+			},
+			{
+				"CardIDList": [
+					500101,
+					500201,
+					500301,
+					500401,
+					500501,
+					500601
+				],
+				"CardWeight": 1000,
+				"RewardType": 8
+			}
+		],
+		"Comment": "混池5星（占位，待策划）",
+		"ID": 5100,
+		"PoolRareLevel": 5,
+		"RewardType": 3
+	},
+	{
+		"CardPoolList": [
+			{
+				"CardIDList": [
+					5005
+				],
+				"CardWeight": 1000,
+				"RewardType": 3
+			},
+			{
+				"CardIDList": [
+					500601
+				],
+				"CardWeight": 1000,
+				"RewardType": 8
+			}
+		],
+		"Comment": "限定混池5星UP（占位，待策划）",
+		"ID": 5101,
+		"PoolRareLevel": 5,
+		"RewardType": 3
+	},
+	{
+		"CardPoolList": [
+			{
+				"CardIDList": [
+					5004
+				],
+				"CardWeight": 1000,
+				"RewardType": 3
+			}
+		],
+		"Comment": "限定混池5星可选UP：西维林（卡池11 多UP任选第1个=默认；谭晓峰卡池2名单；宗豪11-12定 q1112-2241-ykr；只放角色）",
+		"ID": 5102,
+		"PoolRareLevel": 5,
+		"RewardType": 3
+	},
+	{
+		"CardPoolList": [
+			{
+				"CardIDList": [
+					5010
+				],
+				"CardWeight": 1000,
+				"RewardType": 3
+			}
+		],
+		"Comment": "限定混池5星可选UP：科维耶洛（卡池11 多UP任选；谭晓峰卡池2名单；宗豪11-12定 q1112-2241-ykr；只放角色）",
+		"ID": 5103,
+		"PoolRareLevel": 5,
+		"RewardType": 3
+	},
+	{
+		"CardPoolList": [
+			{
+				"CardIDList": [
+					5006
+				],
+				"CardWeight": 1000,
+				"RewardType": 3
+			}
+		],
+		"Comment": "限定混池5星可选UP：AXE任选第1个=默认；谭晓峰卡池2名单；宗豪11-12定 q1112-2241-ykr；只放角色）",
+		"ID": 5104,
+		"PoolRareLevel": 5,
+		"RewardType": 3
+	},
+	{
+		"CardPoolList": [
+			{
+				"CardIDList": [
+					5011
+				],
+				"CardWeight": 1000,
+				"RewardType": 3
+			}
+		],
+		"Comment": "限定混池5星可选UP：米可洛洛（卡池11 多UP任选；谭晓峰卡池2名单；宗豪11-12定 q1112-2241-ykr；只放角色）",
+		"ID": 5105,
+		"PoolRareLevel": 5,
+		"RewardType": 3
+	}
+]

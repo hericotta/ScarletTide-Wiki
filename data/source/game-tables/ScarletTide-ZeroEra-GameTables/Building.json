@@ -1,0 +1,174 @@
+[
+	{
+		"BuildWay": 1,
+		"BuildingIcon": "img_czdt",
+		"BuildingIconBg": "building_hall",
+		"Comment": "城镇大厅",
+		"ConstName": "Hall",
+		"DesStOrnamentStoreID": "BuildingsDes.Hall",
+		"ID": 1,
+		"IsSent": 0,
+		"LayerID": 1,
+		"Length": 13,
+		"Model": "Hall",
+		"StOrnamentStoreID": "Buildings.Hall",
+		"Width": 8
+	},
+	{
+		"BuildWay": 2,
+		"BuildingIcon": "img_fmc",
+		"BuildingIconBg": "building_sawmill",
+		"Comment": "伐木场",
+		"ConstName": "Sawmill",
+		"DesStOrnamentStoreID": "BuildingsDes.Sawmill",
+		"Dialogs": [
+			"Dialog.Sawmillfull1",
+			"Dialog.Sawmillfull2",
+			"Dialog.Sawmillfull3"
+		],
+		"ID": 2,
+		"IsSent": 1,
+		"LayerID": 1,
+		"Length": 8,
+		"Model": "Sawmill",
+		"StOrnamentStoreID": "Buildings.Sawmill",
+		"Width": 9
+	},
+	{
+		"BuildWay": 2,
+		"BuildingIcon": "img_fjd",
+		"BuildingIconBg": "building_armorstore",
+		"Comment": "防具店",
+		"ConstName": "ArmorStore",
+		"DesStOrnamentStoreID": "BuildingsDes.ArmorStore",
+		"Dialogs": [
+			"Dialog.ArmorStore",
+			"Dialog.ArmorStore1"
+		],
+		"ID": 3,
+		"IsSent": 0,
+		"LayerID": 1,
+		"Length": 9,
+		"Model": "ArmorStore",
+		"StOrnamentStoreID": "Buildings.ArmorStore",
+		"Width": 10
+	},
+	{
+		"BuildWay": 2,
+		"BuildingIcon": "img_ylt",
+		"BuildingIconBg": "building_hospital",
+		"Comment": "医疗站",
+		"ConstName": "Hospital",
+		"DesStOrnamentStoreID": "BuildingsDes.Hospital",
+		"Dialogs": [
+			"Dialog.Hospitalfull1",
+			"Dialog.Hospitalfull2",
+			"Dialog.Hospitalfull3"
+		],
+		"DialogsNoMoney": [
+			"Dialog.HospitalNull1",
+			"Dialog.HospitalNull2",
+			"Dialog.HospitalNull3"
+		],
+		"ID": 6,
+		"IsSent": 1,
+		"LayerID": 1,
+		"Length": 5,
+		"Model": "Hospital",
+		"StOrnamentStoreID": "Buildings.Hospital",
+		"Width": 6
+	},
+	{
+		"BuildWay": 2,
+		"BuildingIcon": "img_spd",
+		"BuildingIconBg": "building_ornamentstore",
+		"Comment": "饰品店",
+		"ConstName": "OrnamentStore",
+		"DesStOrnamentStoreID": "BuildingsDes.OrnamentStore",
+		"Dialogs": [
+			"Dialog.OrnamentStore",
+			"Dialog.OrnamentStore1"
+		],
+		"ID": 8,
+		"IsSent": 0,
+		"LayerID": 1,
+		"Length": 13,
+		"Model": "OrnamentStore",
+		"StOrnamentStoreID": "Buildings.OrnamentStore",
+		"Width": 12
+	},
+	{
+		"BuildWay": 2,
+		"BuildingIcon": "img_qhs",
+		"BuildingIconBg": "building_enhancestore",
+		"Comment": "强化所",
+		"ConstName": "EnhanceHall",
+		"DesStOrnamentStoreID": "BuildingsDes.EnhanceHall",
+		"ID": 9,
+		"IsSent": 0,
+		"LayerID": 1,
+		"Length": 13,
+		"Model": "EnhanceHall",
+		"StOrnamentStoreID": "Buildings.EnhanceHall",
+		"Width": 10
+	},
+	{
+		"BuildWay": 2,
+		"BuildingIcon": "img_nc",
+		"BuildingIconBg": "building_farmland",
+		"Comment": "农田",
+		"ConstName": "Farmland",
+		"DesStOrnamentStoreID": "BuildingsDes.Farmland",
+		"ID": 10,
+		"IsSent": 1,
+		"LayerID": 1,
+		"Length": 14,
+		"Model": "Farmland",
+		"StOrnamentStoreID": "Buildings.Farmland",
+		"Width": 10
+	},
+	{
+		"BuildWay": 2,
+		"BuildingIcon": "img_prt",
+		"BuildingIconBg": "building_cooktop",
+		"Comment": "烹饪台",
+		"ConstName": "Cookbench",
+		"DesStOrnamentStoreID": "BuildingsDes.Cookbench",
+		"Dialogs": [
+			"Dialog.Restaurantfull1",
+			"Dialog.Restaurantfull2",
+			"Dialog.Restaurantfull3"
+		],
+		"DialogsNoMoney": [
+			"Dialog.RestaurantNull1",
+			"Dialog.RestaurantNull2"
+		],
+		"ID": 11,
+		"IsSent": 1,
+		"LayerID": 1,
+		"Length": 5,
+		"Model": "Cookbench",
+		"StOrnamentStoreID": "Buildings.Cookbench",
+		"Width": 6
+	},
+	{
+		"BuildWay": 2,
+		"BuildingIcon": "img_zzt",
+		"BuildingIconBg": "building_benchtop",
+		"Comment": "制造台",
+		"ConstName": "Craftbench",
+		"DesStOrnamentStoreID": "BuildingsDes.Craftbench",
+		"ID": 12,
+		"IsSent": 1,
+		"LayerID": 1,
+		"Length": 4,
+		"Model": "Craftbench",
+		"StOrnamentStoreID": "Buildings.Craftbench",
+		"Width": 5
+	},
+	{
+		"Comment": "野外",
+		"ConstName": "HuntingArea",
+		"ID": 101
+	}
+]

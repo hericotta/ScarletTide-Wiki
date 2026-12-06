@@ -1,0 +1,194 @@
+[
+	{
+		"Comment": "Jiayuan 结构阻挡 地面（11-17 huihui 新建模，门框 / 门）",
+		"DormitoryID": 0,
+		"ID": 1,
+		"PlaneID": 0,
+		"X": 0,
+		"Y": 1
+	},
+	{
+		"Comment": "Jiayuan 结构阻挡 地面（11-17 huihui 新建模，门框 / 门）",
+		"DormitoryID": 0,
+		"ID": 2,
+		"PlaneID": 0,
+		"X": 0,
+		"Y": 2
+	},
+	{
+		"Comment": "Jiayuan 结构阻挡 地面（11-17 huihui 新建模，门框 / 门）",
+		"DormitoryID": 0,
+		"ID": 3,
+		"PlaneID": 0,
+		"X": 0,
+		"Y": 3
+	},
+	{
+		"Comment": "Jiayuan 结构阻挡 地面（11-17 huihui 新建模，门框 / 门）",
+		"DormitoryID": 0,
+		"ID": 4,
+		"PlaneID": 0,
+		"X": 21,
+		"Y": 1
+	},
+	{
+		"Comment": "Jiayuan 结构阻挡 地面（11-17 huihui 新建模，门框 / 门）",
+		"DormitoryID": 0,
+		"ID": 5,
+		"PlaneID": 0,
+		"X": 21,
+		"Y": 2
+	},
+	{
+		"Comment": "Jiayuan 结构阻挡 地面（11-17 huihui 新建模，门框 / 门）",
+		"DormitoryID": 0,
+		"ID": 6,
+		"PlaneID": 0,
+		"X": 21,
+		"Y": 3
+	},
+	{
+		"Comment": "Jiayuan 结构阻挡 右墙（11-17 huihui 新建模，门框 / 门）",
+		"DormitoryID": 0,
+		"ID": 7,
+		"PlaneID": 2,
+		"X": 14,
+		"Y": 0
+	},
+	{
+		"Comment": "Jiayuan 结构阻挡 右墙（11-17 huihui 新建模，门框 / 门）",
+		"DormitoryID": 0,
+		"ID": 8,
+		"PlaneID": 2,
+		"X": 14,
+		"Y": 1
+	},
+	{
+		"Comment": "Jiayuan 结构阻挡 右墙（11-17 huihui 新建模，门框 / 门）",
+		"DormitoryID": 0,
+		"ID": 9,
+		"PlaneID": 2,
+		"X": 14,
+		"Y": 2
+	},
+	{
+		"Comment": "Jiayuan 结构阻挡 右墙（11-17 huihui 新建模，门框 / 门）",
+		"DormitoryID": 0,
+		"ID": 10,
+		"PlaneID": 2,
+		"X": 15,
+		"Y": 0
+	},
+	{
+		"Comment": "Jiayuan 结构阻挡 右墙（11-17 huihui 新建模，门框 / 门）",
+		"DormitoryID": 0,
+		"ID": 11,
+		"PlaneID": 2,
+		"X": 15,
+		"Y": 1
+	},
+	{
+		"Comment": "Jiayuan 结构阻挡 右墙（11-17 huihui 新建模，门框 / 门）",
+		"DormitoryID": 0,
+		"ID": 12,
+		"PlaneID": 2,
+		"X": 15,
+		"Y": 2
+	},
+	{
+		"Comment": "Jiayuan 结构阻挡 右墙（11-17 huihui 新建模，门框 / 门）",
+		"DormitoryID": 0,
+		"ID": 13,
+		"PlaneID": 2,
+		"X": 16,
+		"Y": 0
+	},
+	{
+		"Comment": "Jiayuan 结构阻挡 右墙（11-17 huihui 新建模，门框 / 门）",
+		"DormitoryID": 0,
+		"ID": 14,
+		"PlaneID": 2,
+		"X": 16,
+		"Y": 1
+	},
+	{
+		"Comment": "Jiayuan 结构阻挡 右墙（11-17 huihui 新建模，门框 / 门）",
+		"DormitoryID": 0,
+		"ID": 15,
+		"PlaneID": 2,
+		"X": 16,
+		"Y": 2
+	},
+	{
+		"Comment": "Jiayuan 结构阻挡 左墙（11-17 huihui 新建模，门框 / 门）",
+		"DormitoryID": 0,
+		"ID": 16,
+		"PlaneID": 3,
+		"X": 1,
+		"Y": 0
+	},
+	{
+		"Comment": "Jiayuan 结构阻挡 左墙（11-17 huihui 新建模，门框 / 门）",
+		"DormitoryID": 0,
+		"ID": 17,
+		"PlaneID": 3,
+		"X": 1,
+		"Y": 1
+	},
+	{
+		"Comment": "Jiayuan 结构阻挡 左墙（11-17 huihui 新建模，门框 / 门）",
+		"DormitoryID": 0,
+		"ID": 18,
+		"PlaneID": 3,
+		"X": 1,
+		"Y": 2
+	},
+	{
+		"Comment": "Jiayuan 结构阻挡 左墙（11-17 huihui 新建模，门框 / 门）",
+		"DormitoryID": 0,
+		"ID": 19,
+		"PlaneID": 3,
+		"X": 2,
+		"Y": 0
+	},
+	{
+		"Comment": "Jiayuan 结构阻挡 左墙（11-17 huihui 新建模，门框 / 门）",
+		"DormitoryID": 0,
+		"ID": 20,
+		"PlaneID": 3,
+		"X": 2,
+		"Y": 1
+	},
+	{
+		"Comment": "Jiayuan 结构阻挡 左墙（11-17 huihui 新建模，门框 / 门）",
+		"DormitoryID": 0,
+		"ID": 21,
+		"PlaneID": 3,
+		"X": 2,
+		"Y": 2
+	},
+	{
+		"Comment": "Jiayuan 结构阻挡 左墙（11-17 huihui 新建模，门框 / 门）",
+		"DormitoryID": 0,
+		"ID": 22,
+		"PlaneID": 3,
+		"X": 3,
+		"Y": 0
+	},
+	{
+		"Comment": "Jiayuan 结构阻挡 左墙（11-17 huihui 新建模，门框 / 门）",
+		"DormitoryID": 0,
+		"ID": 23,
+		"PlaneID": 3,
+		"X": 3,
+		"Y": 1
+	},
+	{
+		"Comment": "Jiayuan 结构阻挡 左墙（11-17 huihui 新建模，门框 / 门）",
+		"DormitoryID": 0,
+		"ID": 24,
+		"PlaneID": 3,
+		"X": 3,
+		"Y": 2
+	}
+]

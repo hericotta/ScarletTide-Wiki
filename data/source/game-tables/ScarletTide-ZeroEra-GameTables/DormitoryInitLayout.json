@@ -1,0 +1,62 @@
+[
+	{
+		"Comment": "101 书架（美术场景 Jiayuan_test 位置）",
+		"DormitoryID": 101,
+		"FurnitureID": 3001,
+		"ID": 1,
+		"PlaneID": 0,
+		"Rotation": 0,
+		"X": 7,
+		"Y": 8
+	},
+	{
+		"Comment": "101 储物箱（美术场景 Jiayuan_test 位置）",
+		"DormitoryID": 101,
+		"FurnitureID": 3002,
+		"ID": 2,
+		"PlaneID": 0,
+		"Rotation": 0,
+		"X": 2,
+		"Y": 3
+	},
+	{
+		"Comment": "101 健身器（美术场景 Jiayuan_test 位置）",
+		"DormitoryID": 101,
+		"FurnitureID": 3003,
+		"ID": 3,
+		"PlaneID": 0,
+		"Rotation": 0,
+		"X": 10,
+		"Y": 8
+	},
+	{
+		"Comment": "101 高尔夫练习器（美术场景 Jiayuan_test 位置）",
+		"DormitoryID": 101,
+		"FurnitureID": 3004,
+		"ID": 4,
+		"PlaneID": 0,
+		"Rotation": 0,
+		"X": 13,
+		"Y": 2
+	},
+	{
+		"Comment": "101 双层床（美术场景 Jiayuan_test 位置）",
+		"DormitoryID": 101,
+		"FurnitureID": 3005,
+		"ID": 5,
+		"PlaneID": 0,
+		"Rotation": 0,
+		"X": 13,
+		"Y": 14
+	},
+	{
+		"Comment": "101 音乐台（美术场景 Jiayuan_test 位置）",
+		"DormitoryID": 101,
+		"FurnitureID": 3006,
+		"ID": 6,
+		"PlaneID": 0,
+		"Rotation": 0,
+		"X": 0,
+		"Y": 12
+	}
+]

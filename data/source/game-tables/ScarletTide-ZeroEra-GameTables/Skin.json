@@ -1,0 +1,380 @@
+[
+	{
+		"Comment": "瑞冬",
+		"HeadIconID": 1,
+		"HeroID": 3001,
+		"ID": 300101,
+		"SkinDes": "SkinDes.300101",
+		"SkinName": "SkinName.300101",
+		"Source": "0",
+		"SourceType": 1
+	},
+	{
+		"Comment": "伊格那",
+		"HeadIconID": 2,
+		"HeroID": 3002,
+		"ID": 300201,
+		"SkinDes": "SkinDes.300201",
+		"SkinName": "SkinName.300201",
+		"Source": "0",
+		"SourceType": 1
+	},
+	{
+		"Comment": "皮皮",
+		"HeadIconID": 3,
+		"HeroID": 3003,
+		"ID": 300301,
+		"SkinDes": "SkinDes.300301",
+		"SkinName": "SkinName.300301",
+		"Source": "0",
+		"SourceType": 1
+	},
+	{
+		"Comment": "急救5号",
+		"HeadIconID": 4,
+		"HeroID": 3004,
+		"ID": 300401,
+		"SkinDes": "SkinDes.300401",
+		"SkinName": "SkinName.300401",
+		"Source": "0",
+		"SourceType": 1
+	},
+	{
+		"Comment": "主战3号",
+		"HeadIconID": 5,
+		"HeroID": 3005,
+		"ID": 300501,
+		"SkinDes": "SkinDes.300501",
+		"SkinName": "SkinName.300501",
+		"Source": "0",
+		"SourceType": 1
+	},
+	{
+		"Comment": "安多尼",
+		"HeroID": 3006,
+		"ID": 300601,
+		"SkinDes": "SkinDes.300601",
+		"SkinName": "SkinName.300601",
+		"Source": "0",
+		"SourceType": 1
+	},
+	{
+		"Comment": "咏昼",
+		"HeroID": 3007,
+		"ID": 300701,
+		"SkinDes": "SkinDes.300701",
+		"SkinName": "SkinName.300701",
+		"Source": "0",
+		"SourceType": 1
+	},
+	{
+		"Comment": "瑟瓦尔",
+		"HeadIconID": 6,
+		"HeroID": 4001,
+		"ID": 400101,
+		"SkinDes": "SkinDes.400101",
+		"SkinName": "SkinName.400101",
+		"Source": "0",
+		"SourceType": 1
+	},
+	{
+		"Comment": "奥普雷",
+		"HeadIconID": 7,
+		"HeroID": 4002,
+		"ID": 400201,
+		"SkinDes": "SkinDes.400201",
+		"SkinName": "SkinName.400201",
+		"Source": "0",
+		"SourceType": 1
+	},
+	{
+		"Comment": "海冥",
+		"HeadIconID": 8,
+		"HeroID": 4003,
+		"ID": 400301,
+		"SkinDes": "SkinDes.400301",
+		"SkinName": "SkinName.400301",
+		"Source": "0",
+		"SourceType": 1
+	},
+	{
+		"Comment": "流锋",
+		"HeadIconID": 9,
+		"HeroID": 4004,
+		"ID": 400401,
+		"SkinDes": "SkinDes.400401",
+		"SkinName": "SkinName.400401",
+		"Source": "0",
+		"SourceType": 1
+	},
+	{
+		"Comment": "莱蒙",
+		"HeadIconID": 10,
+		"HeroID": 4005,
+		"ID": 400501,
+		"SkinDes": "SkinDes.400501",
+		"SkinName": "SkinName.400501",
+		"Source": "0",
+		"SourceType": 1
+	},
+	{
+		"Comment": "约书亚",
+		"HeadIconID": 11,
+		"HeroID": 4006,
+		"ID": 400601,
+		"SkinDes": "SkinDes.400601",
+		"SkinName": "SkinName.400601",
+		"Source": "0",
+		"SourceType": 1
+	},
+	{
+		"Comment": "零",
+		"HeadIconID": 14,
+		"HeroID": 5001,
+		"ID": 500101,
+		"SkinDes": "SkinDes.500101",
+		"SkinName": "SkinName.500101",
+		"Source": "0",
+		"SourceType": 1
+	},
+	{
+		"Comment": "利齿",
+		"HeadIconID": 15,
+		"HeroID": 5002,
+		"ID": 500201,
+		"SkinDes": "SkinDes.500201",
+		"SkinName": "SkinName.500201",
+		"Source": "0",
+		"SourceType": 1
+	},
+	{
+		"Comment": "萨卡多",
+		"HeadIconID": 16,
+		"HeroID": 5003,
+		"ID": 500301,
+		"SkinDes": "SkinDes.500301",
+		"SkinName": "SkinName.500301",
+		"Source": "0",
+		"SourceType": 1
+	},
+	{
+		"Comment": "西维林",
+		"HeadIconID": 17,
+		"HeroID": 5004,
+		"ID": 500401,
+		"SkinDes": "SkinDes.500401",
+		"SkinName": "SkinName.500401",
+		"Source": "0",
+		"SourceType": 1
+	},
+	{
+		"Comment": "蝎",
+		"HeadIconID": 18,
+		"HeroID": 5005,
+		"ID": 500501,
+		"SkinDes": "SkinDes.500501",
+		"SkinName": "SkinName.500501",
+		"Source": "0",
+		"SourceType": 1
+	},
+	{
+		"Comment": "AXE",
+		"HeadIconID": 19,
+		"HeroID": 5006,
+		"ID": 500601,
+		"SkinDes": "SkinDes.500601",
+		"SkinName": "SkinName.500601",
+		"Source": "0",
+		"SourceType": 1
+	},
+	{
+		"Comment": "弹痕",
+		"HeadIconID": 20,
+		"HeroID": 5007,
+		"ID": 500701,
+		"SkinDes": "SkinDes.500701",
+		"SkinName": "SkinName.500701",
+		"Source": "0",
+		"SourceType": 1
+	},
+	{
+		"Comment": "瑞冬副卡1",
+		"HeroID": 3001,
+		"ID": 300102,
+		"Series": "SkinSeries.PajamaParty",
+		"SkinDes": "SkinDes.300102",
+		"SkinName": "SkinName.300102",
+		"Source": "400401",
+		"SourceType": 5
+	},
+	{
+		"Comment": "伊格那副卡1",
+		"HeroID": 3002,
+		"ID": 300202,
+		"SkinDes": "SkinDes.300202",
+		"SkinName": "SkinName.300202",
+		"Source": "300201",
+		"SourceType": 5
+	},
+	{
+		"Comment": "咏昼副卡1",
+		"HeroID": 3007,
+		"ID": 300702,
+		"Series": "SkinSeries.PajamaParty",
+		"SkinDes": "SkinDes.300702",
+		"SkinName": "SkinName.300702",
+		"Source": "400301",
+		"SourceType": 5
+	},
+	{
+		"Comment": "利齿副卡1",
+		"HeroID": 5002,
+		"ID": 500202,
+		"Series": "SkinSeries.PajamaParty",
+		"SkinDes": "SkinDes.500202",
+		"SkinName": "SkinName.500202",
+		"Source": "500201",
+		"SourceType": 5
+	},
+	{
+		"Comment": "萨卡多副卡1",
+		"HeroID": 5003,
+		"ID": 500302,
+		"Series": "SkinSeries.PajamaParty",
+		"SkinDes": "SkinDes.500302",
+		"SkinName": "SkinName.500302",
+		"Source": "500301",
+		"SourceType": 5
+	},
+	{
+		"Comment": "蝎副卡1",
+		"HeroID": 5005,
+		"ID": 500502,
+		"SkinDes": "SkinDes.500502",
+		"SkinName": "SkinName.500502",
+		"Source": "400201",
+		"SourceType": 5
+	},
+	{
+		"Comment": "海冥副卡1",
+		"HeroID": 4003,
+		"ID": 400302,
+		"SkinDes": "SkinDes.400302",
+		"SkinName": "SkinName.400302",
+		"Source": "400701",
+		"SourceType": 5
+	},
+	{
+		"Comment": "流烽副卡1",
+		"HeroID": 4004,
+		"ID": 400402,
+		"SkinDes": "SkinDes.400402",
+		"SkinName": "SkinName.400402",
+		"Source": "400601",
+		"SourceType": 5
+	},
+	{
+		"Comment": "安多尼副卡1",
+		"HeroID": 3006,
+		"ID": 300602,
+		"SkinDes": "SkinDes.300602",
+		"SkinName": "SkinName.300602",
+		"Source": "300301",
+		"SourceType": 5
+	},
+	{
+		"Comment": "约书亚副卡1",
+		"HeroID": 4006,
+		"ID": 400602,
+		"Series": "SkinSeries.PajamaParty",
+		"SkinDes": "SkinDes.400602",
+		"SkinName": "SkinName.400602",
+		"Source": "300601",
+		"SourceType": 5
+	},
+	{
+		"Comment": "瑟瓦尔副卡1",
+		"HeroID": 4001,
+		"ID": 400102,
+		"Series": "SkinSeries.PajamaParty",
+		"SkinDes": "SkinDes.400102",
+		"SkinName": "SkinName.400102",
+		"Source": "400101",
+		"SourceType": 5
+	},
+	{
+		"Comment": "莱蒙副卡1",
+		"HeroID": 4005,
+		"ID": 400502,
+		"Series": "SkinSeries.PajamaParty",
+		"SkinDes": "SkinDes.400502",
+		"SkinName": "SkinName.400502",
+		"Source": "400501",
+		"SourceType": 5
+	},
+	{
+		"Comment": "米可洛洛（默认皮肤；无头像奖励）",
+		"HeroID": 5011,
+		"ID": 501101,
+		"SkinDes": "SkinDes.501101",
+		"SkinName": "SkinName.501101",
+		"Source": "0",
+		"SourceType": 1
+	},
+	{
+		"Comment": "科维耶洛（默认皮肤；照抄 501101 米可洛洛默认皮肤行，待策划填写）",
+		"HeadIconID": 23,
+		"HeroID": 5010,
+		"ID": 501001,
+		"SkinDes": "SkinDes.501001",
+		"SkinName": "SkinName.501001",
+		"Source": "0",
+		"SourceType": 1
+	},
+	{
+		"Comment": "西维林副卡1（11-14 补送时装；SkinName/SkinDes 中文 AI 拟写，待文案审）",
+		"HeroID": 5004,
+		"ID": 500402,
+		"SkinDes": "SkinDes.500402",
+		"SkinName": "SkinName.500402",
+		"Source": "500401",
+		"SourceType": 5
+	},
+	{
+		"Comment": "AXE副卡1（11-14 补送时装；SkinName/SkinDes 中文 AI 拟写，待文案审）",
+		"HeroID": 5006,
+		"ID": 500602,
+		"Series": "SkinSeries.PajamaParty",
+		"SkinDes": "SkinDes.500602",
+		"SkinName": "SkinName.500602",
+		"Source": "500601",
+		"SourceType": 5
+	},
+	{
+		"Comment": "皮皮副卡1（11-14 补送时装；SkinName/SkinDes 中文 AI 拟写，待文案审）",
+		"HeroID": 3003,
+		"ID": 300302,
+		"SkinDes": "SkinDes.300302",
+		"SkinName": "SkinName.300302",
+		"Source": "400801",
+		"SourceType": 5
+	},
+	{
+		"Comment": "零副卡1（11-21 补送时装；SkinName/SkinDes 中文 AI 拟写，待文案审）",
+		"HeroID": 5001,
+		"ID": 500102,
+		"SkinDes": "SkinDes.500102",
+		"SkinName": "SkinName.500102",
+		"Source": "500101",
+		"SourceType": 5
+	},
+	{
+		"Comment": "奥普雷副卡1（11-21 补送时装；没有汐痕插画，时装资源用常服占位；SkinName/SkinDes 中文 AI 拟写，待文案审）",
+		"HeroID": 4002,
+		"ID": 400202,
+		"SkinDes": "SkinDes.400202",
+		"SkinName": "SkinName.400202",
+		"Source": "500501",
+		"SourceType": 5
+	}
+]

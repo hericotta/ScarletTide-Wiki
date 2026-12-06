@@ -1,0 +1,562 @@
+[
+	{
+		"Comment": "蓝莓",
+		"Count": 1,
+		"ID": 1001,
+		"Icon": "gather_blueberry",
+		"InsectRatio": 0,
+		"Limit": 1,
+		"MaxRegenerateTime": 300,
+		"MinRegenerateTime": 240,
+		"ObjectID": 5111,
+		"Prefab": "Fruit_2",
+		"RewardList": [
+			{
+				"ID": 1,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StaminaCost": 1,
+		"StringDesID": "ResourceDes.801001",
+		"StringID": "Resource.801001",
+		"Type": 1
+	},
+	{
+		"Comment": "草莓",
+		"Count": 1,
+		"ID": 1002,
+		"Icon": "gather_strawberry",
+		"InsectRatio": 0,
+		"Limit": 1,
+		"MaxRegenerateTime": 300,
+		"MinRegenerateTime": 240,
+		"ObjectID": 5111,
+		"Prefab": "Fruit_1",
+		"RewardList": [
+			{
+				"ID": 1,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StaminaCost": 1,
+		"StringDesID": "ResourceDes.801002",
+		"StringID": "Resource.801002",
+		"Type": 1
+	},
+	{
+		"Comment": "蘑菇",
+		"Count": 1,
+		"ID": 1003,
+		"Icon": "gather_mushroom",
+		"InsectRatio": 0,
+		"Limit": 1,
+		"MaxRegenerateTime": 300,
+		"MinRegenerateTime": 240,
+		"ObjectID": 5111,
+		"Prefab": "Fruit_5",
+		"RewardList": [
+			{
+				"ID": 1,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StaminaCost": 1,
+		"StringDesID": "ResourceDes.801003",
+		"StringID": "Resource.801003",
+		"Type": 1
+	},
+	{
+		"Comment": "蔓越莓",
+		"Count": 1,
+		"ID": 1004,
+		"Icon": "gather_cranberry",
+		"InsectRatio": 0,
+		"Limit": 1,
+		"MaxRegenerateTime": 300,
+		"MinRegenerateTime": 240,
+		"ObjectID": 5111,
+		"Prefab": "Fruit_4",
+		"RewardList": [
+			{
+				"ID": 1,
+				"Num": 10,
+				"Type": 6
+			}
+		],
+		"StaminaCost": 1,
+		"StringDesID": "ResourceDes.801004",
+		"StringID": "Resource.801004",
+		"Type": 1
+	},
+	{
+		"Comment": "赤棘果",
+		"Count": 1,
+		"ID": 1005,
+		"Icon": "gather_redthorn",
+		"InsectRatio": 0,
+		"Limit": 1,
+		"MaxRegenerateTime": 300,
+		"MinRegenerateTime": 240,
+		"ObjectID": 5111,
+		"Prefab": "Fruit_3",
+		"RewardList": [
+			{
+				"ID": 1,
+				"Num": 30,
+				"Type": 6
+			}
+		],
+		"StaminaCost": 1,
+		"StringDesID": "ResourceDes.801005",
+		"StringID": "Resource.801005",
+		"Type": 1
+	},
+	{
+		"Comment": "上古果实",
+		"Count": 1,
+		"ID": 1006,
+		"Icon": "gather_ancient_fruit",
+		"InsectRatio": 0,
+		"Limit": 1,
+		"MaxRegenerateTime": 300,
+		"MinRegenerateTime": 240,
+		"ObjectID": 5111,
+		"Prefab": "Fruit_6",
+		"RewardList": [
+			{
+				"ID": 1,
+				"Num": 50,
+				"Type": 6
+			}
+		],
+		"StaminaCost": 1,
+		"StringDesID": "ResourceDes.801006",
+		"StringID": "Resource.801006",
+		"Type": 1
+	},
+	{
+		"Comment": "蜗牛",
+		"Count": 1,
+		"ID": 3001,
+		"Icon": "gather_snail",
+		"InsectRatio": 0,
+		"Limit": 1,
+		"MaxRegenerateTime": 300,
+		"MinRegenerateTime": 240,
+		"Prefab": "butterfly2.prefab",
+		"RewardList": [
+			{
+				"ID": 1,
+				"Num": 15,
+				"Type": 6
+			}
+		],
+		"Speed": 2,
+		"StaminaCost": 2,
+		"StringDesID": "ResourceDes.803001",
+		"StringID": "Resource.803001",
+		"Type": 3
+	},
+	{
+		"Comment": "爬爬虾",
+		"Count": 1,
+		"ID": 3002,
+		"Icon": "gather_crawling_shrimp",
+		"InsectRatio": 0,
+		"Limit": 1,
+		"MaxRegenerateTime": 300,
+		"MinRegenerateTime": 240,
+		"RewardList": [
+			{
+				"ID": 1,
+				"Num": 15,
+				"Type": 6
+			}
+		],
+		"Speed": 3,
+		"StaminaCost": 2,
+		"StringDesID": "ResourceDes.803002",
+		"StringID": "Resource.803002",
+		"Type": 3
+	},
+	{
+		"Comment": "蜻蜓",
+		"Count": 1,
+		"ID": 3003,
+		"Icon": "gather_dragonfly",
+		"InsectRatio": 0,
+		"Limit": 1,
+		"MaxRegenerateTime": 300,
+		"MinRegenerateTime": 240,
+		"RewardList": [
+			{
+				"ID": 1,
+				"Num": 25,
+				"Type": 6
+			}
+		],
+		"Speed": 6,
+		"StaminaCost": 2,
+		"StringDesID": "ResourceDes.803003",
+		"StringID": "Resource.803003",
+		"Type": 3
+	},
+	{
+		"Comment": "萤火虫",
+		"Count": 1,
+		"ID": 3004,
+		"Icon": "gather_firefly",
+		"InsectRatio": 0,
+		"Limit": 1,
+		"MaxRegenerateTime": 300,
+		"MinRegenerateTime": 240,
+		"RewardList": [
+			{
+				"ID": 1,
+				"Num": 25,
+				"Type": 6
+			}
+		],
+		"Speed": 5,
+		"StaminaCost": 2,
+		"StringDesID": "ResourceDes.803004",
+		"StringID": "Resource.803004",
+		"Type": 3
+	},
+	{
+		"Comment": "螃蟹",
+		"Count": 1,
+		"ID": 3005,
+		"Icon": "gather_crab",
+		"InsectRatio": 0,
+		"Limit": 1,
+		"MaxRegenerateTime": 300,
+		"MinRegenerateTime": 240,
+		"RewardList": [
+			{
+				"ID": 1,
+				"Num": 15,
+				"Type": 6
+			}
+		],
+		"Speed": 3,
+		"StaminaCost": 2,
+		"StringDesID": "ResourceDes.803005",
+		"StringID": "Resource.803005",
+		"Type": 3
+	},
+	{
+		"Comment": "蝴蝶",
+		"Count": 1,
+		"ID": 3006,
+		"Icon": "gather_butterfly",
+		"InsectRatio": 0,
+		"Limit": 1,
+		"MaxRegenerateTime": 300,
+		"MinRegenerateTime": 240,
+		"Prefab": "butterfly.prefab",
+		"RewardList": [
+			{
+				"ID": 1,
+				"Num": 25,
+				"Type": 6
+			}
+		],
+		"Speed": 5,
+		"StaminaCost": 2,
+		"StringDesID": "ResourceDes.803006",
+		"StringID": "Resource.803006",
+		"Type": 3
+	},
+	{
+		"Comment": "暴食虫",
+		"Count": 1,
+		"DisappearTime": 300,
+		"ID": 5111,
+		"Icon": "gather_gluttony_worm",
+		"InsectRatio": 0,
+		"Limit": 1,
+		"MaxEatNum": 3,
+		"RewardList": [
+			{
+				"ID": 1,
+				"Num": 100,
+				"Type": 6
+			}
+		],
+		"Speed": 3,
+		"StaminaCost": 2,
+		"StringDesID": "ResourceDes.805111",
+		"StringID": "Resource.805111",
+		"Type": 5
+	},
+	{
+		"CoinCost": 100,
+		"Comment": "马铃薯",
+		"Count": 1,
+		"CropMiddleTime": 45,
+		"Exp": 10,
+		"FertilizerConsume": 4,
+		"ID": 4001,
+		"Icon": "farm_potato",
+		"InsectRatio": 0,
+		"LifeSkillType": 2,
+		"Limit": 1,
+		"MaxRegenerateTime": 90,
+		"MinRegenerateTime": 90,
+		"ObjectID": 5111,
+		"Prefab": "farm_potato.prefab",
+		"RewardList": [
+			{
+				"ID": 2,
+				"Num": 20,
+				"Type": 6
+			}
+		],
+		"StaminaCost": 1,
+		"StringDesID": "ResourceDes.804001",
+		"StringID": "Resource.804001",
+		"Type": 4
+	},
+	{
+		"CoinCost": 100,
+		"Comment": "玉米",
+		"Count": 1,
+		"CropMiddleTime": 45,
+		"Exp": 10,
+		"FertilizerConsume": 4,
+		"ID": 4002,
+		"Icon": "farm_corn",
+		"InsectRatio": 0,
+		"LifeSkillType": 2,
+		"Limit": 1,
+		"MaxRegenerateTime": 90,
+		"MinRegenerateTime": 90,
+		"ObjectID": 5111,
+		"Prefab": "farm_corn.prefab",
+		"RewardList": [
+			{
+				"ID": 2,
+				"Num": 20,
+				"Type": 6
+			}
+		],
+		"StaminaCost": 1,
+		"StringDesID": "ResourceDes.804002",
+		"StringID": "Resource.804002",
+		"Type": 4
+	},
+	{
+		"CoinCost": 100,
+		"Comment": "谷物",
+		"Count": 1,
+		"CropMiddleTime": 45,
+		"Exp": 10,
+		"FertilizerConsume": 4,
+		"ID": 4003,
+		"Icon": "farm_grain",
+		"InsectRatio": 0,
+		"LifeSkillType": 2,
+		"Limit": 1,
+		"MaxRegenerateTime": 90,
+		"MinRegenerateTime": 90,
+		"ObjectID": 5111,
+		"Prefab": "farm_grain.prefab",
+		"RewardList": [
+			{
+				"ID": 2,
+				"Num": 20,
+				"Type": 6
+			}
+		],
+		"StaminaCost": 1,
+		"StringDesID": "ResourceDes.804003",
+		"StringID": "Resource.804003",
+		"Type": 4
+	},
+	{
+		"CoinCost": 150,
+		"Comment": "番茄",
+		"Count": 1,
+		"CropMiddleTime": 60,
+		"Exp": 15,
+		"FertilizerConsume": 4,
+		"ID": 4004,
+		"Icon": "farm_tomato",
+		"InsectRatio": 0,
+		"LifeSkillType": 2,
+		"Limit": 1,
+		"MaxRegenerateTime": 120,
+		"MinRegenerateTime": 120,
+		"ObjectID": 5111,
+		"Prefab": "farm_tomato.prefab",
+		"RewardList": [
+			{
+				"ID": 2,
+				"Num": 30,
+				"Type": 6
+			}
+		],
+		"StaminaCost": 1,
+		"StringDesID": "ResourceDes.804004",
+		"StringID": "Resource.804004",
+		"Type": 4
+	},
+	{
+		"CoinCost": 150,
+		"Comment": "青菜",
+		"Count": 1,
+		"CropMiddleTime": 60,
+		"Exp": 15,
+		"FertilizerConsume": 4,
+		"ID": 4005,
+		"Icon": "farm_cabbage",
+		"InsectRatio": 0,
+		"LifeSkillType": 2,
+		"Limit": 1,
+		"MaxRegenerateTime": 120,
+		"MinRegenerateTime": 120,
+		"ObjectID": 5111,
+		"Prefab": "farm_cabbage.prefab",
+		"RewardList": [
+			{
+				"ID": 2,
+				"Num": 30,
+				"Type": 6
+			}
+		],
+		"StaminaCost": 1,
+		"StringDesID": "ResourceDes.804005",
+		"StringID": "Resource.804005",
+		"Type": 4
+	},
+	{
+		"CoinCost": 150,
+		"Comment": "胡萝卜",
+		"Count": 1,
+		"CropMiddleTime": 75,
+		"Exp": 20,
+		"FertilizerConsume": 4,
+		"ID": 4006,
+		"Icon": "farm_carrot",
+		"InsectRatio": 0,
+		"LifeSkillType": 2,
+		"Limit": 1,
+		"MaxRegenerateTime": 150,
+		"MinRegenerateTime": 150,
+		"ObjectID": 5111,
+		"Prefab": "farm_carrot.prefab",
+		"RewardList": [
+			{
+				"ID": 2,
+				"Num": 30,
+				"Type": 6
+			}
+		],
+		"StaminaCost": 1,
+		"StringDesID": "ResourceDes.804006",
+		"StringID": "Resource.804006",
+		"Type": 4
+	},
+	{
+		"CoinCost": 200,
+		"Comment": "咖啡豆",
+		"Count": 1,
+		"CropMiddleTime": 90,
+		"Exp": 50,
+		"FertilizerConsume": 4,
+		"ID": 4007,
+		"Icon": "farm_coffee_bean",
+		"InsectRatio": 0,
+		"LifeSkillType": 2,
+		"Limit": 1,
+		"MaxRegenerateTime": 180,
+		"MinRegenerateTime": 180,
+		"ObjectID": 5111,
+		"Prefab": "farm_coffee_bean.prefab",
+		"RewardList": [
+			{
+				"ID": 2,
+				"Num": 40,
+				"Type": 6
+			}
+		],
+		"StaminaCost": 1,
+		"StringDesID": "ResourceDes.804007",
+		"StringID": "Resource.804007",
+		"Type": 4
+	},
+	{
+		"CoinCost": 200,
+		"Comment": "茶叶",
+		"Count": 1,
+		"CropMiddleTime": 90,
+		"Exp": 50,
+		"FertilizerConsume": 4,
+		"ID": 4008,
+		"Icon": "farm_tea",
+		"InsectRatio": 0,
+		"LifeSkillType": 2,
+		"Limit": 1,
+		"MaxRegenerateTime": 180,
+		"MinRegenerateTime": 180,
+		"ObjectID": 5111,
+		"Prefab": "farm_tea.prefab",
+		"RewardList": [
+			{
+				"ID": 2,
+				"Num": 40,
+				"Type": 6
+			}
+		],
+		"StaminaCost": 1,
+		"StringDesID": "ResourceDes.804008",
+		"StringID": "Resource.804008",
+		"Type": 4
+	},
+	{
+		"CoinCost": 300,
+		"Comment": "香辛叶",
+		"Count": 1,
+		"CropMiddleTime": 120,
+		"Exp": 75,
+		"FertilizerConsume": 4,
+		"ID": 4009,
+		"Icon": "farm_spice",
+		"InsectRatio": 0,
+		"LifeSkillType": 2,
+		"Limit": 1,
+		"MaxRegenerateTime": 240,
+		"MinRegenerateTime": 240,
+		"ObjectID": 5111,
+		"Prefab": "farm_spice.prefab",
+		"RewardList": [
+			{
+				"ID": 2,
+				"Num": 50,
+				"Type": 6
+			}
+		],
+		"StaminaCost": 1,
+		"StringDesID": "ResourceDes.804009",
+		"StringID": "Resource.804009",
+		"Type": 4
+	},
+	{
+		"Comment": "木材",
+		"Count": 1,
+		"Exp": 1,
+		"ID": 6001,
+		"Icon": "wood_log",
+		"LifeSkillType": 1,
+		"Limit": 80,
+		"MaxRegenerateTime": 120,
+		"MinRegenerateTime": 60,
+		"Prefab": "wood.prefab",
+		"StaminaCost": 0,
+		"Type": 6
+	}
+]

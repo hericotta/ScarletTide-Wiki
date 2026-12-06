@@ -1,0 +1,220 @@
+# Progress Log
+
+## Phase 0 — Source audit and governance ✅
+
+Completed:
+
+- audited all supplied source artifacts read-only
+- verified 156 game tables / 14,286 records
+- confirmed 5 empty tables and 0 duplicate IDs within tables
+- copied authoritative inputs byte-for-byte into `data/source/`
+- recorded SHA-256 sums and source inventory
+- documented TextMap, XLIFF, item-catalog, and media limitations
+- confirmed there is no official English localization and no verified media mapping
+
+Documents:
+
+- `docs/PHASE_0_AUDIT.md`
+- `docs/SOURCE_INVENTORY.md`
+- `docs/SOURCE_TABLE_SCHEMA_INVENTORY.md`
+- `docs/source-table-inventory.json`
+- `docs/DATA_INTEGRITY_REPORT.md`
+
+## Phase 1 — SvelteKit application and normalized read model ✅
+
+Completed:
+
+- SvelteKit 3.5 + Svelte 5 + TypeScript + Vite 8 + Tailwind 4 scaffold
+- adapter-node configured in `vite.config.ts`
+- `#lib` import aliases instead of removed `$lib`
+- locale cookie handling and VI/ZH/EN UI dictionary
+- responsive dark shell: collapsible sidebar, mobile drawer, topbar, search, locale switcher
+- normalized read model generated from immutable source data
+- provenance on normalized records
+- public modules: characters, skills, equipment, items, source items, enemies, buffs, drops, recipes, stages, story, search, database browser
+- raw-table JSON endpoint and raw table browser
+- read-only admin dashboard with sandboxed JSON dry-run only
+- error page and 404 handling
+- `scripts/build-data.mjs` with source hash verification
+
+Normalized output: 15 files, 9.60 MB.
+
+## Phase 2 — Translation pipeline, validation, and release checks ✅
+
+Completed:
+
+- added hash-verified secondary translation inputs under `data/secondary/`
+- implemented translation priority:
+  1. direct Crowdin key
+  2. secondary source matching exact Chinese text / item identity
+  3. exact reuse of an existing Crowdin translation for the same Chinese text
+  4. original Chinese with visible fallback when no safe translation exists
+- excluded four conflicting TextMap keys rather than guessing
+- added translation provenance to localized values (`viSource`, `enSource`)
+- localized item catalog names/descriptions from secondary sources
+- localized story title/text/line objects and updated story list/detail UI
+- exposed translation provenance in `LocalizedText`, `Provenance`, and `/admin`
+- added `scripts/validate-data.mjs`
+- added 12 tests covering data integrity, hashes, translation provenance, and item localization
+
+Latest translation totals:
+
+| Source | VI keys |
+|---|---:|
+| Crowdin direct | 1,164 |
+| Secondary source | 669 |
+| Exact-text Crowdin reuse | 203 |
+| **Total usable VI keys** | **2,036 / 10,391 matched** |
+
+Item catalog: 382 VI names, 356 VI descriptions.
+
+## Phase 3 — Admin dry-run analysis expansion ✅
+
+Completed:
+
+- added shared `src/lib/server/import-analysis.js` with no filesystem writes
+- JSON dry-run now infers field structure: observed types, present/missing/null counts, and bounded samples
+- JSON duplicate-ID detection now also counts missing/empty IDs
+- added safe ZIP dry-run analysis using `fflate`
+- ZIP limits: 4 MB archive, 1 MB per JSON entry, 8 MB total declared uncompressed, 256 entries
+- rejects absolute paths, Windows separators, drive-letter paths, NUL bytes, and `..` path segments
+- detects duplicate entries, oversized entries, ignored metadata, invalid UTF-8, and invalid JSON
+- reports per-entry JSON structure and duplicate IDs without writing or merging data
+- added 7 import-analysis tests (19 tests total)
+- added `scripts/smoke-test.mjs` / `npm run test:e2e`: spawns the built adapter-node server on a free local port and checks 30 HTTP routes/actions
+- documented adapter-node `ORIGIN` and `BODY_SIZE_LIMIT` requirements for local production previews
+- verified production ZIP/JSON form actions return HTTP 200 and reject unsafe archive paths
+
+Still not implemented:
+
+- authentication/authorization
+- import commit or persistent staging
+- table-specific JSON Schema validation
+- translation editing/approval
+- persistent change log
+- rollback
+- general CMS editing
+
+## Phase 4 — Admin authentication ✅
+
+Completed:
+
+- added `src/env.ts` declarations for `ADMIN_PASSWORD_HASH` and `ADMIN_SESSION_SECRET`
+- added `src/lib/server/admin-auth.js`: scrypt password hashing/verification, HMAC-SHA256 session signing, expiry checks, and an in-memory login limiter
+- added `/admin/login` with sign-in and sign-out
+- protected `/admin` and both dry-run actions whenever authentication is configured
+- session cookie is `httpOnly`, `SameSite=Strict`, and HTTPS-only when served over HTTPS
+- eight-hour session expiry
+- five failed logins per client address per 15-minute window (in-memory)
+- added `npm run admin:hash` and `.env.example`
+- added 5 auth unit tests (24 tests total)
+- added `npm run test:auth`: 9 checks against the built server covering redirect, login page, wrong password, session cookie, protected page, dry-run access, unauthenticated denial, logout, and post-logout redirect
+- documented setup and limitations in `docs/ADMIN_AUTH.md`
+
+Still not implemented:
+
+- authorization roles or multiple admin identities
+- persistent session store or server-side revocation
+- import commit or persistent staging
+- table-specific JSON Schema validation
+- translation editing/approval
+- persistent change log
+- rollback
+- general CMS editing
+
+## Phase 5 — UI, accessibility, and performance pass ✅
+
+Completed:
+
+- added a skip-to-content link and a focusable main landmark
+- mobile sidebar now closes with `Escape`, locks background scrolling, leaves the tab order when closed, and reports `aria-expanded` / `aria-controls`
+- added `aria-current` to pagination and locale switcher, plus disabled-state metadata on pagination arrows
+- added reduced-motion CSS and restored visible focus outlines on inputs/selects
+- removed hardcoded sidebar counts and English status text; sidebar/topbar now use normalized metadata and the active locale
+- localized homepage statistics, source-status labels, data notes, and admin dry-run labels
+- added `tf()` for simple `{placeholder}` message formatting
+- cached lowercased search-index fields instead of rebuilding them per query
+- cached per-row haystacks for raw-table filtering
+- added ETag / `If-None-Match` 304 handling and a longer cache policy to `/api/raw/[table]`
+- hardened raw-table path resolution against directory traversal
+- added a clear error when normalized data is missing (`npm run data:build`)
+- added 4 pagination/query tests (28 tests total)
+- extended the HTTP smoke test to 31 checks (including raw API ETag/304)
+- added `docs/DEPLOYMENT.md` covering Render/Railway/Fly.io, VPS + Docker + Caddy, manual Node hosting, environment variables, HTTPS, and the boundary between a live site and a real-time CMS
+
+## Verification log
+
+Commands run from the project root:
+
+```text
+npm run data:build
+  passed — 156 tables / 14,286 records
+  15 normalized files / 9.60 MB
+
+npm run data:validate
+  passed
+  5 primary + 2 secondary source files verified
+  2 warnings:
+    - 1,154 story records have no VI text in supplied sources
+    - 9 Stage.MonsterPreview references are unresolved
+
+npm run check
+  0 errors, 0 warnings
+
+npm test
+  28 passed, 0 failed
+
+npm run build
+  passed — adapter-node production build
+
+npm run test:e2e
+  31 checks passed — 27 routes, 1 unknown-route 404, raw API ETag/304,
+  JSON dry-run, ZIP dry-run
+
+npm run test:auth
+  9 checks passed — login redirect, login page, wrong password, session cookie,
+  protected admin page, authenticated dry-run, unauthenticated denial, logout,
+  post-logout redirect
+
+production smoke test
+  /, characters, skills, equipment, items, source items, enemies, buffs,
+  drops, recipes, story, stages, search, database, admin, raw API:
+  HTTP 200
+  unknown route: HTTP 404
+
+admin dry-run smoke test
+  POST /admin?/inspect: HTTP 200
+  POST /admin?/inspectZip: HTTP 200
+  ZIP traversal entry flagged; duplicate IDs reported; no writes
+```
+
+## Current limitations / next work
+
+Blocked by source data:
+
+- no complete canonical Vietnamese master
+- no official English localization
+- no verified media/entity/slot/hash mapping
+- 5 empty source tables
+- 9 unresolved `Stage.MonsterPreview` references
+- no formal JSON Schemas for all 156 tables
+
+Not implemented:
+
+- admin authorization roles / multiple identities
+- persistent admin sessions and server-side revocation
+- import commit and staging persistence
+- table-specific JSON Schema validation
+- translation editing and approval workflow
+- persistent change log
+- rollback
+- general CMS editing
+
+Recommended next phase:
+
+1. Add a persistent import staging store (and decide whether admin sessions should move to it).
+2. Add table-specific JSON Schemas for the most important source tables.
+3. Add screenshot/media mapping only after an authoritative manifest exists.
+4. Expand Vietnamese coverage only from human-reviewed sources, never by silent machine translation.
+5. Initialize Git and commit the verified project state.
+6. Add browser-level end-to-end tests for locale switching, filters, pagination, and search.

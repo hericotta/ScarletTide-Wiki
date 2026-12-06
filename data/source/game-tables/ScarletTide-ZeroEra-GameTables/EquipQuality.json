@@ -1,0 +1,57 @@
+[
+	{
+		"Comment": "绿色（1 星）",
+		"ID": 2,
+		"MainRandMax": 1100,
+		"MainRandMin": 900,
+		"SubFloat": "850,7|950,8|1050,9|1100,10",
+		"SubInitMax": 1,
+		"SubInitMin": 0,
+		"SubInitWeights": "0,90|1,10",
+		"SubRatio": 300
+	},
+	{
+		"Comment": "蓝色（2 星）",
+		"ID": 3,
+		"MainRandMax": 1100,
+		"MainRandMin": 900,
+		"SubFloat": "850,7|950,8|1050,9|1100,10",
+		"SubInitMax": 2,
+		"SubInitMin": 1,
+		"SubInitWeights": "1,90|2,10",
+		"SubRatio": 400
+	},
+	{
+		"Comment": "紫色（3 星）",
+		"ID": 4,
+		"MainRandMax": 1100,
+		"MainRandMin": 900,
+		"SubFloat": "850,7|950,8|1050,9|1100,10",
+		"SubInitMax": 2,
+		"SubInitMin": 1,
+		"SubInitWeights": "1,50|2,50",
+		"SubRatio": 600
+	},
+	{
+		"Comment": "橙色（4 星）",
+		"ID": 5,
+		"MainRandMax": 1100,
+		"MainRandMin": 900,
+		"SubFloat": "850,7|950,8|1050,9|1100,10",
+		"SubInitMax": 3,
+		"SubInitMin": 2,
+		"SubInitWeights": "2,50|3,50",
+		"SubRatio": 800
+	},
+	{
+		"Comment": "红色（5 星）",
+		"ID": 6,
+		"MainRandMax": 1100,
+		"MainRandMin": 900,
+		"SubFloat": "850,7|950,8|1050,9|1100,10",
+		"SubInitMax": 4,
+		"SubInitMin": 3,
+		"SubInitWeights": "3,50|4,50",
+		"SubRatio": 1000
+	}
+]

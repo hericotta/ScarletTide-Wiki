@@ -1,0 +1,6828 @@
+[
+	{
+		"Comment": "坚壁 技能 1 级（待数值策划填写）",
+		"ID": 710101,
+		"Level": 1,
+		"LevelGroup": 7101,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "坚壁 技能 2 级（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 710102,
+		"Level": 2,
+		"LevelGroup": 7101,
+		"SkillRateMil": 1100
+	},
+	{
+		"Comment": "坚壁 技能 3 级（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 710103,
+		"Level": 3,
+		"LevelGroup": 7101,
+		"SkillRateMil": 1200,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "坚壁 技能 4 级（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 710104,
+		"Level": 4,
+		"LevelGroup": 7101,
+		"SkillRateMil": 1320,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "坚壁 技能 5 级（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310013,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 710105,
+		"Level": 5,
+		"LevelGroup": 7101,
+		"SkillRateMil": 1450,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "坚壁 技能 6 级（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310013,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 710106,
+		"Level": 6,
+		"LevelGroup": 7101,
+		"SkillRateMil": 1600,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "坚壁 技能 1 级（只能突破 2 级的角色）（待数值策划填写）",
+		"ID": 711101,
+		"Level": 1,
+		"LevelGroup": 7111,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "坚壁 技能 2 级（只能突破 2 级的角色）（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 711102,
+		"Level": 2,
+		"LevelGroup": 7111,
+		"SkillRateMil": 1100
+	},
+	{
+		"Comment": "坚壁 技能 3 级（只能突破 2 级的角色）（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 711103,
+		"Level": 3,
+		"LevelGroup": 7111,
+		"SkillRateMil": 1200,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "坚壁 技能 4 级（只能突破 2 级的角色）（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 711104,
+		"Level": 4,
+		"LevelGroup": 7111,
+		"SkillRateMil": 1320,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "坚壁 技能 5 级（只能突破 2 级的角色）（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310013,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 711105,
+		"Level": 5,
+		"LevelGroup": 7111,
+		"SkillRateMil": 1450,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "坚壁 技能 6 级（只能突破 2 级的角色）（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310013,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 711106,
+		"Level": 6,
+		"LevelGroup": 7111,
+		"SkillRateMil": 1600,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "坚壁 第一分支小天赋激活（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 4,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			}
+		],
+		"ID": 721101,
+		"Level": 1,
+		"LevelGroup": 7211
+	},
+	{
+		"Comment": "坚壁 大天赋一激活（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 40000,
+				"Type": 1
+			}
+		],
+		"ID": 731101,
+		"Level": 1,
+		"LevelGroup": 7311
+	},
+	{
+		"Comment": "坚壁 第二分支小天赋激活（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 4,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			}
+		],
+		"ID": 722101,
+		"Level": 1,
+		"LevelGroup": 7221
+	},
+	{
+		"Comment": "坚壁 大天赋二激活（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310013,
+				"Num": 14,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 150000,
+				"Type": 1
+			}
+		],
+		"ID": 732101,
+		"Level": 1,
+		"LevelGroup": 7321
+	},
+	{
+		"Comment": "利刃 技能 1 级（待数值策划填写）",
+		"ID": 710201,
+		"Level": 1,
+		"LevelGroup": 7102,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "利刃 技能 2 级（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 710202,
+		"Level": 2,
+		"LevelGroup": 7102,
+		"SkillRateMil": 1100
+	},
+	{
+		"Comment": "利刃 技能 3 级（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 710203,
+		"Level": 3,
+		"LevelGroup": 7102,
+		"SkillRateMil": 1200,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "利刃 技能 4 级（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 710204,
+		"Level": 4,
+		"LevelGroup": 7102,
+		"SkillRateMil": 1320,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "利刃 技能 5 级（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310023,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 710205,
+		"Level": 5,
+		"LevelGroup": 7102,
+		"SkillRateMil": 1450,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "利刃 技能 6 级（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310023,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 710206,
+		"Level": 6,
+		"LevelGroup": 7102,
+		"SkillRateMil": 1600,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "利刃 技能 1 级（只能突破 2 级的角色）（待数值策划填写）",
+		"ID": 711201,
+		"Level": 1,
+		"LevelGroup": 7112,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "利刃 技能 2 级（只能突破 2 级的角色）（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 711202,
+		"Level": 2,
+		"LevelGroup": 7112,
+		"SkillRateMil": 1100
+	},
+	{
+		"Comment": "利刃 技能 3 级（只能突破 2 级的角色）（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 711203,
+		"Level": 3,
+		"LevelGroup": 7112,
+		"SkillRateMil": 1200,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "利刃 技能 4 级（只能突破 2 级的角色）（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 711204,
+		"Level": 4,
+		"LevelGroup": 7112,
+		"SkillRateMil": 1320,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "利刃 技能 5 级（只能突破 2 级的角色）（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310023,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 711205,
+		"Level": 5,
+		"LevelGroup": 7112,
+		"SkillRateMil": 1450,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "利刃 技能 6 级（只能突破 2 级的角色）（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310023,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 711206,
+		"Level": 6,
+		"LevelGroup": 7112,
+		"SkillRateMil": 1600,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "利刃 第一分支小天赋激活（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 4,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			}
+		],
+		"ID": 721201,
+		"Level": 1,
+		"LevelGroup": 7212
+	},
+	{
+		"Comment": "利刃 大天赋一激活（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 40000,
+				"Type": 1
+			}
+		],
+		"ID": 731201,
+		"Level": 1,
+		"LevelGroup": 7312
+	},
+	{
+		"Comment": "利刃 第二分支小天赋激活（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 4,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			}
+		],
+		"ID": 722201,
+		"Level": 1,
+		"LevelGroup": 7222
+	},
+	{
+		"Comment": "利刃 大天赋二激活（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310023,
+				"Num": 14,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 150000,
+				"Type": 1
+			}
+		],
+		"ID": 732201,
+		"Level": 1,
+		"LevelGroup": 7322
+	},
+	{
+		"Comment": "协助 技能 1 级（待数值策划填写）",
+		"ID": 710301,
+		"Level": 1,
+		"LevelGroup": 7103,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "协助 技能 2 级（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 710302,
+		"Level": 2,
+		"LevelGroup": 7103,
+		"SkillRateMil": 1100
+	},
+	{
+		"Comment": "协助 技能 3 级（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 710303,
+		"Level": 3,
+		"LevelGroup": 7103,
+		"SkillRateMil": 1200,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "协助 技能 4 级（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 710304,
+		"Level": 4,
+		"LevelGroup": 7103,
+		"SkillRateMil": 1320,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "协助 技能 5 级（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310033,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 710305,
+		"Level": 5,
+		"LevelGroup": 7103,
+		"SkillRateMil": 1450,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "协助 技能 6 级（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310033,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 710306,
+		"Level": 6,
+		"LevelGroup": 7103,
+		"SkillRateMil": 1600,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "协助 技能 1 级（只能突破 2 级的角色）（待数值策划填写）",
+		"ID": 711301,
+		"Level": 1,
+		"LevelGroup": 7113,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "协助 技能 2 级（只能突破 2 级的角色）（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 711302,
+		"Level": 2,
+		"LevelGroup": 7113,
+		"SkillRateMil": 1100
+	},
+	{
+		"Comment": "协助 技能 3 级（只能突破 2 级的角色）（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 711303,
+		"Level": 3,
+		"LevelGroup": 7113,
+		"SkillRateMil": 1200,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "协助 技能 4 级（只能突破 2 级的角色）（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 711304,
+		"Level": 4,
+		"LevelGroup": 7113,
+		"SkillRateMil": 1320,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "协助 技能 5 级（只能突破 2 级的角色）（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310033,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 711305,
+		"Level": 5,
+		"LevelGroup": 7113,
+		"SkillRateMil": 1450,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "协助 技能 6 级（只能突破 2 级的角色）（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310033,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 711306,
+		"Level": 6,
+		"LevelGroup": 7113,
+		"SkillRateMil": 1600,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "协助 第一分支小天赋激活（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 4,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 10000,
+				"Type": 1
+			}
+		],
+		"ID": 721301,
+		"Level": 1,
+		"LevelGroup": 7213
+	},
+	{
+		"Comment": "协助 大天赋一激活（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 40000,
+				"Type": 1
+			}
+		],
+		"ID": 731301,
+		"Level": 1,
+		"LevelGroup": 7313
+	},
+	{
+		"Comment": "协助 第二分支小天赋激活（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 4,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 30000,
+				"Type": 1
+			}
+		],
+		"ID": 722301,
+		"Level": 1,
+		"LevelGroup": 7223
+	},
+	{
+		"Comment": "协助 大天赋二激活（待数值策划填写）",
+		"DeductList": [
+			{
+				"ID": 310033,
+				"Num": 14,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 150000,
+				"Type": 1
+			}
+		],
+		"ID": 732301,
+		"Level": 1,
+		"LevelGroup": 7323
+	},
+	{
+		"Comment": "零 普攻「共振」 1 级（零专属等级组；消耗/解锁照抄 7102 利刃；倍率按谭晓峰 11-17 设计表：主目标 75%→125%（SO 基础 75%）；溅射 25%→50%（SO 基础 25%，读 SkillRate2Mil））",
+		"ID": 715101,
+		"Level": 1,
+		"LevelGroup": 7151,
+		"SkillRate2Mil": 1000,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "零 普攻「共振」 2 级（零专属等级组；消耗/解锁照抄 7102 利刃；倍率按谭晓峰 11-17 设计表：主目标 75%→125%（SO 基础 75%）；溅射 25%→50%（SO 基础 25%，读 SkillRate2Mil））",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 715102,
+		"Level": 2,
+		"LevelGroup": 7151,
+		"SkillRate2Mil": 1200,
+		"SkillRateMil": 1133
+	},
+	{
+		"Comment": "零 普攻「共振」 3 级（零专属等级组；消耗/解锁照抄 7102 利刃；倍率按谭晓峰 11-17 设计表：主目标 75%→125%（SO 基础 75%）；溅射 25%→50%（SO 基础 25%，读 SkillRate2Mil））",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 715103,
+		"Level": 3,
+		"LevelGroup": 7151,
+		"SkillRate2Mil": 1400,
+		"SkillRateMil": 1267,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "零 普攻「共振」 4 级（零专属等级组；消耗/解锁照抄 7102 利刃；倍率按谭晓峰 11-17 设计表：主目标 75%→125%（SO 基础 75%）；溅射 25%→50%（SO 基础 25%，读 SkillRate2Mil））",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 715104,
+		"Level": 4,
+		"LevelGroup": 7151,
+		"SkillRate2Mil": 1600,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "零 普攻「共振」 5 级（零专属等级组；消耗/解锁照抄 7102 利刃；倍率按谭晓峰 11-17 设计表：主目标 75%→125%（SO 基础 75%）；溅射 25%→50%（SO 基础 25%，读 SkillRate2Mil））",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310023,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 715105,
+		"Level": 5,
+		"LevelGroup": 7151,
+		"SkillRate2Mil": 1800,
+		"SkillRateMil": 1533,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "零 普攻「共振」 6 级（零专属等级组；消耗/解锁照抄 7102 利刃；倍率按谭晓峰 11-17 设计表：主目标 75%→125%（SO 基础 75%）；溅射 25%→50%（SO 基础 25%，读 SkillRate2Mil））",
+		"DeductList": [
+			{
+				"ID": 310023,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 715106,
+		"Level": 6,
+		"LevelGroup": 7151,
+		"SkillRate2Mil": 2000,
+		"SkillRateMil": 1667,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "零 小技能「权能同鸣」 1 级（零专属等级组；消耗/解锁照抄 7102 利刃；倍率按谭晓峰 11-17 设计表：55%→80%（SO 基础 55%））",
+		"ID": 715201,
+		"Level": 1,
+		"LevelGroup": 7152,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "零 小技能「权能同鸣」 2 级（零专属等级组；消耗/解锁照抄 7102 利刃；倍率按谭晓峰 11-17 设计表：55%→80%（SO 基础 55%））",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 715202,
+		"Level": 2,
+		"LevelGroup": 7152,
+		"SkillRateMil": 1091
+	},
+	{
+		"Comment": "零 小技能「权能同鸣」 3 级（零专属等级组；消耗/解锁照抄 7102 利刃；倍率按谭晓峰 11-17 设计表：55%→80%（SO 基础 55%））",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 715203,
+		"Level": 3,
+		"LevelGroup": 7152,
+		"SkillRateMil": 1182,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "零 小技能「权能同鸣」 4 级（零专属等级组；消耗/解锁照抄 7102 利刃；倍率按谭晓峰 11-17 设计表：55%→80%（SO 基础 55%））",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 715204,
+		"Level": 4,
+		"LevelGroup": 7152,
+		"SkillRateMil": 1273,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "零 小技能「权能同鸣」 5 级（零专属等级组；消耗/解锁照抄 7102 利刃；倍率按谭晓峰 11-17 设计表：55%→80%（SO 基础 55%））",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310023,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 715205,
+		"Level": 5,
+		"LevelGroup": 7152,
+		"SkillRateMil": 1364,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "零 小技能「权能同鸣」 6 级（零专属等级组；消耗/解锁照抄 7102 利刃；倍率按谭晓峰 11-17 设计表：55%→80%（SO 基础 55%））",
+		"DeductList": [
+			{
+				"ID": 310023,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 715206,
+		"Level": 6,
+		"LevelGroup": 7152,
+		"SkillRateMil": 1455,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "萨卡多 普攻「光弹」 1 级（萨卡多专属等级组；消耗/解锁照抄 7103 协助；倍率按谭晓峰 11-17 设计表 / 飞书：75%→125%（SO 基础 75%），本级 75%）",
+		"ID": 715301,
+		"Level": 1,
+		"LevelGroup": 7153,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "萨卡多 普攻「光弹」 2 级（萨卡多专属等级组；消耗/解锁照抄 7103 协助；倍率按谭晓峰 11-17 设计表 / 飞书：75%→125%（SO 基础 75%），本级 85%）",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 715302,
+		"Level": 2,
+		"LevelGroup": 7153,
+		"SkillRateMil": 1133
+	},
+	{
+		"Comment": "萨卡多 普攻「光弹」 3 级（萨卡多专属等级组；消耗/解锁照抄 7103 协助；倍率按谭晓峰 11-17 设计表 / 飞书：75%→125%（SO 基础 75%），本级 95%）",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 715303,
+		"Level": 3,
+		"LevelGroup": 7153,
+		"SkillRateMil": 1267,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "萨卡多 普攻「光弹」 4 级（萨卡多专属等级组；消耗/解锁照抄 7103 协助；倍率按谭晓峰 11-17 设计表 / 飞书：75%→125%（SO 基础 75%），本级 105%）",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 715304,
+		"Level": 4,
+		"LevelGroup": 7153,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "萨卡多 普攻「光弹」 5 级（萨卡多专属等级组；消耗/解锁照抄 7103 协助；倍率按谭晓峰 11-17 设计表 / 飞书：75%→125%（SO 基础 75%），本级 115%）",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310033,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 715305,
+		"Level": 5,
+		"LevelGroup": 7153,
+		"SkillRateMil": 1533,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "萨卡多 普攻「光弹」 6 级（萨卡多专属等级组；消耗/解锁照抄 7103 协助；倍率按谭晓峰 11-17 设计表 / 飞书：75%→125%（SO 基础 75%），本级 125%）",
+		"DeductList": [
+			{
+				"ID": 310033,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 715306,
+		"Level": 6,
+		"LevelGroup": 7153,
+		"SkillRateMil": 1667,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "萨卡多 小技能「临床处方」 1 级（萨卡多专属等级组；消耗/解锁照抄 7103 协助；倍率按谭晓峰 11-17 设计表 / 飞书：70%→120%（SO 基础 70%），本级 70%，治疗量同样乘）",
+		"ID": 715401,
+		"Level": 1,
+		"LevelGroup": 7154,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "萨卡多 小技能「临床处方」 2 级（萨卡多专属等级组；消耗/解锁照抄 7103 协助；倍率按谭晓峰 11-17 设计表 / 飞书：70%→120%（SO 基础 70%），本级 80%，治疗量同样乘）",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 715402,
+		"Level": 2,
+		"LevelGroup": 7154,
+		"SkillRateMil": 1143
+	},
+	{
+		"Comment": "萨卡多 小技能「临床处方」 3 级（萨卡多专属等级组；消耗/解锁照抄 7103 协助；倍率按谭晓峰 11-17 设计表 / 飞书：70%→120%（SO 基础 70%），本级 90%，治疗量同样乘）",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 715403,
+		"Level": 3,
+		"LevelGroup": 7154,
+		"SkillRateMil": 1286,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "萨卡多 小技能「临床处方」 4 级（萨卡多专属等级组；消耗/解锁照抄 7103 协助；倍率按谭晓峰 11-17 设计表 / 飞书：70%→120%（SO 基础 70%），本级 100%，治疗量同样乘）",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 715404,
+		"Level": 4,
+		"LevelGroup": 7154,
+		"SkillRateMil": 1429,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "萨卡多 小技能「临床处方」 5 级（萨卡多专属等级组；消耗/解锁照抄 7103 协助；倍率按谭晓峰 11-17 设计表 / 飞书：70%→120%（SO 基础 70%），本级 110%，治疗量同样乘）",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310033,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 715405,
+		"Level": 5,
+		"LevelGroup": 7154,
+		"SkillRateMil": 1571,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "萨卡多 小技能「临床处方」 6 级（萨卡多专属等级组；消耗/解锁照抄 7103 协助；倍率按谭晓峰 11-17 设计表 / 飞书：70%→120%（SO 基础 70%），本级 120%，治疗量同样乘）",
+		"DeductList": [
+			{
+				"ID": 310033,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 715406,
+		"Level": 6,
+		"LevelGroup": 7154,
+		"SkillRateMil": 1714,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "利齿 普攻「亮爪」 1 级（利齿专属等级组；消耗/解锁照抄 7101 坚壁；倍率按谭晓峰 11-18 飞书角色技能表第 54–65 行：100%→150%（SO 基础：自身防御 100%），本级 100%）",
+		"ID": 715501,
+		"Level": 1,
+		"LevelGroup": 7155,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "利齿 普攻「亮爪」 2 级（利齿专属等级组；消耗/解锁照抄 7101 坚壁；倍率按谭晓峰 11-18 飞书角色技能表第 54–65 行：100%→150%（SO 基础：自身防御 100%），本级 110%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 715502,
+		"Level": 2,
+		"LevelGroup": 7155,
+		"SkillRateMil": 1100
+	},
+	{
+		"Comment": "利齿 普攻「亮爪」 3 级（利齿专属等级组；消耗/解锁照抄 7101 坚壁；倍率按谭晓峰 11-18 飞书角色技能表第 54–65 行：100%→150%（SO 基础：自身防御 100%），本级 120%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 715503,
+		"Level": 3,
+		"LevelGroup": 7155,
+		"SkillRateMil": 1200,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "利齿 普攻「亮爪」 4 级（利齿专属等级组；消耗/解锁照抄 7101 坚壁；倍率按谭晓峰 11-18 飞书角色技能表第 54–65 行：100%→150%（SO 基础：自身防御 100%），本级 130%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 715504,
+		"Level": 4,
+		"LevelGroup": 7155,
+		"SkillRateMil": 1300,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "利齿 普攻「亮爪」 5 级（利齿专属等级组；消耗/解锁照抄 7101 坚壁；倍率按谭晓峰 11-18 飞书角色技能表第 54–65 行：100%→150%（SO 基础：自身防御 100%），本级 140%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310013,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 715505,
+		"Level": 5,
+		"LevelGroup": 7155,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "利齿 普攻「亮爪」 6 级（利齿专属等级组；消耗/解锁照抄 7101 坚壁；倍率按谭晓峰 11-18 飞书角色技能表第 54–65 行：100%→150%（SO 基础：自身防御 100%），本级 150%）",
+		"DeductList": [
+			{
+				"ID": 310013,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 715506,
+		"Level": 6,
+		"LevelGroup": 7155,
+		"SkillRateMil": 1500,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "利齿 小技能「连痕断迹」 1 级（利齿专属等级组；消耗/解锁照抄 7101 坚壁；倍率按谭晓峰 11-18 飞书角色技能表第 54–65 行：每段 45%→75%（SO 基础：每段自身防御 45%；飞书 6 级 75% 照配，5→6 级 +10% 待本人确认），本级 45%）",
+		"ID": 715601,
+		"Level": 1,
+		"LevelGroup": 7156,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "利齿 小技能「连痕断迹」 2 级（利齿专属等级组；消耗/解锁照抄 7101 坚壁；倍率按谭晓峰 11-18 飞书角色技能表第 54–65 行：每段 45%→75%（SO 基础：每段自身防御 45%；飞书 6 级 75% 照配，5→6 级 +10% 待本人确认），本级 50%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 715602,
+		"Level": 2,
+		"LevelGroup": 7156,
+		"SkillRateMil": 1111
+	},
+	{
+		"Comment": "利齿 小技能「连痕断迹」 3 级（利齿专属等级组；消耗/解锁照抄 7101 坚壁；倍率按谭晓峰 11-18 飞书角色技能表第 54–65 行：每段 45%→75%（SO 基础：每段自身防御 45%；飞书 6 级 75% 照配，5→6 级 +10% 待本人确认），本级 55%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 715603,
+		"Level": 3,
+		"LevelGroup": 7156,
+		"SkillRateMil": 1222,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "利齿 小技能「连痕断迹」 4 级（利齿专属等级组；消耗/解锁照抄 7101 坚壁；倍率按谭晓峰 11-18 飞书角色技能表第 54–65 行：每段 45%→75%（SO 基础：每段自身防御 45%；飞书 6 级 75% 照配，5→6 级 +10% 待本人确认），本级 60%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 715604,
+		"Level": 4,
+		"LevelGroup": 7156,
+		"SkillRateMil": 1333,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "利齿 小技能「连痕断迹」 5 级（利齿专属等级组；消耗/解锁照抄 7101 坚壁；倍率按谭晓峰 11-18 飞书角色技能表第 54–65 行：每段 45%→75%（SO 基础：每段自身防御 45%；飞书 6 级 75% 照配，5→6 级 +10% 待本人确认），本级 65%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310013,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 715605,
+		"Level": 5,
+		"LevelGroup": 7156,
+		"SkillRateMil": 1444,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "利齿 小技能「连痕断迹」 6 级（利齿专属等级组；消耗/解锁照抄 7101 坚壁；倍率按谭晓峰 11-18 飞书角色技能表第 54–65 行：每段 45%→75%（SO 基础：每段自身防御 45%；飞书 6 级 75% 照配，5→6 级 +10% 待本人确认），本级 75%）",
+		"DeductList": [
+			{
+				"ID": 310013,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 715606,
+		"Level": 6,
+		"LevelGroup": 7156,
+		"SkillRateMil": 1667,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "弹痕 普攻「教训」 1 级（弹痕专属等级组；消耗/解锁照抄 7102；倍率按谭晓峰 11-18 飞书角色技能表第 101–112 行：75%→125%（SO 基础：攻击力 75%），本级 75%）",
+		"ID": 715701,
+		"Level": 1,
+		"LevelGroup": 7157,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "弹痕 普攻「教训」 2 级（弹痕专属等级组；消耗/解锁照抄 7102；倍率按谭晓峰 11-18 飞书角色技能表第 101–112 行：75%→125%（SO 基础：攻击力 75%），本级 85%）",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 715702,
+		"Level": 2,
+		"LevelGroup": 7157,
+		"SkillRateMil": 1133
+	},
+	{
+		"Comment": "弹痕 普攻「教训」 3 级（弹痕专属等级组；消耗/解锁照抄 7102；倍率按谭晓峰 11-18 飞书角色技能表第 101–112 行：75%→125%（SO 基础：攻击力 75%），本级 95%）",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 715703,
+		"Level": 3,
+		"LevelGroup": 7157,
+		"SkillRateMil": 1267,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "弹痕 普攻「教训」 4 级（弹痕专属等级组；消耗/解锁照抄 7102；倍率按谭晓峰 11-18 飞书角色技能表第 101–112 行：75%→125%（SO 基础：攻击力 75%），本级 105%）",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 715704,
+		"Level": 4,
+		"LevelGroup": 7157,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "弹痕 普攻「教训」 5 级（弹痕专属等级组；消耗/解锁照抄 7102；倍率按谭晓峰 11-18 飞书角色技能表第 101–112 行：75%→125%（SO 基础：攻击力 75%），本级 115%）",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310023,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 715705,
+		"Level": 5,
+		"LevelGroup": 7157,
+		"SkillRateMil": 1533,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "弹痕 普攻「教训」 6 级（弹痕专属等级组；消耗/解锁照抄 7102；倍率按谭晓峰 11-18 飞书角色技能表第 101–112 行：75%→125%（SO 基础：攻击力 75%），本级 125%）",
+		"DeductList": [
+			{
+				"ID": 310023,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 715706,
+		"Level": 6,
+		"LevelGroup": 7157,
+		"SkillRateMil": 1667,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "弹痕 小技能「不良的忠告」 1 级（弹痕专属等级组；消耗/解锁照抄 7102；倍率按谭晓峰 11-18 飞书角色技能表第 101–112 行：100%→150%（SO 基础：2 段各攻击力 50%）；SkillRate2Mil 1000 = 大天赋二「往死里揍」追加 60% 不随等级成长，本级 100%）",
+		"ID": 715801,
+		"Level": 1,
+		"LevelGroup": 7158,
+		"SkillRate2Mil": 1000,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "弹痕 小技能「不良的忠告」 2 级（弹痕专属等级组；消耗/解锁照抄 7102；倍率按谭晓峰 11-18 飞书角色技能表第 101–112 行：100%→150%（SO 基础：2 段各攻击力 50%）；SkillRate2Mil 1000 = 大天赋二「往死里揍」追加 60% 不随等级成长，本级 110%）",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 715802,
+		"Level": 2,
+		"LevelGroup": 7158,
+		"SkillRate2Mil": 1000,
+		"SkillRateMil": 1100
+	},
+	{
+		"Comment": "弹痕 小技能「不良的忠告」 3 级（弹痕专属等级组；消耗/解锁照抄 7102；倍率按谭晓峰 11-18 飞书角色技能表第 101–112 行：100%→150%（SO 基础：2 段各攻击力 50%）；SkillRate2Mil 1000 = 大天赋二「往死里揍」追加 60% 不随等级成长，本级 120%）",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 715803,
+		"Level": 3,
+		"LevelGroup": 7158,
+		"SkillRate2Mil": 1000,
+		"SkillRateMil": 1200,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "弹痕 小技能「不良的忠告」 4 级（弹痕专属等级组；消耗/解锁照抄 7102；倍率按谭晓峰 11-18 飞书角色技能表第 101–112 行：100%→150%（SO 基础：2 段各攻击力 50%）；SkillRate2Mil 1000 = 大天赋二「往死里揍」追加 60% 不随等级成长，本级 130%）",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 715804,
+		"Level": 4,
+		"LevelGroup": 7158,
+		"SkillRate2Mil": 1000,
+		"SkillRateMil": 1300,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "弹痕 小技能「不良的忠告」 5 级（弹痕专属等级组；消耗/解锁照抄 7102；倍率按谭晓峰 11-18 飞书角色技能表第 101–112 行：100%→150%（SO 基础：2 段各攻击力 50%）；SkillRate2Mil 1000 = 大天赋二「往死里揍」追加 60% 不随等级成长，本级 140%）",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310023,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 715805,
+		"Level": 5,
+		"LevelGroup": 7158,
+		"SkillRate2Mil": 1000,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "弹痕 小技能「不良的忠告」 6 级（弹痕专属等级组；消耗/解锁照抄 7102；倍率按谭晓峰 11-18 飞书角色技能表第 101–112 行：100%→150%（SO 基础：2 段各攻击力 50%）；SkillRate2Mil 1000 = 大天赋二「往死里揍」追加 60% 不随等级成长，本级 150%）",
+		"DeductList": [
+			{
+				"ID": 310023,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 715806,
+		"Level": 6,
+		"LevelGroup": 7158,
+		"SkillRate2Mil": 1000,
+		"SkillRateMil": 1500,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "蝎 普攻「尾针」 1 级（蝎专属等级组；消耗/解锁照抄 7102；倍率按谭晓峰 11-18 飞书角色技能表第 80–91 行：75%→125%（SO 基础：攻击力 75%），本级 75%）",
+		"ID": 715901,
+		"Level": 1,
+		"LevelGroup": 7159,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "蝎 普攻「尾针」 2 级（蝎专属等级组；消耗/解锁照抄 7102；倍率按谭晓峰 11-18 飞书角色技能表第 80–91 行：75%→125%（SO 基础：攻击力 75%），本级 85%）",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 715902,
+		"Level": 2,
+		"LevelGroup": 7159,
+		"SkillRateMil": 1133
+	},
+	{
+		"Comment": "蝎 普攻「尾针」 3 级（蝎专属等级组；消耗/解锁照抄 7102；倍率按谭晓峰 11-18 飞书角色技能表第 80–91 行：75%→125%（SO 基础：攻击力 75%），本级 95%）",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 715903,
+		"Level": 3,
+		"LevelGroup": 7159,
+		"SkillRateMil": 1267,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "蝎 普攻「尾针」 4 级（蝎专属等级组；消耗/解锁照抄 7102；倍率按谭晓峰 11-18 飞书角色技能表第 80–91 行：75%→125%（SO 基础：攻击力 75%），本级 105%）",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 715904,
+		"Level": 4,
+		"LevelGroup": 7159,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "蝎 普攻「尾针」 5 级（蝎专属等级组；消耗/解锁照抄 7102；倍率按谭晓峰 11-18 飞书角色技能表第 80–91 行：75%→125%（SO 基础：攻击力 75%），本级 115%）",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310023,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 715905,
+		"Level": 5,
+		"LevelGroup": 7159,
+		"SkillRateMil": 1533,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "蝎 普攻「尾针」 6 级（蝎专属等级组；消耗/解锁照抄 7102；倍率按谭晓峰 11-18 飞书角色技能表第 80–91 行：75%→125%（SO 基础：攻击力 75%），本级 125%）",
+		"DeductList": [
+			{
+				"ID": 310023,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 715906,
+		"Level": 6,
+		"LevelGroup": 7159,
+		"SkillRateMil": 1667,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "蝎 小技能「毒幕迷离」 1 级（蝎专属等级组；消耗/解锁照抄 7102；倍率按谭晓峰 11-18 飞书角色技能表第 80–91 行：100%→150%（SO 基础：攻击力 100%；中毒每跳 20% 不随等级），本级 100%）",
+		"ID": 716001,
+		"Level": 1,
+		"LevelGroup": 7160,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "蝎 小技能「毒幕迷离」 2 级（蝎专属等级组；消耗/解锁照抄 7102；倍率按谭晓峰 11-18 飞书角色技能表第 80–91 行：100%→150%（SO 基础：攻击力 100%；中毒每跳 20% 不随等级），本级 110%）",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 716002,
+		"Level": 2,
+		"LevelGroup": 7160,
+		"SkillRateMil": 1100
+	},
+	{
+		"Comment": "蝎 小技能「毒幕迷离」 3 级（蝎专属等级组；消耗/解锁照抄 7102；倍率按谭晓峰 11-18 飞书角色技能表第 80–91 行：100%→150%（SO 基础：攻击力 100%；中毒每跳 20% 不随等级），本级 120%）",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 716003,
+		"Level": 3,
+		"LevelGroup": 7160,
+		"SkillRateMil": 1200,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "蝎 小技能「毒幕迷离」 4 级（蝎专属等级组；消耗/解锁照抄 7102；倍率按谭晓峰 11-18 飞书角色技能表第 80–91 行：100%→150%（SO 基础：攻击力 100%；中毒每跳 20% 不随等级），本级 130%）",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 716004,
+		"Level": 4,
+		"LevelGroup": 7160,
+		"SkillRateMil": 1300,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "蝎 小技能「毒幕迷离」 5 级（蝎专属等级组；消耗/解锁照抄 7102；倍率按谭晓峰 11-18 飞书角色技能表第 80–91 行：100%→150%（SO 基础：攻击力 100%；中毒每跳 20% 不随等级），本级 140%）",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310023,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 716005,
+		"Level": 5,
+		"LevelGroup": 7160,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "蝎 小技能「毒幕迷离」 6 级（蝎专属等级组；消耗/解锁照抄 7102；倍率按谭晓峰 11-18 飞书角色技能表第 80–91 行：100%→150%（SO 基础：攻击力 100%；中毒每跳 20% 不随等级），本级 150%）",
+		"DeductList": [
+			{
+				"ID": 310023,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 716006,
+		"Level": 6,
+		"LevelGroup": 7160,
+		"SkillRateMil": 1500,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "流烽 普攻「双拳」 1 级（流烽专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书角色技能表第 132–137 行：右勾拳 45%→70%（SkillRateMil），左直拳 2 码 25%→50%（SkillRate2Mil），本级 45% / 25%）",
+		"ID": 716101,
+		"Level": 1,
+		"LevelGroup": 7161,
+		"SkillRate2Mil": 1000,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "流烽 普攻「双拳」 2 级（流烽专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书角色技能表第 132–137 行：右勾拳 45%→70%（SkillRateMil），左直拳 2 码 25%→50%（SkillRate2Mil），本级 50% / 30%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 716102,
+		"Level": 2,
+		"LevelGroup": 7161,
+		"SkillRate2Mil": 1200,
+		"SkillRateMil": 1111
+	},
+	{
+		"Comment": "流烽 普攻「双拳」 3 级（流烽专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书角色技能表第 132–137 行：右勾拳 45%→70%（SkillRateMil），左直拳 2 码 25%→50%（SkillRate2Mil），本级 55% / 35%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 716103,
+		"Level": 3,
+		"LevelGroup": 7161,
+		"SkillRate2Mil": 1400,
+		"SkillRateMil": 1222,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "流烽 普攻「双拳」 4 级（流烽专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书角色技能表第 132–137 行：右勾拳 45%→70%（SkillRateMil），左直拳 2 码 25%→50%（SkillRate2Mil），本级 60% / 40%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 716104,
+		"Level": 4,
+		"LevelGroup": 7161,
+		"SkillRate2Mil": 1600,
+		"SkillRateMil": 1333,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "流烽 普攻「双拳」 5 级（流烽专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书角色技能表第 132–137 行：右勾拳 45%→70%（SkillRateMil），左直拳 2 码 25%→50%（SkillRate2Mil），本级 65% / 45%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310013,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 716105,
+		"Level": 5,
+		"LevelGroup": 7161,
+		"SkillRate2Mil": 1800,
+		"SkillRateMil": 1444,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "流烽 普攻「双拳」 6 级（流烽专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书角色技能表第 132–137 行：右勾拳 45%→70%（SkillRateMil），左直拳 2 码 25%→50%（SkillRate2Mil），本级 70% / 50%）",
+		"DeductList": [
+			{
+				"ID": 310013,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 716106,
+		"Level": 6,
+		"LevelGroup": 7161,
+		"SkillRate2Mil": 2000,
+		"SkillRateMil": 1556,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "流烽 小技能「龙跃」 1 级（流烽专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 138–143 行：100%→200%，本级 100%）",
+		"ID": 716201,
+		"Level": 1,
+		"LevelGroup": 7162,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "流烽 小技能「龙跃」 2 级（流烽专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 138–143 行：100%→200%，本级 120%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 716202,
+		"Level": 2,
+		"LevelGroup": 7162,
+		"SkillRateMil": 1200
+	},
+	{
+		"Comment": "流烽 小技能「龙跃」 3 级（流烽专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 138–143 行：100%→200%，本级 140%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 716203,
+		"Level": 3,
+		"LevelGroup": 7162,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "流烽 小技能「龙跃」 4 级（流烽专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 138–143 行：100%→200%，本级 160%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 716204,
+		"Level": 4,
+		"LevelGroup": 7162,
+		"SkillRateMil": 1600,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "流烽 小技能「龙跃」 5 级（流烽专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 138–143 行：100%→200%，本级 180%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310013,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 716205,
+		"Level": 5,
+		"LevelGroup": 7162,
+		"SkillRateMil": 1800,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "流烽 小技能「龙跃」 6 级（流烽专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 138–143 行：100%→200%，本级 200%）",
+		"DeductList": [
+			{
+				"ID": 310013,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 716206,
+		"Level": 6,
+		"LevelGroup": 7162,
+		"SkillRateMil": 2000,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "奥普雷 普攻「喊话」 1 级（奥普雷专属等级组；消耗/解锁照抄 7103；谭晓峰 11-18 飞书第 158–169 行：75%→125%（SO 基础：攻击力 75%），本级 75%）",
+		"ID": 716301,
+		"Level": 1,
+		"LevelGroup": 7163,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "奥普雷 普攻「喊话」 2 级（奥普雷专属等级组；消耗/解锁照抄 7103；谭晓峰 11-18 飞书第 158–169 行：75%→125%（SO 基础：攻击力 75%），本级 85%）",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 716302,
+		"Level": 2,
+		"LevelGroup": 7163,
+		"SkillRateMil": 1133
+	},
+	{
+		"Comment": "奥普雷 普攻「喊话」 3 级（奥普雷专属等级组；消耗/解锁照抄 7103；谭晓峰 11-18 飞书第 158–169 行：75%→125%（SO 基础：攻击力 75%），本级 95%）",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 716303,
+		"Level": 3,
+		"LevelGroup": 7163,
+		"SkillRateMil": 1267,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "奥普雷 普攻「喊话」 4 级（奥普雷专属等级组；消耗/解锁照抄 7103；谭晓峰 11-18 飞书第 158–169 行：75%→125%（SO 基础：攻击力 75%），本级 105%）",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 716304,
+		"Level": 4,
+		"LevelGroup": 7163,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "奥普雷 普攻「喊话」 5 级（奥普雷专属等级组；消耗/解锁照抄 7103；谭晓峰 11-18 飞书第 158–169 行：75%→125%（SO 基础：攻击力 75%），本级 115%）",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310033,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 716305,
+		"Level": 5,
+		"LevelGroup": 7163,
+		"SkillRateMil": 1533,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "奥普雷 普攻「喊话」 6 级（奥普雷专属等级组；消耗/解锁照抄 7103；谭晓峰 11-18 飞书第 158–169 行：75%→125%（SO 基础：攻击力 75%），本级 125%）",
+		"DeductList": [
+			{
+				"ID": 310033,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 716306,
+		"Level": 6,
+		"LevelGroup": 7163,
+		"SkillRateMil": 1667,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "奥普雷 小技能「战术通讯」 1 级（奥普雷专属等级组；消耗/解锁照抄 7103；谭晓峰 11-18 飞书第 158–169 行：连线友方攻击 +15%→+30%（Buff 勾「按技能等级系数放大」：基础 15% × 本组系数），本级 15%）",
+		"ID": 716401,
+		"Level": 1,
+		"LevelGroup": 7164,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "奥普雷 小技能「战术通讯」 2 级（奥普雷专属等级组；消耗/解锁照抄 7103；谭晓峰 11-18 飞书第 158–169 行：连线友方攻击 +15%→+30%（Buff 勾「按技能等级系数放大」：基础 15% × 本组系数），本级 18%）",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 716402,
+		"Level": 2,
+		"LevelGroup": 7164,
+		"SkillRateMil": 1200
+	},
+	{
+		"Comment": "奥普雷 小技能「战术通讯」 3 级（奥普雷专属等级组；消耗/解锁照抄 7103；谭晓峰 11-18 飞书第 158–169 行：连线友方攻击 +15%→+30%（Buff 勾「按技能等级系数放大」：基础 15% × 本组系数），本级 21%）",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 716403,
+		"Level": 3,
+		"LevelGroup": 7164,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "奥普雷 小技能「战术通讯」 4 级（奥普雷专属等级组；消耗/解锁照抄 7103；谭晓峰 11-18 飞书第 158–169 行：连线友方攻击 +15%→+30%（Buff 勾「按技能等级系数放大」：基础 15% × 本组系数），本级 24%）",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 716404,
+		"Level": 4,
+		"LevelGroup": 7164,
+		"SkillRateMil": 1600,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "奥普雷 小技能「战术通讯」 5 级（奥普雷专属等级组；消耗/解锁照抄 7103；谭晓峰 11-18 飞书第 158–169 行：连线友方攻击 +15%→+30%（Buff 勾「按技能等级系数放大」：基础 15% × 本组系数），本级 27%）",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310033,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 716405,
+		"Level": 5,
+		"LevelGroup": 7164,
+		"SkillRateMil": 1800,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "奥普雷 小技能「战术通讯」 6 级（奥普雷专属等级组；消耗/解锁照抄 7103；谭晓峰 11-18 飞书第 158–169 行：连线友方攻击 +15%→+30%（Buff 勾「按技能等级系数放大」：基础 15% × 本组系数），本级 30%）",
+		"DeductList": [
+			{
+				"ID": 310033,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 716406,
+		"Level": 6,
+		"LevelGroup": 7164,
+		"SkillRateMil": 2000,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "海冥 普攻「麻醉针」 1 级（海冥专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 184–195 行：75%→125%（SO 基础：攻击力 75%），本级 75%）",
+		"ID": 716501,
+		"Level": 1,
+		"LevelGroup": 7165,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "海冥 普攻「麻醉针」 2 级（海冥专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 184–195 行：75%→125%（SO 基础：攻击力 75%），本级 85%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 716502,
+		"Level": 2,
+		"LevelGroup": 7165,
+		"SkillRateMil": 1133
+	},
+	{
+		"Comment": "海冥 普攻「麻醉针」 3 级（海冥专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 184–195 行：75%→125%（SO 基础：攻击力 75%），本级 95%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 716503,
+		"Level": 3,
+		"LevelGroup": 7165,
+		"SkillRateMil": 1267,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "海冥 普攻「麻醉针」 4 级（海冥专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 184–195 行：75%→125%（SO 基础：攻击力 75%），本级 105%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 716504,
+		"Level": 4,
+		"LevelGroup": 7165,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "海冥 普攻「麻醉针」 5 级（海冥专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 184–195 行：75%→125%（SO 基础：攻击力 75%），本级 115%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310013,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 716505,
+		"Level": 5,
+		"LevelGroup": 7165,
+		"SkillRateMil": 1533,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "海冥 普攻「麻醉针」 6 级（海冥专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 184–195 行：75%→125%（SO 基础：攻击力 75%），本级 125%）",
+		"DeductList": [
+			{
+				"ID": 310013,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 716506,
+		"Level": 6,
+		"LevelGroup": 7165,
+		"SkillRateMil": 1667,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "海冥 小技能「急救包」 1 级（海冥专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 184–195 行：治疗 200%→300%（SO 基础：攻击力 200%），本级 200%）",
+		"ID": 716601,
+		"Level": 1,
+		"LevelGroup": 7166,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "海冥 小技能「急救包」 2 级（海冥专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 184–195 行：治疗 200%→300%（SO 基础：攻击力 200%），本级 220%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 716602,
+		"Level": 2,
+		"LevelGroup": 7166,
+		"SkillRateMil": 1100
+	},
+	{
+		"Comment": "海冥 小技能「急救包」 3 级（海冥专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 184–195 行：治疗 200%→300%（SO 基础：攻击力 200%），本级 240%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 716603,
+		"Level": 3,
+		"LevelGroup": 7166,
+		"SkillRateMil": 1200,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "海冥 小技能「急救包」 4 级（海冥专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 184–195 行：治疗 200%→300%（SO 基础：攻击力 200%），本级 260%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 716604,
+		"Level": 4,
+		"LevelGroup": 7166,
+		"SkillRateMil": 1300,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "海冥 小技能「急救包」 5 级（海冥专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 184–195 行：治疗 200%→300%（SO 基础：攻击力 200%），本级 280%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310013,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 716605,
+		"Level": 5,
+		"LevelGroup": 7166,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "海冥 小技能「急救包」 6 级（海冥专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 184–195 行：治疗 200%→300%（SO 基础：攻击力 200%），本级 300%）",
+		"DeductList": [
+			{
+				"ID": 310013,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 716606,
+		"Level": 6,
+		"LevelGroup": 7166,
+		"SkillRateMil": 1500,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "莱蒙 普攻「批注」 1 级（莱蒙专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 210–215 行：75%→125%（SO 基础：攻击力 75%），本级 75%）",
+		"ID": 716701,
+		"Level": 1,
+		"LevelGroup": 7167,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "莱蒙 普攻「批注」 2 级（莱蒙专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 210–215 行：75%→125%（SO 基础：攻击力 75%），本级 85%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 716702,
+		"Level": 2,
+		"LevelGroup": 7167,
+		"SkillRateMil": 1133
+	},
+	{
+		"Comment": "莱蒙 普攻「批注」 3 级（莱蒙专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 210–215 行：75%→125%（SO 基础：攻击力 75%），本级 95%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 716703,
+		"Level": 3,
+		"LevelGroup": 7167,
+		"SkillRateMil": 1267,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "莱蒙 普攻「批注」 4 级（莱蒙专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 210–215 行：75%→125%（SO 基础：攻击力 75%），本级 105%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 716704,
+		"Level": 4,
+		"LevelGroup": 7167,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "莱蒙 普攻「批注」 5 级（莱蒙专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 210–215 行：75%→125%（SO 基础：攻击力 75%），本级 115%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310013,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 716705,
+		"Level": 5,
+		"LevelGroup": 7167,
+		"SkillRateMil": 1533,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "莱蒙 普攻「批注」 6 级（莱蒙专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 210–215 行：75%→125%（SO 基础：攻击力 75%），本级 125%）",
+		"DeductList": [
+			{
+				"ID": 310013,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 716706,
+		"Level": 6,
+		"LevelGroup": 7167,
+		"SkillRateMil": 1667,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "莱蒙 小技能「一片柠檬」 1 级（莱蒙专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 216–221 行：增伤 10%→20%（Buff 基础 10%，走次要倍率），本级 10%）",
+		"ID": 716801,
+		"Level": 1,
+		"LevelGroup": 7168,
+		"SkillRate2Mil": 1000,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "莱蒙 小技能「一片柠檬」 2 级（莱蒙专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 216–221 行：增伤 10%→20%（Buff 基础 10%，走次要倍率），本级 12%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 716802,
+		"Level": 2,
+		"LevelGroup": 7168,
+		"SkillRate2Mil": 1200,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "莱蒙 小技能「一片柠檬」 3 级（莱蒙专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 216–221 行：增伤 10%→20%（Buff 基础 10%，走次要倍率），本级 14%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 716803,
+		"Level": 3,
+		"LevelGroup": 7168,
+		"SkillRate2Mil": 1400,
+		"SkillRateMil": 1000,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "莱蒙 小技能「一片柠檬」 4 级（莱蒙专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 216–221 行：增伤 10%→20%（Buff 基础 10%，走次要倍率），本级 16%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 716804,
+		"Level": 4,
+		"LevelGroup": 7168,
+		"SkillRate2Mil": 1600,
+		"SkillRateMil": 1000,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "莱蒙 小技能「一片柠檬」 5 级（莱蒙专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 216–221 行：增伤 10%→20%（Buff 基础 10%，走次要倍率），本级 18%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310013,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 716805,
+		"Level": 5,
+		"LevelGroup": 7168,
+		"SkillRate2Mil": 1800,
+		"SkillRateMil": 1000,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "莱蒙 小技能「一片柠檬」 6 级（莱蒙专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 216–221 行：增伤 10%→20%（Buff 基础 10%，走次要倍率），本级 20%）",
+		"DeductList": [
+			{
+				"ID": 310013,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 716806,
+		"Level": 6,
+		"LevelGroup": 7168,
+		"SkillRate2Mil": 2000,
+		"SkillRateMil": 1000,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "约书亚 普攻「玻璃珠」 1 级（约书亚专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 236–241 行：50%→100%（SO 基础：攻击力 50%），本级 50%）",
+		"ID": 716901,
+		"Level": 1,
+		"LevelGroup": 7169,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "约书亚 普攻「玻璃珠」 2 级（约书亚专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 236–241 行：50%→100%（SO 基础：攻击力 50%），本级 60%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 716902,
+		"Level": 2,
+		"LevelGroup": 7169,
+		"SkillRateMil": 1200
+	},
+	{
+		"Comment": "约书亚 普攻「玻璃珠」 3 级（约书亚专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 236–241 行：50%→100%（SO 基础：攻击力 50%），本级 70%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 716903,
+		"Level": 3,
+		"LevelGroup": 7169,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "约书亚 普攻「玻璃珠」 4 级（约书亚专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 236–241 行：50%→100%（SO 基础：攻击力 50%），本级 80%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 716904,
+		"Level": 4,
+		"LevelGroup": 7169,
+		"SkillRateMil": 1600,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "约书亚 普攻「玻璃珠」 5 级（约书亚专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 236–241 行：50%→100%（SO 基础：攻击力 50%），本级 90%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310013,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 716905,
+		"Level": 5,
+		"LevelGroup": 7169,
+		"SkillRateMil": 1800,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "约书亚 普攻「玻璃珠」 6 级（约书亚专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 236–241 行：50%→100%（SO 基础：攻击力 50%），本级 100%）",
+		"DeductList": [
+			{
+				"ID": 310013,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 716906,
+		"Level": 6,
+		"LevelGroup": 7169,
+		"SkillRateMil": 2000,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "约书亚 小技能「水炸弹」 1 级（约书亚专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 242–247 行：50%→100%（SO 基础：攻击力 50%），本级 50%）",
+		"ID": 717001,
+		"Level": 1,
+		"LevelGroup": 7170,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "约书亚 小技能「水炸弹」 2 级（约书亚专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 242–247 行：50%→100%（SO 基础：攻击力 50%），本级 60%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 717002,
+		"Level": 2,
+		"LevelGroup": 7170,
+		"SkillRateMil": 1200
+	},
+	{
+		"Comment": "约书亚 小技能「水炸弹」 3 级（约书亚专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 242–247 行：50%→100%（SO 基础：攻击力 50%），本级 70%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 717003,
+		"Level": 3,
+		"LevelGroup": 7170,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "约书亚 小技能「水炸弹」 4 级（约书亚专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 242–247 行：50%→100%（SO 基础：攻击力 50%），本级 80%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 717004,
+		"Level": 4,
+		"LevelGroup": 7170,
+		"SkillRateMil": 1600,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "约书亚 小技能「水炸弹」 5 级（约书亚专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 242–247 行：50%→100%（SO 基础：攻击力 50%），本级 90%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310013,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 717005,
+		"Level": 5,
+		"LevelGroup": 7170,
+		"SkillRateMil": 1800,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "约书亚 小技能「水炸弹」 6 级（约书亚专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 242–247 行：50%→100%（SO 基础：攻击力 50%），本级 100%）",
+		"DeductList": [
+			{
+				"ID": 310013,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 717006,
+		"Level": 6,
+		"LevelGroup": 7170,
+		"SkillRateMil": 2000,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "瑟瓦尔 普攻「短刺」 1 级（瑟瓦尔专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 262–267 行：75%→100%，本级 75%）",
+		"ID": 717101,
+		"Level": 1,
+		"LevelGroup": 7171,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "瑟瓦尔 普攻「短刺」 2 级（瑟瓦尔专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 262–267 行：75%→100%，本级 80%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 717102,
+		"Level": 2,
+		"LevelGroup": 7171,
+		"SkillRateMil": 1067
+	},
+	{
+		"Comment": "瑟瓦尔 普攻「短刺」 3 级（瑟瓦尔专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 262–267 行：75%→100%，本级 85%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 717103,
+		"Level": 3,
+		"LevelGroup": 7171,
+		"SkillRateMil": 1133,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "瑟瓦尔 普攻「短刺」 4 级（瑟瓦尔专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 262–267 行：75%→100%，本级 90%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 717104,
+		"Level": 4,
+		"LevelGroup": 7171,
+		"SkillRateMil": 1200,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "瑟瓦尔 普攻「短刺」 5 级（瑟瓦尔专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 262–267 行：75%→100%，本级 95%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310013,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 717105,
+		"Level": 5,
+		"LevelGroup": 7171,
+		"SkillRateMil": 1267,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "瑟瓦尔 普攻「短刺」 6 级（瑟瓦尔专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 262–267 行：75%→100%，本级 100%）",
+		"DeductList": [
+			{
+				"ID": 310013,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 717106,
+		"Level": 6,
+		"LevelGroup": 7171,
+		"SkillRateMil": 1333,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "瑟瓦尔 小技能「扑杀」 1 级（瑟瓦尔专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 268–273 行：150%→250%，本级 150%）",
+		"ID": 717201,
+		"Level": 1,
+		"LevelGroup": 7172,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "瑟瓦尔 小技能「扑杀」 2 级（瑟瓦尔专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 268–273 行：150%→250%，本级 170%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 717202,
+		"Level": 2,
+		"LevelGroup": 7172,
+		"SkillRateMil": 1133
+	},
+	{
+		"Comment": "瑟瓦尔 小技能「扑杀」 3 级（瑟瓦尔专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 268–273 行：150%→250%，本级 190%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 717203,
+		"Level": 3,
+		"LevelGroup": 7172,
+		"SkillRateMil": 1267,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "瑟瓦尔 小技能「扑杀」 4 级（瑟瓦尔专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 268–273 行：150%→250%，本级 210%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 717204,
+		"Level": 4,
+		"LevelGroup": 7172,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "瑟瓦尔 小技能「扑杀」 5 级（瑟瓦尔专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 268–273 行：150%→250%，本级 230%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310013,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 717205,
+		"Level": 5,
+		"LevelGroup": 7172,
+		"SkillRateMil": 1533,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "瑟瓦尔 小技能「扑杀」 6 级（瑟瓦尔专属等级组；消耗/解锁照抄 7101；谭晓峰 11-18 飞书第 268–273 行：150%→250%，本级 250%）",
+		"DeductList": [
+			{
+				"ID": 310013,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 717206,
+		"Level": 6,
+		"LevelGroup": 7172,
+		"SkillRateMil": 1667,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "安多尼 普攻「顺手一刀」 1 级（安多尼专属等级组；消耗/解锁照抄 7101；谭晓峰 11-19 飞书第 288–293 行：70%→120%）",
+		"ID": 717301,
+		"Level": 1,
+		"LevelGroup": 7173,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "安多尼 普攻「顺手一刀」 2 级（安多尼专属等级组；消耗/解锁照抄 7101；谭晓峰 11-19 飞书第 288–293 行：70%→120%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 717302,
+		"Level": 2,
+		"LevelGroup": 7173,
+		"SkillRateMil": 1143
+	},
+	{
+		"Comment": "安多尼 普攻「顺手一刀」 3 级（安多尼专属等级组；消耗/解锁照抄 7101；谭晓峰 11-19 飞书第 288–293 行：70%→120%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 717303,
+		"Level": 3,
+		"LevelGroup": 7173,
+		"SkillRateMil": 1286,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "安多尼 普攻「顺手一刀」 4 级（安多尼专属等级组；消耗/解锁照抄 7101；谭晓峰 11-19 飞书第 288–293 行：70%→120%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 717304,
+		"Level": 4,
+		"LevelGroup": 7173,
+		"SkillRateMil": 1429,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "安多尼 普攻「顺手一刀」 5 级（安多尼专属等级组；消耗/解锁照抄 7101；谭晓峰 11-19 飞书第 288–293 行：70%→120%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310013,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 717305,
+		"Level": 5,
+		"LevelGroup": 7173,
+		"SkillRateMil": 1571,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "安多尼 普攻「顺手一刀」 6 级（安多尼专属等级组；消耗/解锁照抄 7101；谭晓峰 11-19 飞书第 288–293 行：70%→120%）",
+		"DeductList": [
+			{
+				"ID": 310013,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 717306,
+		"Level": 6,
+		"LevelGroup": 7173,
+		"SkillRateMil": 1714,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "安多尼 小技能「万能包」 1 级（安多尼专属等级组；消耗/解锁照抄 7101；谭晓峰 11-19 飞书第 294–299 行：治疗 150→300%、烟雾弹 50→100%、降命中 10→20%（主倍率）；冰锥 150→200%（次要倍率））",
+		"ID": 717401,
+		"Level": 1,
+		"LevelGroup": 7174,
+		"SkillRate2Mil": 1000,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "安多尼 小技能「万能包」 2 级（安多尼专属等级组；消耗/解锁照抄 7101；谭晓峰 11-19 飞书第 294–299 行：治疗 150→300%、烟雾弹 50→100%、降命中 10→20%（主倍率）；冰锥 150→200%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 717402,
+		"Level": 2,
+		"LevelGroup": 7174,
+		"SkillRate2Mil": 1067,
+		"SkillRateMil": 1200
+	},
+	{
+		"Comment": "安多尼 小技能「万能包」 3 级（安多尼专属等级组；消耗/解锁照抄 7101；谭晓峰 11-19 飞书第 294–299 行：治疗 150→300%、烟雾弹 50→100%、降命中 10→20%（主倍率）；冰锥 150→200%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 717403,
+		"Level": 3,
+		"LevelGroup": 7174,
+		"SkillRate2Mil": 1133,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "安多尼 小技能「万能包」 4 级（安多尼专属等级组；消耗/解锁照抄 7101；谭晓峰 11-19 飞书第 294–299 行：治疗 150→300%、烟雾弹 50→100%、降命中 10→20%（主倍率）；冰锥 150→200%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 717404,
+		"Level": 4,
+		"LevelGroup": 7174,
+		"SkillRate2Mil": 1200,
+		"SkillRateMil": 1600,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "安多尼 小技能「万能包」 5 级（安多尼专属等级组；消耗/解锁照抄 7101；谭晓峰 11-19 飞书第 294–299 行：治疗 150→300%、烟雾弹 50→100%、降命中 10→20%（主倍率）；冰锥 150→200%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310013,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 717405,
+		"Level": 5,
+		"LevelGroup": 7174,
+		"SkillRate2Mil": 1267,
+		"SkillRateMil": 1800,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "安多尼 小技能「万能包」 6 级（安多尼专属等级组；消耗/解锁照抄 7101；谭晓峰 11-19 飞书第 294–299 行：治疗 150→300%、烟雾弹 50→100%、降命中 10→20%（主倍率）；冰锥 150→200%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310013,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 717406,
+		"Level": 6,
+		"LevelGroup": 7174,
+		"SkillRate2Mil": 1333,
+		"SkillRateMil": 2000,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "咏昼 普攻「秒针」 1 级（咏昼专属等级组；消耗/解锁照抄 7101；谭晓峰 11-19 飞书第 314–319 行：75%→125%）",
+		"ID": 717501,
+		"Level": 1,
+		"LevelGroup": 7175,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "咏昼 普攻「秒针」 2 级（咏昼专属等级组；消耗/解锁照抄 7101；谭晓峰 11-19 飞书第 314–319 行：75%→125%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 717502,
+		"Level": 2,
+		"LevelGroup": 7175,
+		"SkillRateMil": 1133
+	},
+	{
+		"Comment": "咏昼 普攻「秒针」 3 级（咏昼专属等级组；消耗/解锁照抄 7101；谭晓峰 11-19 飞书第 314–319 行：75%→125%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 717503,
+		"Level": 3,
+		"LevelGroup": 7175,
+		"SkillRateMil": 1267,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "咏昼 普攻「秒针」 4 级（咏昼专属等级组；消耗/解锁照抄 7101；谭晓峰 11-19 飞书第 314–319 行：75%→125%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 717504,
+		"Level": 4,
+		"LevelGroup": 7175,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "咏昼 普攻「秒针」 5 级（咏昼专属等级组；消耗/解锁照抄 7101；谭晓峰 11-19 飞书第 314–319 行：75%→125%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310013,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 717505,
+		"Level": 5,
+		"LevelGroup": 7175,
+		"SkillRateMil": 1533,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "咏昼 普攻「秒针」 6 级（咏昼专属等级组；消耗/解锁照抄 7101；谭晓峰 11-19 飞书第 314–319 行：75%→125%）",
+		"DeductList": [
+			{
+				"ID": 310013,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 717506,
+		"Level": 6,
+		"LevelGroup": 7175,
+		"SkillRateMil": 1667,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "咏昼 小技能「拨快时针」 1 级（咏昼专属等级组；消耗/解锁照抄 7101；谭晓峰 11-19 飞书第 320–325 行：减冷却 1.5→3 秒（主倍率）、回能 5→15 点（次要倍率））",
+		"ID": 717601,
+		"Level": 1,
+		"LevelGroup": 7176,
+		"SkillRate2Mil": 1000,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "咏昼 小技能「拨快时针」 2 级（咏昼专属等级组；消耗/解锁照抄 7101；谭晓峰 11-19 飞书第 320–325 行：减冷却 1.5→3 秒（主倍率）、回能 5→15 点（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 717602,
+		"Level": 2,
+		"LevelGroup": 7176,
+		"SkillRate2Mil": 1400,
+		"SkillRateMil": 1200
+	},
+	{
+		"Comment": "咏昼 小技能「拨快时针」 3 级（咏昼专属等级组；消耗/解锁照抄 7101；谭晓峰 11-19 飞书第 320–325 行：减冷却 1.5→3 秒（主倍率）、回能 5→15 点（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 717603,
+		"Level": 3,
+		"LevelGroup": 7176,
+		"SkillRate2Mil": 1800,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "咏昼 小技能「拨快时针」 4 级（咏昼专属等级组；消耗/解锁照抄 7101；谭晓峰 11-19 飞书第 320–325 行：减冷却 1.5→3 秒（主倍率）、回能 5→15 点（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 717604,
+		"Level": 4,
+		"LevelGroup": 7176,
+		"SkillRate2Mil": 2200,
+		"SkillRateMil": 1600,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "咏昼 小技能「拨快时针」 5 级（咏昼专属等级组；消耗/解锁照抄 7101；谭晓峰 11-19 飞书第 320–325 行：减冷却 1.5→3 秒（主倍率）、回能 5→15 点（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310013,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 717605,
+		"Level": 5,
+		"LevelGroup": 7176,
+		"SkillRate2Mil": 2600,
+		"SkillRateMil": 1800,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "咏昼 小技能「拨快时针」 6 级（咏昼专属等级组；消耗/解锁照抄 7101；谭晓峰 11-19 飞书第 320–325 行：减冷却 1.5→3 秒（主倍率）、回能 5→15 点（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310013,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 717606,
+		"Level": 6,
+		"LevelGroup": 7176,
+		"SkillRate2Mil": 3000,
+		"SkillRateMil": 2000,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "瑞冬 普攻「木杖」 1 级（瑞冬专属等级组；消耗/解锁照抄 7113；谭晓峰 11-19 飞书第 340–345 行：75%→125%）",
+		"ID": 717701,
+		"Level": 1,
+		"LevelGroup": 7177,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "瑞冬 普攻「木杖」 2 级（瑞冬专属等级组；消耗/解锁照抄 7113；谭晓峰 11-19 飞书第 340–345 行：75%→125%）",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 717702,
+		"Level": 2,
+		"LevelGroup": 7177,
+		"SkillRateMil": 1133
+	},
+	{
+		"Comment": "瑞冬 普攻「木杖」 3 级（瑞冬专属等级组；消耗/解锁照抄 7113；谭晓峰 11-19 飞书第 340–345 行：75%→125%）",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 717703,
+		"Level": 3,
+		"LevelGroup": 7177,
+		"SkillRateMil": 1267,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "瑞冬 普攻「木杖」 4 级（瑞冬专属等级组；消耗/解锁照抄 7113；谭晓峰 11-19 飞书第 340–345 行：75%→125%）",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 717704,
+		"Level": 4,
+		"LevelGroup": 7177,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "瑞冬 普攻「木杖」 5 级（瑞冬专属等级组；消耗/解锁照抄 7113；谭晓峰 11-19 飞书第 340–345 行：75%→125%）",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310033,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 717705,
+		"Level": 5,
+		"LevelGroup": 7177,
+		"SkillRateMil": 1533,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "瑞冬 普攻「木杖」 6 级（瑞冬专属等级组；消耗/解锁照抄 7113；谭晓峰 11-19 飞书第 340–345 行：75%→125%）",
+		"DeductList": [
+			{
+				"ID": 310033,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 717706,
+		"Level": 6,
+		"LevelGroup": 7177,
+		"SkillRateMil": 1667,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "瑞冬 小技能「葡萄藤」 1 级（瑞冬专属等级组；消耗/解锁照抄 7113；谭晓峰 11-19 飞书第 346–351 行：立即治疗 150→200%（主倍率）、每秒治疗 25→50%（次要倍率））",
+		"ID": 717801,
+		"Level": 1,
+		"LevelGroup": 7178,
+		"SkillRate2Mil": 1000,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "瑞冬 小技能「葡萄藤」 2 级（瑞冬专属等级组；消耗/解锁照抄 7113；谭晓峰 11-19 飞书第 346–351 行：立即治疗 150→200%（主倍率）、每秒治疗 25→50%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 717802,
+		"Level": 2,
+		"LevelGroup": 7178,
+		"SkillRate2Mil": 1200,
+		"SkillRateMil": 1067
+	},
+	{
+		"Comment": "瑞冬 小技能「葡萄藤」 3 级（瑞冬专属等级组；消耗/解锁照抄 7113；谭晓峰 11-19 飞书第 346–351 行：立即治疗 150→200%（主倍率）、每秒治疗 25→50%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 717803,
+		"Level": 3,
+		"LevelGroup": 7178,
+		"SkillRate2Mil": 1400,
+		"SkillRateMil": 1133,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "瑞冬 小技能「葡萄藤」 4 级（瑞冬专属等级组；消耗/解锁照抄 7113；谭晓峰 11-19 飞书第 346–351 行：立即治疗 150→200%（主倍率）、每秒治疗 25→50%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 717804,
+		"Level": 4,
+		"LevelGroup": 7178,
+		"SkillRate2Mil": 1600,
+		"SkillRateMil": 1200,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "瑞冬 小技能「葡萄藤」 5 级（瑞冬专属等级组；消耗/解锁照抄 7113；谭晓峰 11-19 飞书第 346–351 行：立即治疗 150→200%（主倍率）、每秒治疗 25→50%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310033,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 717805,
+		"Level": 5,
+		"LevelGroup": 7178,
+		"SkillRate2Mil": 1800,
+		"SkillRateMil": 1267,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "瑞冬 小技能「葡萄藤」 6 级（瑞冬专属等级组；消耗/解锁照抄 7113；谭晓峰 11-19 飞书第 346–351 行：立即治疗 150→200%（主倍率）、每秒治疗 25→50%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310033,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 717806,
+		"Level": 6,
+		"LevelGroup": 7178,
+		"SkillRate2Mil": 2000,
+		"SkillRateMil": 1333,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "伊格那 普攻「黛默之雾」 1 级（伊格那专属等级组；消耗/解锁照抄 7112；谭晓峰 11-19 飞书第 366–371 行：50%→100%（腐蚀每层 -3% 不随等级））",
+		"ID": 717901,
+		"Level": 1,
+		"LevelGroup": 7179,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "伊格那 普攻「黛默之雾」 2 级（伊格那专属等级组；消耗/解锁照抄 7112；谭晓峰 11-19 飞书第 366–371 行：50%→100%（腐蚀每层 -3% 不随等级））",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 717902,
+		"Level": 2,
+		"LevelGroup": 7179,
+		"SkillRateMil": 1200
+	},
+	{
+		"Comment": "伊格那 普攻「黛默之雾」 3 级（伊格那专属等级组；消耗/解锁照抄 7112；谭晓峰 11-19 飞书第 366–371 行：50%→100%（腐蚀每层 -3% 不随等级））",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 717903,
+		"Level": 3,
+		"LevelGroup": 7179,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "伊格那 普攻「黛默之雾」 4 级（伊格那专属等级组；消耗/解锁照抄 7112；谭晓峰 11-19 飞书第 366–371 行：50%→100%（腐蚀每层 -3% 不随等级））",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 717904,
+		"Level": 4,
+		"LevelGroup": 7179,
+		"SkillRateMil": 1600,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "伊格那 普攻「黛默之雾」 5 级（伊格那专属等级组；消耗/解锁照抄 7112；谭晓峰 11-19 飞书第 366–371 行：50%→100%（腐蚀每层 -3% 不随等级））",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310023,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 717905,
+		"Level": 5,
+		"LevelGroup": 7179,
+		"SkillRateMil": 1800,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "伊格那 普攻「黛默之雾」 6 级（伊格那专属等级组；消耗/解锁照抄 7112；谭晓峰 11-19 飞书第 366–371 行：50%→100%（腐蚀每层 -3% 不随等级））",
+		"DeductList": [
+			{
+				"ID": 310023,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 717906,
+		"Level": 6,
+		"LevelGroup": 7179,
+		"SkillRateMil": 2000,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "伊格那 小技能「恶作剧陷阱」 1 级（伊格那专属等级组；消耗/解锁照抄 7112；谭晓峰 11-19 飞书第 372–377 行：60%→110%（降防 20% 不随等级））",
+		"ID": 718001,
+		"Level": 1,
+		"LevelGroup": 7180,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "伊格那 小技能「恶作剧陷阱」 2 级（伊格那专属等级组；消耗/解锁照抄 7112；谭晓峰 11-19 飞书第 372–377 行：60%→110%（降防 20% 不随等级））",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 718002,
+		"Level": 2,
+		"LevelGroup": 7180,
+		"SkillRateMil": 1167
+	},
+	{
+		"Comment": "伊格那 小技能「恶作剧陷阱」 3 级（伊格那专属等级组；消耗/解锁照抄 7112；谭晓峰 11-19 飞书第 372–377 行：60%→110%（降防 20% 不随等级））",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 718003,
+		"Level": 3,
+		"LevelGroup": 7180,
+		"SkillRateMil": 1333,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "伊格那 小技能「恶作剧陷阱」 4 级（伊格那专属等级组；消耗/解锁照抄 7112；谭晓峰 11-19 飞书第 372–377 行：60%→110%（降防 20% 不随等级））",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 718004,
+		"Level": 4,
+		"LevelGroup": 7180,
+		"SkillRateMil": 1500,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "伊格那 小技能「恶作剧陷阱」 5 级（伊格那专属等级组；消耗/解锁照抄 7112；谭晓峰 11-19 飞书第 372–377 行：60%→110%（降防 20% 不随等级））",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310023,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 718005,
+		"Level": 5,
+		"LevelGroup": 7180,
+		"SkillRateMil": 1667,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "伊格那 小技能「恶作剧陷阱」 6 级（伊格那专属等级组；消耗/解锁照抄 7112；谭晓峰 11-19 飞书第 372–377 行：60%→110%（降防 20% 不随等级））",
+		"DeductList": [
+			{
+				"ID": 310023,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 718006,
+		"Level": 6,
+		"LevelGroup": 7180,
+		"SkillRateMil": 1833,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "皮皮 普攻「猫猫拳」 1 级（皮皮专属等级组；消耗/解锁照抄 7112；谭晓峰 11-19 飞书第 392–397 行：50%→100%）",
+		"ID": 718101,
+		"Level": 1,
+		"LevelGroup": 7181,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "皮皮 普攻「猫猫拳」 2 级（皮皮专属等级组；消耗/解锁照抄 7112；谭晓峰 11-19 飞书第 392–397 行：50%→100%）",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 718102,
+		"Level": 2,
+		"LevelGroup": 7181,
+		"SkillRateMil": 1200
+	},
+	{
+		"Comment": "皮皮 普攻「猫猫拳」 3 级（皮皮专属等级组；消耗/解锁照抄 7112；谭晓峰 11-19 飞书第 392–397 行：50%→100%）",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 718103,
+		"Level": 3,
+		"LevelGroup": 7181,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "皮皮 普攻「猫猫拳」 4 级（皮皮专属等级组；消耗/解锁照抄 7112；谭晓峰 11-19 飞书第 392–397 行：50%→100%）",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 718104,
+		"Level": 4,
+		"LevelGroup": 7181,
+		"SkillRateMil": 1600,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "皮皮 普攻「猫猫拳」 5 级（皮皮专属等级组；消耗/解锁照抄 7112；谭晓峰 11-19 飞书第 392–397 行：50%→100%）",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310023,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 718105,
+		"Level": 5,
+		"LevelGroup": 7181,
+		"SkillRateMil": 1800,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "皮皮 普攻「猫猫拳」 6 级（皮皮专属等级组；消耗/解锁照抄 7112；谭晓峰 11-19 飞书第 392–397 行：50%→100%）",
+		"DeductList": [
+			{
+				"ID": 310023,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 718106,
+		"Level": 6,
+		"LevelGroup": 7181,
+		"SkillRateMil": 2000,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "皮皮 小技能「彩色小球」 1 级（皮皮专属等级组；消耗/解锁照抄 7112；谭晓峰 11-19 飞书第 398–403 行：增伤 15%→20%（「再来一个」的 +5% 不随等级））",
+		"ID": 718201,
+		"Level": 1,
+		"LevelGroup": 7182,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "皮皮 小技能「彩色小球」 2 级（皮皮专属等级组；消耗/解锁照抄 7112；谭晓峰 11-19 飞书第 398–403 行：增伤 15%→20%（「再来一个」的 +5% 不随等级））",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 718202,
+		"Level": 2,
+		"LevelGroup": 7182,
+		"SkillRateMil": 1067
+	},
+	{
+		"Comment": "皮皮 小技能「彩色小球」 3 级（皮皮专属等级组；消耗/解锁照抄 7112；谭晓峰 11-19 飞书第 398–403 行：增伤 15%→20%（「再来一个」的 +5% 不随等级））",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 718203,
+		"Level": 3,
+		"LevelGroup": 7182,
+		"SkillRateMil": 1133,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "皮皮 小技能「彩色小球」 4 级（皮皮专属等级组；消耗/解锁照抄 7112；谭晓峰 11-19 飞书第 398–403 行：增伤 15%→20%（「再来一个」的 +5% 不随等级））",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 718204,
+		"Level": 4,
+		"LevelGroup": 7182,
+		"SkillRateMil": 1200,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "皮皮 小技能「彩色小球」 5 级（皮皮专属等级组；消耗/解锁照抄 7112；谭晓峰 11-19 飞书第 398–403 行：增伤 15%→20%（「再来一个」的 +5% 不随等级））",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310023,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 718205,
+		"Level": 5,
+		"LevelGroup": 7182,
+		"SkillRateMil": 1267,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "皮皮 小技能「彩色小球」 6 级（皮皮专属等级组；消耗/解锁照抄 7112；谭晓峰 11-19 飞书第 398–403 行：增伤 15%→20%（「再来一个」的 +5% 不随等级））",
+		"DeductList": [
+			{
+				"ID": 310023,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 718206,
+		"Level": 6,
+		"LevelGroup": 7182,
+		"SkillRateMil": 1333,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "医疗5号 普攻「扫描针」 1 级（医疗5号专属等级组；消耗/解锁照抄 7111；谭晓峰 11-19 飞书第 418–423 行：50%→100%）",
+		"ID": 718301,
+		"Level": 1,
+		"LevelGroup": 7183,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "医疗5号 普攻「扫描针」 2 级（医疗5号专属等级组；消耗/解锁照抄 7111；谭晓峰 11-19 飞书第 418–423 行：50%→100%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 718302,
+		"Level": 2,
+		"LevelGroup": 7183,
+		"SkillRateMil": 1200
+	},
+	{
+		"Comment": "医疗5号 普攻「扫描针」 3 级（医疗5号专属等级组；消耗/解锁照抄 7111；谭晓峰 11-19 飞书第 418–423 行：50%→100%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 718303,
+		"Level": 3,
+		"LevelGroup": 7183,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "医疗5号 普攻「扫描针」 4 级（医疗5号专属等级组；消耗/解锁照抄 7111；谭晓峰 11-19 飞书第 418–423 行：50%→100%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 718304,
+		"Level": 4,
+		"LevelGroup": 7183,
+		"SkillRateMil": 1600,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "医疗5号 普攻「扫描针」 5 级（医疗5号专属等级组；消耗/解锁照抄 7111；谭晓峰 11-19 飞书第 418–423 行：50%→100%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310013,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 718305,
+		"Level": 5,
+		"LevelGroup": 7183,
+		"SkillRateMil": 1800,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "医疗5号 普攻「扫描针」 6 级（医疗5号专属等级组；消耗/解锁照抄 7111；谭晓峰 11-19 飞书第 418–423 行：50%→100%）",
+		"DeductList": [
+			{
+				"ID": 310013,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 718306,
+		"Level": 6,
+		"LevelGroup": 7183,
+		"SkillRateMil": 2000,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "医疗5号 小技能「身体扫描」 1 级（医疗5号专属等级组；消耗/解锁照抄 7111；谭晓峰 11-19 飞书第 424–429 行：治疗 150%→200%）",
+		"ID": 718401,
+		"Level": 1,
+		"LevelGroup": 7184,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "医疗5号 小技能「身体扫描」 2 级（医疗5号专属等级组；消耗/解锁照抄 7111；谭晓峰 11-19 飞书第 424–429 行：治疗 150%→200%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 718402,
+		"Level": 2,
+		"LevelGroup": 7184,
+		"SkillRateMil": 1067
+	},
+	{
+		"Comment": "医疗5号 小技能「身体扫描」 3 级（医疗5号专属等级组；消耗/解锁照抄 7111；谭晓峰 11-19 飞书第 424–429 行：治疗 150%→200%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 718403,
+		"Level": 3,
+		"LevelGroup": 7184,
+		"SkillRateMil": 1133,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "医疗5号 小技能「身体扫描」 4 级（医疗5号专属等级组；消耗/解锁照抄 7111；谭晓峰 11-19 飞书第 424–429 行：治疗 150%→200%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 718404,
+		"Level": 4,
+		"LevelGroup": 7184,
+		"SkillRateMil": 1200,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "医疗5号 小技能「身体扫描」 5 级（医疗5号专属等级组；消耗/解锁照抄 7111；谭晓峰 11-19 飞书第 424–429 行：治疗 150%→200%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310013,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 718405,
+		"Level": 5,
+		"LevelGroup": 7184,
+		"SkillRateMil": 1267,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "医疗5号 小技能「身体扫描」 6 级（医疗5号专属等级组；消耗/解锁照抄 7111；谭晓峰 11-19 飞书第 424–429 行：治疗 150%→200%）",
+		"DeductList": [
+			{
+				"ID": 310013,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 718406,
+		"Level": 6,
+		"LevelGroup": 7184,
+		"SkillRateMil": 1333,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "防卫3号 普攻「重拳」 1 级（防卫3号专属等级组；消耗/解锁照抄 7111；谭晓峰 11-19 飞书第 444–449 行：50%→100%）",
+		"ID": 718501,
+		"Level": 1,
+		"LevelGroup": 7185,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "防卫3号 普攻「重拳」 2 级（防卫3号专属等级组；消耗/解锁照抄 7111；谭晓峰 11-19 飞书第 444–449 行：50%→100%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 718502,
+		"Level": 2,
+		"LevelGroup": 7185,
+		"SkillRateMil": 1200
+	},
+	{
+		"Comment": "防卫3号 普攻「重拳」 3 级（防卫3号专属等级组；消耗/解锁照抄 7111；谭晓峰 11-19 飞书第 444–449 行：50%→100%）",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 718503,
+		"Level": 3,
+		"LevelGroup": 7185,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "防卫3号 普攻「重拳」 4 级（防卫3号专属等级组；消耗/解锁照抄 7111；谭晓峰 11-19 飞书第 444–449 行：50%→100%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 718504,
+		"Level": 4,
+		"LevelGroup": 7185,
+		"SkillRateMil": 1600,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "防卫3号 普攻「重拳」 5 级（防卫3号专属等级组；消耗/解锁照抄 7111；谭晓峰 11-19 飞书第 444–449 行：50%→100%）",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310013,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 718505,
+		"Level": 5,
+		"LevelGroup": 7185,
+		"SkillRateMil": 1800,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "防卫3号 普攻「重拳」 6 级（防卫3号专属等级组；消耗/解锁照抄 7111；谭晓峰 11-19 飞书第 444–449 行：50%→100%）",
+		"DeductList": [
+			{
+				"ID": 310013,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 718506,
+		"Level": 6,
+		"LevelGroup": 7185,
+		"SkillRateMil": 2000,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "防卫3号 小技能「防卫姿态」 1 级（防卫3号专属等级组；消耗/解锁照抄 7111；谭晓峰 11-19 飞书第 450–455 行：护盾最大生命 10%→15%（「加厚装甲」的 +5 个百分点不随等级））",
+		"ID": 718601,
+		"Level": 1,
+		"LevelGroup": 7186,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "防卫3号 小技能「防卫姿态」 2 级（防卫3号专属等级组；消耗/解锁照抄 7111；谭晓峰 11-19 飞书第 450–455 行：护盾最大生命 10%→15%（「加厚装甲」的 +5 个百分点不随等级））",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 718602,
+		"Level": 2,
+		"LevelGroup": 7186,
+		"SkillRateMil": 1100
+	},
+	{
+		"Comment": "防卫3号 小技能「防卫姿态」 3 级（防卫3号专属等级组；消耗/解锁照抄 7111；谭晓峰 11-19 飞书第 450–455 行：护盾最大生命 10%→15%（「加厚装甲」的 +5 个百分点不随等级））",
+		"DeductList": [
+			{
+				"ID": 310011,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 718603,
+		"Level": 3,
+		"LevelGroup": 7186,
+		"SkillRateMil": 1200,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "防卫3号 小技能「防卫姿态」 4 级（防卫3号专属等级组；消耗/解锁照抄 7111；谭晓峰 11-19 飞书第 450–455 行：护盾最大生命 10%→15%（「加厚装甲」的 +5 个百分点不随等级））",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 718604,
+		"Level": 4,
+		"LevelGroup": 7186,
+		"SkillRateMil": 1300,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "防卫3号 小技能「防卫姿态」 5 级（防卫3号专属等级组；消耗/解锁照抄 7111；谭晓峰 11-19 飞书第 450–455 行：护盾最大生命 10%→15%（「加厚装甲」的 +5 个百分点不随等级））",
+		"DeductList": [
+			{
+				"ID": 310012,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310013,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 718605,
+		"Level": 5,
+		"LevelGroup": 7186,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "防卫3号 小技能「防卫姿态」 6 级（防卫3号专属等级组；消耗/解锁照抄 7111；谭晓峰 11-19 飞书第 450–455 行：护盾最大生命 10%→15%（「加厚装甲」的 +5 个百分点不随等级））",
+		"DeductList": [
+			{
+				"ID": 310013,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 718606,
+		"Level": 6,
+		"LevelGroup": 7186,
+		"SkillRateMil": 1500,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "AXE 普攻「战斧劈砍」 1 级（AXE 专属等级组；消耗/解锁照抄 7102；谭晓峰 11-19 飞书第 479–484 行：最大生命 7%→12%（主倍率）、每第 3 下扫弦 5%→7.5%（次要倍率））",
+		"ID": 718701,
+		"Level": 1,
+		"LevelGroup": 7187,
+		"SkillRate2Mil": 1000,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "AXE 普攻「战斧劈砍」 2 级（AXE 专属等级组；消耗/解锁照抄 7102；谭晓峰 11-19 飞书第 479–484 行：最大生命 7%→12%（主倍率）、每第 3 下扫弦 5%→7.5%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 718702,
+		"Level": 2,
+		"LevelGroup": 7187,
+		"SkillRate2Mil": 1100,
+		"SkillRateMil": 1143
+	},
+	{
+		"Comment": "AXE 普攻「战斧劈砍」 3 级（AXE 专属等级组；消耗/解锁照抄 7102；谭晓峰 11-19 飞书第 479–484 行：最大生命 7%→12%（主倍率）、每第 3 下扫弦 5%→7.5%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 718703,
+		"Level": 3,
+		"LevelGroup": 7187,
+		"SkillRate2Mil": 1200,
+		"SkillRateMil": 1286,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "AXE 普攻「战斧劈砍」 4 级（AXE 专属等级组；消耗/解锁照抄 7102；谭晓峰 11-19 飞书第 479–484 行：最大生命 7%→12%（主倍率）、每第 3 下扫弦 5%→7.5%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 718704,
+		"Level": 4,
+		"LevelGroup": 7187,
+		"SkillRate2Mil": 1300,
+		"SkillRateMil": 1429,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "AXE 普攻「战斧劈砍」 5 级（AXE 专属等级组；消耗/解锁照抄 7102；谭晓峰 11-19 飞书第 479–484 行：最大生命 7%→12%（主倍率）、每第 3 下扫弦 5%→7.5%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310023,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 718705,
+		"Level": 5,
+		"LevelGroup": 7187,
+		"SkillRate2Mil": 1400,
+		"SkillRateMil": 1571,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "AXE 普攻「战斧劈砍」 6 级（AXE 专属等级组；消耗/解锁照抄 7102；谭晓峰 11-19 飞书第 479–484 行：最大生命 7%→12%（主倍率）、每第 3 下扫弦 5%→7.5%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310023,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 718706,
+		"Level": 6,
+		"LevelGroup": 7187,
+		"SkillRate2Mil": 1500,
+		"SkillRateMil": 1714,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "AXE 小技能「英雄登场」 1 级（AXE 专属等级组；消耗/解锁照抄 7102；谭晓峰 11-19 飞书第 485–490 行：最大生命 10%→15%）",
+		"ID": 718801,
+		"Level": 1,
+		"LevelGroup": 7188,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "AXE 小技能「英雄登场」 2 级（AXE 专属等级组；消耗/解锁照抄 7102；谭晓峰 11-19 飞书第 485–490 行：最大生命 10%→15%）",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 718802,
+		"Level": 2,
+		"LevelGroup": 7188,
+		"SkillRateMil": 1100
+	},
+	{
+		"Comment": "AXE 小技能「英雄登场」 3 级（AXE 专属等级组；消耗/解锁照抄 7102；谭晓峰 11-19 飞书第 485–490 行：最大生命 10%→15%）",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 718803,
+		"Level": 3,
+		"LevelGroup": 7188,
+		"SkillRateMil": 1200,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "AXE 小技能「英雄登场」 4 级（AXE 专属等级组；消耗/解锁照抄 7102；谭晓峰 11-19 飞书第 485–490 行：最大生命 10%→15%）",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 718804,
+		"Level": 4,
+		"LevelGroup": 7188,
+		"SkillRateMil": 1300,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "AXE 小技能「英雄登场」 5 级（AXE 专属等级组；消耗/解锁照抄 7102；谭晓峰 11-19 飞书第 485–490 行：最大生命 10%→15%）",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310023,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 718805,
+		"Level": 5,
+		"LevelGroup": 7188,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "AXE 小技能「英雄登场」 6 级（AXE 专属等级组；消耗/解锁照抄 7102；谭晓峰 11-19 飞书第 485–490 行：最大生命 10%→15%）",
+		"DeductList": [
+			{
+				"ID": 310023,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 718806,
+		"Level": 6,
+		"LevelGroup": 7188,
+		"SkillRateMil": 1500,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "科维耶洛 普攻「银球」 1 级（科维耶洛专属等级组；消耗/解锁照抄 7102；谭晓峰 11-19 飞书第 514–519 行：45/50/55/65/70/75%（4 级跳 +10%，按飞书））",
+		"ID": 718901,
+		"Level": 1,
+		"LevelGroup": 7189,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "科维耶洛 普攻「银球」 2 级（科维耶洛专属等级组；消耗/解锁照抄 7102；谭晓峰 11-19 飞书第 514–519 行：45/50/55/65/70/75%（4 级跳 +10%，按飞书））",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 718902,
+		"Level": 2,
+		"LevelGroup": 7189,
+		"SkillRateMil": 1111
+	},
+	{
+		"Comment": "科维耶洛 普攻「银球」 3 级（科维耶洛专属等级组；消耗/解锁照抄 7102；谭晓峰 11-19 飞书第 514–519 行：45/50/55/65/70/75%（4 级跳 +10%，按飞书））",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 718903,
+		"Level": 3,
+		"LevelGroup": 7189,
+		"SkillRateMil": 1222,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "科维耶洛 普攻「银球」 4 级（科维耶洛专属等级组；消耗/解锁照抄 7102；谭晓峰 11-19 飞书第 514–519 行：45/50/55/65/70/75%（4 级跳 +10%，按飞书））",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 718904,
+		"Level": 4,
+		"LevelGroup": 7189,
+		"SkillRateMil": 1444,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "科维耶洛 普攻「银球」 5 级（科维耶洛专属等级组；消耗/解锁照抄 7102；谭晓峰 11-19 飞书第 514–519 行：45/50/55/65/70/75%（4 级跳 +10%，按飞书））",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310023,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 718905,
+		"Level": 5,
+		"LevelGroup": 7189,
+		"SkillRateMil": 1556,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "科维耶洛 普攻「银球」 6 级（科维耶洛专属等级组；消耗/解锁照抄 7102；谭晓峰 11-19 飞书第 514–519 行：45/50/55/65/70/75%（4 级跳 +10%，按飞书））",
+		"DeductList": [
+			{
+				"ID": 310023,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 718906,
+		"Level": 6,
+		"LevelGroup": 7189,
+		"SkillRateMil": 1667,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "科维耶洛 小技能「狂欢杂耍」 1 级（科维耶洛专属等级组；消耗/解锁照抄 7102；谭晓峰 11-19 飞书第 520–525 行：落地 / 爆弹人偶 50%→100%（主倍率）、杂技团员每次 20%→30%（次要倍率））",
+		"ID": 719001,
+		"Level": 1,
+		"LevelGroup": 7190,
+		"SkillRate2Mil": 1000,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "科维耶洛 小技能「狂欢杂耍」 2 级（科维耶洛专属等级组；消耗/解锁照抄 7102；谭晓峰 11-19 飞书第 520–525 行：落地 / 爆弹人偶 50%→100%（主倍率）、杂技团员每次 20%→30%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 719002,
+		"Level": 2,
+		"LevelGroup": 7190,
+		"SkillRate2Mil": 1100,
+		"SkillRateMil": 1200
+	},
+	{
+		"Comment": "科维耶洛 小技能「狂欢杂耍」 3 级（科维耶洛专属等级组；消耗/解锁照抄 7102；谭晓峰 11-19 飞书第 520–525 行：落地 / 爆弹人偶 50%→100%（主倍率）、杂技团员每次 20%→30%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310021,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 719003,
+		"Level": 3,
+		"LevelGroup": 7190,
+		"SkillRate2Mil": 1200,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "科维耶洛 小技能「狂欢杂耍」 4 级（科维耶洛专属等级组；消耗/解锁照抄 7102；谭晓峰 11-19 飞书第 520–525 行：落地 / 爆弹人偶 50%→100%（主倍率）、杂技团员每次 20%→30%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 719004,
+		"Level": 4,
+		"LevelGroup": 7190,
+		"SkillRate2Mil": 1300,
+		"SkillRateMil": 1600,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "科维耶洛 小技能「狂欢杂耍」 5 级（科维耶洛专属等级组；消耗/解锁照抄 7102；谭晓峰 11-19 飞书第 520–525 行：落地 / 爆弹人偶 50%→100%（主倍率）、杂技团员每次 20%→30%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310022,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310023,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 719005,
+		"Level": 5,
+		"LevelGroup": 7190,
+		"SkillRate2Mil": 1400,
+		"SkillRateMil": 1800,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "科维耶洛 小技能「狂欢杂耍」 6 级（科维耶洛专属等级组；消耗/解锁照抄 7102；谭晓峰 11-19 飞书第 520–525 行：落地 / 爆弹人偶 50%→100%（主倍率）、杂技团员每次 20%→30%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310023,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 719006,
+		"Level": 6,
+		"LevelGroup": 7190,
+		"SkillRate2Mil": 1500,
+		"SkillRateMil": 2000,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "西维林 普攻「应召」 1 级（二测版，西维林专属等级组；消耗/解锁照抄 7103；谭晓峰 11-19 飞书第 549–554 行：75%→125%）",
+		"ID": 719101,
+		"Level": 1,
+		"LevelGroup": 7191,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "西维林 普攻「应召」 2 级（二测版，西维林专属等级组；消耗/解锁照抄 7103；谭晓峰 11-19 飞书第 549–554 行：75%→125%）",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 719102,
+		"Level": 2,
+		"LevelGroup": 7191,
+		"SkillRateMil": 1133
+	},
+	{
+		"Comment": "西维林 普攻「应召」 3 级（二测版，西维林专属等级组；消耗/解锁照抄 7103；谭晓峰 11-19 飞书第 549–554 行：75%→125%）",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 719103,
+		"Level": 3,
+		"LevelGroup": 7191,
+		"SkillRateMil": 1267,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "西维林 普攻「应召」 4 级（二测版，西维林专属等级组；消耗/解锁照抄 7103；谭晓峰 11-19 飞书第 549–554 行：75%→125%）",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 719104,
+		"Level": 4,
+		"LevelGroup": 7191,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "西维林 普攻「应召」 5 级（二测版，西维林专属等级组；消耗/解锁照抄 7103；谭晓峰 11-19 飞书第 549–554 行：75%→125%）",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310033,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 719105,
+		"Level": 5,
+		"LevelGroup": 7191,
+		"SkillRateMil": 1533,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "西维林 普攻「应召」 6 级（二测版，西维林专属等级组；消耗/解锁照抄 7103；谭晓峰 11-19 飞书第 549–554 行：75%→125%）",
+		"DeductList": [
+			{
+				"ID": 310033,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 719106,
+		"Level": 6,
+		"LevelGroup": 7191,
+		"SkillRateMil": 1667,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "西维林 小技能「绯色迷局」 1 级（二测版，西维林专属等级组；消耗/解锁照抄 7103；谭晓峰 11-19 飞书第 555–560 行：血弹 75%→100%（主倍率）、血爆 100%→150%（次要倍率））",
+		"ID": 719201,
+		"Level": 1,
+		"LevelGroup": 7192,
+		"SkillRate2Mil": 1000,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "西维林 小技能「绯色迷局」 2 级（二测版，西维林专属等级组；消耗/解锁照抄 7103；谭晓峰 11-19 飞书第 555–560 行：血弹 75%→100%（主倍率）、血爆 100%→150%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 719202,
+		"Level": 2,
+		"LevelGroup": 7192,
+		"SkillRate2Mil": 1100,
+		"SkillRateMil": 1067
+	},
+	{
+		"Comment": "西维林 小技能「绯色迷局」 3 级（二测版，西维林专属等级组；消耗/解锁照抄 7103；谭晓峰 11-19 飞书第 555–560 行：血弹 75%→100%（主倍率）、血爆 100%→150%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 719203,
+		"Level": 3,
+		"LevelGroup": 7192,
+		"SkillRate2Mil": 1200,
+		"SkillRateMil": 1133,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "西维林 小技能「绯色迷局」 4 级（二测版，西维林专属等级组；消耗/解锁照抄 7103；谭晓峰 11-19 飞书第 555–560 行：血弹 75%→100%（主倍率）、血爆 100%→150%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 719204,
+		"Level": 4,
+		"LevelGroup": 7192,
+		"SkillRate2Mil": 1300,
+		"SkillRateMil": 1200,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "西维林 小技能「绯色迷局」 5 级（二测版，西维林专属等级组；消耗/解锁照抄 7103；谭晓峰 11-19 飞书第 555–560 行：血弹 75%→100%（主倍率）、血爆 100%→150%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310033,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 719205,
+		"Level": 5,
+		"LevelGroup": 7192,
+		"SkillRate2Mil": 1400,
+		"SkillRateMil": 1267,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "西维林 小技能「绯色迷局」 6 级（二测版，西维林专属等级组；消耗/解锁照抄 7103；谭晓峰 11-19 飞书第 555–560 行：血弹 75%→100%（主倍率）、血爆 100%→150%（次要倍率））",
+		"DeductList": [
+			{
+				"ID": 310033,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 719206,
+		"Level": 6,
+		"LevelGroup": 7192,
+		"SkillRate2Mil": 1500,
+		"SkillRateMil": 1333,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "米可洛洛 普攻「清扫」 1 级（二测版，米可洛洛专属等级组；消耗/解锁照抄 7103；谭晓峰 11-19 飞书第 575–580 行：75%→125%）",
+		"ID": 719301,
+		"Level": 1,
+		"LevelGroup": 7193,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "米可洛洛 普攻「清扫」 2 级（二测版，米可洛洛专属等级组；消耗/解锁照抄 7103；谭晓峰 11-19 飞书第 575–580 行：75%→125%）",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 719302,
+		"Level": 2,
+		"LevelGroup": 7193,
+		"SkillRateMil": 1133
+	},
+	{
+		"Comment": "米可洛洛 普攻「清扫」 3 级（二测版，米可洛洛专属等级组；消耗/解锁照抄 7103；谭晓峰 11-19 飞书第 575–580 行：75%→125%）",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 719303,
+		"Level": 3,
+		"LevelGroup": 7193,
+		"SkillRateMil": 1267,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "米可洛洛 普攻「清扫」 4 级（二测版，米可洛洛专属等级组；消耗/解锁照抄 7103；谭晓峰 11-19 飞书第 575–580 行：75%→125%）",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 719304,
+		"Level": 4,
+		"LevelGroup": 7193,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "米可洛洛 普攻「清扫」 5 级（二测版，米可洛洛专属等级组；消耗/解锁照抄 7103；谭晓峰 11-19 飞书第 575–580 行：75%→125%）",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310033,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 719305,
+		"Level": 5,
+		"LevelGroup": 7193,
+		"SkillRateMil": 1533,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "米可洛洛 普攻「清扫」 6 级（二测版，米可洛洛专属等级组；消耗/解锁照抄 7103；谭晓峰 11-19 飞书第 575–580 行：75%→125%）",
+		"DeductList": [
+			{
+				"ID": 310033,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 719306,
+		"Level": 6,
+		"LevelGroup": 7193,
+		"SkillRateMil": 1667,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	},
+	{
+		"Comment": "米可洛洛 小技能「后勤补给」 1 级（二测版，米可洛洛专属等级组；消耗/解锁照抄 7103；谭晓峰 11-19 飞书第 581–586 行：挂上回复 10%→15%、爆开 20%→30%（米可洛洛最大生命））",
+		"ID": 719401,
+		"Level": 1,
+		"LevelGroup": 7194,
+		"SkillRateMil": 1000
+	},
+	{
+		"Comment": "米可洛洛 小技能「后勤补给」 2 级（二测版，米可洛洛专属等级组；消耗/解锁照抄 7103；谭晓峰 11-19 飞书第 581–586 行：挂上回复 10%→15%、爆开 20%→30%（米可洛洛最大生命））",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 5000,
+				"Type": 1
+			}
+		],
+		"ID": 719402,
+		"Level": 2,
+		"LevelGroup": 7194,
+		"SkillRateMil": 1100
+	},
+	{
+		"Comment": "米可洛洛 小技能「后勤补给」 3 级（二测版，米可洛洛专属等级组；消耗/解锁照抄 7103；谭晓峰 11-19 飞书第 581–586 行：挂上回复 10%→15%、爆开 20%→30%（米可洛洛最大生命））",
+		"DeductList": [
+			{
+				"ID": 310031,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 15000,
+				"Type": 1
+			}
+		],
+		"ID": 719403,
+		"Level": 3,
+		"LevelGroup": 7194,
+		"SkillRateMil": 1200,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "米可洛洛 小技能「后勤补给」 4 级（二测版，米可洛洛专属等级组；消耗/解锁照抄 7103；谭晓峰 11-19 飞书第 581–586 行：挂上回复 10%→15%、爆开 20%→30%（米可洛洛最大生命））",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 6,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 45000,
+				"Type": 1
+			}
+		],
+		"ID": 719404,
+		"Level": 4,
+		"LevelGroup": 7194,
+		"SkillRateMil": 1300,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 30
+			}
+		]
+	},
+	{
+		"Comment": "米可洛洛 小技能「后勤补给」 5 级（二测版，米可洛洛专属等级组；消耗/解锁照抄 7103；谭晓峰 11-19 飞书第 581–586 行：挂上回复 10%→15%、爆开 20%→30%（米可洛洛最大生命））",
+		"DeductList": [
+			{
+				"ID": 310032,
+				"Num": 8,
+				"Type": 2
+			},
+			{
+				"ID": 310033,
+				"Num": 2,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 50000,
+				"Type": 1
+			}
+		],
+		"ID": 719405,
+		"Level": 5,
+		"LevelGroup": 7194,
+		"SkillRateMil": 1400,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 40
+			}
+		]
+	},
+	{
+		"Comment": "米可洛洛 小技能「后勤补给」 6 级（二测版，米可洛洛专属等级组；消耗/解锁照抄 7103；谭晓峰 11-19 飞书第 581–586 行：挂上回复 10%→15%、爆开 20%→30%（米可洛洛最大生命））",
+		"DeductList": [
+			{
+				"ID": 310033,
+				"Num": 10,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 120000,
+				"Type": 1
+			}
+		],
+		"ID": 719406,
+		"Level": 6,
+		"LevelGroup": 7194,
+		"SkillRateMil": 1500,
+		"UnlockList": [
+			{
+				"EventType": 11,
+				"Num": 50
+			}
+		]
+	}
+]

@@ -1,0 +1,282 @@
+[
+	{
+		"Comment": "早间通报 · 奥普雷（待写）",
+		"HeroId": 4002,
+		"ID": 10101,
+		"Offset": 0,
+		"Text": "CrewLine.10101",
+		"TopicId": 101
+	},
+	{
+		"Comment": "早间通报 · 奥普雷（待写）",
+		"HeroId": 4002,
+		"ID": 10102,
+		"Offset": 1,
+		"Text": "CrewLine.10102",
+		"TopicId": 101
+	},
+	{
+		"Comment": "早间通报 · 零（待写）",
+		"HeroId": 5001,
+		"ID": 10103,
+		"Offset": 6,
+		"Text": "CrewLine.10103",
+		"TopicId": 101
+	},
+	{
+		"Comment": "早间通报 · 奥普雷（待写）",
+		"HeroId": 4002,
+		"ID": 10104,
+		"Offset": 7,
+		"Text": "CrewLine.10104",
+		"TopicId": 101
+	},
+	{
+		"Comment": "早间通报 · 零（待写）",
+		"HeroId": 5001,
+		"ID": 10105,
+		"Offset": 9,
+		"Text": "CrewLine.10105",
+		"TopicId": 101
+	},
+	{
+		"Comment": "例行检查 · 医疗5号（待写）",
+		"HeroId": 3004,
+		"ID": 10501,
+		"Offset": 0,
+		"Text": "CrewLine.10501",
+		"TopicId": 105
+	},
+	{
+		"Comment": "例行检查 · 零（待写）",
+		"HeroId": 5001,
+		"ID": 10502,
+		"Offset": 2,
+		"Text": "CrewLine.10502",
+		"TopicId": 105
+	},
+	{
+		"Comment": "例行检查 · 医疗5号（待写）",
+		"HeroId": 3004,
+		"ID": 10503,
+		"Offset": 3,
+		"Text": "CrewLine.10503",
+		"TopicId": 105
+	},
+	{
+		"Comment": "例行检查 · 零（待写）",
+		"HeroId": 5001,
+		"ID": 10504,
+		"Offset": 5,
+		"Text": "CrewLine.10504",
+		"TopicId": 105
+	},
+	{
+		"Comment": "例行检查 · 医疗5号（待写）",
+		"HeroId": 3004,
+		"ID": 10505,
+		"Offset": 6,
+		"Text": "CrewLine.10505",
+		"TopicId": 105
+	},
+	{
+		"Comment": "午饭时间 · 医疗5号（待写）",
+		"HeroId": 3004,
+		"ID": 10201,
+		"Offset": 0,
+		"Text": "CrewLine.10201",
+		"TopicId": 102
+	},
+	{
+		"Comment": "午饭时间 · 防卫3号（待写）",
+		"HeroId": 3005,
+		"ID": 10202,
+		"Offset": 2,
+		"Text": "CrewLine.10202",
+		"TopicId": 102
+	},
+	{
+		"Comment": "午饭时间 · 医疗5号（待写）",
+		"HeroId": 3004,
+		"ID": 10203,
+		"Offset": 3,
+		"Text": "CrewLine.10203",
+		"TopicId": 102
+	},
+	{
+		"Comment": "午饭时间 · 防卫3号（待写）",
+		"HeroId": 3005,
+		"ID": 10204,
+		"Offset": 5,
+		"Text": "CrewLine.10204",
+		"TopicId": 102
+	},
+	{
+		"Comment": "午饭时间 · 医疗5号（待写）",
+		"HeroId": 3004,
+		"ID": 10205,
+		"Offset": 6,
+		"Text": "CrewLine.10205",
+		"TopicId": 102
+	},
+	{
+		"Comment": "通讯器教学 · 西维林（待写）",
+		"HeroId": 5004,
+		"ID": 10301,
+		"Offset": 0,
+		"Text": "CrewLine.10301",
+		"TopicId": 103
+	},
+	{
+		"Comment": "通讯器教学 · 西维林（待写）",
+		"HeroId": 5004,
+		"ID": 10302,
+		"Offset": 1,
+		"Text": "CrewLine.10302",
+		"TopicId": 103
+	},
+	{
+		"Comment": "通讯器教学 · 零（待写）",
+		"HeroId": 5001,
+		"ID": 10303,
+		"Offset": 3,
+		"Text": "CrewLine.10303",
+		"TopicId": 103
+	},
+	{
+		"Comment": "通讯器教学 · 西维林（待写）",
+		"HeroId": 5004,
+		"ID": 10304,
+		"Offset": 4,
+		"Text": "CrewLine.10304",
+		"TopicId": 103
+	},
+	{
+		"Comment": "通讯器教学 · 零（待写）",
+		"HeroId": 5001,
+		"ID": 10305,
+		"Offset": 5,
+		"Text": "CrewLine.10305",
+		"TopicId": 103
+	},
+	{
+		"Comment": "通讯器教学 · 西维林（待写）",
+		"HeroId": 5004,
+		"ID": 10306,
+		"Offset": 7,
+		"Text": "CrewLine.10306",
+		"TopicId": 103
+	},
+	{
+		"Comment": "橘子糖 · 弹痕（待写）",
+		"HeroId": 5007,
+		"ID": 10401,
+		"Offset": 0,
+		"Text": "CrewLine.10401",
+		"TopicId": 104
+	},
+	{
+		"Comment": "橘子糖 · 利齿（待写）",
+		"HeroId": 5002,
+		"ID": 10402,
+		"Offset": 3,
+		"Text": "CrewLine.10402",
+		"TopicId": 104
+	},
+	{
+		"Comment": "橘子糖 · 弹痕（待写）",
+		"HeroId": 5007,
+		"ID": 10403,
+		"Offset": 4,
+		"Text": "CrewLine.10403",
+		"TopicId": 104
+	},
+	{
+		"Comment": "橘子糖 · 利齿（待写）",
+		"HeroId": 5002,
+		"ID": 10404,
+		"Offset": 6,
+		"Text": "CrewLine.10404",
+		"TopicId": 104
+	},
+	{
+		"Comment": "橘子糖 · 弹痕（待写）",
+		"HeroId": 5007,
+		"ID": 10405,
+		"Offset": 7,
+		"Text": "CrewLine.10405",
+		"TopicId": 104
+	},
+	{
+		"Comment": "第一段航程 · 零（主线 261028 改写，AI 拟写，待文案策划确认）",
+		"HeroId": 5001,
+		"ID": 20101,
+		"Offset": 0,
+		"Text": "CrewLine.20101",
+		"TopicId": 201
+	},
+	{
+		"Comment": "第一段航程 · 奥普雷（主线 261028 改写，AI 拟写，待文案策划确认）",
+		"HeroId": 4002,
+		"ID": 20102,
+		"Offset": 2,
+		"Text": "CrewLine.20102",
+		"TopicId": 201
+	},
+	{
+		"Comment": "第一段航程 · 零（主线 261028 改写，AI 拟写，待文案策划确认）",
+		"HeroId": 5001,
+		"ID": 20103,
+		"Offset": 3,
+		"Text": "CrewLine.20103",
+		"TopicId": 201
+	},
+	{
+		"Comment": "第一段航程 · 奥普雷（主线 261028 改写，AI 拟写，待文案策划确认）",
+		"HeroId": 4002,
+		"ID": 20104,
+		"Offset": 4,
+		"Text": "CrewLine.20104",
+		"TopicId": 201
+	},
+	{
+		"Comment": "明天的惊喜 · 奥普雷（待写）",
+		"HeroId": 4002,
+		"ID": 20201,
+		"Offset": 0,
+		"Text": "CrewLine.20201",
+		"TopicId": 202
+	},
+	{
+		"Comment": "明天的惊喜 · 医疗5号（待写）",
+		"HeroId": 3004,
+		"ID": 20202,
+		"Offset": 2,
+		"Text": "CrewLine.20202",
+		"TopicId": 202
+	},
+	{
+		"Comment": "明天的惊喜 · 奥普雷（待写）",
+		"HeroId": 4002,
+		"ID": 20203,
+		"Offset": 3,
+		"Text": "CrewLine.20203",
+		"TopicId": 202
+	},
+	{
+		"Comment": "明天的惊喜 · 医疗5号（待写）",
+		"HeroId": 3004,
+		"ID": 20204,
+		"Offset": 5,
+		"Text": "CrewLine.20204",
+		"TopicId": 202
+	},
+	{
+		"Comment": "明天的惊喜 · 奥普雷（待写）",
+		"HeroId": 4002,
+		"ID": 20205,
+		"Offset": 6,
+		"Text": "CrewLine.20205",
+		"TopicId": 202
+	}
+]

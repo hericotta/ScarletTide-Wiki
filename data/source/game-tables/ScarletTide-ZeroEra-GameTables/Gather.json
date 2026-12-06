@@ -1,0 +1,57 @@
+[
+	{
+		"Action": "cut",
+		"Amount": 15,
+		"Comment": "基础木材",
+		"GatherTime": 120,
+		"ID": 1,
+		"IsAction": 0,
+		"Model": "wood",
+		"Model1": "wood1",
+		"Model2": "wood2",
+		"Model3": "wood3",
+		"Model4": "wood4",
+		"ResourceID": 1,
+		"Sec": 4,
+		"SpeedDecreaseMil": 0
+	},
+	{
+		"Action": "cut",
+		"Amount": 0,
+		"Comment": "高级木材",
+		"ID": 2,
+		"IsAction": 0,
+		"Model": "hyperwood",
+		"Model1": "hyperwood",
+		"Model2": "hyperwood",
+		"Model3": "hyperwood",
+		"Model4": "hyperwood",
+		"ResourceID": 1,
+		"Sec": 0,
+		"SpeedDecreaseMil": 0
+	},
+	{
+		"Action": "farm",
+		"Amount": 50,
+		"Comment": "基础粮食",
+		"ID": 3,
+		"IsAction": 1,
+		"Model": "wheat",
+		"Model1": "wheat1",
+		"ResourceID": 3,
+		"Sec": 1,
+		"SpeedDecreaseMil": 500
+	},
+	{
+		"Action": "farm",
+		"Amount": 1,
+		"Comment": "高级粮食",
+		"ID": 4,
+		"IsAction": 1,
+		"Model": "hyperwheat",
+		"Model1": "hyperwheat1",
+		"ResourceID": 3,
+		"Sec": 1,
+		"SpeedDecreaseMil": 500
+	}
+]

@@ -1,0 +1,30 @@
+[
+	{
+		"Comment": "无限制",
+		"ID": 0
+	},
+	{
+		"AgeMax": 8,
+		"AgeMin": 0,
+		"Comment": "小于8岁",
+		"ID": 1,
+		"MonthMax": 0,
+		"SingleMax": 0
+	},
+	{
+		"AgeMax": 16,
+		"AgeMin": 8,
+		"Comment": "8-16岁",
+		"ID": 2,
+		"MonthMax": 200,
+		"SingleMax": 50
+	},
+	{
+		"AgeMax": 18,
+		"AgeMin": 16,
+		"Comment": "17岁",
+		"ID": 3,
+		"MonthMax": 400,
+		"SingleMax": 100
+	}
+]

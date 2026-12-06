@@ -1,0 +1,878 @@
+[
+	{
+		"Comment": "通关1-4",
+		"FinishEvent": {
+			"Cond1": 1004,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 1001,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1001",
+		"TaskDetail": "TaskDetail_1001",
+		"TaskTitle": "TaskTitle_1001",
+		"URL": "StageSelectionWindow?chapterId=1\u0026stageId=1004",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "在特供商店购买一次物品",
+		"Cond": "B_Shop==true",
+		"FinishEvent": {
+			"Cond1": 4,
+			"EventType": 28,
+			"Num": 1
+		},
+		"ID": 1002,
+		"InvalidKey": "ShopLocked",
+		"PretaskID": 1001,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1002",
+		"TaskDetail": "TaskDetail_1002",
+		"TaskTitle": "TaskTitle_1002",
+		"URL": "ShopWindow?id=4",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "通关1-6",
+		"FinishEvent": {
+			"Cond1": 1006,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 1003,
+		"PretaskID": 1002,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1003",
+		"TaskDetail": "TaskDetail_1003",
+		"TaskTitle": "TaskTitle_1003",
+		"URL": "StageSelectionWindow?chapterId=1\u0026stageId=1006",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "升级主城到2级",
+		"FinishEvent": {
+			"Cond1": 1,
+			"EventType": 2,
+			"Num": 2
+		},
+		"ID": 1004,
+		"PretaskID": 1003,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1004",
+		"TaskDetail": "TaskDetail_1004",
+		"TaskTitle": "TaskTitle_1004",
+		"URL": "/?buildId=1001\u0026showDetail=false\u0026wait=false",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "建造一个制造台",
+		"FinishEvent": {
+			"Cond1": 12,
+			"EventType": 23,
+			"Num": 1
+		},
+		"ID": 1005,
+		"PretaskID": 1004,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1005",
+		"TaskDetail": "TaskDetail_1005",
+		"TaskTitle": "TaskTitle_1005",
+		"URL": "ConstructionView",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "建造一个防具所",
+		"FinishEvent": {
+			"Cond1": 3,
+			"EventType": 23,
+			"Num": 1
+		},
+		"ID": 1006,
+		"PretaskID": 1005,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1006",
+		"TaskDetail": "TaskDetail_1006",
+		"TaskTitle": "TaskTitle_1006",
+		"URL": "ConstructionView",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "通关1-9",
+		"FinishEvent": {
+			"Cond1": 1009,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 1007,
+		"PretaskID": 1006,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1007",
+		"TaskDetail": "TaskDetail_1007",
+		"TaskTitle": "TaskTitle_1007",
+		"URL": "StageSelectionWindow?chapterId=1\u0026stageId=1009",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "升级2个伙伴到30级",
+		"FinishEvent": {
+			"Cond1": 30,
+			"EventType": 12,
+			"Num": 2
+		},
+		"ID": 1008,
+		"PretaskID": 1007,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1008",
+		"TaskDetail": "TaskDetail_1008",
+		"TaskTitle": "TaskTitle_1008",
+		"URL": "HeroListWindow",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "制造一件防具",
+		"Cond": "Building_Level_3\u003e=1",
+		"FinishEvent": {
+			"Cond1": 3,
+			"EventType": 9,
+			"Num": 1
+		},
+		"ID": 1009,
+		"InvalidKey": "ArmorStoreLocked",
+		"PretaskID": 1008,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1009",
+		"TaskDetail": "TaskDetail_1009",
+		"TaskTitle": "TaskTitle_1009",
+		"URL": "/?buildType=ArmorStore\u0026showDetail=true",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "通关1-10",
+		"FinishEvent": {
+			"Cond1": 2001,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 1010,
+		"PretaskID": 1009,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1010",
+		"TaskDetail": "TaskDetail_1010",
+		"TaskTitle": "TaskTitle_1010",
+		"URL": "StageSelectionWindow?chapterId=2\u0026stageId=2001",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "主城等级升级到3级",
+		"FinishEvent": {
+			"Cond1": 1,
+			"EventType": 2,
+			"Num": 3
+		},
+		"ID": 1011,
+		"PretaskID": 1010,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1011",
+		"TaskDetail": "TaskDetail_1011",
+		"TaskTitle": "TaskTitle_1011",
+		"URL": "/?buildId=1001\u0026showDetail=false\u0026wait=false",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "防具所等级升级到2级",
+		"Cond": "Building_Level_3\u003e=1",
+		"FinishEvent": {
+			"Cond1": 3,
+			"EventType": 2,
+			"Num": 2
+		},
+		"ID": 1012,
+		"InvalidKey": "ArmorStoreLocked",
+		"PretaskID": 1011,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1012",
+		"TaskDetail": "TaskDetail_1012",
+		"TaskTitle": "TaskTitle_1012",
+		"URL": "/?buildType=ArmorStore\u0026showDetail=true",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "建造2个伐木场",
+		"FinishEvent": {
+			"Cond1": 2,
+			"EventType": 23,
+			"Num": 2
+		},
+		"ID": 1013,
+		"PretaskID": 1012,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1013",
+		"TaskDetail": "TaskDetail_1013",
+		"TaskTitle": "TaskTitle_1013",
+		"URL": "ConstructionView",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "建造2个烹饪台",
+		"FinishEvent": {
+			"Cond1": 11,
+			"EventType": 23,
+			"Num": 2
+		},
+		"ID": 1014,
+		"PretaskID": 1013,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1014",
+		"TaskDetail": "TaskDetail_1014",
+		"TaskTitle": "TaskTitle_1014",
+		"URL": "ConstructionView",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "建造2个医疗站",
+		"FinishEvent": {
+			"Cond1": 6,
+			"EventType": 23,
+			"Num": 2
+		},
+		"ID": 1015,
+		"PretaskID": 1014,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1015",
+		"TaskDetail": "TaskDetail_1015",
+		"TaskTitle": "TaskTitle_1015",
+		"URL": "ConstructionView",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "通关1-12",
+		"FinishEvent": {
+			"Cond1": 2003,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 1016,
+		"PretaskID": 1015,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1016",
+		"TaskDetail": "TaskDetail_1016",
+		"TaskTitle": "TaskTitle_1016",
+		"URL": "StageSelectionWindow?chapterId=2\u0026stageId=2003",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "升级主城到4级",
+		"FinishEvent": {
+			"Cond1": 1,
+			"EventType": 2,
+			"Num": 4
+		},
+		"ID": 1017,
+		"PretaskID": 1016,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1017",
+		"TaskDetail": "TaskDetail_1017",
+		"TaskTitle": "TaskTitle_1017",
+		"URL": "/?buildId=1001\u0026showDetail=false\u0026wait=false",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "建造2个农场",
+		"FinishEvent": {
+			"Cond1": 10,
+			"EventType": 23,
+			"Num": 2
+		},
+		"ID": 1018,
+		"PretaskID": 1017,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1018",
+		"TaskDetail": "TaskDetail_1018",
+		"TaskTitle": "TaskTitle_1018",
+		"URL": "ConstructionView",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "召唤并击败BOSS一次",
+		"Cond": "B_Boss==true",
+		"FinishEvent": {
+			"EventType": 27,
+			"Num": 1
+		},
+		"ID": 1019,
+		"InvalidKey": "BossLocked",
+		"PretaskID": 1018,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1019",
+		"TaskDetail": "TaskDetail_1019",
+		"TaskTitle": "TaskTitle_1019",
+		"URL": "BossSummonsWindow",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "打造3件精良级装备（品质3）",
+		"Cond": "Building_Level_3\u003e=1",
+		"FinishEvent": {
+			"Cond1": 3,
+			"EventType": 36,
+			"Num": 3
+		},
+		"ID": 1020,
+		"InvalidKey": "ArmorStoreLocked",
+		"PretaskID": 1019,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1020",
+		"TaskDetail": "TaskDetail_1020",
+		"TaskTitle": "TaskTitle_1020",
+		"URL": "/?buildType=ArmorStore\u0026showDetail=true",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "通关1-14",
+		"FinishEvent": {
+			"Cond1": 2005,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 1021,
+		"PretaskID": 1020,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1021",
+		"TaskDetail": "TaskDetail_1021",
+		"TaskTitle": "TaskTitle_1021",
+		"URL": "StageSelectionWindow?chapterId=2\u0026stageId=2005",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "完成1次伙伴突破",
+		"FinishEvent": {
+			"Cond1": 1,
+			"EventType": 14,
+			"Num": 1
+		},
+		"ID": 1022,
+		"PretaskID": 1021,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1022",
+		"TaskDetail": "TaskDetail_1022",
+		"TaskTitle": "TaskTitle_1022",
+		"URL": "HeroListWindow",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "通关1-15",
+		"FinishEvent": {
+			"Cond1": 2006,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 1023,
+		"PretaskID": 1022,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1023",
+		"TaskDetail": "TaskDetail_1023",
+		"TaskTitle": "TaskTitle_1023",
+		"URL": "StageSelectionWindow?chapterId=2\u0026stageId=2006",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "升级主城到5级",
+		"FinishEvent": {
+			"Cond1": 1,
+			"EventType": 2,
+			"Num": 5
+		},
+		"ID": 1024,
+		"PretaskID": 1023,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1024",
+		"TaskDetail": "TaskDetail_1024",
+		"TaskTitle": "TaskTitle_1024",
+		"URL": "/?buildId=1001\u0026showDetail=false\u0026wait=false",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "建造3个医疗站",
+		"FinishEvent": {
+			"Cond1": 6,
+			"EventType": 23,
+			"Num": 3
+		},
+		"ID": 1025,
+		"PretaskID": 1024,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1025",
+		"TaskDetail": "TaskDetail_1025",
+		"TaskTitle": "TaskTitle_1025",
+		"URL": "ConstructionView",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "建造3个烹饪台",
+		"FinishEvent": {
+			"Cond1": 11,
+			"EventType": 23,
+			"Num": 3
+		},
+		"ID": 1026,
+		"PretaskID": 1025,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1026",
+		"TaskDetail": "TaskDetail_1026",
+		"TaskTitle": "TaskTitle_1026",
+		"URL": "ConstructionView",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "升级防具所到3级",
+		"Cond": "Building_Level_3\u003e=1",
+		"FinishEvent": {
+			"Cond1": 3,
+			"EventType": 2,
+			"Num": 3
+		},
+		"ID": 1027,
+		"InvalidKey": "ArmorStoreLocked",
+		"PretaskID": 1026,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1027",
+		"TaskDetail": "TaskDetail_1027",
+		"TaskTitle": "TaskTitle_1027",
+		"URL": "/?buildType=ArmorStore\u0026showDetail=true",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "通关1-17",
+		"FinishEvent": {
+			"Cond1": 2008,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 1028,
+		"PretaskID": 1027,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1028",
+		"TaskDetail": "TaskDetail_1028",
+		"TaskTitle": "TaskTitle_1028",
+		"URL": "StageSelectionWindow?chapterId=2\u0026stageId=2008",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "建造饰品所",
+		"FinishEvent": {
+			"Cond1": 8,
+			"EventType": 23,
+			"Num": 1
+		},
+		"ID": 1029,
+		"PretaskID": 1028,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1029",
+		"TaskDetail": "TaskDetail_1029",
+		"TaskTitle": "TaskTitle_1029",
+		"URL": "ConstructionView",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "建造强化所",
+		"FinishEvent": {
+			"Cond1": 9,
+			"EventType": 23,
+			"Num": 1
+		},
+		"ID": 1030,
+		"PretaskID": 1029,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1030",
+		"TaskDetail": "TaskDetail_1030",
+		"TaskTitle": "TaskTitle_1030",
+		"URL": "ConstructionView",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "打造3件史诗级装备（品质4）",
+		"Cond": "Building_Level_3\u003e=1",
+		"FinishEvent": {
+			"Cond1": 4,
+			"EventType": 36,
+			"Num": 3
+		},
+		"ID": 1031,
+		"InvalidKey": "ArmorStoreLocked",
+		"PretaskID": 1030,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1031",
+		"TaskDetail": "TaskDetail_1031",
+		"TaskTitle": "TaskTitle_1031",
+		"URL": "/?buildType=ArmorStore\u0026showDetail=true",
+		"UnlockBattle": 0
+	},
+	{
+		"Comment": "通关1-20",
+		"FinishEvent": {
+			"Cond1": 2011,
+			"EventType": 3,
+			"Num": 1
+		},
+		"ID": 1032,
+		"PretaskID": 1031,
+		"RewardList": [
+			{
+				"ID": 300001,
+				"Num": 3,
+				"Type": 2
+			},
+			{
+				"ID": 5,
+				"Num": 1000,
+				"Type": 1
+			}
+		],
+		"TaskDes": "TaskDes_1032",
+		"TaskDetail": "TaskDetail_1032",
+		"TaskTitle": "TaskTitle_1032",
+		"URL": "StageSelectionWindow?chapterId=2\u0026stageId=2011",
+		"UnlockBattle": 0
+	}
+]

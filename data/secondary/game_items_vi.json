@@ -1,0 +1,3058 @@
+[
+  {
+    "id": "200001",
+    "name": "基础铜源",
+    "name_vi": "Nguồn Đồng Cơ Bản",
+    "description": "默默无闻地努力着，其实，在许多角落都有它的身影。",
+    "description_vi": "Âm thầm nỗ lực, thực ra, nó xuất hiện ở rất nhiều ngóc ngách.",
+    "type": "Material"
+  },
+  {
+    "id": "200002",
+    "name": "不锈齿轮",
+    "name_vi": "Bánh Răng Không Gỉ",
+    "description": "转动过一千次、一万次，伤痕累累，也不会停下。",
+    "description_vi": "Đã quay hàng ngàn, hàng vạn lần, đầy vết tích, nhưng sẽ không bao giờ dừng lại.",
+    "type": "Material"
+  },
+  {
+    "id": "200003",
+    "name": "冷焰磁石",
+    "name_vi": "Đá Nam Châm Lửa Lạnh",
+    "description": "寒冷的炽热，与充满吸引力的坚硬，哪个更值得探究?",
+    "description_vi": "Lửa nóng rực nhưng lạnh lẽo, hay sự cứng rắn đầy sức hút, cái nào đáng để khám phá hơn?",
+    "type": "Material"
+  },
+  {
+    "id": "200004",
+    "name": "灾祸芯核",
+    "name_vi": "Lõi Tai Họa",
+    "description": "危险却美丽的东西，来自于最不可知的秘密深处。",
+    "description_vi": "Một thứ nguy hiểm nhưng xinh đẹp, đến từ sâu thẳm bí mật không thể biết tới nhất.",
+    "type": "Material"
+  },
+  {
+    "id": "200005",
+    "name": "坚固铁源",
+    "name_vi": "Nguồn Sắt Kiên Cố",
+    "description": "坚硬的质地不容置疑，足以负担想要承受的一切。",
+    "description_vi": "Kết cấu cứng rắn không thể nghi ngờ, đủ để gánh vác mọi thứ nó muốn chịu đựng.",
+    "type": "Material"
+  },
+  {
+    "id": "200006",
+    "name": "高档麂皮绒",
+    "name_vi": "Da Lộn Cao Cấp",
+    "description": "质地柔软，触感细腻，不仅能保暖，还能充当坚韧的衬布。",
+    "description_vi": "Chất liệu mềm mại, xúc cảm tinh tế, không chỉ giữ ấm mà còn có thể làm lớp lót bền bỉ.",
+    "type": "Material"
+  },
+  {
+    "id": "200007",
+    "name": "赫金飘旗",
+    "name_vi": "Cờ Hiệu Hergold",
+    "description": "荣誉、地位、势力的象征，得到这样一份殊荣，可不容易。",
+    "description_vi": "Biểu tượng của vinh dự, địa vị và thế lực, để có được vinh dự như vậy không phải chuyện dễ.",
+    "type": "Material"
+  },
+  {
+    "id": "200008",
+    "name": "黑曜螺钉",
+    "name_vi": "Đinh Ốc Hắc Diệu",
+    "description": "骤冷的沸腾，凝固成层叠逼近，回旋的紧密。",
+    "description_vi": "Sự sôi sục đột ngột nguội lạnh, đông đặc thành từng lớp áp sát, xoay chặt.",
+    "type": "Material"
+  },
+  {
+    "id": "200009",
+    "name": "黑曜鸦羽",
+    "name_vi": "Lông Quạ Hắc Diệu",
+    "description": "散发着宝石般纯黑光辉的羽毛，随轻但质地奢华。",
+    "description_vi": "Chiếc lông vũ tỏa ra ánh sáng đen tuyền như đá quý, nhẹ nhàng nhưng chất liệu xa hoa.",
+    "type": "Material"
+  },
+  {
+    "id": "200010",
+    "name": "月影石",
+    "name_vi": "Đá Nguyệt Ảnh",
+    "description": "沐月所成，循月往复。",
+    "description_vi": "Được tạo thành nhờ tắm ánh trăng, luân chuyển theo mặt trăng.",
+    "type": "Material"
+  },
+  {
+    "id": "200011",
+    "name": "破损机芯",
+    "name_vi": "Bộ Máy Hư Hỏng",
+    "description": "老旧的外表并不影响经典强悍的性能，这是它的骄傲。",
+    "description_vi": "Vẻ ngoài cũ kỹ không ảnh hưởng đến hiệu suất mạnh mẽ cổ điển, đây là niềm tự hào của nó.",
+    "type": "Material"
+  },
+  {
+    "id": "200012",
+    "name": "超导银源",
+    "name_vi": "Nguồn Bạc Siêu Dẫn",
+    "description": "除去低调优雅的外表，其内心似乎也极为敏锐。",
+    "description_vi": "Ngoài vẻ ngoài khiêm tốn và thanh lịch, nội tâm của nó dường như cũng vô cùng nhạy bén.",
+    "type": "Material"
+  },
+  {
+    "id": "200013",
+    "name": "复合骨骼",
+    "name_vi": "Bộ Xương Tổng Hợp",
+    "description": "算自然生长，或是人为造物？不必计较，它已有最好的用处。",
+    "description_vi": "Là tự nhiên sinh trưởng, hay do con người tạo ra? Không cần bận tâm, nó đã có công dụng tốt nhất rồi.",
+    "type": "Material"
+  },
+  {
+    "id": "200014",
+    "name": "狮王剑齿",
+    "name_vi": "Răng Nanh Sư Vương",
+    "description": "尖利的齿牙，但已余留下战斗的痕迹。",
+    "description_vi": "Những chiếc răng nanh sắc nhọn, nhưng đã để lại dấu vết của trận chiến.",
+    "type": "Material"
+  },
+  {
+    "id": "200015",
+    "name": "咒铸龙心",
+    "name_vi": "Trái Tim Rồng Chú Thuật",
+    "description": "繁复咒文环抱着它的心脏，镌刻着呢喃、悲伤与旧日的往昔。",
+    "description_vi": "Những câu thần chú phức tạp bao bọc lấy trái tim nó, khắc ghi những lời thì thầm, nỗi buồn và quá khứ xa xưa.",
+    "type": "Material"
+  },
+  {
+    "id": "200016",
+    "name": "黄金鬃毛",
+    "name_vi": "Bờm Vàng",
+    "description": "纵使不在日光下，也灿如金阳。",
+    "description_vi": "Dù không ở dưới ánh sáng mặt trời, nó vẫn rực rỡ như mặt trời vàng.",
+    "type": "Material"
+  },
+  {
+    "id": "200017",
+    "name": "日影石",
+    "name_vi": "Đá Nhật Ảnh",
+    "description": "向日而生，逐日不息。",
+    "description_vi": "Sinh ra hướng về mặt trời, đuổi theo mặt trời không ngừng nghỉ.",
+    "type": "Material"
+  },
+  {
+    "id": "200018",
+    "name": "猩红玛瑙",
+    "name_vi": "Mã Não Đỏ Thẫm",
+    "description": "危险的，不仅是赤红如血的颜色，还有灼烈的温度。",
+    "description_vi": "Nguy hiểm không chỉ ở màu đỏ như máu, mà còn ở nhiệt độ nóng bỏng.",
+    "type": "Material"
+  },
+  {
+    "id": "200019",
+    "name": "瘟疫之心",
+    "name_vi": "Trái Tim Ôn Dịch",
+    "description": "传说中象征不祥的战利品，散发着不容忽视的神秘能量。",
+    "description_vi": "Chiến lợi phẩm trong truyền thuyết tượng trưng cho điềm gở, tỏa ra năng lượng thần bí không thể xem thường.",
+    "type": "Material"
+  },
+  {
+    "id": "200020",
+    "name": "混沌石",
+    "name_vi": "Đá Hỗn Độn",
+    "description": "生于何处，归与何处？不知，不知，只是迷蒙。",
+    "description_vi": "Sinh ra ở đâu, trở về đâu? Không biết, không biết, chỉ là mờ mịt.",
+    "type": "Material"
+  },
+  {
+    "id": "200021",
+    "name": "魔能黑晶",
+    "name_vi": "Hắc Tinh Ma Năng",
+    "description": "缭绕着黑色魔雾，蕴藏不安的能量波动。",
+    "description_vi": "Quấn quanh bởi sương mù ma thuật màu đen, ẩn chứa những dao động năng lượng bất an.",
+    "type": "Material"
+  },
+  {
+    "id": "201001",
+    "name": "玻璃石",
+    "name_vi": "Đá Thủy Tinh",
+    "description": "一种拥有良好透明度与强度的固态物质，兼具有机物和岩石特质。",
+    "description_vi": "Một chất rắn có độ trong suốt và độ bền tốt, mang đặc tính của cả chất hữu cơ và đá.",
+    "type": "Material"
+  },
+  {
+    "id": "201002",
+    "name": "再生合金",
+    "name_vi": "Hợp Kim Tái Sinh",
+    "description": "一种性能相当优异的固态物质，兼具有机物和金属特质。",
+    "description_vi": "Một chất rắn có hiệu suất vượt trội, mang đặc tính của cả chất hữu cơ và kim loại.",
+    "type": "Material"
+  },
+  {
+    "id": "201003",
+    "name": "异兽精华",
+    "name_vi": "Tinh Hoa Dị Thú",
+    "description": "从灾祸体内萃取出的红色精华，其上隐隐有能量流动。",
+    "description_vi": "Tinh hoa màu đỏ được chiết xuất từ cơ thể tai họa, trên đó có năng lượng mơ hồ chảy trôi.",
+    "type": "Material"
+  },
+  {
+    "id": "213001",
+    "name": "瑞冬的手札",
+    "name_vi": "Sổ Tay Của Rydon",
+    "description": "用于提升瑞冬的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của Rydon.",
+    "type": "Material"
+  },
+  {
+    "id": "213002",
+    "name": "伊格那的手札",
+    "name_vi": "Sổ Tay Của Igna",
+    "description": "用于提升伊格那的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của Igna.",
+    "type": "Material"
+  },
+  {
+    "id": "213003",
+    "name": "皮皮的手札",
+    "name_vi": "Sổ Tay Của Piece",
+    "description": "用于提升皮皮的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của Piece.",
+    "type": "Material"
+  },
+  {
+    "id": "213004",
+    "name": "医疗5号的手札",
+    "name_vi": "Sổ Tay Của RTW-5",
+    "description": "用于提升医疗5号的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của RTW-5.",
+    "type": "Material"
+  },
+  {
+    "id": "213005",
+    "name": "防卫3号的手札",
+    "name_vi": "Sổ Tay Của RPW-3",
+    "description": "用于提升防卫3号的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của RPW-3.",
+    "type": "Material"
+  },
+  {
+    "id": "213006",
+    "name": "安多尼的手札",
+    "name_vi": "Sổ Tay Của Anthony",
+    "description": "用于提升安多尼的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của Anthony.",
+    "type": "Material"
+  },
+  {
+    "id": "213007",
+    "name": "咏昼的手札",
+    "name_vi": "Sổ Tay Của Yongzhou",
+    "description": "用于提升咏昼的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của Yongzhou.",
+    "type": "Material"
+  },
+  {
+    "id": "214001",
+    "name": "瑟瓦尔的手札",
+    "name_vi": "Sổ Tay Của Serval",
+    "description": "用于提升瑟瓦尔的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của Serval.",
+    "type": "Material"
+  },
+  {
+    "id": "214002",
+    "name": "奥普雷的手札",
+    "name_vi": "Sổ Tay Của Opray",
+    "description": "用于提升奥普雷的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của Opray.",
+    "type": "Material"
+  },
+  {
+    "id": "214003",
+    "name": "海冥的手札",
+    "name_vi": "Sổ Tay Của Heming",
+    "description": "用于提升海冥的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của Heming.",
+    "type": "Material"
+  },
+  {
+    "id": "214004",
+    "name": "流烽的手札",
+    "name_vi": "Sổ Tay Của Lưu Phong",
+    "description": "用于提升流烽的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của Lưu Phong.",
+    "type": "Material"
+  },
+  {
+    "id": "214005",
+    "name": "莱蒙的手札",
+    "name_vi": "Sổ Tay Của Laimont",
+    "description": "用于提升莱蒙的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của Laimont.",
+    "type": "Material"
+  },
+  {
+    "id": "214006",
+    "name": "约书亚的手札",
+    "name_vi": "Sổ Tay Của Joshua",
+    "description": "用于提升约书亚的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của Joshua.",
+    "type": "Material"
+  },
+  {
+    "id": "214007",
+    "name": "空苏的手札",
+    "name_vi": "Sổ Tay Của Kongsu",
+    "description": "用于提升空苏的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của Kongsu.",
+    "type": "Material"
+  },
+  {
+    "id": "214008",
+    "name": "伊尔米特的手札",
+    "name_vi": "Sổ Tay Của Hermite",
+    "description": "用于提升伊尔米特的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của Hermite.",
+    "type": "Material"
+  },
+  {
+    "id": "215001",
+    "name": "零的手札",
+    "name_vi": "Sổ Tay Của Zero",
+    "description": "用于提升零的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của Zero.",
+    "type": "Material"
+  },
+  {
+    "id": "215002",
+    "name": "利齿的手札",
+    "name_vi": "Sổ Tay Của Fang",
+    "description": "用于提升利齿的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của Fang.",
+    "type": "Material"
+  },
+  {
+    "id": "215003",
+    "name": "萨卡多的手札",
+    "name_vi": "Sổ Tay Của Sacador",
+    "description": "用于提升萨卡多的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của Sacador.",
+    "type": "Material"
+  },
+  {
+    "id": "215004",
+    "name": "西维林的手札",
+    "name_vi": "Sổ Tay Của Severin",
+    "description": "用于提升西维林的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của Severin.",
+    "type": "Material"
+  },
+  {
+    "id": "215005",
+    "name": "蝎的手札",
+    "name_vi": "Sổ Tay Của Paracel",
+    "description": "用于提升蝎的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của Paracel.",
+    "type": "Material"
+  },
+  {
+    "id": "215006",
+    "name": "AXE的手札",
+    "name_vi": "Sổ Tay Của AXE",
+    "description": "用于提升AXE的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của AXE.",
+    "type": "Material"
+  },
+  {
+    "id": "215007",
+    "name": "弹痕的手札",
+    "name_vi": "Sổ Tay Của Ricochet",
+    "description": "用于提升弹痕的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của Ricochet.",
+    "type": "Material"
+  },
+  {
+    "id": "215008",
+    "name": "沧契的手札",
+    "name_vi": "Sổ Tay Của Cangqi",
+    "description": "用于提升沧契的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của Cangqi.",
+    "type": "Material"
+  },
+  {
+    "id": "215009",
+    "name": "陆无愿的手札",
+    "name_vi": "Sổ Tay Của Lu Wuyuan",
+    "description": "用于提升陆无愿的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của Lu Wuyuan.",
+    "type": "Material"
+  },
+  {
+    "id": "215010",
+    "name": "科维耶洛的手札",
+    "name_vi": "Sổ Tay Của Coviello",
+    "description": "用于提升科维耶洛的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của Coviello.",
+    "type": "Material"
+  },
+  {
+    "id": "215011",
+    "name": "米可洛洛的手札",
+    "name_vi": "Sổ Tay Của Mikololo",
+    "description": "用于提升米可洛洛的共鸣等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Cộng hưởng của Mikololo.",
+    "type": "Material"
+  },
+  {
+    "id": "220001",
+    "name": "初级坚壁证章",
+    "name_vi": "Huy Hiệu Kiên Bích Sơ Cấp",
+    "description": "难以摧毁的壁垒，坚毅防卫的证明。",
+    "description_vi": "Bức tường thành khó có thể phá hủy, minh chứng cho sự phòng thủ kiên định.",
+    "type": "Material"
+  },
+  {
+    "id": "220002",
+    "name": "盔甲抛光剂",
+    "name_vi": "Dung Dịch Đánh Bóng Giáp",
+    "description": "能使所有金属焕然一新，整洁的外观有益于塑造良好的心态，是战斗中必不可少的工具之一。",
+    "description_vi": "Có thể làm mới mọi kim loại, diện mạo gọn gàng có ích cho việc xây dựng tâm thế tốt, là một trong những công cụ không thể thiếu trong chiến đấu.",
+    "type": "Material"
+  },
+  {
+    "id": "220003",
+    "name": "精炼圣铁锭",
+    "name_vi": "Thỏi Sắt Thánh Tinh Luyện",
+    "description": "精细研磨而成的铁锭，重若千斤，是不可侵占的象征。",
+    "description_vi": "Thỏi sắt được mài giũa tinh xảo, nặng ngàn cân, là biểu tượng của sự bất khả xâm phạm.",
+    "type": "Material"
+  },
+  {
+    "id": "220004",
+    "name": "高级坚壁证章",
+    "name_vi": "Huy Hiệu Kiên Bích Cao Cấp",
+    "description": "无法销磨分毫的坚壁，无懈可击的防御圣章。",
+    "description_vi": "Bức tường thành không thể mài mòn dù chỉ một chút, là huy hiệu phòng thủ thánh khiết không tì vết.",
+    "type": "Material"
+  },
+  {
+    "id": "220005",
+    "name": "稀有青铜甲片",
+    "name_vi": "Mảnh Giáp Đồng Xanh Hiếm",
+    "description": "浸染历史的青芒，依旧不失刚硬坚实。",
+    "description_vi": "Nhuốm màu xanh của lịch sử, vẫn không mất đi sự cứng rắn vững chắc.",
+    "type": "Material"
+  },
+  {
+    "id": "220006",
+    "name": "永恒壁垒的残片",
+    "name_vi": "Mảnh Vỡ Của Bức Tường Vĩnh Cửu",
+    "description": "残余的是不屈之精魂，不灭的是无缺之坚防。",
+    "description_vi": "Những gì còn lại là tinh hồn bất khuất, những gì bất diệt là sự phòng thủ vững chắc không tì vết.",
+    "type": "Material"
+  },
+  {
+    "id": "220007",
+    "name": "初级利刃证章",
+    "name_vi": "Huy Hiệu Lợi Nhẫn Sơ Cấp",
+    "description": "难掩锋芒之利刃，骁勇战力之证明。",
+    "description_vi": "Lưỡi dao khó che giấu sự sắc bén, minh chứng cho sức chiến đấu dũng mãnh.",
+    "type": "Material"
+  },
+  {
+    "id": "220008",
+    "name": "锋刃碎片",
+    "name_vi": "Mảnh Vỡ Lưỡi Dao",
+    "description": "最锋利的刃，就算碎成千万片，依旧可屠千万敌。",
+    "description_vi": "Lưỡi dao sắc bén nhất, dù có vỡ thành ngàn mảnh, vẫn có thể tàn sát ngàn vạn kẻ thù.",
+    "type": "Material"
+  },
+  {
+    "id": "220009",
+    "name": "纯净元素余烬",
+    "name_vi": "Tàn Dư Nguyên Tố Thuần Khiết",
+    "description": "至纯燃素，残余不减热度，依旧可灭万物，无烬可存。",
+    "description_vi": "Nhiên tố thuần khiết nhất, tàn dư không giảm nhiệt độ, vẫn có thể hủy diệt vạn vật, không chút tàn dư nào có thể tồn tại.",
+    "type": "Material"
+  },
+  {
+    "id": "220010",
+    "name": "高级利刃证章",
+    "name_vi": "Huy Hiệu Lợi Nhẫn Cao Cấp",
+    "description": "无可抵抗的锋刃，刺裂一切坚防的荣章。",
+    "description_vi": "Lưỡi dao không thể kháng cự, là huy hiệu vinh quang xé rách mọi phòng thủ vững chắc.",
+    "type": "Material"
+  },
+  {
+    "id": "220011",
+    "name": "重弹引芯",
+    "name_vi": "Ngòi Nổ Đạn Nặng",
+    "description": "强力弹药的引芯，小小的火苗亦可燃起爆裂重击，是极其危险的武械部件之一。",
+    "description_vi": "Ngòi nổ của đạn dược mạnh mẽ, ngọn lửa nhỏ cũng có thể đốt cháy một đòn đánh nặng nề bùng nổ, là một trong những bộ phận vũ khí cực kỳ nguy hiểm.",
+    "type": "Material"
+  },
+  {
+    "id": "220012",
+    "name": "无序震颤的残影",
+    "name_vi": "Tàn Ảnh Chấn Động Hỗn Loạn",
+    "description": "无法预测，亦难以捕捉，却可联颤共振，震碎所有敌防。",
+    "description_vi": "Không thể dự đoán, cũng khó nắm bắt, nhưng có thể cộng hưởng chấn động, làm vỡ tan mọi phòng thủ của kẻ thù.",
+    "type": "Material"
+  },
+  {
+    "id": "220013",
+    "name": "初级协助证章",
+    "name_vi": "Huy Hiệu Hiệp Trợ Sơ Cấp",
+    "description": "每一份力量都不可小觑，协助之人尤艰尤强，协力攻敌的证明。",
+    "description_vi": "Mỗi phần sức mạnh đều không thể xem thường, người hiệp trợ càng gian khổ càng mạnh mẽ, minh chứng cho sự hợp lực tấn công kẻ thù.",
+    "type": "Material"
+  },
+  {
+    "id": "220014",
+    "name": "琉璃骨片",
+    "name_vi": "Mảnh Xương Lưu Ly",
+    "description": "虽是骨制，却剔透晶莹，虽为琉璃，却锋利趁手。",
+    "description_vi": "Tuy làm bằng xương, nhưng trong suốt lấp lánh, tuy là lưu ly, nhưng sắc bén tiện tay.",
+    "type": "Material"
+  },
+  {
+    "id": "220015",
+    "name": "赎罪者泪滴",
+    "name_vi": "Giọt Nước Mắt Của Người Chuộc Tội",
+    "description": "所赎何罪，所悔何过？流下的悲伤，化作了新的力量。",
+    "description_vi": "Chuộc tội gì, hối hận vì lỗi lầm gì? Nỗi buồn rơi xuống, hóa thành sức mạnh mới.",
+    "type": "Material"
+  },
+  {
+    "id": "220016",
+    "name": "高级协助证章",
+    "name_vi": "Huy Hiệu Hiệp Trợ Cao Cấp",
+    "description": "不占先锋，不留余力，不退方寸，最强协助的和谐圣章。",
+    "description_vi": "Không chiếm vị trí tiên phong, không giữ lại chút sức lực nào, không lùi bước dù chỉ một tấc, là huy hiệu thánh khiết hài hòa của sự hiệp trợ mạnh mẽ nhất.",
+    "type": "Material"
+  },
+  {
+    "id": "220017",
+    "name": "守望者之眼",
+    "name_vi": "Mắt Của Người Canh Gác",
+    "description": "附着上了难以想象的坚毅与隐忍，是绝佳的增益道具。",
+    "description_vi": "Ẩn chứa sự kiên nghị và nhẫn nại không thể tưởng tượng, là đạo cụ tăng cường tuyệt vời.",
+    "type": "Material"
+  },
+  {
+    "id": "220018",
+    "name": "失传魔法的残迹",
+    "name_vi": "Tàn Tích Ma Pháp Thất Truyền",
+    "description": "一点残章，难以窥见原本形貌，不过仍然能辨认其中字符。",
+    "description_vi": "Một chút tàn chương, khó có thể nhìn thấy hình dạng ban đầu, nhưng vẫn có thể nhận ra các ký tự bên trong.",
+    "type": "Material"
+  },
+  {
+    "id": "220019",
+    "name": "初级治愈证章",
+    "name_vi": "Huy Hiệu Trị Liệu Sơ Cấp",
+    "description": "散发着微弱温暖的热意，调治疗愈的证明。",
+    "description_vi": "Tỏa ra hơi ấm yếu ớt, minh chứng cho sự điều trị và chữa lành.",
+    "type": "Material"
+  },
+  {
+    "id": "220020",
+    "name": "世界树枝",
+    "name_vi": "Cành Cây Thế Giới",
+    "description": "纵然离枝，翠绿的叶片也依旧彰显着旺盛的生命力。",
+    "description_vi": "Dù đã lìa cành, những chiếc lá xanh biếc vẫn thể hiện sức sống mãnh liệt.",
+    "type": "Material"
+  },
+  {
+    "id": "220021",
+    "name": "无暇赤晶簇",
+    "name_vi": "Chùm Tinh Thể Đỏ Không Tì Vết",
+    "description": "聚集一处的赤晶集合体，通透干净，毫无瑕疵。",
+    "description_vi": "Tập hợp các Tinh Thể Đỏ tụ lại một chỗ, trong suốt sạch sẽ, không một tì vết.",
+    "type": "Material"
+  },
+  {
+    "id": "220022",
+    "name": "高级治愈证章",
+    "name_vi": "Huy Hiệu Trị Liệu Cao Cấp",
+    "description": "触感温热，令人神清气爽，妙手回春的治愈圣章。",
+    "description_vi": "Xúc cảm ấm áp, khiến người ta sảng khoái tinh thần, là huy hiệu thánh khiết trị liệu hồi sinh bậc thầy.",
+    "type": "Material"
+  },
+  {
+    "id": "220023",
+    "name": "潮汐母贝壳",
+    "name_vi": "Vỏ Xà Cừ Thủy Triều",
+    "description": "被海水洗净，散发着温润珠光般的色泽。",
+    "description_vi": "Được nước biển gột rửa, tỏa ra màu sắc óng ánh như ngọc trai ấm áp.",
+    "type": "Material"
+  },
+  {
+    "id": "220024",
+    "name": "济世净水的残滴",
+    "name_vi": "Giọt Nước Tịnh Hóa Cứu Thế",
+    "description": "虽只是残滴，其中纯粹干净的力量，却足以化腐朽为神奇。",
+    "description_vi": "Dù chỉ là một giọt tàn dư, nhưng sức mạnh thuần khiết sạch sẽ trong đó, lại đủ để hóa mục nát thành kỳ diệu.",
+    "type": "Material"
+  },
+  {
+    "id": "220025",
+    "name": "中级坚壁证章",
+    "name_vi": "Huy Hiệu Kiên Bích Trung Cấp",
+    "description": "历经多次守护任务后颁发的证章，证明持有者已能独当一面。",
+    "description_vi": "Huy hiệu được trao sau nhiều lần làm nhiệm vụ canh gác, chứng minh người sở hữu đã có thể tự mình đảm đương một phương diện.",
+    "type": "Material"
+  },
+  {
+    "id": "220026",
+    "name": "镀层护甲板",
+    "name_vi": "Tấm Giáp Phủ Lớp Bảo Vệ",
+    "description": "表面镀有防蚀涂层的护甲板，能承受更猛烈的冲击。",
+    "description_vi": "Tấm giáp có phủ lớp chống ăn mòn trên bề mặt, có thể chịu được những cú va chạm dữ dội hơn.",
+    "type": "Material"
+  },
+  {
+    "id": "220027",
+    "name": "磐石之心的碎晶",
+    "name_vi": "Mảnh Tinh Thể Của Trái Tim Đá Tảng",
+    "description": "坚不可摧之物剥落的碎晶，握在手中能感到沉稳的力量。",
+    "description_vi": "Mảnh tinh thể bong ra từ một vật không thể phá hủy, cầm trong tay có thể cảm nhận được sức mạnh trầm ổn.",
+    "type": "Material"
+  },
+  {
+    "id": "220028",
+    "name": "中级利刃证章",
+    "name_vi": "Huy Hiệu Lợi Nhẫn Trung Cấp",
+    "description": "在多次突击中立下战功者获颁的证章，锋芒初露。",
+    "description_vi": "Huy hiệu được trao cho những người đã lập chiến công trong nhiều lần đột kích, mũi nhọn bắt đầu lộ diện.",
+    "type": "Material"
+  },
+  {
+    "id": "220029",
+    "name": "淬火刃坯",
+    "name_vi": "Phôi Lưỡi Dao Tôi Luyện",
+    "description": "经过反复淬火的刃坯，只差最后的打磨便能出鞘。",
+    "description_vi": "Phôi lưỡi dao được tôi luyện qua nhiều lần, chỉ còn thiếu bước đánh bóng cuối cùng là có thể xuất vỏ.",
+    "type": "Material"
+  },
+  {
+    "id": "220030",
+    "name": "炽热元素结晶",
+    "name_vi": "Tinh Thể Nguyên Tố Nóng Bỏng",
+    "description": "元素余烬凝结而成的结晶，内部仍有火光流转。",
+    "description_vi": "Tinh thể được kết tinh từ tàn dư nguyên tố, bên trong vẫn còn ánh lửa luân chuyển.",
+    "type": "Material"
+  },
+  {
+    "id": "220031",
+    "name": "中级协助证章",
+    "name_vi": "Huy Hiệu Hiệp Trợ Trung Cấp",
+    "description": "表彰在后方默默支援同伴者的证章。",
+    "description_vi": "Huy hiệu biểu dương những người âm thầm hỗ trợ đồng đội ở phía sau.",
+    "type": "Material"
+  },
+  {
+    "id": "220032",
+    "name": "共鸣音叉",
+    "name_vi": "Âm Thoa Cộng Hưởng",
+    "description": "敲击后能发出安抚人心的清音，常被用来校准医疗仪器。",
+    "description_vi": "Sau khi gõ có thể phát ra âm thanh trong trẻo an ủi lòng người, thường được dùng để hiệu chuẩn thiết bị y tế.",
+    "type": "Material"
+  },
+  {
+    "id": "220033",
+    "name": "祈愿者的羽笺",
+    "name_vi": "Thiệp Lông Vũ Của Người Cầu Nguyện",
+    "description": "写满祝福的羽毛书签，据说能把心意传达给远方的同伴。",
+    "description_vi": "Thẻ đánh dấu sách bằng lông vũ viết đầy lời chúc phúc, tương truyền có thể truyền đạt tâm ý đến những người bạn ở phương xa.",
+    "type": "Material"
+  },
+  {
+    "id": "230025",
+    "name": "蜂蜜",
+    "name_vi": "Mật Ong",
+    "description": "蜜蜂酿制的蜜糖，味道甘甜，听说在云梦还能用作药剂治病。",
+    "description_vi": "Mật ngọt do ong mật ủ ra, vị ngọt thanh, nghe nói ở Vân Mộng còn có thể dùng làm thuốc chữa bệnh.",
+    "type": "Material"
+  },
+  {
+    "id": "230026",
+    "name": "桂花酱",
+    "name_vi": "Mứt Hoa Quế",
+    "description": "",
+    "description_vi": "",
+    "type": "Material"
+  },
+  {
+    "id": "230027",
+    "name": "猪肉",
+    "name_vi": "Thịt Heo",
+    "description": "",
+    "description_vi": "",
+    "type": "Material"
+  },
+  {
+    "id": "230028",
+    "name": "鲜鱼",
+    "name_vi": "Cá Tươi",
+    "description": "新鲜的深海鱼肉，听说可以生吃，但还是烹饪后再食用为好。",
+    "description_vi": "Thịt cá biển sâu tươi sống, nghe nói có thể ăn sống, nhưng tốt nhất vẫn là nấu chín rồi hẵng ăn.",
+    "type": "Material"
+  },
+  {
+    "id": "230029",
+    "name": "牛肉",
+    "name_vi": "Thịt Bò",
+    "description": "高蛋白红肉，是维多利亚最常见的食用肉类，也是力量训练不可或缺的要素之一。",
+    "description_vi": "Thịt đỏ giàu protein, là loại thịt ăn phổ biến nhất ở Victoria, cũng là một trong những yếu tố không thể thiếu trong huấn luyện sức mạnh.",
+    "type": "Material"
+  },
+  {
+    "id": "230030",
+    "name": "亚麻纤维",
+    "name_vi": "Sợi Lanh",
+    "description": "稀有天然纤维，透气抗菌，是制作创口贴的最佳材料。",
+    "description_vi": "Sợi tự nhiên quý hiếm, thoáng khí kháng khuẩn, là vật liệu tốt nhất để làm băng cá nhân.",
+    "type": "Material"
+  },
+  {
+    "id": "230031",
+    "name": "粗制药水",
+    "name_vi": "Thuốc Nước Thô",
+    "description": "并非粗制滥造，只是为了提高效率，魔法效果打了点小小的折扣。",
+    "description_vi": "Không phải là làm ẩu, chỉ là để nâng cao hiệu suất, hiệu quả ma pháp bị giảm đi một chút.",
+    "type": "Material"
+  },
+  {
+    "id": "230032",
+    "name": "精炼药水",
+    "name_vi": "Thuốc Nước Tinh Luyện",
+    "description": "凝练了高纯度魔法的药水，注意用量，过犹不及。",
+    "description_vi": "Thuốc nước được cô đọng từ ma pháp có độ tinh khiết cao, chú ý liều lượng, quá liều cũng như không đủ.",
+    "type": "Material"
+  },
+  {
+    "id": "230033",
+    "name": "破碎布料",
+    "name_vi": "Vải Vụn",
+    "description": "",
+    "description_vi": "",
+    "type": "Material"
+  },
+  {
+    "id": "230034",
+    "name": "东方草药",
+    "name_vi": "Thảo Dược Phương Đông",
+    "description": "",
+    "description_vi": "",
+    "type": "Material"
+  },
+  {
+    "id": "250001",
+    "name": "恒光密钥",
+    "name_vi": "Chìa Khóa Hằng Quang",
+    "description": "用于联络的道具，在仪器上扫寻过后，可寻觅到附近的同伴。",
+    "description_vi": "Đạo cụ dùng để liên lạc, sau khi quét qua thiết bị, có thể tìm kiếm được những người bạn đồng hành ở gần.",
+    "type": "Material"
+  },
+  {
+    "id": "250002",
+    "name": "溯光密钥",
+    "name_vi": "Chìa Khóa Tố Quang",
+    "description": "用于联络的道具，在仪器上扫寻过后，有机会寻觅到更强大的同伴。",
+    "description_vi": "Đạo cụ dùng để liên lạc, sau khi quét qua thiết bị, có cơ hội tìm kiếm được những người bạn đồng hành mạnh mẽ hơn.",
+    "type": "Material"
+  },
+  {
+    "id": "250003",
+    "name": "琉光火树",
+    "name_vi": "San Hô Lửa Lưu Quang",
+    "description": "如火焰燃烧般颜色艳丽的珊瑚，收集起来或许有别的用途。",
+    "description_vi": "San hô có màu sắc rực rỡ như lửa cháy, thu thập lại có lẽ sẽ có công dụng khác.",
+    "type": "Material"
+  },
+  {
+    "id": "250004",
+    "name": "幻海水晶",
+    "name_vi": "Pha Lê Ảo Hải",
+    "description": "散发着绮丽光芒的水晶体，收集起来或许有别的用途。",
+    "description_vi": "Tinh thể pha lê tỏa ra ánh sáng rực rỡ, thu thập lại có lẽ sẽ có công dụng khác.",
+    "type": "Material"
+  },
+  {
+    "id": "250005",
+    "name": "汐痕普通招募道具",
+    "name_vi": "Đạo Cụ Chiêu Mộ Thường Vết Triều",
+    "description": "汐痕普通招募道具",
+    "description_vi": "Đạo cụ chiêu mộ Vết Triều thường.",
+    "type": "Material"
+  },
+  {
+    "id": "250006",
+    "name": "汐痕限时招募道具",
+    "name_vi": "Đạo Cụ Chiêu Mộ Giới Hạn Vết Triều",
+    "description": "汐痕限定招募道具",
+    "description_vi": "Đạo cụ chiêu mộ Vết Triều giới hạn.",
+    "type": "Material"
+  },
+  {
+    "id": "250007",
+    "name": "启航纪念币",
+    "name_vi": "Tiền Kỷ Niệm Khởi Hành",
+    "description": "纪念「西西弗斯号」启航的限定纪念币，可在商城「启航兑换」中兑换物资。11月28日5:00到期，到期后自动清除。",
+    "description_vi": "Tiền kỷ niệm giới hạn kỷ niệm ngày tàu \"Sisyphus\" khởi hành, có thể đổi vật tư trong \"Đổi Khởi Hành\" ở cửa hàng. Hết hạn vào 5:00 ngày 28 tháng 11, sẽ tự động xóa sau khi hết hạn.",
+    "type": "Material"
+  },
+  {
+    "id": "250008",
+    "name": "联络积分",
+    "name_vi": "Điểm Liên Lạc",
+    "description": "每次联络都会获得的积分，可用于兑换（兑换功能待开放）。",
+    "description_vi": "Điểm nhận được mỗi lần liên lạc, có thể dùng để đổi (chức năng đổi đang chờ mở).",
+    "type": "Material"
+  },
+  {
+    "id": "250009",
+    "name": "联络珍藏积分",
+    "name_vi": "Điểm Trân Tàng Liên Lạc",
+    "description": "联络到高星角色或汐痕时额外获得的积分（兑换功能待开放）。",
+    "description_vi": "Điểm nhận thêm khi liên lạc được nhân vật cấp sao cao hoặc Vết Triều (chức năng đổi đang chờ mở).",
+    "type": "Material"
+  },
+  {
+    "id": "263001",
+    "name": "弹痕汐痕的回念",
+    "name_vi": "Hồi Niệm Vết Triều Ricochet",
+    "description": "用于提升弹痕汐痕的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Vết Triều Ricochet.",
+    "type": "Material"
+  },
+  {
+    "id": "263002",
+    "name": "玩闹逃逸的回念",
+    "name_vi": "Hồi Niệm Chạy Trốn Đùa Nghịch",
+    "description": "用于提升玩闹逃逸的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Chạy Trốn Đùa Nghịch.",
+    "type": "Material"
+  },
+  {
+    "id": "263003",
+    "name": "有求必应的回念",
+    "name_vi": "Hồi Niệm Cầu Gì Được Nấy",
+    "description": "用于提升有求必应的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Cầu Gì Được Nấy.",
+    "type": "Material"
+  },
+  {
+    "id": "263004",
+    "name": "医疗5号汐痕的回念",
+    "name_vi": "Hồi Niệm Vết Triều RTW-5",
+    "description": "用于提升医疗5号汐痕的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Vết Triều RTW-5.",
+    "type": "Material"
+  },
+  {
+    "id": "263005",
+    "name": "防卫3号汐痕的回念",
+    "name_vi": "Hồi Niệm Vết Triều RPW-3",
+    "description": "用于提升防卫3号汐痕的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Vết Triều RPW-3.",
+    "type": "Material"
+  },
+  {
+    "id": "263006",
+    "name": "深度思考的回念",
+    "name_vi": "Hồi Niệm Suy Nghĩ Sâu Sắc",
+    "description": "用于提升深度思考的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Suy Nghĩ Sâu Sắc.",
+    "type": "Material"
+  },
+  {
+    "id": "263007",
+    "name": "皮皮汐痕的回念",
+    "name_vi": "Hồi Niệm Vết Triều Piece",
+    "description": "用于提升皮皮汐痕的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Vết Triều Piece.",
+    "type": "Material"
+  },
+  {
+    "id": "264001",
+    "name": "悠扬午后的回念",
+    "name_vi": "Hồi Niệm Buổi Chiều Du Dương",
+    "description": "用于提升悠扬午后的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Buổi Chiều Du Dương.",
+    "type": "Material"
+  },
+  {
+    "id": "264002",
+    "name": "猩色夜境的回念",
+    "name_vi": "Hồi Niệm Cảnh Đêm Sắc Đỏ",
+    "description": "用于提升猩色夜境的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Cảnh Đêm Sắc Đỏ.",
+    "type": "Material"
+  },
+  {
+    "id": "264003",
+    "name": "未停者的回念",
+    "name_vi": "Hồi Niệm Kẻ Không Dừng Bước",
+    "description": "用于提升未停者的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Kẻ Không Dừng Bước.",
+    "type": "Material"
+  },
+  {
+    "id": "264004",
+    "name": "天际会的回念",
+    "name_vi": "Hồi Niệm Cuộc Hẹn Chân Trời",
+    "description": "用于提升天际会的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Cuộc Hẹn Chân Trời.",
+    "type": "Material"
+  },
+  {
+    "id": "264005",
+    "name": "松软周日的回念",
+    "name_vi": "Hồi Niệm Chủ Nhật Mềm Mại",
+    "description": "用于提升松软周日的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Chủ Nhật Mềm Mại.",
+    "type": "Material"
+  },
+  {
+    "id": "264006",
+    "name": "健身时刻的回念",
+    "name_vi": "Hồi Niệm Giờ Tập Thể Hình",
+    "description": "用于提升健身时刻的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Giờ Tập Thể Hình.",
+    "type": "Material"
+  },
+  {
+    "id": "264007",
+    "name": "苍白曲的回念",
+    "name_vi": "Hồi Niệm Khúc Nhạc Tái Nhợt",
+    "description": "用于提升苍白曲的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Khúc Nhạc Tái Nhợt.",
+    "type": "Material"
+  },
+  {
+    "id": "264008",
+    "name": "汐痕同卡道具的回念",
+    "name_vi": "Hồi Niệm Đạo Cụ Trùng Thẻ Vết Triều",
+    "description": "用于提升汐痕同卡道具的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Đạo cụ Trùng Thẻ Vết Triều.",
+    "type": "Material"
+  },
+  {
+    "id": "265001",
+    "name": "零汐痕的回念",
+    "name_vi": "Hồi Niệm Vết Triều Zero",
+    "description": "用于提升零汐痕的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Vết Triều Zero.",
+    "type": "Material"
+  },
+  {
+    "id": "265002",
+    "name": "孤鸣时的回念",
+    "name_vi": "Hồi Niệm Tiếng Kêu Cô Độc",
+    "description": "用于提升孤鸣时的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Tiếng Kêu Cô Độc.",
+    "type": "Material"
+  },
+  {
+    "id": "265003",
+    "name": "白鸽翩飞夜的回念",
+    "name_vi": "Hồi Niệm Đêm Chim Bồ Câu Bay Lượn",
+    "description": "用于提升白鸽翩飞夜的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Đêm Chim Bồ Câu Bay Lượn.",
+    "type": "Material"
+  },
+  {
+    "id": "265004",
+    "name": "西维林汐痕的回念",
+    "name_vi": "Hồi Niệm Vết Triều Severin",
+    "description": "用于提升西维林汐痕的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Vết Triều Severin.",
+    "type": "Material"
+  },
+  {
+    "id": "265005",
+    "name": "奥普雷高级汐痕的回念",
+    "name_vi": "Hồi Niệm Vết Triều Cao Cấp Opray",
+    "description": "用于提升奥普雷高级汐痕的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Vết Triều Cao Cấp Opray.",
+    "type": "Material"
+  },
+  {
+    "id": "265006",
+    "name": "AXE汐痕的回念",
+    "name_vi": "Hồi Niệm Vết Triều AXE",
+    "description": "用于提升AXE汐痕的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Vết Triều AXE.",
+    "type": "Material"
+  },
+  {
+    "id": "265007",
+    "name": "科维耶洛汐痕的回念",
+    "name_vi": "Hồi Niệm Vết Triều Coviello",
+    "description": "用于提升科维耶洛汐痕的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Vết Triều Coviello.",
+    "type": "Material"
+  },
+  {
+    "id": "265008",
+    "name": "汐痕同卡道具的回念",
+    "name_vi": "Hồi Niệm Đạo Cụ Trùng Thẻ Vết Triều",
+    "description": "用于提升汐痕同卡道具的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Đạo cụ Trùng Thẻ Vết Triều.",
+    "type": "Material"
+  },
+  {
+    "id": "265009",
+    "name": "汐痕同卡道具的回念",
+    "name_vi": "Hồi Niệm Đạo Cụ Trùng Thẻ Vết Triều",
+    "description": "用于提升汐痕同卡道具的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Đạo cụ Trùng Thẻ Vết Triều.",
+    "type": "Material"
+  },
+  {
+    "id": "265010",
+    "name": "汐痕同卡道具的回念",
+    "name_vi": "Hồi Niệm Đạo Cụ Trùng Thẻ Vết Triều",
+    "description": "用于提升汐痕同卡道具的突破等级。",
+    "description_vi": "Dùng để nâng cao cấp độ Đột phá của Đạo cụ Trùng Thẻ Vết Triều.",
+    "type": "Material"
+  },
+  {
+    "id": "310011",
+    "name": "坚壁手记·初级",
+    "name_vi": "Bút Ký Kiên Bích · Sơ Cấp",
+    "description": "记录守护职业作战心得的手记，用于守护职业角色的能力升级。",
+    "description_vi": "Bút ký ghi lại kinh nghiệm chiến đấu của lớp nhân vật Thủ Hộ, dùng để nâng cấp năng lực cho nhân vật lớp Thủ Hộ.",
+    "type": "Material"
+  },
+  {
+    "id": "310012",
+    "name": "坚壁手记·中级",
+    "name_vi": "Bút Ký Kiên Bích · Trung Cấp",
+    "description": "记录守护职业作战心得的手记，用于守护职业角色的能力升级。",
+    "description_vi": "Bút ký ghi lại kinh nghiệm chiến đấu của lớp nhân vật Thủ Hộ, dùng để nâng cấp năng lực cho nhân vật lớp Thủ Hộ.",
+    "type": "Material"
+  },
+  {
+    "id": "310013",
+    "name": "坚壁手记·高级",
+    "name_vi": "Bút Ký Kiên Bích · Cao Cấp",
+    "description": "记录守护职业作战心得的手记，用于守护职业角色的能力升级。",
+    "description_vi": "Bút ký ghi lại kinh nghiệm chiến đấu của lớp nhân vật Thủ Hộ, dùng để nâng cấp năng lực cho nhân vật lớp Thủ Hộ.",
+    "type": "Material"
+  },
+  {
+    "id": "310021",
+    "name": "利刃手记·初级",
+    "name_vi": "Bút Ký Lợi Nhẫn · Sơ Cấp",
+    "description": "记录输出职业作战心得的手记，用于输出职业角色的能力升级。",
+    "description_vi": "Bút ký ghi lại kinh nghiệm chiến đấu của lớp nhân vật Tấn Công, dùng để nâng cấp năng lực cho nhân vật lớp Tấn Công.",
+    "type": "Material"
+  },
+  {
+    "id": "310022",
+    "name": "利刃手记·中级",
+    "name_vi": "Bút Ký Lợi Nhẫn · Trung Cấp",
+    "description": "记录输出职业作战心得的手记，用于输出职业角色的能力升级。",
+    "description_vi": "Bút ký ghi lại kinh nghiệm chiến đấu của lớp nhân vật Tấn Công, dùng để nâng cấp năng lực cho nhân vật lớp Tấn Công.",
+    "type": "Material"
+  },
+  {
+    "id": "310023",
+    "name": "利刃手记·高级",
+    "name_vi": "Bút Ký Lợi Nhẫn · Cao Cấp",
+    "description": "记录输出职业作战心得的手记，用于输出职业角色的能力升级。",
+    "description_vi": "Bút ký ghi lại kinh nghiệm chiến đấu của lớp nhân vật Tấn Công, dùng để nâng cấp năng lực cho nhân vật lớp Tấn Công.",
+    "type": "Material"
+  },
+  {
+    "id": "310031",
+    "name": "协助手记·初级",
+    "name_vi": "Bút Ký Hiệp Trợ · Sơ Cấp",
+    "description": "记录辅助职业作战心得的手记，用于辅助职业角色的能力升级。",
+    "description_vi": "Bút ký ghi lại kinh nghiệm chiến đấu của lớp nhân vật Hỗ Trợ, dùng để nâng cấp năng lực cho nhân vật lớp Hỗ Trợ.",
+    "type": "Material"
+  },
+  {
+    "id": "310032",
+    "name": "协助手记·中级",
+    "name_vi": "Bút Ký Hiệp Trợ · Trung Cấp",
+    "description": "记录辅助职业作战心得的手记，用于辅助职业角色的能力升级。",
+    "description_vi": "Bút ký ghi lại kinh nghiệm chiến đấu của lớp nhân vật Hỗ Trợ, dùng để nâng cấp năng lực cho nhân vật lớp Hỗ Trợ.",
+    "type": "Material"
+  },
+  {
+    "id": "310033",
+    "name": "协助手记·高级",
+    "name_vi": "Bút Ký Hiệp Trợ · Cao Cấp",
+    "description": "记录辅助职业作战心得的手记，用于辅助职业角色的能力升级。",
+    "description_vi": "Bút ký ghi lại kinh nghiệm chiến đấu của lớp nhân vật Hỗ Trợ, dùng để nâng cấp năng lực cho nhân vật lớp Hỗ Trợ.",
+    "type": "Material"
+  },
+  {
+    "id": "310041",
+    "name": "治愈手记·三级",
+    "name_vi": "Bút Ký Trị Liệu · Cấp 3",
+    "description": "能力升级材料（占位道具，名称、图标、产出待策划定）。",
+    "description_vi": "Vật liệu nâng cấp năng lực (đạo cụ tạm thời, tên, biểu tượng, nguồn tạo đang chờ thiết kế).",
+    "type": "Material"
+  },
+  {
+    "id": "310042",
+    "name": "治愈手记·二级",
+    "name_vi": "Bút Ký Trị Liệu · Cấp 2",
+    "description": "能力升级材料（占位道具，名称、图标、产出待策划定）。",
+    "description_vi": "Vật liệu nâng cấp năng lực (đạo cụ tạm thời, tên, biểu tượng, nguồn tạo đang chờ thiết kế).",
+    "type": "Material"
+  },
+  {
+    "id": "310043",
+    "name": "治愈手记·一级",
+    "name_vi": "Bút Ký Trị Liệu · Cấp 1",
+    "description": "能力升级材料（占位道具，名称、图标、产出待策划定）。",
+    "description_vi": "Vật liệu nâng cấp năng lực (đạo cụ tạm thời, tên, biểu tượng, nguồn tạo đang chờ thiết kế).",
+    "type": "Material"
+  },
+  {
+    "id": "310101",
+    "name": "能力稀有材料",
+    "name_vi": "Vật Liệu Năng Lực Hiếm",
+    "description": "能力升级材料（占位道具，名称、图标、产出待策划定）。",
+    "description_vi": "Vật liệu nâng cấp năng lực (đạo cụ tạm thời, tên, biểu tượng, nguồn tạo đang chờ thiết kế).",
+    "type": "Material"
+  },
+  {
+    "id": "390001",
+    "name": "探索部-环球远征队·蝎解锁凭证",
+    "name_vi": "Bộ Thám Hiểm - Đội Viễn Chinh Toàn Cầu · Chứng Nhận Mở Khóa Paracel",
+    "description": "在「探索部-环球远征队」活动里解锁强力帮手「蝎」的凭证。",
+    "description_vi": "Chứng nhận mở khóa trợ thủ mạnh mẽ \"Paracel\" trong sự kiện \"Bộ Thám Hiểm - Đội Viễn Chinh Toàn Cầu\".",
+    "type": "Material"
+  },
+  {
+    "id": "500001",
+    "name": "神殿制式树杖",
+    "name_vi": "Trượng Gỗ Quy Cách Thần Điện",
+    "description": "往神明处蹒跚，往智识处褪去蒙昧。",
+    "description_vi": "Lảo đảo hướng về thần linh, cởi bỏ sự ngu muội hướng về tri thức.",
+    "type": "EquipName"
+  },
+  {
+    "id": "500002",
+    "name": "神殿制式雷杖",
+    "name_vi": "Trượng Sấm Quy Cách Thần Điện",
+    "description": "埋藏其下的灵知，终有一日你将成金。",
+    "description_vi": "Tri thức linh thiêng ẩn giấu bên dưới, sẽ có một ngày ngươi hóa thành vàng.",
+    "type": "EquipName"
+  },
+  {
+    "id": "500003",
+    "name": "扫地机器人「王座」",
+    "name_vi": "Robot Hút Bụi \"Ngai Vàng\"",
+    "description": "众生万物，凡喵子民。",
+    "description_vi": "Vạn vật chúng sinh, đều là thần dân của loài meo.",
+    "type": "EquipName"
+  },
+  {
+    "id": "500004",
+    "name": "伍叁式治疗枪",
+    "name_vi": "Súng Trị Liệu Mẫu Năm Ba",
+    "description": "请站至我身前。",
+    "description_vi": "Xin hãy đứng trước mặt tôi.",
+    "type": "EquipName"
+  },
+  {
+    "id": "500005",
+    "name": "肆柒式防盾",
+    "name_vi": "Khiên Chắn Mẫu Bốn Bảy",
+    "description": "请站至我身后。",
+    "description_vi": "Xin hãy đứng sau lưng tôi.",
+    "type": "EquipName"
+  },
+  {
+    "id": "500006",
+    "name": "诡月双形",
+    "name_vi": "Song Hình Quỷ Nguyệt",
+    "description": "风会转述气息，月会指引方向。",
+    "description_vi": "Gió sẽ truyền đạt hơi thở, trăng sẽ chỉ dẫn phương hướng.",
+    "type": "EquipName"
+  },
+  {
+    "id": "500007",
+    "name": "烈音回响",
+    "name_vi": "Hồi Âm Dữ Dội",
+    "description": "要正确的声音回响，要弱小的不甘大声呼唤。",
+    "description_vi": "Muốn âm thanh chính xác vang vọng, muốn sự không cam lòng của kẻ yếu gọi lớn.",
+    "type": "EquipName"
+  },
+  {
+    "id": "500008",
+    "name": "音愈",
+    "name_vi": "Âm Dũ",
+    "description": "若我聆听无迹低律，可否寻到心中乐乡。",
+    "description_vi": "Nếu tôi lắng nghe những giai điệu trầm thấp không dấu vết, liệu có thể tìm thấy miền nhạc trong tim.",
+    "type": "EquipName"
+  },
+  {
+    "id": "500009",
+    "name": "重焰",
+    "name_vi": "Trọng Diễm",
+    "description": "你想用它守护什么？灼热的心脏还是炽烈的真情。",
+    "description_vi": "Bạn muốn dùng nó để bảo vệ điều gì? Trái tim nóng bỏng hay chân tình rực cháy.",
+    "type": "EquipName"
+  },
+  {
+    "id": "500010",
+    "name": "远野手记",
+    "name_vi": "Bút Ký Hoang Dã",
+    "description": "向原野询问，向天真开怀，向全知谦卑。",
+    "description_vi": "Hỏi han cánh đồng hoang, mở lòng với sự ngây thơ, khiêm nhường trước sự toàn tri.",
+    "type": "EquipName"
+  },
+  {
+    "id": "500011",
+    "name": "影障",
+    "name_vi": "Ảnh Chướng",
+    "description": "凝视深渊，影子在被吞没，为什么痛的会是……我。",
+    "description_vi": "Nhìn chằm chằm vào vực thẳm, bóng tối đang bị nuốt chửng, tại sao người đau lại là... tôi.",
+    "type": "EquipName"
+  },
+  {
+    "id": "500014",
+    "name": "奇迹权能",
+    "name_vi": "Quyền Năng Kỳ Tích",
+    "description": "只要心在一起……就能创造奇迹！",
+    "description_vi": "Chỉ cần tâm hồn ở bên nhau... là có thể tạo ra kỳ tích!",
+    "type": "EquipName"
+  },
+  {
+    "id": "500015",
+    "name": "荒芜骨",
+    "name_vi": "Xương Hoang Vu",
+    "description": "睁眼看看，这荒朽的涸原，这严酷的真实。",
+    "description_vi": "Mở mắt ra nhìn xem, đồng bằng khô cằn mục nát này, hiện thực khắc nghiệt này.",
+    "type": "EquipName"
+  },
+  {
+    "id": "500016",
+    "name": "万能包",
+    "name_vi": "Túi Vạn Năng",
+    "description": "生存……还是死亡，可怜之人接受，勇敢之人选择。",
+    "description_vi": "Sinh tồn... hay cái chết, kẻ đáng thương chấp nhận, người dũng cảm lựa chọn.",
+    "type": "EquipName"
+  },
+  {
+    "id": "500017",
+    "name": "双链圣愈杖",
+    "name_vi": "Trượng Thánh Dũ Song Liên",
+    "description": "无意知意，无心之心，无悯至悯。",
+    "description_vi": "Không cố ý mà biết ý, không có lòng mà có lòng, không thương xót mà là lòng thương xót tột cùng.",
+    "type": "EquipName"
+  },
+  {
+    "id": "500018",
+    "name": "时律权杖",
+    "name_vi": "Vương Trượng Thời Luật",
+    "description": "不要探寻秘密，不要纵容时间……不要听……",
+    "description_vi": "Đừng tìm tòi bí mật, đừng nuông chiều thời gian... đừng nghe...",
+    "type": "EquipName"
+  },
+  {
+    "id": "500019",
+    "name": "狂毒蝎尾",
+    "name_vi": "Đuôi Bọ Cạp Độc Cuồng",
+    "description": "巴别塔啊巴别塔，可怜重建坍塌，可怜再难生花。",
+    "description_vi": "Tháp Babel hỡi Tháp Babel, đáng thương cho sự tái thiết và sụp đổ, đáng thương cho việc khó có thể nở hoa lần nữa.",
+    "type": "EquipName"
+  },
+  {
+    "id": "500020",
+    "name": "闪靛战斧",
+    "name_vi": "Chiến Phủ Chớp Chàm",
+    "description": "摇滚不灭，英雄不死。",
+    "description_vi": "Rock bất diệt, anh hùng bất tử.",
+    "type": "EquipName"
+  },
+  {
+    "id": "500021",
+    "name": "疾火",
+    "name_vi": "Tật Hỏa",
+    "description": "鲜血……炼化恐惧，光明，于黑暗中发芽。",
+    "description_vi": "Máu tươi... tôi luyện nỗi sợ hãi, ánh sáng, nảy mầm trong bóng tối.",
+    "type": "EquipName"
+  },
+  {
+    "id": "511121",
+    "name": "初级远航水手帽",
+    "name_vi": "Mũ Thủy Thủ Viễn Dương Sơ Cấp",
+    "description": "海风的气息，远洋的毅力，它是最好的见证。",
+    "description_vi": "Hơi thở của gió biển, sự kiên trì của đại dương xa xôi, nó là nhân chứng tuyệt vời nhất.",
+    "type": "EquipName"
+  },
+  {
+    "id": "511131",
+    "name": "中级远航水手帽",
+    "name_vi": "Mũ Thủy Thủ Viễn Dương Trung Cấp",
+    "description": "海风的气息，远洋的毅力，它是最好的见证。",
+    "description_vi": "Hơi thở của gió biển, sự kiên trì của đại dương xa xôi, nó là nhân chứng tuyệt vời nhất.",
+    "type": "EquipName"
+  },
+  {
+    "id": "511141",
+    "name": "高级远航水手帽",
+    "name_vi": "Mũ Thủy Thủ Viễn Dương Cao Cấp",
+    "description": "海风的气息，远洋的毅力，它是最好的见证。",
+    "description_vi": "Hơi thở của gió biển, sự kiên trì của đại dương xa xôi, nó là nhân chứng tuyệt vời nhất.",
+    "type": "EquipName"
+  },
+  {
+    "id": "511221",
+    "name": "初级雾霭礼帽",
+    "name_vi": "Mũ Chóp Sương Mù Sơ Cấp",
+    "description": "恍惚、朦胧、神秘，浓黑的披风下藏有玄机。",
+    "description_vi": "Mơ hồ, mờ ảo, thần bí, dưới chiếc áo choàng đen đậm ẩn chứa huyền cơ.",
+    "type": "EquipName"
+  },
+  {
+    "id": "511231",
+    "name": "中级雾霭礼帽",
+    "name_vi": "Mũ Chóp Sương Mù Trung Cấp",
+    "description": "恍惚、朦胧、神秘，浓黑的披风下藏有玄机。",
+    "description_vi": "Mơ hồ, mờ ảo, thần bí, dưới chiếc áo choàng đen đậm ẩn chứa huyền cơ.",
+    "type": "EquipName"
+  },
+  {
+    "id": "511241",
+    "name": "高级雾霭礼帽",
+    "name_vi": "Mũ Chóp Sương Mù Cao Cấp",
+    "description": "恍惚、朦胧、神秘，浓黑的披风下藏有玄机。",
+    "description_vi": "Mơ hồ, mờ ảo, thần bí, dưới chiếc áo choàng đen đậm ẩn chứa huyền cơ.",
+    "type": "EquipName"
+  },
+  {
+    "id": "512121",
+    "name": "初级远航夹克",
+    "name_vi": "Áo Khoác Viễn Dương Sơ Cấp",
+    "description": "海风的气息，远洋的毅力，包裹于结实的衣料之中。",
+    "description_vi": "Hơi thở của gió biển, sự kiên trì của đại dương xa xôi, được gói gọn trong lớp vải chắc chắn.",
+    "type": "EquipName"
+  },
+  {
+    "id": "512131",
+    "name": "中级远航夹克",
+    "name_vi": "Áo Khoác Viễn Dương Trung Cấp",
+    "description": "海风的气息，远洋的毅力，包裹于结实的衣料之中。",
+    "description_vi": "Hơi thở của gió biển, sự kiên trì của đại dương xa xôi, được gói gọn trong lớp vải chắc chắn.",
+    "type": "EquipName"
+  },
+  {
+    "id": "512141",
+    "name": "高级远航夹克",
+    "name_vi": "Áo Khoác Viễn Dương Cao Cấp",
+    "description": "海风的气息，远洋的毅力，包裹于结实的衣料之中。",
+    "description_vi": "Hơi thở của gió biển, sự kiên trì của đại dương xa xôi, được gói gọn trong lớp vải chắc chắn.",
+    "type": "EquipName"
+  },
+  {
+    "id": "512221",
+    "name": "初级雾霭披风",
+    "name_vi": "Áo Choàng Sương Mù Sơ Cấp",
+    "description": "恍惚、朦胧、神秘，浓黑的披风下藏有玄机。",
+    "description_vi": "Mơ hồ, mờ ảo, thần bí, dưới chiếc áo choàng đen đậm ẩn chứa huyền cơ.",
+    "type": "EquipName"
+  },
+  {
+    "id": "512231",
+    "name": "中级雾霭披风",
+    "name_vi": "Áo Choàng Sương Mù Trung Cấp",
+    "description": "恍惚、朦胧、神秘，浓黑的披风下藏有玄机。",
+    "description_vi": "Mơ hồ, mờ ảo, thần bí, dưới chiếc áo choàng đen đậm ẩn chứa huyền cơ.",
+    "type": "EquipName"
+  },
+  {
+    "id": "512241",
+    "name": "高级雾霭披风",
+    "name_vi": "Áo Choàng Sương Mù Cao Cấp",
+    "description": "恍惚、朦胧、神秘，浓黑的披风下藏有玄机。",
+    "description_vi": "Mơ hồ, mờ ảo, thần bí, dưới chiếc áo choàng đen đậm ẩn chứa huyền cơ.",
+    "type": "EquipName"
+  },
+  {
+    "id": "513121",
+    "name": "初级远航漫履",
+    "name_vi": "Giày Bộ Hành Viễn Dương Sơ Cấp",
+    "description": "海风的气息，远洋的毅力，每一步它都记忆犹新。",
+    "description_vi": "Hơi thở của gió biển, sự kiên trì của đại dương xa xôi, mỗi bước chân nó đều ghi nhớ rõ ràng.",
+    "type": "EquipName"
+  },
+  {
+    "id": "513131",
+    "name": "中级远航漫履",
+    "name_vi": "Giày Bộ Hành Viễn Dương Trung Cấp",
+    "description": "海风的气息，远洋的毅力，每一步它都记忆犹新。",
+    "description_vi": "Hơi thở của gió biển, sự kiên trì của đại dương xa xôi, mỗi bước chân nó đều ghi nhớ rõ ràng.",
+    "type": "EquipName"
+  },
+  {
+    "id": "513141",
+    "name": "高级远航漫履",
+    "name_vi": "Giày Bộ Hành Viễn Dương Cao Cấp",
+    "description": "海风的气息，远洋的毅力，每一步它都记忆犹新。",
+    "description_vi": "Hơi thở của gió biển, sự kiên trì của đại dương xa xôi, mỗi bước chân nó đều ghi nhớ rõ ràng.",
+    "type": "EquipName"
+  },
+  {
+    "id": "513221",
+    "name": "初级雾霭皮鞋",
+    "name_vi": "Giày Da Sương Mù Sơ Cấp",
+    "description": "恍惚、朦胧、神秘，也从未舍下优雅的气质。",
+    "description_vi": "Mơ hồ, mờ ảo, thần bí, nhưng cũng chưa bao giờ từ bỏ khí chất thanh lịch.",
+    "type": "EquipName"
+  },
+  {
+    "id": "513231",
+    "name": "中级雾霭皮鞋",
+    "name_vi": "Giày Da Sương Mù Trung Cấp",
+    "description": "恍惚、朦胧、神秘，也从未舍下优雅的气质。",
+    "description_vi": "Mơ hồ, mờ ảo, thần bí, nhưng cũng chưa bao giờ từ bỏ khí chất thanh lịch.",
+    "type": "EquipName"
+  },
+  {
+    "id": "513241",
+    "name": "高级雾霭皮鞋",
+    "name_vi": "Giày Da Sương Mù Cao Cấp",
+    "description": "恍惚、朦胧、神秘，也从未舍下优雅的气质。",
+    "description_vi": "Mơ hồ, mờ ảo, thần bí, nhưng cũng chưa bao giờ từ bỏ khí chất thanh lịch.",
+    "type": "EquipName"
+  },
+  {
+    "id": "514221",
+    "name": "初级雾霭假面",
+    "name_vi": "Mặt Nạ Sương Mù Sơ Cấp",
+    "description": "恍惚、朦胧、神秘，面具之下，焉知真相。",
+    "description_vi": "Mơ hồ, mờ ảo, thần bí, dưới lớp mặt nạ, ai biết được sự thật.",
+    "type": "EquipName"
+  },
+  {
+    "id": "514231",
+    "name": "中级雾霭假面",
+    "name_vi": "Mặt Nạ Sương Mù Trung Cấp",
+    "description": "恍惚、朦胧、神秘，面具之下，焉知真相。",
+    "description_vi": "Mơ hồ, mờ ảo, thần bí, dưới lớp mặt nạ, ai biết được sự thật.",
+    "type": "EquipName"
+  },
+  {
+    "id": "514241",
+    "name": "高级雾霭假面",
+    "name_vi": "Mặt Nạ Sương Mù Cao Cấp",
+    "description": "恍惚、朦胧、神秘，面具之下，焉知真相。",
+    "description_vi": "Mơ hồ, mờ ảo, thần bí, dưới lớp mặt nạ, ai biết được sự thật.",
+    "type": "EquipName"
+  },
+  {
+    "id": "515221",
+    "name": "初级雾霭锁链",
+    "name_vi": "Xích Sương Mù Sơ Cấp",
+    "description": "恍惚、朦胧、神秘，贯彻了精致的准则。",
+    "description_vi": "Mơ hồ, mờ ảo, thần bí, quán triệt tiêu chuẩn tinh xảo.",
+    "type": "EquipName"
+  },
+  {
+    "id": "515231",
+    "name": "中级雾霭锁链",
+    "name_vi": "Xích Sương Mù Trung Cấp",
+    "description": "恍惚、朦胧、神秘，贯彻了精致的准则。",
+    "description_vi": "Mơ hồ, mờ ảo, thần bí, quán triệt tiêu chuẩn tinh xảo.",
+    "type": "EquipName"
+  },
+  {
+    "id": "515241",
+    "name": "高级雾霭锁链",
+    "name_vi": "Xích Sương Mù Cao Cấp",
+    "description": "恍惚、朦胧、神秘，贯彻了精致的准则。",
+    "description_vi": "Mơ hồ, mờ ảo, thần bí, quán triệt tiêu chuẩn tinh xảo.",
+    "type": "EquipName"
+  },
+  {
+    "id": "521321",
+    "name": "初级黑桃礼帽",
+    "name_vi": "Mũ Chóp Bích Sơ Cấp",
+    "description": "经典而不失设计的款式，贵族不二之选。",
+    "description_vi": "Kiểu dáng cổ điển mà không mất đi thiết kế, sự lựa chọn số một của quý tộc.",
+    "type": "EquipName"
+  },
+  {
+    "id": "521331",
+    "name": "中级黑桃礼帽",
+    "name_vi": "Mũ Chóp Bích Trung Cấp",
+    "description": "经典而不失设计的款式，贵族不二之选。",
+    "description_vi": "Kiểu dáng cổ điển mà không mất đi thiết kế, sự lựa chọn số một của quý tộc.",
+    "type": "EquipName"
+  },
+  {
+    "id": "521341",
+    "name": "高级黑桃礼帽",
+    "name_vi": "Mũ Chóp Bích Cao Cấp",
+    "description": "经典而不失设计的款式，贵族不二之选。",
+    "description_vi": "Kiểu dáng cổ điển mà không mất đi thiết kế, sự lựa chọn số một của quý tộc.",
+    "type": "EquipName"
+  },
+  {
+    "id": "522321",
+    "name": "初级黑桃礼服",
+    "name_vi": "Lễ Phục Bích Sơ Cấp",
+    "description": "经典而不失设计的款式，华丽却不失轻便。",
+    "description_vi": "Kiểu dáng cổ điển mà không mất đi thiết kế, lộng lẫy mà vẫn nhẹ nhàng.",
+    "type": "EquipName"
+  },
+  {
+    "id": "522331",
+    "name": "中级黑桃礼服",
+    "name_vi": "Lễ Phục Bích Trung Cấp",
+    "description": "经典而不失设计的款式，华丽却不失轻便。",
+    "description_vi": "Kiểu dáng cổ điển mà không mất đi thiết kế, lộng lẫy mà vẫn nhẹ nhàng.",
+    "type": "EquipName"
+  },
+  {
+    "id": "522341",
+    "name": "高级黑桃礼服",
+    "name_vi": "Lễ Phục Bích Cao Cấp",
+    "description": "经典而不失设计的款式，华丽却不失轻便。",
+    "description_vi": "Kiểu dáng cổ điển mà không mất đi thiết kế, lộng lẫy mà vẫn nhẹ nhàng.",
+    "type": "EquipName"
+  },
+  {
+    "id": "523321",
+    "name": "初级黑桃礼靴",
+    "name_vi": "Giày Lễ Bích Sơ Cấp",
+    "description": "经典而不失设计的款式，复古优雅的上佳作品。",
+    "description_vi": "Kiểu dáng cổ điển mà không mất đi thiết kế, tác phẩm tuyệt vời mang vẻ thanh lịch cổ điển.",
+    "type": "EquipName"
+  },
+  {
+    "id": "523331",
+    "name": "中级黑桃礼靴",
+    "name_vi": "Giày Lễ Bích Trung Cấp",
+    "description": "经典而不失设计的款式，复古优雅的上佳作品。",
+    "description_vi": "Kiểu dáng cổ điển mà không mất đi thiết kế, tác phẩm tuyệt vời mang vẻ thanh lịch cổ điển.",
+    "type": "EquipName"
+  },
+  {
+    "id": "523341",
+    "name": "高级黑桃礼靴",
+    "name_vi": "Giày Lễ Bích Cao Cấp",
+    "description": "经典而不失设计的款式，复古优雅的上佳作品。",
+    "description_vi": "Kiểu dáng cổ điển mà không mất đi thiết kế, tác phẩm tuyệt vời mang vẻ thanh lịch cổ điển.",
+    "type": "EquipName"
+  },
+  {
+    "id": "524321",
+    "name": "初级黑桃徽记",
+    "name_vi": "Huy Hiệu Bích Sơ Cấp",
+    "description": "经典而不失设计的款式，中央的红宝石乃是点睛之笔。",
+    "description_vi": "Kiểu dáng cổ điển mà không mất đi thiết kế, viên hồng ngọc ở trung tâm chính là điểm nhấn.",
+    "type": "EquipName"
+  },
+  {
+    "id": "524331",
+    "name": "中级黑桃徽记",
+    "name_vi": "Huy Hiệu Bích Trung Cấp",
+    "description": "经典而不失设计的款式，中央的红宝石乃是点睛之笔。",
+    "description_vi": "Kiểu dáng cổ điển mà không mất đi thiết kế, viên hồng ngọc ở trung tâm chính là điểm nhấn.",
+    "type": "EquipName"
+  },
+  {
+    "id": "524341",
+    "name": "高级黑桃徽记",
+    "name_vi": "Huy Hiệu Bích Cao Cấp",
+    "description": "经典而不失设计的款式，中央的红宝石乃是点睛之笔。",
+    "description_vi": "Kiểu dáng cổ điển mà không mất đi thiết kế, viên hồng ngọc ở trung tâm chính là điểm nhấn.",
+    "type": "EquipName"
+  },
+  {
+    "id": "525321",
+    "name": "初级黑桃怀表",
+    "name_vi": "Đồng Hồ Bỏ Túi Bích Sơ Cấp",
+    "description": "经典而不失设计的款式，准时是上流人士的必修课。",
+    "description_vi": "Kiểu dáng cổ điển mà không mất đi thiết kế, đúng giờ là môn học bắt buộc của giới thượng lưu.",
+    "type": "EquipName"
+  },
+  {
+    "id": "525331",
+    "name": "中级黑桃怀表",
+    "name_vi": "Đồng Hồ Bỏ Túi Bích Trung Cấp",
+    "description": "经典而不失设计的款式，准时是上流人士的必修课。",
+    "description_vi": "Kiểu dáng cổ điển mà không mất đi thiết kế, đúng giờ là môn học bắt buộc của giới thượng lưu.",
+    "type": "EquipName"
+  },
+  {
+    "id": "525341",
+    "name": "高级黑桃怀表",
+    "name_vi": "Đồng Hồ Bỏ Túi Bích Cao Cấp",
+    "description": "经典而不失设计的款式，准时是上流人士的必修课。",
+    "description_vi": "Kiểu dáng cổ điển mà không mất đi thiết kế, đúng giờ là môn học bắt buộc của giới thượng lưu.",
+    "type": "EquipName"
+  },
+  {
+    "id": "6101",
+    "name": "黄金桂冠",
+    "name_vi": "Vòng Nguyệt Quế Vàng",
+    "description": "",
+    "description_vi": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6102",
+    "name": "荣光项链",
+    "name_vi": "Dây Chuyền Vinh Quang",
+    "description": "",
+    "description_vi": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6103",
+    "name": "誓约礼服",
+    "name_vi": "Lễ Phục Lời Thề",
+    "description": "",
+    "description_vi": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6104",
+    "name": "誓约长裤",
+    "name_vi": "Quần Dài Lời Thề",
+    "description": "",
+    "description_vi": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6105",
+    "name": "荣光护腿",
+    "name_vi": "Ống Chân Vinh Quang",
+    "description": "",
+    "description_vi": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6106",
+    "name": "誓约战靴",
+    "name_vi": "Giày Chiến Lời Thề",
+    "description": "",
+    "description_vi": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6201",
+    "name": "晨星发卡",
+    "name_vi": "Kẹp Tóc Sao Mai",
+    "description": "",
+    "description_vi": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6202",
+    "name": "褪色围巾",
+    "name_vi": "Khăn Quàng Phai Màu",
+    "description": "",
+    "description_vi": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6203",
+    "name": "迅影夹克",
+    "name_vi": "Áo Khoác Ảnh Nhanh",
+    "description": "",
+    "description_vi": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6204",
+    "name": "疾风短裤",
+    "name_vi": "Quần Đùi Cuồng Phong",
+    "description": "",
+    "description_vi": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6205",
+    "name": "疾风绑腿",
+    "name_vi": "Băng Quấn Chân Cuồng Phong",
+    "description": "",
+    "description_vi": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6206",
+    "name": "迅影跑鞋",
+    "name_vi": "Giày Chạy Ảnh Nhanh",
+    "description": "",
+    "description_vi": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6301",
+    "name": "守望头盔",
+    "name_vi": "Mũ Giáp Canh Gác",
+    "description": "",
+    "description_vi": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6302",
+    "name": "铁壁项圈",
+    "name_vi": "Vòng Cổ Thiết Bích",
+    "description": "",
+    "description_vi": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6303",
+    "name": "守望重甲",
+    "name_vi": "Trọng Giáp Canh Gác",
+    "description": "",
+    "description_vi": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6304",
+    "name": "铁壁护裤",
+    "name_vi": "Quần Giáp Thiết Bích",
+    "description": "",
+    "description_vi": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6305",
+    "name": "守望护膝",
+    "name_vi": "Bảo Vệ Đầu Gối Canh Gác",
+    "description": "",
+    "description_vi": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "6306",
+    "name": "铁壁重靴",
+    "name_vi": "Trọng Giày Thiết Bích",
+    "description": "",
+    "description_vi": "",
+    "type": "EquipName"
+  },
+  {
+    "id": "30001",
+    "name": "初级远航水手帽蓝图",
+    "name_vi": "Bản Vẽ Mũ Thủy Thủ Viễn Dương Sơ Cấp",
+    "description": "可制作装备：初级远航水手帽。蓝图可反复使用",
+    "description_vi": "Có thể chế tạo trang bị: Mũ Thủy Thủ Viễn Dương Sơ Cấp. Bản vẽ có thể sử dụng nhiều lần.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30002",
+    "name": "初级远航夹克蓝图",
+    "name_vi": "Bản Vẽ Áo Khoác Viễn Dương Sơ Cấp",
+    "description": "可制作装备：初级远航夹克。蓝图可反复使用",
+    "description_vi": "Có thể chế tạo trang bị: Áo Khoác Viễn Dương Sơ Cấp. Bản vẽ có thể sử dụng nhiều lần.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30003",
+    "name": "初级远航漫履蓝图",
+    "name_vi": "Bản Vẽ Giày Bộ Hành Viễn Dương Sơ Cấp",
+    "description": "可制作装备：初级远航漫履。蓝图可反复使用",
+    "description_vi": "Có thể chế tạo trang bị: Giày Bộ Hành Viễn Dương Sơ Cấp. Bản vẽ có thể sử dụng nhiều lần.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30004",
+    "name": "中级远航水手帽蓝图",
+    "name_vi": "Bản Vẽ Mũ Thủy Thủ Viễn Dương Trung Cấp",
+    "description": "可制作装备：中级远航水手帽。蓝图可反复使用",
+    "description_vi": "Có thể chế tạo trang bị: Mũ Thủy Thủ Viễn Dương Trung Cấp. Bản vẽ có thể sử dụng nhiều lần.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30005",
+    "name": "中级远航夹克蓝图",
+    "name_vi": "Bản Vẽ Áo Khoác Viễn Dương Trung Cấp",
+    "description": "可制作装备：中级远航夹克。蓝图可反复使用",
+    "description_vi": "Có thể chế tạo trang bị: Áo Khoác Viễn Dương Trung Cấp. Bản vẽ có thể sử dụng nhiều lần.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30006",
+    "name": "中级远航漫履蓝图",
+    "name_vi": "Bản Vẽ Giày Bộ Hành Viễn Dương Trung Cấp",
+    "description": "可制作装备：中级远航漫履。蓝图可反复使用",
+    "description_vi": "Có thể chế tạo trang bị: Giày Bộ Hành Viễn Dương Trung Cấp. Bản vẽ có thể sử dụng nhiều lần.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30007",
+    "name": "高级远航水手帽蓝图",
+    "name_vi": "Bản Vẽ Mũ Thủy Thủ Viễn Dương Cao Cấp",
+    "description": "可制作装备：高级远航水手帽。蓝图可反复使用",
+    "description_vi": "Có thể chế tạo trang bị: Mũ Thủy Thủ Viễn Dương Cao Cấp. Bản vẽ có thể sử dụng nhiều lần.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30008",
+    "name": "高级远航夹克蓝图",
+    "name_vi": "Bản Vẽ Áo Khoác Viễn Dương Cao Cấp",
+    "description": "可制作装备：高级远航夹克。蓝图可反复使用",
+    "description_vi": "Có thể chế tạo trang bị: Áo Khoác Viễn Dương Cao Cấp. Bản vẽ có thể sử dụng nhiều lần.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30009",
+    "name": "高级远航漫履蓝图",
+    "name_vi": "Bản Vẽ Giày Bộ Hành Viễn Dương Cao Cấp",
+    "description": "可制作装备：高级远航漫履。蓝图可反复使用",
+    "description_vi": "Có thể chế tạo trang bị: Giày Bộ Hành Viễn Dương Cao Cấp. Bản vẽ có thể sử dụng nhiều lần.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30010",
+    "name": "初级雾霭礼帽蓝图",
+    "name_vi": "Bản Vẽ Mũ Chóp Sương Mù Sơ Cấp",
+    "description": "可制作装备：初级雾霭礼帽。蓝图可反复使用",
+    "description_vi": "Có thể chế tạo trang bị: Mũ Chóp Sương Mù Sơ Cấp. Bản vẽ có thể sử dụng nhiều lần.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30011",
+    "name": "初级雾霭披风蓝图",
+    "name_vi": "Bản Vẽ Áo Choàng Sương Mù Sơ Cấp",
+    "description": "可制作装备：初级雾霭披风。蓝图可反复使用",
+    "description_vi": "Có thể chế tạo trang bị: Áo Choàng Sương Mù Sơ Cấp. Bản vẽ có thể sử dụng nhiều lần.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30012",
+    "name": "初级雾霭皮鞋蓝图",
+    "name_vi": "Bản Vẽ Giày Da Sương Mù Sơ Cấp",
+    "description": "可制作装备：初级雾霭皮鞋。蓝图可反复使用",
+    "description_vi": "Có thể chế tạo trang bị: Giày Da Sương Mù Sơ Cấp. Bản vẽ có thể sử dụng nhiều lần.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30013",
+    "name": "初级雾霭假面蓝图",
+    "name_vi": "Bản Vẽ Mặt Nạ Sương Mù Sơ Cấp",
+    "description": "可制作装备：初级雾霭假面。蓝图可反复使用",
+    "description_vi": "Có thể chế tạo trang bị: Mặt Nạ Sương Mù Sơ Cấp. Bản vẽ có thể sử dụng nhiều lần.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30014",
+    "name": "初级雾霭锁链蓝图",
+    "name_vi": "Bản Vẽ Xích Sương Mù Sơ Cấp",
+    "description": "可制作装备：初级雾霭锁链。蓝图可反复使用",
+    "description_vi": "Có thể chế tạo trang bị: Xích Sương Mù Sơ Cấp. Bản vẽ có thể sử dụng nhiều lần.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30015",
+    "name": "中级雾霭礼帽蓝图",
+    "name_vi": "Bản Vẽ Mũ Chóp Sương Mù Trung Cấp",
+    "description": "可制作装备：中级雾霭礼帽。蓝图可反复使用",
+    "description_vi": "Có thể chế tạo trang bị: Mũ Chóp Sương Mù Trung Cấp. Bản vẽ có thể sử dụng nhiều lần.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30016",
+    "name": "中级雾霭披风蓝图",
+    "name_vi": "Bản Vẽ Áo Choàng Sương Mù Trung Cấp",
+    "description": "可制作装备：中级雾霭披风。蓝图可反复使用",
+    "description_vi": "Có thể chế tạo trang bị: Áo Choàng Sương Mù Trung Cấp. Bản vẽ có thể sử dụng nhiều lần.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30017",
+    "name": "中级雾霭皮鞋蓝图",
+    "name_vi": "Bản Vẽ Giày Da Sương Mù Trung Cấp",
+    "description": "可制作装备：中级雾霭皮鞋。蓝图可反复使用",
+    "description_vi": "Có thể chế tạo trang bị: Giày Da Sương Mù Trung Cấp. Bản vẽ có thể sử dụng nhiều lần.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30018",
+    "name": "中级雾霭假面蓝图",
+    "name_vi": "Bản Vẽ Mặt Nạ Sương Mù Trung Cấp",
+    "description": "可制作装备：中级雾霭假面。蓝图可反复使用",
+    "description_vi": "Có thể chế tạo trang bị: Mặt Nạ Sương Mù Trung Cấp. Bản vẽ có thể sử dụng nhiều lần.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30019",
+    "name": "中级雾霭锁链蓝图",
+    "name_vi": "Bản Vẽ Xích Sương Mù Trung Cấp",
+    "description": "可制作装备：中级雾霭锁链。蓝图可反复使用",
+    "description_vi": "Có thể chế tạo trang bị: Xích Sương Mù Trung Cấp. Bản vẽ có thể sử dụng nhiều lần.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30020",
+    "name": "高级雾霭礼帽蓝图",
+    "name_vi": "Bản Vẽ Mũ Chóp Sương Mù Cao Cấp",
+    "description": "可制作装备：高级雾霭礼帽。蓝图可反复使用",
+    "description_vi": "Có thể chế tạo trang bị: Mũ Chóp Sương Mù Cao Cấp. Bản vẽ có thể sử dụng nhiều lần.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30021",
+    "name": "高级雾霭披风蓝图",
+    "name_vi": "Bản Vẽ Áo Choàng Sương Mù Cao Cấp",
+    "description": "可制作装备：高级雾霭披风。蓝图可反复使用",
+    "description_vi": "Có thể chế tạo trang bị: Áo Choàng Sương Mù Cao Cấp. Bản vẽ có thể sử dụng nhiều lần.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30022",
+    "name": "高级雾霭皮鞋蓝图",
+    "name_vi": "Bản Vẽ Giày Da Sương Mù Cao Cấp",
+    "description": "可制作装备：高级雾霭皮鞋。蓝图可反复使用",
+    "description_vi": "Có thể chế tạo trang bị: Giày Da Sương Mù Cao Cấp. Bản vẽ có thể sử dụng nhiều lần.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30023",
+    "name": "高级雾霭假面蓝图",
+    "name_vi": "Bản Vẽ Mặt Nạ Sương Mù Cao Cấp",
+    "description": "可制作装备：高级雾霭假面。蓝图可反复使用",
+    "description_vi": "Có thể chế tạo trang bị: Mặt Nạ Sương Mù Cao Cấp. Bản vẽ có thể sử dụng nhiều lần.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "30024",
+    "name": "高级雾霭锁链蓝图",
+    "name_vi": "Bản Vẽ Xích Sương Mù Cao Cấp",
+    "description": "可制作装备：高级雾霭锁链。蓝图可反复使用",
+    "description_vi": "Có thể chế tạo trang bị: Xích Sương Mù Cao Cấp. Bản vẽ có thể sử dụng nhiều lần.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31001",
+    "name": "初级黑桃礼帽蓝图",
+    "name_vi": "Bản Vẽ Mũ Chóp Bích Sơ Cấp",
+    "description": "可制作稀有装备：初级黑桃礼帽。蓝图使用后消失",
+    "description_vi": "Có thể chế tạo trang bị hiếm: Mũ Chóp Bích Sơ Cấp. Bản vẽ sẽ biến mất sau khi sử dụng.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31002",
+    "name": "初级黑桃礼服蓝图",
+    "name_vi": "Bản Vẽ Lễ Phục Bích Sơ Cấp",
+    "description": "可制作稀有装备：初级黑桃礼服。蓝图使用后消失",
+    "description_vi": "Có thể chế tạo trang bị hiếm: Lễ Phục Bích Sơ Cấp. Bản vẽ sẽ biến mất sau khi sử dụng.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31003",
+    "name": "初级黑桃礼靴蓝图",
+    "name_vi": "Bản Vẽ Giày Lễ Bích Sơ Cấp",
+    "description": "可制作稀有装备：初级黑桃礼靴。蓝图使用后消失",
+    "description_vi": "Có thể chế tạo trang bị hiếm: Giày Lễ Bích Sơ Cấp. Bản vẽ sẽ biến mất sau khi sử dụng.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31004",
+    "name": "初级黑桃徽记蓝图",
+    "name_vi": "Bản Vẽ Huy Hiệu Bích Sơ Cấp",
+    "description": "可制作稀有装备：初级黑桃徽记。蓝图使用后消失",
+    "description_vi": "Có thể chế tạo trang bị hiếm: Huy Hiệu Bích Sơ Cấp. Bản vẽ sẽ biến mất sau khi sử dụng.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31005",
+    "name": "初级黑桃怀表蓝图",
+    "name_vi": "Bản Vẽ Đồng Hồ Bỏ Túi Bích Sơ Cấp",
+    "description": "可制作稀有装备：初级黑桃怀表。蓝图使用后消失",
+    "description_vi": "Có thể chế tạo trang bị hiếm: Đồng Hồ Bỏ Túi Bích Sơ Cấp. Bản vẽ sẽ biến mất sau khi sử dụng.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31006",
+    "name": "中级黑桃礼帽蓝图",
+    "name_vi": "Bản Vẽ Mũ Chóp Bích Trung Cấp",
+    "description": "可制作稀有装备：中级黑桃礼帽。蓝图使用后消失",
+    "description_vi": "Có thể chế tạo trang bị hiếm: Mũ Chóp Bích Trung Cấp. Bản vẽ sẽ biến mất sau khi sử dụng.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31007",
+    "name": "中级黑桃礼服蓝图",
+    "name_vi": "Bản Vẽ Lễ Phục Bích Trung Cấp",
+    "description": "可制作稀有装备：中级黑桃礼服。蓝图使用后消失",
+    "description_vi": "Có thể chế tạo trang bị hiếm: Lễ Phục Bích Trung Cấp. Bản vẽ sẽ biến mất sau khi sử dụng.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31008",
+    "name": "中级黑桃礼靴蓝图",
+    "name_vi": "Bản Vẽ Giày Lễ Bích Trung Cấp",
+    "description": "可制作稀有装备：中级黑桃礼靴。蓝图使用后消失",
+    "description_vi": "Có thể chế tạo trang bị hiếm: Giày Lễ Bích Trung Cấp. Bản vẽ sẽ biến mất sau khi sử dụng.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31009",
+    "name": "中级黑桃徽记蓝图",
+    "name_vi": "Bản Vẽ Huy Hiệu Bích Trung Cấp",
+    "description": "可制作稀有装备：中级黑桃徽记。蓝图使用后消失",
+    "description_vi": "Có thể chế tạo trang bị hiếm: Huy Hiệu Bích Trung Cấp. Bản vẽ sẽ biến mất sau khi sử dụng.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31010",
+    "name": "中级黑桃怀表蓝图",
+    "name_vi": "Bản Vẽ Đồng Hồ Bỏ Túi Bích Trung Cấp",
+    "description": "可制作稀有装备：中级黑桃怀表。蓝图使用后消失",
+    "description_vi": "Có thể chế tạo trang bị hiếm: Đồng Hồ Bỏ Túi Bích Trung Cấp. Bản vẽ sẽ biến mất sau khi sử dụng.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31011",
+    "name": "高级黑桃礼帽蓝图",
+    "name_vi": "Bản Vẽ Mũ Chóp Bích Cao Cấp",
+    "description": "可制作稀有装备：高级黑桃礼帽。蓝图使用后消失",
+    "description_vi": "Có thể chế tạo trang bị hiếm: Mũ Chóp Bích Cao Cấp. Bản vẽ sẽ biến mất sau khi sử dụng.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31012",
+    "name": "高级黑桃礼服蓝图",
+    "name_vi": "Bản Vẽ Lễ Phục Bích Cao Cấp",
+    "description": "可制作稀有装备：高级黑桃礼服。蓝图使用后消失",
+    "description_vi": "Có thể chế tạo trang bị hiếm: Lễ Phục Bích Cao Cấp. Bản vẽ sẽ biến mất sau khi sử dụng.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31013",
+    "name": "高级黑桃礼靴蓝图",
+    "name_vi": "Bản Vẽ Giày Lễ Bích Cao Cấp",
+    "description": "可制作稀有装备：高级黑桃礼靴。蓝图使用后消失",
+    "description_vi": "Có thể chế tạo trang bị hiếm: Giày Lễ Bích Cao Cấp. Bản vẽ sẽ biến mất sau khi sử dụng.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31014",
+    "name": "高级黑桃徽记蓝图",
+    "name_vi": "Bản Vẽ Huy Hiệu Bích Cao Cấp",
+    "description": "可制作稀有装备：高级黑桃徽记。蓝图使用后消失",
+    "description_vi": "Có thể chế tạo trang bị hiếm: Huy Hiệu Bích Cao Cấp. Bản vẽ sẽ biến mất sau khi sử dụng.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "31015",
+    "name": "高级黑桃怀表蓝图",
+    "name_vi": "Bản Vẽ Đồng Hồ Bỏ Túi Bích Cao Cấp",
+    "description": "可制作稀有装备：高级黑桃怀表。蓝图使用后消失",
+    "description_vi": "Có thể chế tạo trang bị hiếm: Đồng Hồ Bỏ Túi Bích Cao Cấp. Bản vẽ sẽ biến mất sau khi sử dụng.",
+    "type": "Blueprintname"
+  },
+  {
+    "id": "300001",
+    "name": "馆藏档案·三级",
+    "name_vi": "Hồ Sơ Lưu Trữ Bảo Tàng · Cấp 3",
+    "description": "西西弗斯号博物馆馆藏档案，记录人间世情冷暖。\n",
+    "description_vi": "Hồ sơ lưu trữ của Bảo tàng tàu Sisyphus, ghi lại sự ấm lạnh của tình thế nhân gian.\n",
+    "type": "Expitem"
+  },
+  {
+    "id": "300002",
+    "name": "馆藏档案·二级",
+    "name_vi": "Hồ Sơ Lưu Trữ Bảo Tàng · Cấp 2",
+    "description": "西西弗斯号博物馆馆藏档案，记录航海经历成长。\n",
+    "description_vi": "Hồ sơ lưu trữ của Bảo tàng tàu Sisyphus, ghi lại sự trưởng thành qua những chuyến hải trình.\n",
+    "type": "Expitem"
+  },
+  {
+    "id": "300003",
+    "name": "馆藏档案·一级",
+    "name_vi": "Hồ Sơ Lưu Trữ Bảo Tàng · Cấp 1",
+    "description": "西西弗斯号博物馆馆藏档案，记录前文明遗产。\n",
+    "description_vi": "Hồ sơ lưu trữ của Bảo tàng tàu Sisyphus, ghi lại di sản của nền văn minh tiền nhiệm.\n",
+    "type": "Expitem"
+  },
+  {
+    "id": "300004",
+    "name": "角色经验",
+    "name_vi": "Kinh Nghiệm Nhân Vật",
+    "description": "表示角色已拥有的经验值，用于数值统计和奖励展示，不能直接使用。",
+    "description_vi": "Thể hiện giá trị kinh nghiệm nhân vật đã có, dùng để thống kê chỉ số và hiển thị phần thưởng, không thể sử dụng trực tiếp.",
+    "type": "Expitem"
+  },
+  {
+    "id": "400001",
+    "name": "强化石·神殿制式树杖",
+    "name_vi": "Đá Cường Hóa · Trượng Gỗ Quy Cách Thần Điện",
+    "description": "神殿制式树杖的强化石，能激发武器自身的潜力",
+    "description_vi": "Đá cường hóa của Trượng Gỗ Quy Cách Thần Điện, có thể kích thích tiềm năng của vũ khí.",
+    "type": "Expitem"
+  },
+  {
+    "id": "400002",
+    "name": "强化石·神殿制式雷杖",
+    "name_vi": "Đá Cường Hóa · Trượng Sấm Quy Cách Thần Điện",
+    "description": "神殿制式雷杖的强化石，能激发武器自身的潜力",
+    "description_vi": "Đá cường hóa của Trượng Sấm Quy Cách Thần Điện, có thể kích thích tiềm năng của vũ khí.",
+    "type": "Expitem"
+  },
+  {
+    "id": "400003",
+    "name": "强化石·扫地机器人「王座」",
+    "name_vi": "Đá Cường Hóa · Robot Hút Bụi \"Ngai Vàng\"",
+    "description": "扫地机器人「王座」的强化石，能激发武器自身的潜力",
+    "description_vi": "Đá cường hóa của Robot Hút Bụi \"Ngai Vàng\", có thể kích thích tiềm năng của vũ khí.",
+    "type": "Expitem"
+  },
+  {
+    "id": "400004",
+    "name": "强化石·伍叁式治疗枪",
+    "name_vi": "Đá Cường Hóa · Súng Trị Liệu Mẫu Năm Ba",
+    "description": "伍叁式治疗枪的强化石，能激发武器自身的潜力",
+    "description_vi": "Đá cường hóa của Súng Trị Liệu Mẫu Năm Ba, có thể kích thích tiềm năng của vũ khí.",
+    "type": "Expitem"
+  },
+  {
+    "id": "400005",
+    "name": "强化石·诡月双形",
+    "name_vi": "Đá Cường Hóa · Song Hình Quỷ Nguyệt",
+    "description": "诡月双形的强化石，能激发武器自身的潜力",
+    "description_vi": "Đá cường hóa của Song Hình Quỷ Nguyệt, có thể kích thích tiềm năng của vũ khí.",
+    "type": "Expitem"
+  },
+  {
+    "id": "400006",
+    "name": "强化石·诡月双形",
+    "name_vi": "Đá Cường Hóa · Song Hình Quỷ Nguyệt",
+    "description": "诡月双形的强化石，能激发武器自身的潜力",
+    "description_vi": "Đá cường hóa của Song Hình Quỷ Nguyệt, có thể kích thích tiềm năng của vũ khí.",
+    "type": "Expitem"
+  },
+  {
+    "id": "400007",
+    "name": "强化石·烈音回响",
+    "name_vi": "Đá Cường Hóa · Hồi Âm Dữ Dội",
+    "description": "烈音回响的强化石，能激发武器自身的潜力",
+    "description_vi": "Đá cường hóa của Hồi Âm Dữ Dội, có thể kích thích tiềm năng của vũ khí.",
+    "type": "Expitem"
+  },
+  {
+    "id": "400008",
+    "name": "强化石·音愈",
+    "name_vi": "Đá Cường Hóa · Âm Dũ",
+    "description": "音愈的强化石，能激发武器自身的潜力",
+    "description_vi": "Đá cường hóa của Âm Dũ, có thể kích thích tiềm năng của vũ khí.",
+    "type": "Expitem"
+  },
+  {
+    "id": "400009",
+    "name": "强化石·重焰",
+    "name_vi": "Đá Cường Hóa · Trọng Diễm",
+    "description": "重焰的强化石，能激发武器自身的潜力",
+    "description_vi": "Đá cường hóa của Trọng Diễm, có thể kích thích tiềm năng của vũ khí.",
+    "type": "Expitem"
+  },
+  {
+    "id": "400010",
+    "name": "强化石·远野手记",
+    "name_vi": "Đá Cường Hóa · Bút Ký Hoang Dã",
+    "description": "远野手记的强化石，能激发武器自身的潜力",
+    "description_vi": "Đá cường hóa của Bút Ký Hoang Dã, có thể kích thích tiềm năng của vũ khí.",
+    "type": "Expitem"
+  },
+  {
+    "id": "400011",
+    "name": "强化石·影障",
+    "name_vi": "Đá Cường Hóa · Ảnh Chướng",
+    "description": "影障的强化石，能激发武器自身的潜力",
+    "description_vi": "Đá cường hóa của Ảnh Chướng, có thể kích thích tiềm năng của vũ khí.",
+    "type": "Expitem"
+  },
+  {
+    "id": "400014",
+    "name": "强化石·奇迹权能",
+    "name_vi": "Đá Cường Hóa · Quyền Năng Kỳ Tích",
+    "description": "奇迹权能的强化石，能激发武器自身的潜力",
+    "description_vi": "Đá cường hóa của Quyền Năng Kỳ Tích, có thể kích thích tiềm năng của vũ khí.",
+    "type": "Expitem"
+  },
+  {
+    "id": "400015",
+    "name": "强化石·荒芜骨",
+    "name_vi": "Đá Cường Hóa · Xương Hoang Vu",
+    "description": "荒芜骨的强化石，能激发武器自身的潜力",
+    "description_vi": "Đá cường hóa của Xương Hoang Vu, có thể kích thích tiềm năng của vũ khí.",
+    "type": "Expitem"
+  },
+  {
+    "id": "400016",
+    "name": "强化石·万能包",
+    "name_vi": "Đá Cường Hóa · Túi Vạn Năng",
+    "description": "万能包的强化石，能激发武器自身的潜力",
+    "description_vi": "Đá cường hóa của Túi Vạn Năng, có thể kích thích tiềm năng của vũ khí.",
+    "type": "Expitem"
+  },
+  {
+    "id": "400017",
+    "name": "强化石·双链圣愈杖",
+    "name_vi": "Đá Cường Hóa · Trượng Thánh Dũ Song Liên",
+    "description": "双链圣愈杖的强化石，能激发武器自身的潜力",
+    "description_vi": "Đá cường hóa của Trượng Thánh Dũ Song Liên, có thể kích thích tiềm năng của vũ khí.",
+    "type": "Expitem"
+  },
+  {
+    "id": "400018",
+    "name": "强化石·时律权杖",
+    "name_vi": "Đá Cường Hóa · Vương Trượng Thời Luật",
+    "description": "时律权杖的强化石，能激发武器自身的潜力",
+    "description_vi": "Đá cường hóa của Vương Trượng Thời Luật, có thể kích thích tiềm năng của vũ khí.",
+    "type": "Expitem"
+  },
+  {
+    "id": "400019",
+    "name": "强化石·狂毒蝎尾",
+    "name_vi": "Đá Cường Hóa · Đuôi Bọ Cạp Độc Cuồng",
+    "description": "狂毒蝎尾的强化石，能激发武器自身的潜力",
+    "description_vi": "Đá cường hóa của Đuôi Bọ Cạp Độc Cuồng, có thể kích thích tiềm năng của vũ khí.",
+    "type": "Expitem"
+  },
+  {
+    "id": "400020",
+    "name": "强化石·闪靛战斧",
+    "name_vi": "Đá Cường Hóa · Chiến Phủ Chớp Chàm",
+    "description": "闪靛战斧的强化石，能激发武器自身的潜力",
+    "description_vi": "Đá cường hóa của Chiến Phủ Chớp Chàm, có thể kích thích tiềm năng của vũ khí.",
+    "type": "Expitem"
+  },
+  {
+    "id": "400021",
+    "name": "强化石·疾火",
+    "name_vi": "Đá Cường Hóa · Tật Hỏa",
+    "description": "疾火的强化石，能激发武器自身的潜力",
+    "description_vi": "Đá cường hóa của Tật Hỏa, có thể kích thích tiềm năng của vũ khí.",
+    "type": "Expitem"
+  },
+  {
+    "id": "410001",
+    "name": "基础强化匣",
+    "name_vi": "Hộp Cường Hóa Cơ Bản",
+    "description": "能让装备变得更坚实耐用，效果不敢保证，但总比没有的好。",
+    "description_vi": "Có thể làm cho trang bị trở nên vững chắc và bền bỉ hơn, không dám đảm bảo hiệu quả, nhưng có vẫn tốt hơn không.",
+    "type": "Expitem"
+  },
+  {
+    "id": "410002",
+    "name": "进阶锻造箱",
+    "name_vi": "Hộp Rèn Tiến Giai",
+    "description": "能让装备质量仿如脱胎换骨，资深锻造师的集大成之作。",
+    "description_vi": "Có thể khiến chất lượng trang bị như được thoát thai hoán cốt, là tác phẩm kết tinh của thợ rèn lão luyện.",
+    "type": "Expitem"
+  },
+  {
+    "id": "410003",
+    "name": "高级熔铸套组",
+    "name_vi": "Bộ Nung Đúc Cao Cấp",
+    "description": "使装备千锤百炼，无可摧磨，最顶尖的器械也不过如此。",
+    "description_vi": "Khiến trang bị trải qua ngàn lần rèn luyện, không thể phá hủy, thiết bị đỉnh cao nhất cũng chỉ đến thế.",
+    "type": "Expitem"
+  },
+  {
+    "id": "420001",
+    "name": "初级希望之种",
+    "name_vi": "Hạt Giống Hy Vọng Sơ Cấp",
+    "description": "以信心浇灌的种子，一定能驱除灾厄。",
+    "description_vi": "Hạt giống được tưới bằng niềm tin, nhất định có thể xua đuổi tai họa.",
+    "type": "Expitem"
+  },
+  {
+    "id": "420002",
+    "name": "高级希望之种",
+    "name_vi": "Hạt Giống Hy Vọng Cao Cấp",
+    "description": "以希望浇灌的种子，一定能带来丰收。",
+    "description_vi": "Hạt giống được tưới bằng hy vọng, nhất định có thể mang lại mùa màng bội thu.",
+    "type": "Expitem"
+  },
+  {
+    "id": "420003",
+    "name": "初级天赋拓片",
+    "name_vi": "Bản Dập Thiên Phú Sơ Cấp",
+    "description": "这是什么感觉？",
+    "description_vi": "Đây là cảm giác gì?",
+    "type": "Expitem"
+  },
+  {
+    "id": "420004",
+    "name": "高级天赋拓片",
+    "name_vi": "Bản Dập Thiên Phú Cao Cấp",
+    "description": "我已觉醒。",
+    "description_vi": "Tôi đã thức tỉnh.",
+    "type": "Expitem"
+  },
+  {
+    "id": "420005",
+    "name": "万象棱镜",
+    "name_vi": "Lăng Kính Vạn Tượng",
+    "description": "从中可窥见另一种人生的可能。",
+    "description_vi": "Từ đó có thể nhìn thấy khả năng của một cuộc đời khác.",
+    "type": "Expitem"
+  },
+  {
+    "id": "420006",
+    "name": "萌芽希望之种",
+    "name_vi": "Hạt Giống Hy Vọng Nảy Mầm",
+    "description": "刚冒出新芽的种子，能为汐痕提供少量经验。",
+    "description_vi": "Hạt giống vừa nhú mầm non, có thể cung cấp một lượng nhỏ kinh nghiệm cho Vết Triều.",
+    "type": "Expitem"
+  },
+  {
+    "id": "420007",
+    "name": "汐痕经验",
+    "name_vi": "Kinh Nghiệm Vết Triều",
+    "description": "表示汐痕已拥有的经验值，用于数值统计和奖励展示，不能直接使用。",
+    "description_vi": "Thể hiện giá trị kinh nghiệm Vết Triều đã có, dùng để thống kê chỉ số và hiển thị phần thưởng, không thể sử dụng trực tiếp.",
+    "type": "Expitem"
+  },
+  {
+    "id": "420010",
+    "name": "万象棱镜",
+    "name_vi": "Lăng Kính Vạn Tượng",
+    "description": "从中可窥见另一种人生的可能。",
+    "description_vi": "Từ đó có thể nhìn thấy khả năng của một cuộc đời khác.",
+    "type": "Expitem"
+  },
+  {
+    "id": "300101",
+    "name": "出街邀请",
+    "name_vi": "Lời Mời Dạo Phố",
+    "description": "咻——什么东西过去了？",
+    "description_vi": "Vút—— cái gì vừa lướt qua thế?",
+    "type": "SubCardName"
+  },
+  {
+    "id": "300201",
+    "name": "玩闹逃逸",
+    "name_vi": "Chạy Trốn Đùa Nghịch",
+    "description": "诶！什么叫它没我调皮？",
+    "description_vi": "Ơ! Cái gì gọi là nó không nghịch ngợm bằng tôi?",
+    "type": "SubCardName"
+  },
+  {
+    "id": "300301",
+    "name": "有求必应",
+    "name_vi": "Cầu Gì Được Nấy",
+    "description": "钱到事消，有求必应，欢迎下次惠顾！",
+    "description_vi": "Tiền đến việc tan, cầu gì được nấy, hoan nghênh lần sau ghé lại!",
+    "type": "SubCardName"
+  },
+  {
+    "id": "300401",
+    "name": "及时支援",
+    "name_vi": "Chi Viện Kịp Thời",
+    "description": "您好，即将开启治疗服务。",
+    "description_vi": "Xin chào, sắp bắt đầu dịch vụ trị liệu.",
+    "type": "SubCardName"
+  },
+  {
+    "id": "300501",
+    "name": "时刻戒备",
+    "name_vi": "Cảnh Giác Mọi Lúc",
+    "description": "保持时刻戒备是我的职责。",
+    "description_vi": "Duy trì cảnh giác mọi lúc là trách nhiệm của tôi.",
+    "type": "SubCardName"
+  },
+  {
+    "id": "300601",
+    "name": "深度思考",
+    "name_vi": "Suy Nghĩ Sâu Sắc",
+    "description": "……活、不活、活……好吧，那就这样做",
+    "description_vi": "...sống, không sống, sống... được rồi, vậy thì làm như vậy đi.",
+    "type": "SubCardName"
+  },
+  {
+    "id": "300701",
+    "name": "皮皮汐痕",
+    "name_vi": "Vết Triều Piece",
+    "description": "皮皮汐痕描述",
+    "description_vi": "Mô tả Vết Triều Piece.",
+    "type": "SubCardName"
+  },
+  {
+    "id": "400101",
+    "name": "悠扬午后",
+    "name_vi": "Buổi Chiều Du Dương",
+    "description": "最幸福的时刻就是，享受阳光！",
+    "description_vi": "Khoảnh khắc hạnh phúc nhất chính là, tận hưởng ánh nắng mặt trời!",
+    "type": "SubCardName"
+  },
+  {
+    "id": "400201",
+    "name": "猩色夜境",
+    "name_vi": "Cảnh Đêm Sắc Đỏ",
+    "description": "想要窥探秘密，需要付出代价。",
+    "description_vi": "Muốn nhìn trộm bí mật, cần phải trả giá.",
+    "type": "SubCardName"
+  },
+  {
+    "id": "400301",
+    "name": "未停者",
+    "name_vi": "Kẻ Không Dừng Bước",
+    "description": "从不停歇，追逐的脚步。",
+    "description_vi": "Không bao giờ ngừng nghỉ, những bước chân truy đuổi.",
+    "type": "SubCardName"
+  },
+  {
+    "id": "400401",
+    "name": "天际会",
+    "name_vi": "Cuộc Hẹn Chân Trời",
+    "description": "往天边送去，我的祝福。",
+    "description_vi": "Gửi đến tận chân trời, lời chúc phúc của tôi.",
+    "type": "SubCardName"
+  },
+  {
+    "id": "400501",
+    "name": "松软周日",
+    "name_vi": "Chủ Nhật Mềm Mại",
+    "description": "美好的一天从美味早餐开始~",
+    "description_vi": "Một ngày tốt lành bắt đầu từ bữa sáng ngon miệng~",
+    "type": "SubCardName"
+  },
+  {
+    "id": "400601",
+    "name": "健身时刻",
+    "name_vi": "Giờ Tập Thể Hình",
+    "description": "就是你，来加入我吧！",
+    "description_vi": "Chính là bạn, đến tham gia cùng tôi đi!",
+    "type": "SubCardName"
+  },
+  {
+    "id": "400701",
+    "name": "苍白曲",
+    "name_vi": "Khúc Nhạc Tái Nhợt",
+    "description": "在此地，听风中叹息……",
+    "description_vi": "Tại nơi đây, lắng nghe tiếng thở dài trong gió...",
+    "type": "SubCardName"
+  },
+  {
+    "id": "400801",
+    "name": "小猫服务",
+    "name_vi": "Dịch Vụ Mèo Con",
+    "description": "喵？喵喵！",
+    "description_vi": "Meo? Meo meo!",
+    "type": "SubCardName"
+  },
+  {
+    "id": "500101",
+    "name": "公仔意外",
+    "name_vi": "Sự Cố Thú Bông",
+    "description": "诶？！领航者，请……请帮帮我！",
+    "description_vi": "Ơ?! Người dẫn đường, xin... xin hãy giúp tôi!",
+    "type": "SubCardName"
+  },
+  {
+    "id": "500201",
+    "name": "孤鸣时",
+    "name_vi": "Tiếng Kêu Cô Độc",
+    "description": "你……想看到什么？",
+    "description_vi": "Ngươi... muốn nhìn thấy gì?",
+    "type": "SubCardName"
+  },
+  {
+    "id": "500301",
+    "name": "白鸽翩飞夜",
+    "name_vi": "Đêm Chim Bồ Câu Bay Lượn",
+    "description": "和你一起，很开心……",
+    "description_vi": "Ở bên bạn, rất vui...",
+    "type": "SubCardName"
+  },
+  {
+    "id": "500401",
+    "name": "迷夜危缚",
+    "name_vi": "Trói Buộc Nguy Hiểm Đêm Mê",
+    "description": "不许看我现在的样子……",
+    "description_vi": "Không được nhìn dáng vẻ hiện tại của tôi...",
+    "type": "SubCardName"
+  },
+  {
+    "id": "500501",
+    "name": "童心夜",
+    "name_vi": "Đêm Đồng Tâm",
+    "description": "今晚，也要睡得安心哦。",
+    "description_vi": "Đêm nay, cũng phải ngủ thật an tâm nhé.",
+    "type": "SubCardName"
+  },
+  {
+    "id": "500601",
+    "name": "黏糊糊作战",
+    "name_vi": "Chiến Dịch Dính Nhớp",
+    "description": "哇——好像——使不上力了？！",
+    "description_vi": "Oa—— hình như—— không dùng được sức rồi?!",
+    "type": "SubCardName"
+  },
+  {
+    "id": "500701",
+    "name": "科维耶洛汐痕",
+    "name_vi": "Vết Triều Coviello",
+    "description": "科维耶洛汐痕描述",
+    "description_vi": "Mô tả Vết Triều Coviello.",
+    "type": "SubCardName"
+  },
+  {
+    "id": "500801",
+    "name": "影中藏色",
+    "name_vi": "Sắc Màu Ẩn Trong Bóng Tối",
+    "description": "最绚烂的颜色，藏在阴影里。",
+    "description_vi": "Màu sắc rực rỡ nhất, ẩn giấu trong bóng tối.",
+    "type": "SubCardName"
+  },
+  {
+    "id": "500901",
+    "name": "分你一半",
+    "name_vi": "Chia Cho Bạn Một Nửa",
+    "description": "攒了好久的点心钱，换来最甜的一口。",
+    "description_vi": "Tiền mua đồ ăn vặt dành dụm bấy lâu, đổi lấy một miếng ngọt ngào nhất.",
+    "type": "SubCardName"
+  },
+  {
+    "id": "501001",
+    "name": "大团圆草稿",
+    "name_vi": "Bản Thảo Đoàn Viên",
+    "description": "新戏的结局只有一个要求：所有人都要笑着谢幕。",
+    "description_vi": "Kết thúc của vở kịch mới chỉ có một yêu cầu: tất cả mọi người đều phải mỉm cười cúi chào.",
+    "type": "SubCardName"
+  },
+  {
+    "id": "1001",
+    "name": "防腐木",
+    "name_vi": "Gỗ Chống Mục",
+    "description": "建筑用木材",
+    "description_vi": "Gỗ dùng cho xây dựng.",
+    "type": "Resource"
+  },
+  {
+    "id": "1002",
+    "name": "无",
+    "name_vi": "Không Có",
+    "description": "高级木材的描述",
+    "description_vi": "Mô tả gỗ cao cấp.",
+    "type": "Resource"
+  },
+  {
+    "id": "1003",
+    "name": "无",
+    "name_vi": "Không Có",
+    "description": "石头的描述",
+    "description_vi": "Mô tả đá.",
+    "type": "Resource"
+  },
+  {
+    "id": "1004",
+    "name": "无",
+    "name_vi": "Không Có",
+    "description": "高级石头的描述",
+    "description_vi": "Mô tả đá cao cấp.",
+    "type": "Resource"
+  },
+  {
+    "id": "1005",
+    "name": "贝里",
+    "name_vi": "Berry",
+    "description": "金质基础货币，全世界范围通用。",
+    "description_vi": "Tiền tệ cơ bản bằng vàng, thông dụng trên toàn thế giới.",
+    "type": "Resource"
+  },
+  {
+    "id": "1006",
+    "name": "绯萃晶核",
+    "name_vi": "Lõi Tinh Thể Tinh Chất Đỏ",
+    "description": "稀有的高纯度晶体核心，有市无价。",
+    "description_vi": "Lõi tinh thể có độ tinh khiết cao quý hiếm, có chợ nhưng không có giá.",
+    "type": "Resource"
+  },
+  {
+    "id": "1007",
+    "name": "赤晶",
+    "name_vi": "Tinh Thể Đỏ",
+    "description": "闪烁着红色光芒的珍稀晶体，可用于兑换某些珍贵道具。",
+    "description_vi": "Tinh thể quý hiếm lấp lánh ánh sáng đỏ, có thể dùng để đổi một số đạo cụ quý giá.",
+    "type": "Resource"
+  },
+  {
+    "id": "1008",
+    "name": "元气值",
+    "name_vi": "Điểm Nguyên Khí",
+    "description": "啊……总得有元气，才能打起精神做事呢……",
+    "description_vi": "A... dù sao cũng phải có nguyên khí, mới có thể lấy lại tinh thần làm việc chứ...",
+    "type": "Resource"
+  },
+  {
+    "id": "1009",
+    "name": "经验",
+    "name_vi": "Kinh Nghiệm",
+    "description": "经验的描述",
+    "description_vi": "Mô tả kinh nghiệm.",
+    "type": "Resource"
+  },
+  {
+    "id": "1010",
+    "name": "家园币",
+    "name_vi": "Tiền Tệ Gia Viên",
+    "description": "家园中流通的货币，可在家具商店购买家具。",
+    "description_vi": "Tiền tệ lưu hành trong gia viên, có thể mua đồ nội thất ở cửa hàng nội thất.",
+    "type": "Resource"
+  },
+  {
+    "id": "1011",
+    "name": "皮肤券",
+    "name_vi": "Phiếu Trang Phục",
+    "description": "可在时装商店兑换时装。",
+    "description_vi": "Có thể đổi trang phục ở cửa hàng thời trang.",
+    "type": "Resource"
+  },
+  {
+    "id": "800024",
+    "name": "肉",
+    "name_vi": "Thịt",
+    "description": "新鲜出产的肉类，出海航行时不可多得的烹饪佳品。\n",
+    "description_vi": "Thịt tươi mới sản xuất, nguyên liệu nấu ăn hiếm có khi ra khơi.\n",
+    "type": "Resource"
+  },
+  {
+    "id": "800025",
+    "name": "蛋",
+    "name_vi": "Trứng",
+    "description": "新鲜出产的蛋类，请轻拿轻放。\n",
+    "description_vi": "Trứng tươi mới sản xuất, xin hãy nhẹ nhàng cầm lấy.\n",
+    "type": "Resource"
+  },
+  {
+    "id": "800026",
+    "name": "奶",
+    "name_vi": "Sữa",
+    "description": "新鲜出产的奶类，对保存条件有着比较严格的要求。\n",
+    "description_vi": "Sữa tươi mới sản xuất, có yêu cầu khá nghiêm ngặt về điều kiện bảo quản.\n",
+    "type": "Resource"
+  },
+  {
+    "id": "801001",
+    "name": "蓝莓",
+    "name_vi": "Việt Quất",
+    "description": "多汁的小浆果，具有丰富的营养。\n",
+    "description_vi": "Quả mọng nhỏ nhiều nước, có dinh dưỡng phong phú.\n",
+    "type": "Resource"
+  },
+  {
+    "id": "801002",
+    "name": "草莓",
+    "name_vi": "Dâu Tây",
+    "description": "酸甜美味，只可惜不耐储存。\n",
+    "description_vi": "Chua ngọt ngon miệng, chỉ tiếc là không chịu được bảo quản lâu.\n",
+    "type": "Resource"
+  },
+  {
+    "id": "801003",
+    "name": "蘑菇",
+    "name_vi": "Nấm",
+    "description": "生态船员上岗前都必须学习：蘑菇不是植物。\n",
+    "description_vi": "Nhân viên sinh thái trước khi nhậm chức đều phải học: nấm không phải là thực vật.\n",
+    "type": "Resource"
+  },
+  {
+    "id": "801004",
+    "name": "蔓越莓",
+    "name_vi": "Nam Việt Quất",
+    "description": "极酸，食用前必须加工。\n",
+    "description_vi": "Cực chua, phải qua chế biến trước khi ăn.\n",
+    "type": "Resource"
+  },
+  {
+    "id": "801005",
+    "name": "赤棘果",
+    "name_vi": "Quả Xích Cức",
+    "description": "对赤潮环境很敏感的水果，因难以培育而显得珍贵。\n",
+    "description_vi": "Loại quả rất nhạy cảm với môi trường Thủy Triều Đỏ, quý giá vì khó nuôi trồng.\n",
+    "type": "Resource"
+  },
+  {
+    "id": "801006",
+    "name": "上古果实",
+    "name_vi": "Quả Thượng Cổ",
+    "description": "千百年前从各个档案馆抢救而来的植株果实。\n",
+    "description_vi": "Quả của loài thực vật được cứu thoát từ các kho lưu trữ hàng trăm năm trước.\n",
+    "type": "Resource"
+  },
+  {
+    "id": "803001",
+    "name": "蜗牛",
+    "name_vi": "Ốc Sên",
+    "description": "一开始作为生态监测“晴雨表”被引入船上……但厨房很快发现了其他用途。\n",
+    "description_vi": "Ban đầu được đưa lên tàu làm \"phong vũ biểu\" giám sát sinh thái... nhưng nhà bếp đã nhanh chóng phát hiện ra công dụng khác.\n",
+    "type": "Resource"
+  },
+  {
+    "id": "803002",
+    "name": "爬爬虾",
+    "name_vi": "Tôm Tít",
+    "description": "它挖洞的速度比大部分人的反应速度都要快。\n",
+    "description_vi": "Tốc độ đào hang của nó nhanh hơn tốc độ phản ứng của hầu hết mọi người.\n",
+    "type": "Resource"
+  },
+  {
+    "id": "803003",
+    "name": "蜻蜓",
+    "name_vi": "Chuồn Chuồn",
+    "description": "相对原始的昆虫，需要洁净的水域才能生长。\n",
+    "description_vi": "Côn trùng tương đối nguyên thủy, cần vùng nước sạch để sinh trưởng.\n",
+    "type": "Resource"
+  },
+  {
+    "id": "803004",
+    "name": "萤火虫",
+    "name_vi": "Đom Đóm",
+    "description": "夏夜的小精灵，可惜大多数只存在于档案中。\n",
+    "description_vi": "Tinh linh nhỏ của đêm hè, tiếc là hầu hết chỉ tồn tại trong hồ sơ lưu trữ.\n",
+    "type": "Resource"
+  },
+  {
+    "id": "803005",
+    "name": "螃蟹",
+    "name_vi": "Cua",
+    "description": "在长期自然选择中演化出了红色外壳，绝对不是已经熟了。\n",
+    "description_vi": "Tiến hóa ra lớp vỏ màu đỏ qua quá trình chọn lọc tự nhiên lâu dài, tuyệt đối không phải là đã chín rồi.\n",
+    "type": "Resource"
+  },
+  {
+    "id": "803006",
+    "name": "蝴蝶",
+    "name_vi": "Bướm",
+    "description": "阳光下的美丽舞者，身披虹彩的光芒，用短暂的一生为这个世界增添无数色彩。\n",
+    "description_vi": "Vũ công xinh đẹp dưới ánh mặt trời, khoác lên mình ánh sáng cầu vồng, dùng cuộc đời ngắn ngủi để tô điểm vô số màu sắc cho thế giới này.\n",
+    "type": "Resource"
+  },
+  {
+    "id": "804001",
+    "name": "马铃薯",
+    "name_vi": "Khoai Tây",
+    "description": "灾后重建的关键作物，易成活、营养高。\n",
+    "description_vi": "Cây trồng then chốt trong tái thiết sau thảm họa, dễ sống, dinh dưỡng cao.\n",
+    "type": "Resource"
+  },
+  {
+    "id": "804002",
+    "name": "玉米",
+    "name_vi": "Ngô",
+    "description": "如果它不缺乏某几种氨基酸就好了……\n",
+    "description_vi": "Giá như nó không thiếu một vài loại axit amin thì tốt rồi...\n",
+    "type": "Resource"
+  },
+  {
+    "id": "804003",
+    "name": "谷物",
+    "name_vi": "Ngũ Cốc",
+    "description": "它的历史比西西弗斯计划更悠久。\n",
+    "description_vi": "Lịch sử của nó lâu đời hơn cả Kế hoạch Sisyphus.\n",
+    "type": "Resource"
+  },
+  {
+    "id": "804004",
+    "name": "番茄",
+    "name_vi": "Cà Chua",
+    "description": "蔬菜中的水果，水果中的蔬菜。\n",
+    "description_vi": "Trái cây trong rau củ, rau củ trong trái cây.\n",
+    "type": "Resource"
+  },
+  {
+    "id": "804005",
+    "name": "青菜",
+    "name_vi": "Rau Xanh",
+    "description": "很多船员讨厌它，但为了补充营养，不得不吃……\n",
+    "description_vi": "Rất nhiều thủy thủ ghét nó, nhưng vì bổ sung dinh dưỡng, không thể không ăn...\n",
+    "type": "Resource"
+  },
+  {
+    "id": "804006",
+    "name": "胡萝卜",
+    "name_vi": "Cà Rốt",
+    "description": "味道鲜甜的根茎作物。其实，它的幼苗也可以食用。\n",
+    "description_vi": "Cây lấy củ có vị ngọt tươi. Thực ra, cây non của nó cũng có thể ăn được.\n",
+    "type": "Resource"
+  },
+  {
+    "id": "804007",
+    "name": "咖啡豆",
+    "name_vi": "Hạt Cà Phê",
+    "description": "须经烘焙、磨制、冲调后方可饮用，有提神醒脑的功效。\n",
+    "description_vi": "Phải qua rang, xay, pha chế mới có thể uống, có hiệu quả tỉnh táo tinh thần.\n",
+    "type": "Resource"
+  },
+  {
+    "id": "804008",
+    "name": "茶叶",
+    "name_vi": "Lá Trà",
+    "description": "一种受到各地欢迎的饮品植物。\n",
+    "description_vi": "Một loại thực vật đồ uống được ưa chuộng ở nhiều nơi.\n",
+    "type": "Resource"
+  },
+  {
+    "id": "804009",
+    "name": "香辛叶",
+    "name_vi": "Lá Gia Vị",
+    "description": "改造后的香料作物，仅需一点就能让食物大为增色。\n",
+    "description_vi": "Cây gia vị sau khi cải tạo, chỉ cần một chút là có thể làm thức ăn thêm phần hấp dẫn.",
+    "type": "Resource"
+  },
+  {
+    "id": "805111",
+    "name": "暴食虫",
+    "name_vi": "Sâu Tham Ăn",
+    "description": "没人知道它如何能吞掉比自身大得多的食物。也许是基因工程的力量。\n",
+    "description_vi": "Không ai biết làm thế nào nó có thể nuốt chửng thức ăn lớn hơn bản thân rất nhiều. Có lẽ là sức mạnh của công nghệ gen.\n",
+    "type": "Resource"
+  },
+  {
+    "id": "100001",
+    "name": "精神力恢复试剂",
+    "name_vi": "Thuốc Phục Hồi Tinh Thần Lực",
+    "description": "恢复试剂虽好，但也不要贪杯哦。",
+    "description_vi": "Thuốc phục hồi tuy tốt, nhưng cũng đừng tham lam quá nhé.",
+    "type": "Useable"
+  },
+  {
+    "id": "110001",
+    "name": "手信",
+    "name_vi": "Thư Tay",
+    "description": "领航者亲笔书写的信件。能在聊天中为伙伴恢复10精力。",
+    "description_vi": "Bức thư do chính tay Người dẫn đường viết. Có thể phục hồi 10 Tinh lực cho đồng đội khi trò chuyện.",
+    "type": "Useable"
+  },
+  {
+    "id": "110002",
+    "name": "话题骰子",
+    "name_vi": "Xúc Xắc Chủ Đề",
+    "description": "不知道聊什么？摇一下，自动生成3个话题。",
+    "description_vi": "Không biết nói gì? Lắc một cái, tự động tạo ra 3 chủ đề.",
+    "type": "Useable"
+  },
+  {
+    "id": "110003",
+    "name": "读心镜",
+    "name_vi": "Gương Đọc Tâm",
+    "description": "看见{0}此刻内心在想什么。",
+    "description_vi": "Nhìn thấy {0} lúc này đang nghĩ gì trong lòng.",
+    "type": "Useable"
+  },
+  {
+    "id": "110004",
+    "name": "心迹",
+    "name_vi": "Tâm Tích",
+    "description": "{0}会把今天和你聊天的感想写成一条只有你能看到的朋友圈。",
+    "description_vi": "{0} sẽ viết cảm nghĩ về việc trò chuyện với bạn hôm nay thành một bài đăng chỉ bạn mới có thể nhìn thấy.",
+    "type": "Useable"
+  },
+  {
+    "id": "110005",
+    "name": "日程提醒卡",
+    "name_vi": "Thẻ Nhắc Nhở Lịch Trình",
+    "description": "告诉{0}一件事和一个时间，到点时{0}会用自己的话提醒你，并推送到系统通知。",
+    "description_vi": "Nói cho {0} biết một việc và một thời gian, đến giờ {0} sẽ dùng lời lẽ của mình để nhắc nhở bạn, và đẩy vào thông báo hệ thống.",
+    "type": "Useable"
+  },
+  {
+    "id": "110006",
+    "name": "邀请函",
+    "name_vi": "Thư Mời",
+    "description": "用来约{0}出来：一起去一个地方约会。出发前可以写下你对这次约会的期待。",
+    "description_vi": "Dùng để hẹn {0} ra ngoài: cùng nhau đến một nơi hẹn hò. Trước khi xuất phát có thể viết ra kỳ vọng của bạn về buổi hẹn này.",
+    "type": "Useable"
+  },
+  {
+    "id": "600001",
+    "name": "创可贴",
+    "name_vi": "Băng Cá Nhân",
+    "description": "专为轻微外伤所备的医疗器械，受伤后请及时使用，不然伤口就要愈合了。",
+    "description_vi": "Thiết bị y tế dành riêng cho vết thương ngoài da nhẹ, sau khi bị thương xin hãy sử dụng kịp thời, nếu không vết thương sắp lành rồi.",
+    "type": "Medic"
+  },
+  {
+    "id": "600002",
+    "name": "护理绷带",
+    "name_vi": "Băng Gạc Chăm Sóc",
+    "description": "适用于身体任何部位的护理，听说还加了点小魔法在里头，痊愈速度会有小小的提升。",
+    "description_vi": "Thích hợp để chăm sóc bất kỳ bộ phận nào trên cơ thể, nghe nói còn thêm một chút ma pháp nhỏ bên trong, tốc độ bình phục sẽ được tăng lên một chút.",
+    "type": "Medic"
+  },
+  {
+    "id": "600003",
+    "name": "止痛喷剂",
+    "name_vi": "Thuốc Xịt Giảm Đau",
+    "description": "随便一喷就能止痛的「神药」，痊愈速度也堪称奇迹，还一度被无良医生视作死敌。",
+    "description_vi": "\"Thần dược\" chỉ cần xịt một cái là giảm đau, tốc độ bình phục cũng được coi là kỳ tích, từng bị các bác sĩ vô lương tâm coi là kẻ thù không đội trời chung.",
+    "type": "Medic"
+  },
+  {
+    "id": "600004",
+    "name": "医疗包",
+    "name_vi": "Túi Y Tế",
+    "description": "",
+    "description_vi": "",
+    "type": "Medic"
+  },
+  {
+    "id": "600005",
+    "name": "急救套组",
+    "name_vi": "Bộ Sơ Cứu",
+    "description": "",
+    "description_vi": "",
+    "type": "Medic"
+  },
+  {
+    "id": "610001",
+    "name": "基础急救箱",
+    "name_vi": "Hộp Sơ Cứu Cơ Bản",
+    "description": "能够长期储存的基础急救箱，能够应付一些简单的伤情。\n",
+    "description_vi": "Hộp sơ cứu cơ bản có thể bảo quản lâu dài, có thể ứng phó với một số tình trạng thương tích đơn giản.\n",
+    "type": "Medic"
+  },
+  {
+    "id": "610002",
+    "name": "标准急救箱",
+    "name_vi": "Hộp Sơ Cứu Tiêu Chuẩn",
+    "description": "能够长期储存的标准急救箱，值得探险时随身携带。\n",
+    "description_vi": "Hộp sơ cứu tiêu chuẩn có thể bảo quản lâu dài, đáng để mang theo bên mình khi thám hiểm.\n",
+    "type": "Medic"
+  },
+  {
+    "id": "610003",
+    "name": "高级急救箱",
+    "name_vi": "Hộp Sơ Cứu Cao Cấp",
+    "description": "能够长期储存的高级急救箱，简直就是一座移动医疗站。\n",
+    "description_vi": "Hộp sơ cứu cao cấp có thể bảo quản lâu dài, quả thực chính là một trạm y tế di động.\n",
+    "type": "Medic"
+  },
+  {
+    "id": "700001",
+    "name": "咔滋蜂蜜球",
+    "name_vi": "Bánh Mật Ong Giòn Rụm",
+    "description": "香甜酥脆的口感广受孩子们的喜爱，又因方便携带，成了诺瓦帝国随处可见的特色零食之一。",
+    "description_vi": "Kết cấu giòn tan ngọt ngào được lũ trẻ vô cùng yêu thích, lại vì tiện mang theo, đã trở thành một trong những món ăn vặt đặc sắc có mặt ở khắp nơi trong Đế Chế Nova.",
+    "type": "Food"
+  },
+  {
+    "id": "700002",
+    "name": "桂花绿豆糕",
+    "name_vi": "Bánh Đậu Xanh Hoa Quế",
+    "description": "",
+    "description_vi": "",
+    "type": "Food"
+  },
+  {
+    "id": "700003",
+    "name": "鲜肉锅盔",
+    "name_vi": "Bánh Nướng Thịt Tươi",
+    "description": "",
+    "description_vi": "",
+    "type": "Food"
+  },
+  {
+    "id": "700004",
+    "name": "炸鱼薯条",
+    "name_vi": "Cá Chiên Khoai Tây",
+    "description": "维多利亚特色小吃，香脆可口，在观赏体育竞赛时来上一份一定是无上享受。",
+    "description_vi": "Món ăn vặt đặc sắc của Victoria, giòn thơm ngon miệng, thưởng thức một phần khi xem các cuộc thi thể thao chắc chắn là sự hưởng thụ tột đỉnh.",
+    "type": "Food"
+  },
+  {
+    "id": "700005",
+    "name": "烤香肠布丁",
+    "name_vi": "Bánh Pudding Xúc Xích Nướng",
+    "description": "维多利亚特色小吃，香肠焦香酥脆，面皮蓬松柔软，经常出现在维多利亚家庭的周末餐桌上。\n",
+    "description_vi": "Món ăn vặt đặc sắc của Victoria, xúc xích cháy cạnh thơm giòn, vỏ bánh mềm xốp, thường xuất hiện trên bàn ăn cuối tuần của các gia đình Victoria.\n",
+    "type": "Food"
+  },
+  {
+    "id": "710001",
+    "name": "压缩麦片",
+    "name_vi": "Yến Mạch Nén",
+    "description": "冲泡极其快捷的混合麦片，但味道异常糟糕。\n",
+    "description_vi": "Yến mạch hỗn hợp pha chế cực kỳ nhanh chóng, nhưng mùi vị lại vô cùng tệ hại.\n",
+    "type": "Food"
+  },
+  {
+    "id": "710002",
+    "name": "储备罐头",
+    "name_vi": "Đồ Hộp Dự Trữ",
+    "description": "用罐头技术保存的菜肴，在海底也能长期保存。\n",
+    "description_vi": "Các món ăn được bảo quản bằng công nghệ đóng hộp, dưới đáy biển cũng có thể bảo quản lâu dài.\n",
+    "type": "Food"
+  },
+  {
+    "id": "710003",
+    "name": "营养合剂",
+    "name_vi": "Hỗn Hợp Dinh Dưỡng",
+    "description": "西西弗斯号的最新研究成果，几乎能够替代一日三餐。\n",
+    "description_vi": "Thành quả nghiên cứu mới nhất của tàu Sisyphus, gần như có thể thay thế ba bữa ăn một ngày.\n",
+    "type": "Food"
+  },
+  {
+    "id": "201",
+    "name": "初级自选宝箱",
+    "name_vi": "Rương Tự Chọn Sơ Cấp",
+    "description": "初级自选宝箱的描述",
+    "description_vi": "Mô tả rương tự chọn sơ cấp.",
+    "type": "Box"
+  },
+  {
+    "id": "202",
+    "name": "中级自选宝箱",
+    "name_vi": "Rương Tự Chọn Trung Cấp",
+    "description": "中级自选宝箱的描述",
+    "description_vi": "Mô tả rương tự chọn trung cấp.",
+    "type": "Box"
+  },
+  {
+    "id": "203",
+    "name": "高级自选宝箱",
+    "name_vi": "Rương Tự Chọn Cao Cấp",
+    "description": "高级自选宝箱的描述",
+    "description_vi": "Mô tả rương tự chọn cao cấp.",
+    "type": "Box"
+  },
+  {
+    "id": "1001",
+    "name": "采集",
+    "name_vi": "Thu Thập",
+    "description": "采集经验",
+    "description_vi": "Kinh nghiệm Thu Thập.",
+    "type": "Exp"
+  },
+  {
+    "id": "1002",
+    "name": "种植",
+    "name_vi": "Trồng Trọt",
+    "description": "种植经验",
+    "description_vi": "Kinh nghiệm Trồng Trọt.",
+    "type": "Exp"
+  },
+  {
+    "id": "1003",
+    "name": "烹饪",
+    "name_vi": "Nấu Ăn",
+    "description": "烹饪经验",
+    "description_vi": "Kinh nghiệm Nấu Ăn.",
+    "type": "Exp"
+  },
+  {
+    "id": "1004",
+    "name": "制造",
+    "name_vi": "Chế Tạo",
+    "description": "制造经验",
+    "description_vi": "Kinh nghiệm Chế Tạo.",
+    "type": "Exp"
+  },
+  {
+    "id": "1005",
+    "name": "捕鱼",
+    "name_vi": "Đánh Cá",
+    "description": "捕鱼经验",
+    "description_vi": "Kinh nghiệm Đánh Cá.",
+    "type": "Exp"
+  }
+]

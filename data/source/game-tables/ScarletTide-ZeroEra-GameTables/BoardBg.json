@@ -1,0 +1,30 @@
+[
+	{
+		"Bg": "Assets/Remote/Remaster/Sprite/Homeland/Index/psd/board_bridge.png",
+		"Bgm": "(Bgm)Bgm_Ui_Main_01",
+		"BgmName": "UI.BoardBg.BgmName.1",
+		"Comment": "舰桥（主界面默认背景，默认拥有；驾驶舱 Spine idle + 超燃驾驶舱特效，Bg 舰桥图当海报）",
+		"Des": "UI.BoardBg.Des.1",
+		"ID": 1,
+		"Name": "UI.BoardBg.Name.1",
+		"NameEn": "Bridge",
+		"Sort": 1,
+		"Spine": "Assets/Remote/Spine Asset/SceneAnim/Cockpit/Cockpit_SkeletonData.asset",
+		"UnlockParam": 0,
+		"UnlockType": 0
+	},
+	{
+		"Bg": "Assets/Remote/Remaster/Sprite/Homeland/Index/psd/board_quarters_video.png",
+		"Bgm": "(Bgm)Bgm_Character",
+		"BgmName": "UI.BoardBg.BgmName.4",
+		"Comment": "船员宿舍（动态背景：角色仓库同款阁楼视频 HeroList_v2.mp4，首帧图 board_quarters_video 当海报；默认拥有；音乐 Bgm_Character）",
+		"Des": "UI.BoardBg.Des.4",
+		"ID": 4,
+		"Name": "UI.BoardBg.Name.4",
+		"NameEn": "Crew Quarters",
+		"Sort": 2,
+		"UnlockParam": 0,
+		"UnlockType": 0,
+		"Video": "58bcae8a464dd784898187115f91363c"
+	}
+]
