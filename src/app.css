@@ -44,6 +44,8 @@
 
   body {
     min-height: 100dvh;
+    overflow-x: hidden;
+    overflow-x: clip;
     background:
       radial-gradient(1200px 700px at 85% -10%, rgb(196 29 59 / 0.18), transparent 62%),
       radial-gradient(900px 520px at -10% 18%, rgb(226 51 79 / 0.08), transparent 60%),
@@ -176,6 +178,17 @@
 
   .data-table {
     @apply w-full min-w-[640px] border-collapse text-left text-[13px];
+  }
+
+  @media (max-width: 767px) {
+    .data-table {
+      min-width: 560px;
+      font-size: 12px;
+    }
+    .data-table th,
+    .data-table td {
+      padding: 0.45rem 0.55rem;
+    }
   }
 
   .data-table thead {

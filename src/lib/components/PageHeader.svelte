@@ -22,7 +22,7 @@
   <div class="min-w-0">
     {#if eyebrow}<p class="kicker mb-1">{eyebrow}</p>{/if}
     <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-      <h1 class="text-2xl font-semibold tracking-tight text-ink-100">{title}</h1>
+      <h1 class="break-words text-2xl font-semibold tracking-tight text-ink-100">{title}</h1>
       {#if count !== null && count !== undefined}
         <span class="text-xs text-ink-400">{count} {countLabel}</span>
       {/if}

@@ -42,7 +42,7 @@
       <kbd class="pointer-events-none absolute right-2.5 top-1/2 hidden -translate-y-1/2 rounded border border-ink-600 bg-ink-800 px-1.5 py-0.5 text-[10px] text-ink-400 sm:block">/</kbd>
     </form>
 
-    <div class="ml-auto flex items-center gap-1 sm:gap-2">
+      <div class="ml-auto flex shrink-0 items-center gap-1 sm:gap-2">
       <a href="/admin" class="hidden items-center gap-1.5 rounded-md border border-jade-500/30 bg-jade-500/5 px-2.5 py-1.5 text-[11px] text-jade-400 hover:border-jade-500/60 sm:flex">
         <span class="h-1.5 w-1.5 rounded-full bg-jade-400"></span>
         {t(locale, 'common.verified')}

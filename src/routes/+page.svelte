@@ -51,7 +51,9 @@
       <StatCard label={t(locale, 'home.tables')} value={meta.counts.tables} hint={t(locale, 'home.jsonArrays')} icon="table" tone="gold" />
       <StatCard label={t(locale, 'home.languages')} value="3" hint="VI · ZH · EN" icon="translate" tone="jade" />
       <StatCard label={t(locale, 'home.viCoverage')} value={`${coverage}%`} hint={`${formatNumber(vi.usableKeys)} / ${formatNumber(vi.matchedKeys)} ${t(locale, 'home.keys')}`} icon="translate" />
-      <StatCard label={t(locale, 'home.verifiedMedia')} value="0" hint={t(locale, 'home.slotsRegistered')} icon="image" tone="ember" />
+      <div class="col-span-2 sm:col-span-1 [&>div]:h-full">
+        <StatCard label={t(locale, 'home.verifiedMedia')} value="0" hint={t(locale, 'home.slotsRegistered')} icon="image" tone="ember" />
+      </div>
     </div>
   </div>
 </section>
