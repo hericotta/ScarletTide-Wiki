@@ -5,7 +5,6 @@ const DATA_DIR = process.env.DATA_DIR
   ? path.resolve(process.env.DATA_DIR)
   : path.join(process.cwd(), 'data', 'normalized');
 const TABLE_DIR = path.join(process.cwd(), 'data', 'source', 'game-tables', 'ScarletTide-ZeroEra-GameTables');
-const TEXTMAP_FILE = path.join(process.cwd(), 'data', 'source', 'StringCn_zh-Hans.textmap.json');
 
 const cache = new Map<string, unknown>();
 
@@ -139,10 +138,6 @@ export function getSearchIndex(): any[] {
 
 export function getLocalization(): any {
   return normalized('localization.json');
-}
-
-export function getTextMap(): Record<string, string> {
-  return readJson<Record<string, string>>(TEXTMAP_FILE);
 }
 
 export function getTableMeta(name: string): any | null {

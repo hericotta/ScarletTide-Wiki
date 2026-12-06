@@ -1,14 +1,12 @@
 import { fail, redirect } from '@sveltejs/kit';
 import type { Actions, PageServerLoad } from './$types';
-import { CROWDIN_API_TOKEN, CROWDIN_LANGUAGE_ID, CROWDIN_PROJECT_ID } from '$app/env/private';
-import { getLocalization, getMeta, getTablesIndex, getTextMap } from '#lib/server/data';
+import { getLocalization, getMeta, getTablesIndex } from '#lib/server/data';
 import {
   IMPORT_LIMITS,
   ImportAnalysisError,
   analyzeJson,
   analyzeZip
 } from '#lib/server/import-analysis.js';
-import { fetchCrowdinSnapshot, matchCrowdinSnapshot } from '#lib/server/crowdin.js';
 import { ADMIN_COOKIE } from '#lib/server/admin-auth.js';
 
 export const load: PageServerLoad = ({ locals, url }) => {
@@ -24,7 +22,6 @@ export const load: PageServerLoad = ({ locals, url }) => {
     localization,
     admin: locals.admin,
     adminConfigured: locals.adminConfigured,
-    crowdinConfigured: Boolean(CROWDIN_PROJECT_ID && CROWDIN_API_TOKEN),
     emptyTables: tables.filter((table) => table.empty),
     duplicateTables: tables.filter((table) => table.duplicateIds > 0)
   };
@@ -89,37 +86,6 @@ export const actions: Actions = {
         zip: null,
         zipBytes: Number(upload.size)
       };
-    }
-  },
-
-  syncCrowdin: async ({ locals }) => {
-    if (locals.adminConfigured && !locals.admin) {
-      return fail(401, { crowdinError: 'auth-required', crowdin: null });
-    }
-    if (!CROWDIN_PROJECT_ID || !CROWDIN_API_TOKEN) {
-      return { crowdinError: 'not-configured', crowdin: null };
-    }
-    try {
-      const snapshot = await fetchCrowdinSnapshot({
-        token: CROWDIN_API_TOKEN,
-        projectId: CROWDIN_PROJECT_ID,
-        languageId: CROWDIN_LANGUAGE_ID || 'vi'
-      });
-      const localization = getLocalization();
-      const preview = matchCrowdinSnapshot({
-        strings: snapshot.strings,
-        translations: snapshot.translations,
-        zhMap: getTextMap(),
-        viMap: localization.vi
-      });
-      return {
-        crowdinError: null,
-        crowdin: preview,
-        crowdinFetchedAt: new Date().toISOString(),
-        crowdinLanguage: snapshot.languageId
-      };
-    } catch (error) {
-      return { crowdinError: 'fetch-failed', crowdinMessage: errorMessage(error), crowdin: null };
     }
   },
 

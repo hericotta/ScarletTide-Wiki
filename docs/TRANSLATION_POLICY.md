@@ -63,21 +63,6 @@ source-priority layers. Original source files are **not** modified. The applied
 rules and occurrence counts are stored in `localization.json` under
 `corrections`. This is a display-name correction, not a new translation.
 
-## Crowdin API preview
-
-The Crowdin editor URL cannot be scraped: it requires an authenticated browser
-session and dynamic editor state. Instead, `/admin` can query the Crowdin API
-read-only when these server variables are set:
-
-- `CROWDIN_PROJECT_ID`
-- `CROWDIN_API_TOKEN` (read access to translations)
-- `CROWDIN_LANGUAGE_ID` (default `vi`)
-
-The preview fetches project strings and language translations, matches them to
-TextMap keys by identifier or unique source text, and reports changed, new,
-unchanged, and ambiguous entries. It **does not write** translations. Applying
-them still requires an authenticated staging/commit workflow (or Crowdin OTA /
-webhook delivery), which is not implemented.
 
 ## Excluded conflicts
 

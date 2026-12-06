@@ -49,8 +49,6 @@ ORIGIN=http://127.0.0.1:4173 BODY_SIZE_LIMIT=8M PORT=4173 HOST=127.0.0.1 node bu
 
 Admin authentication is optional locally but enforced whenever it is configured. See `docs/ADMIN_AUTH.md` for generating `ADMIN_PASSWORD_HASH` and `ADMIN_SESSION_SECRET`.
 
-Crowdin pairing is documented in `docs/CROWDIN.md`. After setting `CROWDIN_API_TOKEN` (and optionally `CROWDIN_PROJECT_ID`), run `npm run crowdin:check` to list projects or preview translation changes without writing anything.
-
 No production deployment is performed by this repository.
 
 Deployment options (Netlify free subdomain, Render/Railway/Fly.io, VPS + Docker + Caddy, or a manual Node service), environment variables, HTTPS, and the difference between a live site and real-time CMS editing are documented in `docs/DEPLOYMENT.md`.
@@ -83,6 +81,7 @@ Locales: Vietnamese (`vi`, default), Simplified Chinese (`zh`), English (`en`). 
 
 ## UI, accessibility, and performance
 
+- Theme references the public ZeroERA site palette: `#0d0f14` background, crimson accents (`#c41d3b`, `#e2334f`, `#ff5a74`), neutral grays, and a warm off-white. Archivo Black is self-hosted for display headings.
 - Responsive dark shell with collapsible desktop sidebar and mobile drawer.
 - Mobile drawer closes with `Escape`, locks background scrolling, leaves the tab order when closed, and exposes `aria-expanded` / `aria-controls`.
 - Skip-to-content link, visible focus outlines, `aria-current` pagination, reduced-motion support, and horizontally scrollable data tables.
@@ -184,13 +183,11 @@ Implemented:
 - in-memory ZIP dry-run analysis with strict limits: 4 MB archive, 1 MB per JSON entry, 8 MB total uncompressed, 256 entries
 - ZIP path-traversal rejection, duplicate-entry detection, oversized-entry reporting, ignored metadata detection, and per-entry JSON analysis
 - no archive member or uploaded file is written to disk
-- read-only Crowdin translation preview when `CROWDIN_PROJECT_ID` and `CROWDIN_API_TOKEN` are configured: fetches VI translations through the API and diffs them against the current localization without writing
 
 Not implemented:
 
 - authorization roles or multiple admin identities
 - persistent sessions or server-side session revocation
-- applying Crowdin translations to the site (requires authenticated staging/commit)
 - import commit or staging persistence
 - translation editing/approval
 - persistent change log
@@ -222,9 +219,9 @@ Latest local checks:
 | `npm run data:build` | passed; 16 files, 13.48 MB |
 | `npm run data:validate` | passed; 2 warnings |
 | `npm run check` | 0 errors, 0 warnings |
-| `npm test` | 32 tests passed |
+| `npm test` | 29 tests passed |
 | `npm run build` | passed |
-| `npm run test:e2e` | 34 HTTP checks passed against the built adapter-node server |
+| `npm run test:e2e` | 33 HTTP checks passed against the built adapter-node server |
 | `npm run test:auth` | 9 auth checks passed: redirect, login, wrong password, session, dry-run access, denial, logout |
 | `npm run build:netlify` | passed; Netlify function generated |
 | Netlify function direct test | home, admin, login, character, story, raw API, 404, and JSON dry-run POST behaved correctly |

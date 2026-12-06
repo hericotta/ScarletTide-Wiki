@@ -29,7 +29,7 @@
 </svelte:head>
 
 <section class="relative overflow-hidden rounded-2xl border border-ink-700/70 bg-ink-900/60 p-5 shadow-(--shadow-panel) sm:p-7">
-  <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(700px_280px_at_85%_-20%,rgba(229,73,63,0.18),transparent_65%),radial-gradient(500px_240px_at_5%_120%,rgba(217,164,65,0.1),transparent_70%)]"></div>
+  <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(700px_280px_at_85%_-20%,rgba(196,29,59,0.24),transparent_65%),radial-gradient(500px_240px_at_5%_120%,rgba(255,90,116,0.10),transparent_70%)]"></div>
   <div class="relative">
     <p class="kicker">{t(locale, 'home.kicker')}</p>
     <div class="mt-2 flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
@@ -90,7 +90,7 @@
         {#each data.characters as character}
           {@const name = displayName(character, locale)}
           <a href={character.path} class="group panel-flat flex items-center gap-3 p-3 transition hover:border-ember-500/40">
-            <span class="grid h-12 w-12 shrink-0 place-items-center rounded-lg border border-ember-500/30 bg-gradient-to-br from-ember-500/15 to-gold-500/5 text-lg font-semibold text-ember-200">
+            <span class="grid h-12 w-12 shrink-0 place-items-center rounded-lg border border-ember-500/30 bg-gradient-to-br from-ember-500/20 to-ember-400/5 text-lg font-semibold text-ember-200">
               {(name.text ?? '?').slice(0, 1)}
             </span>
             <span class="min-w-0 flex-1">

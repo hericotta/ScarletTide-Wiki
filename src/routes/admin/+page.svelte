@@ -16,10 +16,8 @@
     ['admin.jsonDryRun', 'admin.readOnly'],
     ['admin.zipAnalysis', 'admin.readOnly'],
     ['admin.duplicateCheck', 'admin.readOnly'],
-    ['admin.crowdinPreview', 'admin.readOnly'],
     ['admin.importCommit', 'admin.notImplemented'],
     ['admin.zipImport', 'admin.notImplemented'],
-    ['admin.crowdinApply', 'admin.notImplemented'],
     ['admin.translationManager', 'admin.notImplemented'],
     ['admin.changeLog', 'admin.notImplemented'],
     ['admin.rollback', 'admin.notImplemented'],
@@ -361,59 +359,6 @@
       {/if}
     </section>
 
-    <section class="panel p-4">
-      <h2 class="section-title mb-3">{t(locale, 'admin.crowdinSync')}</h2>
-      <p class="mb-2 text-[10px] leading-5 text-ink-500">{t(locale, 'admin.crowdinDesc')}</p>
-      {#if data.crowdinConfigured}
-        <p class="mb-2 flex items-center gap-1.5 text-[10px] text-jade-400"><span class="h-1.5 w-1.5 rounded-full bg-jade-400"></span>{t(locale, 'admin.crowdinConfigured')}</p>
-        <form method="POST" action="?/syncCrowdin">
-          <button class="btn btn-primary w-full" type="submit"><Icon name="refresh" size={14} /> {t(locale, 'admin.crowdinRun')}</button>
-        </form>
-      {:else}
-        <p class="rounded border border-ink-700 bg-ink-850/60 p-2 text-[10px] leading-5 text-ink-400">{t(locale, 'admin.crowdinNotConfigured')}</p>
-      {/if}
-
-      {#if form?.crowdinError}
-        <div class="mt-3 rounded border border-ember-500/40 bg-ember-500/10 p-2 text-[11px] text-ember-300">
-          {#if form.crowdinError === 'not-configured'}{t(locale, 'admin.crowdinNotConfigured')}
-          {:else if form.crowdinError === 'auth-required'}{t(locale, 'admin.authRequired')}
-          {:else}{t(locale, 'admin.crowdinFetchFailed')}{/if}
-          {#if form.crowdinMessage}<p class="mt-1 break-all font-mono text-[10px] text-ember-200/80">{form.crowdinMessage}</p>{/if}
-        </div>
-      {:else if form?.crowdin}
-        <div class="mt-3 space-y-2 rounded border border-jade-500/30 bg-jade-500/5 p-2.5 text-[11px] text-ink-300">
-          <div class="grid grid-cols-2 gap-x-3 gap-y-1 sm:grid-cols-3">
-            <span>{t(locale, 'admin.crowdinStrings')}: <b class="text-ink-100">{formatNumber(form.crowdin.strings)}</b></span>
-            <span>{t(locale, 'admin.crowdinTranslations')}: <b class="text-ink-100">{formatNumber(form.crowdin.translations)}</b></span>
-            <span>{t(locale, 'admin.crowdinMatched')}: <b class="text-ink-100">{formatNumber(form.crowdin.matchedKeys)}</b></span>
-            <span>{t(locale, 'admin.crowdinChanged')}: <b class="text-gold-300">{formatNumber(form.crowdin.changed)}</b></span>
-            <span>{t(locale, 'admin.crowdinUnchanged')}: <b class="text-ink-100">{formatNumber(form.crowdin.unchanged)}</b></span>
-            <span>{t(locale, 'admin.crowdinAmbiguous')}: <b class="text-ember-300">{formatNumber(form.crowdin.ambiguous)}</b></span>
-          </div>
-          <p class="text-[10px] text-ink-500">{t(locale, 'admin.crowdinLanguage')}: <span class="font-mono">{form.crowdinLanguage}</span> · {t(locale, 'admin.crowdinFetchedAt')}: <span class="font-mono">{form.crowdinFetchedAt}</span></p>
-          {#if form.crowdin.samples.length}
-            <div class="max-h-64 overflow-auto rounded border border-ink-700">
-              <table class="data-table min-w-[720px]">
-                <thead><tr><th>Key</th><th>{t(locale, 'admin.crowdinCurrent')}</th><th>{t(locale, 'admin.crowdinNext')}</th><th>{t(locale, 'common.status')}</th></tr></thead>
-                <tbody>
-                  {#each form.crowdin.samples as sample}
-                    <tr>
-                      <td class="font-mono text-[9px] text-ink-400">{sample.key}</td>
-                      <td class="max-w-[260px] text-[10px] text-ink-500">{sample.current ?? '—'}</td>
-                      <td class="max-w-[260px] text-[10px] text-ink-200">{sample.next ?? (sample.options?.join(' | ') ?? '—')}</td>
-                      <td><span class="chip {sample.status === 'ambiguous' ? 'chip-ember' : sample.status === 'new' ? 'chip-jade' : 'chip-gold'}">{sample.status}</span></td>
-                    </tr>
-                  {/each}
-                </tbody>
-              </table>
-            </div>
-          {:else}
-            <p class="text-[10px] text-ink-500">{t(locale, 'admin.crowdinNoChanges')}</p>
-          {/if}
-          <p class="text-[10px] text-ink-500">{t(locale, 'admin.crowdinApplyNotImplemented')}</p>
-        </div>
-      {/if}
-    </section>
 
     <section class="panel p-4">
       <h2 class="section-title mb-3">{t(locale, 'admin.security')}</h2>

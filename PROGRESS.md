@@ -155,19 +155,27 @@ Completed:
 - added `/tide-scars` and `/tide-scars/[id]` with level, breakthrough, talent, and effect-tier sliders
 - added Unit combat stats, resolved combat skills, and MonsterGrowth sliders to enemy detail pages
 - applied documented VI name corrections (`Lưu Phong → Liufeng`, `Yongzhou → Oday`) during normalization; source files remain untouched; corrections are reported in `localization.json`
-- added read-only Crowdin API preview (`CROWDIN_PROJECT_ID`, `CROWDIN_API_TOKEN`, `CROWDIN_LANGUAGE_ID`); it diffs translations and writes nothing
-- added `npm run crowdin:check` and `docs/CROWDIN.md` for pairing a Crowdin PAT, listing visible projects, and verifying the translation feed
-- added 3 Crowdin matching tests and 1 name-correction test (32 tests total)
-- extended the HTTP smoke test to 34 checks with Tidemark routes and the Crowdin preview action
+- added 1 name-correction test
+- extended the HTTP smoke test with Tidemark routes
 
 Not implemented:
 
-- applying Crowdin translations to the site (needs authenticated staging/commit)
-- continuous webhook/OTA translation delivery
 - admin authorization roles or persistent sessions
 - import commit and staging persistence
 - table-specific JSON Schema validation
 - translation editing/approval, persistent change log, rollback, or general CMS editing
+
+## Phase 7 — Remove Crowdin sync, retheme UI from official site ✅
+
+Completed:
+
+- removed the Crowdin API preview, `CROWDIN_*` environment variables, CLI script, tests, docs, and admin panel; the existing XLIFF translation pipeline is unchanged
+- inspected `https://zeroera.global/en/` palette and fonts
+- retuned the theme around the official dark background `#0d0f14`, crimson accents (`#c41d3b`, `#e2334f`, `#ff5a74`), neutral grays, and warm off-white
+- added self-hosted Archivo Black (`@fontsource/archivo-black`) as the display font; body remains Noto Sans/Inter/system
+- updated the favicon, sidebar wave mark, theme-color, hero gradients, buttons, links, focus rings, and section accents
+- kept semantic jade/gold accents for verified/warning status but retuned them to the new palette
+- re-ran data validation, type checks, unit tests, production build, HTTP smoke test, and auth smoke test
 
 ## Verification log
 
@@ -189,14 +197,14 @@ npm run check
   0 errors, 0 warnings
 
 npm test
-  32 passed, 0 failed
+  29 passed, 0 failed
 
 npm run build
   passed — adapter-node production build
 
 npm run test:e2e
-  34 checks passed — 29 routes, 1 unknown-route 404, raw API ETag/304,
-  JSON dry-run, ZIP dry-run, Crowdin preview (not configured)
+  33 checks passed — 29 routes, 1 unknown-route 404, raw API ETag/304,
+  JSON dry-run, ZIP dry-run
 
 npm run test:auth
   9 checks passed — login redirect, login page, wrong password, session cookie,

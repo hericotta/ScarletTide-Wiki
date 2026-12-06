@@ -71,16 +71,16 @@
           <path d="M10 10c2 2 3.5 3.5 6 3.5S20 12 22 10" fill="none" stroke="#e8bc68" stroke-width="2" stroke-linecap="round" />
           <defs>
             <linearGradient id="sidebarTide" x1="0" x2="1">
-              <stop stop-color="#f0645b" />
-              <stop offset="1" stop-color="#d9a441" />
+              <stop stop-color="#ff5a74" />
+              <stop offset="1" stop-color="#c41d3b" />
             </linearGradient>
           </defs>
         </svg>
       </span>
       {#if !collapsed}
         <span class="min-w-0">
-          <span class="block truncate text-sm font-semibold tracking-wide text-ink-100">{t(locale, 'site.title')}</span>
-          <span class="block truncate text-[10px] uppercase tracking-[0.2em] text-gold-400">{t(locale, 'site.subtitle')}</span>
+          <span class="font-display block truncate text-sm tracking-wide text-ink-100">{t(locale, 'site.title')}</span>
+          <span class="block truncate text-[10px] uppercase tracking-[0.2em] text-ember-300">{t(locale, 'site.subtitle')}</span>
         </span>
       {/if}
     </a>

@@ -159,18 +159,6 @@ try {
   assert.match(zipBody, /\.\.\/evil\.json/, 'ZIP dry-run did not report the unsafe path');
   checks.push('POST /admin?/inspectZip 200');
 
-  const crowdinForm = new FormData();
-  const crowdinResponse = await fetch(`${origin}/admin?/syncCrowdin`, {
-    method: 'POST',
-    headers: { Origin: origin, Accept: 'text/html' },
-    body: crowdinForm,
-    signal: AbortSignal.timeout(5000)
-  });
-  const crowdinBody = await crowdinResponse.text();
-  assert.equal(crowdinResponse.status, 200, 'Crowdin preview action failed');
-  assert.match(crowdinBody, /CROWDIN_PROJECT_ID|Crowdin/i, 'Crowdin action did not render its configuration state');
-  checks.push('POST /admin?/syncCrowdin 200 (not configured)');
-
   for (const check of checks) console.log(`ok ${check}`);
   console.log(`Smoke test passed (${checks.length} checks).`);
 } catch (error) {
