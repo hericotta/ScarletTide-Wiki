@@ -156,6 +156,7 @@ Completed:
 - added Unit combat stats, resolved combat skills, and MonsterGrowth sliders to enemy detail pages
 - applied documented VI name corrections (`Lưu Phong → Liufeng`, `Yongzhou → Oday`) during normalization; source files remain untouched; corrections are reported in `localization.json`
 - added read-only Crowdin API preview (`CROWDIN_PROJECT_ID`, `CROWDIN_API_TOKEN`, `CROWDIN_LANGUAGE_ID`); it diffs translations and writes nothing
+- added `npm run crowdin:check` and `docs/CROWDIN.md` for pairing a Crowdin PAT, listing visible projects, and verifying the translation feed
 - added 3 Crowdin matching tests and 1 name-correction test (32 tests total)
 - extended the HTTP smoke test to 34 checks with Tidemark routes and the Crowdin preview action
 

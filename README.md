@@ -49,6 +49,8 @@ ORIGIN=http://127.0.0.1:4173 BODY_SIZE_LIMIT=8M PORT=4173 HOST=127.0.0.1 node bu
 
 Admin authentication is optional locally but enforced whenever it is configured. See `docs/ADMIN_AUTH.md` for generating `ADMIN_PASSWORD_HASH` and `ADMIN_SESSION_SECRET`.
 
+Crowdin pairing is documented in `docs/CROWDIN.md`. After setting `CROWDIN_API_TOKEN` (and optionally `CROWDIN_PROJECT_ID`), run `npm run crowdin:check` to list projects or preview translation changes without writing anything.
+
 No production deployment is performed by this repository.
 
 Deployment options (Netlify free subdomain, Render/Railway/Fly.io, VPS + Docker + Caddy, or a manual Node service), environment variables, HTTPS, and the difference between a live site and real-time CMS editing are documented in `docs/DEPLOYMENT.md`.
