@@ -145,19 +145,19 @@ Completed:
 - verified the Netlify function locally with Node (home, admin, character detail, raw API all returned 200); `netlify dev` itself cannot run on Termux because its cached Deno binary is not Android-compatible
 - initialized a local Git repository and committed the verified project state (`7c07206`); no remote has been configured
 
-## Phase 6 — Character, Tide Scar, and enemy depth ✅
+## Phase 6 — Character, Tidemark, and enemy depth ✅
 
 Completed:
 
-- identified Vết Triều as SubCard (汐痕) and Cộng Hưởng as HeroStar 0–5
+- identified Vết Triều as SubCard (汐痕); English display name is now Tidemark; identified Cộng Hưởng as HeroStar 0–5
 - added normalized `tide-scars.json` (20 cards) from `SubCard`, `SubCardLevel`, `SubCardBreak`, `SubCardTalent*`, and talent pools
-- enriched characters with grouped skills (Normal Attack, Skill, Ultimate), resonance variants 1–5, skill level scaling from `HeroTalentLevel`, breakthrough tables, localized voices, and linked Tide Scars
+- enriched characters with grouped skills (Normal Attack, Skill, Ultimate), resonance variants 1–5, skill level scaling from `HeroTalentLevel`, breakthrough tables, localized voices, talent panels, and linked Tidemarks
 - added `/tide-scars` and `/tide-scars/[id]` with level, breakthrough, talent, and effect-tier sliders
 - added Unit combat stats, resolved combat skills, and MonsterGrowth sliders to enemy detail pages
 - applied documented VI name corrections (`Lưu Phong → Liufeng`, `Yongzhou → Oday`) during normalization; source files remain untouched; corrections are reported in `localization.json`
 - added read-only Crowdin API preview (`CROWDIN_PROJECT_ID`, `CROWDIN_API_TOKEN`, `CROWDIN_LANGUAGE_ID`); it diffs translations and writes nothing
 - added 3 Crowdin matching tests and 1 name-correction test (32 tests total)
-- extended the HTTP smoke test to 34 checks with Tide Scar routes and the Crowdin preview action
+- extended the HTTP smoke test to 34 checks with Tidemark routes and the Crowdin preview action
 
 Not implemented:
 

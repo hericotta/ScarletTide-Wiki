@@ -33,7 +33,7 @@
   let tierValue = $derived(display(selectedTier?.value, locale));
 </script>
 
-<svelte:head><title>{name.text ?? `Tide Scar #${card.id}`} · {t(locale, 'tideScars.title')}</title></svelte:head>
+<svelte:head><title>{name.text ?? `Tidemark #${card.id}`} · {t(locale, 'tideScars.title')}</title></svelte:head>
 
 <nav class="mb-3 flex flex-wrap items-center gap-1.5 text-[11px] text-ink-500">
   <a href="/tide-scars" class="hover:text-ink-200">{t(locale, 'tideScars.title')}</a>
@@ -53,7 +53,7 @@
       </div>
       <div class="min-w-0 flex-1">
         <div class="flex flex-wrap items-center gap-2">
-          <h1 class="text-2xl font-semibold text-ink-100">{name.text ?? `Tide Scar #${card.id}`}</h1>
+          <h1 class="text-2xl font-semibold text-ink-100">{name.text ?? `Tidemark #${card.id}`}</h1>
           {#if name.fallback}<span class="chip chip-missing">ZH</span>{/if}
           <span class="chip chip-gold">{rarityLabel(card.rareLevel)}</span>
           <span class="chip">ID {card.id}</span>

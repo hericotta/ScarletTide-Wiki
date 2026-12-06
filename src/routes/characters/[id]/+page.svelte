@@ -8,6 +8,7 @@
   import RangeControl from '#lib/components/RangeControl.svelte';
   import StatChips from '#lib/components/StatChips.svelte';
   import SkillPanel from '#lib/components/SkillPanel.svelte';
+  import TalentPanel from '#lib/components/TalentPanel.svelte';
 
   let { data }: { data: any } = $props();
   let locale: Locale = $derived(data.locale);
@@ -114,6 +115,35 @@
               />
             </div>
           {/if}
+        {:else}
+          <EmptyState icon="sparkles" />
+        {/if}
+      </section>
+
+      <section>
+        <div class="mb-2 flex items-center justify-between">
+          <h2 class="section-title">{t(locale, 'characters.talents')}</h2>
+          <span class="text-[10px] text-ink-500">{character.talents.length}</span>
+        </div>
+        {#if character.talents.length}
+          <div class="space-y-2">
+            {#each [{ type: 1, label: 'characters.talentCore', open: true }, { type: 3, label: 'characters.talentMajor', open: true }, { type: 2, label: 'characters.talentMinor', open: false }] as group}
+              {@const groupTalents = character.talents.filter((talent: any) => talent.NodeType === group.type)}
+              {#if groupTalents.length}
+                <details class="rounded-lg border border-ink-700/70 bg-ink-950/40" open={group.open}>
+                  <summary class="flex items-center gap-2 px-3 py-2 text-[11px] text-ink-300">
+                    <span class="font-medium">{t(locale, group.label as any)}</span>
+                    <span class="chip text-[9px]">{groupTalents.length}</span>
+                  </summary>
+                  <div class="space-y-2 border-t border-ink-800/80 p-2">
+                    {#each groupTalents as talent}
+                      <TalentPanel {talent} {locale} />
+                    {/each}
+                  </div>
+                </details>
+              {/if}
+            {/each}
+          </div>
         {:else}
           <EmptyState icon="sparkles" />
         {/if}

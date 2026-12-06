@@ -1778,7 +1778,7 @@ function main() {
     ],
     modules: [
       { key: 'characters', label: 'Characters', count: characters.length, href: '/characters' },
-      { key: 'tide-scars', label: 'Tide Scars', count: tideScars.length, href: '/tide-scars' },
+      { key: 'tide-scars', label: 'Tidemarks', count: tideScars.length, href: '/tide-scars' },
       { key: 'skills', label: 'Skills', count: skills.length, href: '/skills' },
       { key: 'equipment', label: 'Weapons / Equipment', count: equipment.length, href: '/equipment' },
       { key: 'items', label: 'Items / Materials', count: items.length + sourceItems.length, href: '/items' },

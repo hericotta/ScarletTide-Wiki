@@ -59,7 +59,7 @@ Deployment options (Netlify free subdomain, Render/Railway/Fly.io, VPS + Docker 
 |---|---|
 | `/` | Dashboard, source status, module summary, featured characters, story |
 | `/characters`, `/characters/[id]` | Characters, stars, levels, skills, resonance, subcards, voices |
-| `/tide-scars`, `/tide-scars/[id]` | Tide Scar cards, levels, breakthroughs, talents, tiered effects, story |
+| `/tide-scars`, `/tide-scars/[id]` | Tidemark cards (SubCard system), levels, breakthroughs, talents, tiered effects, story |
 | `/skills`, `/skills/[id]` | Skills, descriptions, cooldowns, owners |
 | `/equipment`, `/equipment/[id]` | Equipment, suits, main attribute references |
 | `/items`, `/items/[slug]` | Item catalog and source-item table browser |
@@ -89,7 +89,7 @@ Locales: Vietnamese (`vi`, default), Simplified Chinese (`zh`), English (`en`). 
 - `/api/raw/[table]` returns an ETag and supports `If-None-Match` / `304`, with a one-day cache and stale-while-revalidate.
 - Raw-table file paths are resolved and checked against the source-table directory boundary.
 - Character pages group skills into Normal Attack, Skill, Ultimate, and Resonance (1–5), with level sliders for character levels and skill scaling where `HeroTalentLevel` data exists.
-- Tide Scar pages expose level, breakthrough, talent, and tiered-effect sliders from `SubCard*` tables.
+- Tidemark pages expose level, breakthrough, talent, and tiered-effect sliders from `SubCard*` tables.
 - Enemy pages show Unit combat stats, resolved combat skills, and a MonsterGrowth stat slider.
 - Vietnamese name corrections (`Lưu Phong → Liufeng`, `Yongzhou → Oday`) are applied deterministically during normalization and recorded in `localization.json`; source files are not modified.
 
@@ -116,8 +116,8 @@ Normalized files:
 |---|---|
 | `meta.json` | generation metadata, source verification, counts, localization stats, warnings |
 | `tables-index.json` | 156 table inventory with fields, counts, hashes |
-| `characters.json` | 22 character dossiers with grouped skills, resonance variants, level/break tables, voices, and linked Tide Scars |
-| `tide-scars.json` | 20 Tide Scar cards (SubCard) with levels, breakthroughs, talents, tiered effects, story, and linked characters |
+| `characters.json` | 22 character dossiers with grouped skills, resonance variants, level/break tables, voices, talents, and linked Tidemarks |
+| `tide-scars.json` | 20 Tidemark cards (SubCard system) with levels, breakthroughs, talents, tiered effects, story, and linked characters |
 | `skills.json` | 278 skills |
 | `equipment.json` | 54 equipment records |
 | `items.json` | 382 item-catalog records |
@@ -134,7 +134,7 @@ Normalized files:
 Latest verified counts:
 
 - 156 tables / 14,286 source records
-- 22 characters, 20 Tide Scars, 278 skills, 54 equipment
+- 22 characters, 20 Tidemarks, 278 skills, 54 equipment
 - 382 item catalog records, 296 source item records
 - 59 enemies, 8 buffs, 168 drops
 - 72 recipes, 108 stages, 1,214 story records

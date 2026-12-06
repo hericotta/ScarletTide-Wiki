@@ -4,6 +4,6 @@ import { getTideScar } from '#lib/server/data';
 
 export const load: PageServerLoad = ({ params }) => {
   const card = getTideScar(params.id);
-  if (!card) throw error(404, 'Tide Scar not found');
+  if (!card) throw error(404, 'Tidemark not found');
   return { card };
 };

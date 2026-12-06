@@ -358,7 +358,7 @@ if (errors.length) {
 
 console.log('\nValidation passed.');
 console.log(`Source files verified: ${primaryVerified} primary + ${secondaryVerified} secondary`);
-console.log(`Normalized records: ${characters.length} characters, ${tideScars.length} Tide Scars, ${skills.length} skills, ${equipment.length} equipment, ${items.length} item-DB, ${sourceItems.length} source items`);
+console.log(`Normalized records: ${characters.length} characters, ${tideScars.length} Tidemarks, ${skills.length} skills, ${equipment.length} equipment, ${items.length} item-DB, ${sourceItems.length} source items`);
 console.log(`Content records: ${enemies.length} enemies, ${buffs.length} buffs, ${drops.length} drops, ${recipes.length} recipes, ${stages.length} stages, ${story.length} story`);
 console.log(`Vietnamese keys: ${viEntries.length} (Crowdin ${sourceCounts.crowdin ?? 0}, secondary ${sourceCounts.secondary ?? 0}, reused ${sourceCounts['reuse-crowdin'] ?? 0})`);
 console.log(`Warnings: ${warnings.length}`);

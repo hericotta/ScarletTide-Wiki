@@ -60,6 +60,7 @@
           <th>{t(locale, 'characters.rarity')}</th>
           <th>{t(locale, 'characters.skills')}</th>
           <th>{t(locale, 'characters.subcards')}</th>
+          <th>{t(locale, 'characters.talents')}</th>
           <th>{t(locale, 'characters.levels')}</th>
           <th>{t(locale, 'characters.voices')}</th>
         </tr>
@@ -79,6 +80,7 @@
             <td><span class="chip chip-ember">{character.rareLevel ?? '—'}★</span></td>
             <td class="tabular-nums">{character.counts.skills}</td>
             <td class="tabular-nums">{character.counts.subcards}</td>
+            <td class="tabular-nums">{character.counts.talents}</td>
             <td class="tabular-nums">{character.counts.levels}</td>
             <td class="tabular-nums">{character.counts.voices}</td>
           </tr>
