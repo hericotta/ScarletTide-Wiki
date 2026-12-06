@@ -51,7 +51,7 @@ Admin authentication is optional locally but enforced whenever it is configured.
 
 No production deployment is performed by this repository.
 
-Deployment options (Render/Railway/Fly.io, VPS + Docker + Caddy, or a manual Node service), environment variables, HTTPS, and the difference between a live site and real-time CMS editing are documented in `docs/DEPLOYMENT.md`.
+Deployment options (Netlify free subdomain, Render/Railway/Fly.io, VPS + Docker + Caddy, or a manual Node service), environment variables, HTTPS, and the difference between a live site and real-time CMS editing are documented in `docs/DEPLOYMENT.md`.
 
 ## Routes
 
@@ -215,6 +215,8 @@ Latest local checks:
 | `npm run build` | passed |
 | `npm run test:e2e` | 31 HTTP checks passed against the built adapter-node server |
 | `npm run test:auth` | 9 auth checks passed: redirect, login, wrong password, session, dry-run access, denial, logout |
+| `npm run build:netlify` | passed; Netlify function generated |
+| Netlify function direct test | home, admin, login, character, story, raw API, 404, and JSON dry-run POST behaved correctly |
 | production smoke test | all major routes returned 200; unknown route returned 404 |
 | admin dry-run smoke test | JSON inspect and ZIP inspect returned 200; ZIP traversal path flagged, no writes |
 

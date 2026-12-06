@@ -140,7 +140,9 @@ Completed:
 - added a clear error when normalized data is missing (`npm run data:build`)
 - added 4 pagination/query tests (28 tests total)
 - extended the HTTP smoke test to 31 checks (including raw API ETag/304)
-- added `docs/DEPLOYMENT.md` covering Render/Railway/Fly.io, VPS + Docker + Caddy, manual Node hosting, environment variables, HTTPS, and the boundary between a live site and a real-time CMS
+- added `docs/DEPLOYMENT.md` covering Netlify, Render/Railway/Fly.io, VPS + Docker + Caddy, manual Node hosting, environment variables, HTTPS, and the boundary between a live site and a real-time CMS
+- added optional Netlify deployment: `@sveltejs/adapter-netlify`, `DEPLOY_TARGET=netlify` adapter switch, `build:netlify` script, and `netlify.toml` with function `included_files`
+- verified the Netlify function locally with Node (home, admin, character detail, raw API all returned 200); `netlify dev` itself cannot run on Termux because its cached Deno binary is not Android-compatible
 - initialized a local Git repository and committed the verified project state (`7c07206`); no remote has been configured
 
 ## Verification log
@@ -176,6 +178,14 @@ npm run test:auth
   9 checks passed — login redirect, login page, wrong password, session cookie,
   protected admin page, authenticated dry-run, unauthenticated denial, logout,
   post-logout redirect
+
+npm run build:netlify
+  passed — Netlify function and publish directory generated
+
+Netlify function direct test
+  /, /admin, /admin/login, /characters/3001, /story/avg-1, /api/raw/Hero: 200
+  /not-a-route: 404
+  POST /admin?/inspect: 200
 
 production smoke test
   /, characters, skills, equipment, items, source items, enemies, buffs,

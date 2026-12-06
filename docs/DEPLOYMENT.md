@@ -19,19 +19,100 @@ required for the current read-only wiki.
 
 | Variable | Required | Purpose |
 |---|---|---|
-| `ORIGIN` | Production: yes | Public URL, e.g. `https://wiki.example.com`. Keeps SvelteKit CSRF/origin checks correct. |
-| `BODY_SIZE_LIMIT` | For JSON/ZIP dry-runs | `8M` covers the admin dry-run limits. adapter-node defaults to 512K. |
-| `PORT` | Usually platform-provided | Node listen port. |
-| `HOST` | Usually `0.0.0.0` | Listen address inside a container/VPS. |
+| `ORIGIN` | adapter-node production: yes; Netlify: no | Public URL, e.g. `https://wiki.example.com`. Keeps SvelteKit CSRF/origin checks correct. |
+| `BODY_SIZE_LIMIT` | adapter-node, for JSON/ZIP dry-runs | `8M` covers the admin dry-run limits. adapter-node defaults to 512K. Netlify uses its own function payload limit. |
+| `PORT` | adapter-node only | Node listen port. |
+| `HOST` | adapter-node only | Listen address inside a container/VPS. |
 | `ADMIN_PASSWORD_HASH` | Recommended in public | Enables admin authentication. See `docs/ADMIN_AUTH.md`. |
 | `ADMIN_SESSION_SECRET` | Recommended in public | At least 32 random bytes; signs admin sessions. |
-| `ADDRESS_HEADER` | Behind a proxy | Set to `X-Forwarded-For` so login throttling sees the real client IP. |
-| `XFF_DEPTH` | Behind one proxy | Set to `1` when using `ADDRESS_HEADER`. |
+| `ADDRESS_HEADER` | adapter-node behind a proxy | Set to `X-Forwarded-For` so login throttling sees the real client IP. |
+| `XFF_DEPTH` | adapter-node behind one proxy | Set to `1` when using `ADDRESS_HEADER`. |
 | `DATA_DIR` | Optional | Alternative path to the normalized JSON directory. |
+| `NODE_VERSION` | Netlify/Render | Pin the runtime, e.g. `24`. |
 
 Do not commit real `.env` values.
 
-## Option A — Render / Railway / Fly.io (easiest)
+## Option A — Netlify (recommended free option, no card expected)
+
+Netlify supports this project with `@sveltejs/adapter-netlify` and provides a
+free `*.netlify.app` subdomain. A custom domain is optional.
+
+The repository already contains:
+
+- `netlify.toml` with:
+  ```toml
+  [build]
+    command = "npm run data:build && npm run build:netlify"
+    publish = "build"
+
+  [functions]
+    included_files = ["data/normalized/**", "data/source/game-tables/**"]
+  ```
+- a `build:netlify` script that sets `DEPLOY_TARGET=netlify` for the build
+- adapter selection in `vite.config.ts`: Netlify only when
+  `DEPLOY_TARGET=netlify`, otherwise adapter-node
+
+`included_files` is required: the SvelteKit function reads normalized JSON and
+raw source tables at runtime.
+
+### Deploy from GitHub (easiest)
+
+1. Push the project to GitHub.
+2. Sign in to Netlify with GitHub.
+3. **Add new site → Import an existing project → GitHub**.
+4. Pick the repository. Netlify should read `netlify.toml`; confirm:
+   - Build command: `npm run data:build && npm run build:netlify`
+   - Publish directory: `build`
+5. Set environment variables (Site configuration → Environment variables):
+   ```env
+   NODE_VERSION=24
+   ADMIN_PASSWORD_HASH=<generated hash>
+   ADMIN_SESSION_SECRET=<random secret>
+   ```
+6. Deploy. Open the `*.netlify.app` URL.
+
+Generate the admin values locally:
+
+```bash
+ADMIN_PASSWORD='your long password' npm run admin:hash
+node -e "console.log(require('crypto').randomBytes(32).toString('base64url'))"
+```
+
+No `ORIGIN` is needed for Netlify deployments: the request URL is the public
+URL, so SvelteKit's origin check matches. Set it only if you later put the site
+behind a proxy that rewrites the origin.
+
+### Deploy from Termux with the Netlify CLI
+
+```bash
+npm run data:build
+npm run build:netlify
+npx netlify-cli@latest login
+npx netlify-cli@latest link
+npx netlify-cli@latest deploy --prod --dir build
+```
+
+`netlify login` opens a browser for authorization. The CLI may require Deno for
+local edge-function emulation, which does not run on Termux; that affects
+`netlify dev` locally, not the deployed site. The generated Netlify function can
+be tested directly with Node from the project root:
+
+```bash
+node --input-type=module -e "
+import fn from './.netlify/v1/functions/sveltekit-render.mjs';
+const res = await fn(new Request('http://localhost/'), { ip: '127.0.0.1' });
+console.log(res.status, (await res.text()).length);
+"
+```
+
+Netlify's free tier has monthly build/bandwidth limits and serverless function
+invocations. Confirm current limits and whether a card is requested on the
+sign-up page; the free plan has historically not required one.
+
+## Option B — Render / Railway / Fly.io
+
+Render is a good managed Node host, but it may ask for card verification. Use
+this option only if Netlify is unavailable.
 
 Use a Node or Docker service, not a static site.
 
@@ -73,15 +154,6 @@ Render's free web service sleeps after inactivity, so the first visit after a
 pause can take several seconds. Paid plans stay warm. A custom domain is
 optional; the free `onrender.com` subdomain is enough.
 
-Generate admin values locally:
-
-```bash
-ADMIN_PASSWORD='your long password' npm run admin:hash
-node -e "console.log(require('crypto').randomBytes(32).toString('base64url'))"
-```
-
-The second command prints `ADMIN_SESSION_SECRET`.
-
 ### General platform steps
 
 1. Push the project to a Git repository.
@@ -106,10 +178,10 @@ Notes:
 - `npm run data:build` is required when deploying from Git because
   `data/normalized/` is ignored. `data/source/` and `data/secondary/` are
   committed inputs.
-- Vercel/Netlify are not drop-in targets for `adapter-node`; switching to them
-  requires changing the adapter and deployment model.
+- Vercel/Netlify are not drop-in targets for `adapter-node`; this project uses
+  the Netlify adapter explicitly for Option A.
 
-## Option B — VPS + Docker + Caddy (full control)
+## Option C — VPS + Docker + Caddy (full control)
 
 Recommended when you want your own domain, HTTPS, and no platform sleep.
 
@@ -200,7 +272,7 @@ Update after changing data or code:
 docker compose up -d --build
 ```
 
-## Option C — Manual Node process (VPS without Docker)
+## Option D — Manual Node process (VPS without Docker)
 
 ```bash
 npm ci

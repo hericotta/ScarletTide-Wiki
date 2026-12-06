@@ -9,3 +9,6 @@ data/imports
 !.env.example
 .DS_Store
 *.log
+
+# Local Netlify folder
+.netlify
