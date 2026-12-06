@@ -36,6 +36,25 @@ const SOURCE_NAME_KEY = {
 
 const TABLES_WITHOUT_LOCALIZED_NAME = new Set(['ItemCompose', 'EquipMaterial', 'SubCardMaterial']);
 
+const VI_CORRECTIONS = [
+  { from: 'Lưu Phong', to: 'Liufeng', reason: 'Canonical hero identifier Liufeng (Hero.DataName).' },
+  { from: 'Yongzhou', to: 'Oday', reason: 'Canonical hero identifier Oday (Hero.DataName).' }
+];
+const viCorrectionCounts = new Map();
+
+function correctVi(value) {
+  if (value === null || value === undefined) return value;
+  let text = String(value);
+  for (const correction of VI_CORRECTIONS) {
+    if (!text.includes(correction.from)) continue;
+    const occurrences = text.split(correction.from).length - 1;
+    text = text.split(correction.from).join(correction.to);
+    const label = `${correction.from} → ${correction.to}`;
+    viCorrectionCounts.set(label, (viCorrectionCounts.get(label) ?? 0) + occurrences);
+  }
+  return text;
+}
+
 function fail(message) {
   console.error(`\nBUILD FAILED: ${message}\n`);
   process.exit(1);
@@ -386,6 +405,7 @@ function main() {
       viSourceByKey.set(key, 'reuse-crowdin');
     }
   }
+  for (const [key, value] of viMap) viMap.set(key, correctVi(value));
 
   const secondaryViByItem = new Map();
   for (const row of secondaryViRows) {
@@ -439,6 +459,8 @@ function main() {
   const heroStarRows = tableData.HeroStar || [];
   const heroLevelRows = tableData.HeroLevel || [];
   const heroTalentRows = tableData.HeroTalentNode || [];
+  const heroTalentLevelRows = tableData.HeroTalentLevel || [];
+  const heroBreakRows = tableData.HeroBreak || [];
   const skillRows = tableData.Skill || [];
   const equipRows = tableData.Equip || [];
   const equipSuitRows = tableData.EquipSuit || [];
@@ -446,7 +468,14 @@ function main() {
   const monsterRows = tableData.Monster || [];
   const monsterLevelRows = tableData.MonsterLevel || [];
   const monsterSkillRows = tableData.MonsterSkill || [];
+  const monsterGrowthRows = tableData.MonsterGrowth || [];
+  const unitRows = tableData.Unit || [];
   const subCardRows = tableData.SubCard || [];
+  const subCardLevelRows = tableData.SubCardLevel || [];
+  const subCardBreakRows = tableData.SubCardBreak || [];
+  const subCardTalentRows = tableData.SubCardTalent || [];
+  const subCardTalentLevelRows = tableData.SubCardTalentLevel || [];
+  const subCardTalentPoolRows = tableData.SubCardTalentPool || [];
   const buffRows = tableData.Buff || [];
   const dropRows = tableData.Drop || [];
   const dropPoolRows = tableData.DropPool || [];
@@ -488,6 +517,117 @@ function main() {
   for (const skill of skillRows) {
     if (skill.DataName && !skillByDataName.has(skill.DataName)) skillByDataName.set(skill.DataName, skill);
   }
+  const skillById = new Map(skillRows.map((skill) => [skill.ID, skill]));
+
+  const talentLevelsByGroup = new Map();
+  for (const row of heroTalentLevelRows) {
+    if (!talentLevelsByGroup.has(row.LevelGroup)) talentLevelsByGroup.set(row.LevelGroup, []);
+    talentLevelsByGroup.get(row.LevelGroup).push(row);
+  }
+  for (const rows of talentLevelsByGroup.values()) rows.sort((a, b) => a.Level - b.Level);
+
+  const subCardLevelsByCard = new Map();
+  for (const row of subCardLevelRows) {
+    if (!subCardLevelsByCard.has(row.SubCardID)) subCardLevelsByCard.set(row.SubCardID, []);
+    subCardLevelsByCard.get(row.SubCardID).push(row);
+  }
+  for (const rows of subCardLevelsByCard.values()) rows.sort((a, b) => a.Level - b.Level);
+
+  const subCardBreaksByCard = new Map();
+  for (const row of subCardBreakRows) {
+    if (!subCardBreaksByCard.has(row.SubCardID)) subCardBreaksByCard.set(row.SubCardID, []);
+    subCardBreaksByCard.get(row.SubCardID).push(row);
+  }
+  for (const rows of subCardBreaksByCard.values()) rows.sort((a, b) => a.BreakLevel - b.BreakLevel);
+
+  const subCardTalentPoolById = new Map(subCardTalentPoolRows.map((row) => [row.ID, row]));
+  const subCardTalentById = new Map(subCardTalentRows.map((row) => [row.ID, row]));
+  const subCardTalentLevelsByTalent = new Map();
+  for (const row of subCardTalentLevelRows) {
+    if (!subCardTalentLevelsByTalent.has(row.SubCardTalentID)) subCardTalentLevelsByTalent.set(row.SubCardTalentID, []);
+    subCardTalentLevelsByTalent.get(row.SubCardTalentID).push(row);
+  }
+  for (const rows of subCardTalentLevelsByTalent.values()) rows.sort((a, b) => a.Level - b.Level);
+
+  console.log('Building Tide Scars (SubCard)...');
+  const tideScars = subCardRows.map((card) => {
+    const levels = subCardLevelsByCard.get(card.ID) || [];
+    const breaks = (subCardBreaksByCard.get(card.ID) || []).map((row) => ({
+      ...row,
+      starDesValue: localized(row.StarDes, zhMap, viMap, enMap)
+    }));
+    const poolIds = Array.isArray(card.UnlockTalentPools) ? card.UnlockTalentPools : [];
+    const talents = [];
+    const seenTalentIds = new Set();
+    for (const poolId of poolIds) {
+      const pool = subCardTalentPoolById.get(poolId);
+      const entries = Array.isArray(pool?.TalentPools) ? pool.TalentPools : [];
+      for (const entry of entries) {
+        const talent = subCardTalentById.get(entry.ID);
+        if (!talent || seenTalentIds.has(talent.ID)) continue;
+        seenTalentIds.add(talent.ID);
+        talents.push({
+          id: talent.ID,
+          poolId,
+          weight: entry.Weight ?? null,
+          icon: talent.Icon || null,
+          type: talent.Type ?? null,
+          name: localized(talent.Name, zhMap, viMap, enMap),
+          description: localized(talent.Des, zhMap, viMap, enMap),
+          comment: talent.Comment || null,
+          levels: (subCardTalentLevelsByTalent.get(talent.ID) || []).map((level) => ({
+            level: level.Level,
+            attrs: level.AttrList || [],
+            deduct: level.DeductList || [],
+            id: level.ID
+          })),
+          raw: talent
+        });
+      }
+    }
+    const hero = heroById.get(card.HeroID) || null;
+    const equipDesc = (Array.isArray(card.EquipDesc) ? card.EquipDesc : []).map((key, index) => ({
+      tier: index,
+      value: localized(key, zhMap, viMap, enMap)
+    }));
+    return {
+      kind: 'tide-scar',
+      id: card.ID,
+      path: entityPath('tide-scars', card.ID),
+      slug: `tide-scar-${card.ID}`,
+      name: localized(card.Name, zhMap, viMap, enMap),
+      description: localized(card.Description, zhMap, viMap, enMap),
+      baseinfo: localized(card.Baseinfo, zhMap, viMap, enMap),
+      story: localized(card.Cexprience, zhMap, viMap, enMap),
+      dataName: card.DataName || null,
+      rareLevel: card.RareLevel ?? null,
+      heroId: card.HeroID ?? null,
+      hero: hero
+        ? { id: hero.ID, path: entityPath('characters', hero.ID), name: heroName.get(hero.ID) }
+        : null,
+      equipDesc,
+      equipBuff: card.EquipBuff || [],
+      unlockTalentPools: poolIds,
+      talents,
+      levels,
+      levelRange: levels.length ? { min: levels[0].Level, max: levels[levels.length - 1].Level } : null,
+      breaks,
+      breakRange: breaks.length ? { min: breaks[0].BreakLevel, max: breaks[breaks.length - 1].BreakLevel } : null,
+      counts: {
+        levels: levels.length,
+        breaks: breaks.length,
+        talents: talents.length,
+        equipDescTiers: equipDesc.length
+      },
+      provenance: {
+        sourceFile: 'ScarletTide-ZeroEra-GameTables.zip',
+        sourceTable: 'SubCard',
+        originalId: card.ID
+      },
+      raw: card
+    };
+  });
+  const tideScarById = new Map(tideScars.map((card) => [card.id, card]));
 
   const sourceItems = [];
   const sourceItemsById = new Map();
@@ -538,13 +678,13 @@ function main() {
     const secondaryVi = secondaryViByItem.get(`${id}|${row.type}`) || null;
     const secondaryEn = secondaryEnByItem.get(`${id}|${row.type}`) || null;
     const crowdinName = viNames.length === 1 ? viNames[0] : null;
-    const directSecondaryName = String(secondaryVi?.name_vi ?? '').trim();
+    const directSecondaryName = correctVi(String(secondaryVi?.name_vi ?? '').trim());
     const nameVi = crowdinName || (directSecondaryName && directSecondaryName !== row.name ? directSecondaryName : null);
     const nameViSource = crowdinName ? 'crowdin' : nameVi ? 'secondary' : null;
     const secondaryNameEn = String(secondaryEn?.name_en ?? '').trim();
     const nameEn = secondaryNameEn && secondaryNameEn !== row.name ? secondaryNameEn : null;
     const crowdinDescription = pickTextTranslation(row.description, crowdinViText.byText);
-    const secondaryDescription = String(secondaryVi?.description_vi ?? '').trim();
+    const secondaryDescription = correctVi(String(secondaryVi?.description_vi ?? '').trim());
     const descriptionVi = crowdinDescription
       || (secondaryDescription && secondaryDescription !== row.description ? secondaryDescription : null)
       || pickTextTranslation(row.description, secondaryViText.byText);
@@ -607,36 +747,125 @@ function main() {
     const story = localized(hero.Cstory, zhMap, viMap, enMap);
     const baseinfo = localized(hero.Baseinfo, zhMap, viMap, enMap);
     const cv = localized(hero.CV, zhMap, viMap, enMap);
-    const stars = heroStarRows.filter((row) => row.HeroID === hero.ID);
-    const skillUnlocks = [];
+    const stars = heroStarRows
+      .filter((row) => row.HeroID === hero.ID)
+      .sort((a, b) => a.StarLevel - b.StarLevel);
+    const skillEntries = [];
     for (const star of stars) {
       for (const field of ['SkillID1', 'SkillID2', 'SkillID3']) {
         const dataName = star[field];
         const skill = dataName ? skillByDataName.get(dataName) : null;
-        if (skill) {
-          skillUnlocks.push({
-            star: star.StarLevel,
-            skillId: skill.ID,
-            skillPath: entityPath('skills', skill.ID),
-            dataName,
-            name: localized(skill.Name, zhMap, viMap, enMap)
-          });
-        }
-      }
+        if (!skill) continue;
+        const ultimateMatch = String(dataName).match(/_Ultimate(?:_(\d+))?$/);
+        const category = /_Attack_1$/.test(dataName)
+          ? 'normal'
+          : /_Attack_2$/.test(dataName)
+            ? 'skill'
+            : ultimateMatch
+              ? ultimateMatch[1]
+                ? 'resonance'
+                : 'ultimate'
+              : 'other';
+        skillEntries.push({
+          star: star.StarLevel,
+          category,
+          resonanceLevel: ultimateMatch ? Number(ultimateMatch[1] ?? 0) : null,
+          skillId: skill.ID,
+          skillPath: entityPath('skills', skill.ID),
+          dataName,
+          name: localized(skill.Name, zhMap, viMap, enMap)
+        });
     }
-    const uniqueSkills = new Map(skillUnlocks.map((item) => [item.skillId, item]));
+    }
+    const uniqueSkills = new Map(skillEntries.map((item) => [item.skillId, item]));
     const levels = heroLevelRows.filter((row) => row.HeroID === hero.ID).sort((a, b) => a.Level - b.Level);
-    const subcards = subCardRows
+    const breaks = heroBreakRows
       .filter((row) => row.HeroID === hero.ID)
+      .sort((a, b) => a.BreakLevel - b.BreakLevel)
       .map((row) => ({
-        id: row.ID,
-        name: localized(row.Name, zhMap, viMap, enMap),
-        rareLevel: row.RareLevel,
+        ...row,
+        dialog: localized(row.Dialog, zhMap, viMap, enMap)
+      }));
+    const subcards = tideScars
+      .filter((card) => card.heroId === hero.ID)
+      .map((card) => ({
+        id: card.id,
+        path: card.path,
+        name: card.name,
+        rareLevel: card.rareLevel,
+        levelRange: card.levelRange,
+        counts: card.counts,
         sourceTable: 'SubCard'
       }));
     const topics = crewTopicRows
       .filter((row) => Array.isArray(row.Heroes) && row.Heroes.includes(hero.ID))
       .map((row) => ({ id: row.ID, title: localized(row.Title, zhMap, viMap, enMap) }));
+
+    function scalingForSlot(slot) {
+      const node = heroTalentRows.find((row) => row.HeroID === hero.ID && row.SkillSlot === slot && row.NodeType === 1);
+      const scaling = node
+        ? (talentLevelsByGroup.get(node.LevelGroup) || []).map((row) => ({
+            level: row.Level,
+            skillRateMil: row.SkillRateMil ?? null,
+            skillRate2Mil: row.SkillRate2Mil ?? null
+          }))
+        : [];
+      return {
+        node: node ? { id: node.ID, levelGroup: node.LevelGroup, maxLevel: node.MaxLevel } : null,
+        levels: scaling
+      };
+    }
+
+    for (const entry of uniqueSkills.values()) {
+      const slot = entry.category === 'normal' ? 1 : entry.category === 'skill' ? 2 : entry.category === 'ultimate' || entry.category === 'resonance' ? 3 : null;
+      entry.scaling = slot ? scalingForSlot(slot) : { node: null, levels: [] };
+    }
+
+    const byCategory = (category) => [...uniqueSkills.values()].filter((entry) => entry.category === category);
+    const resonance = stars
+      .filter((star) => star.StarLevel >= 1 && star.StarLevel <= 5)
+      .map((star) => {
+        const dataName = star.SkillID3;
+        const skill = dataName ? skillByDataName.get(dataName) : null;
+        return {
+          level: star.StarLevel,
+          starId: star.ID,
+          dataName: dataName || null,
+          skillId: skill?.ID ?? null,
+          path: skill ? entityPath('skills', skill.ID) : null,
+          name: skill ? localized(skill.Name, zhMap, viMap, enMap) : null,
+          description: skill ? localized(skill.Description, zhMap, viMap, enMap) : null,
+          deductList: star.DeductList || [],
+          scaling: skill ? scalingForSlot(3) : { node: null, levels: [] }
+        };
+      });
+    const baseUltimate = byCategory('ultimate')[0] ?? null;
+    const skillGroups = {
+      normal: byCategory('normal')[0] ?? null,
+      skill: byCategory('skill')[0] ?? null,
+      ultimate: baseUltimate,
+      resonance
+    };
+    const talentNodes = heroTalentRows
+      .filter((row) => row.HeroID === hero.ID)
+      .map((row) => ({
+        ...row,
+        name: localized(row.Name, zhMap, viMap, enMap),
+        description: localized(row.Des, zhMap, viMap, enMap),
+        levels: (talentLevelsByGroup.get(row.LevelGroup) || []).map((level) => ({
+          level: level.Level,
+          skillRateMil: level.SkillRateMil ?? null,
+          skillRate2Mil: level.SkillRate2Mil ?? null
+        }))
+      }));
+    const voices = voiceRows
+      .filter((row) => row.HeroID === hero.ID)
+      .map((row) => ({
+        ...row,
+        name: localized(row.VoiceName, zhMap, viMap, enMap),
+        description: localized(row.VoiceDes, zhMap, viMap, enMap)
+      }));
+
     const card = {
       kind: 'character',
       id: hero.ID,
@@ -651,20 +880,24 @@ function main() {
       rareLevel: hero.RareLevel ?? null,
       power: hero.Power ?? null,
       unitId: hero.UnitID ?? null,
-      skillUnlocks,
+      skillUnlocks: skillEntries,
       skills: [...uniqueSkills.values()],
+      skillGroups,
       subcards,
       topics,
       levels,
       levelRange: levels.length ? { min: levels[0].Level, max: levels[levels.length - 1].Level } : null,
-      talents: heroTalentRows.filter((row) => row.HeroID === hero.ID),
-      voices: voiceRows.filter((row) => row.HeroID === hero.ID),
+      breaks,
+      breakRange: breaks.length ? { min: breaks[0].BreakLevel, max: breaks[breaks.length - 1].BreakLevel } : null,
+      talents: talentNodes,
+      voices,
       counts: {
         skills: uniqueSkills.size,
         subcards: subcards.length,
         levels: levels.length,
-        voices: voiceRows.filter((row) => row.HeroID === hero.ID).length,
-        talents: heroTalentRows.filter((row) => row.HeroID === hero.ID).length
+        voices: voices.length,
+        talents: talentNodes.length,
+        resonance: resonance.length
       },
       provenance: { sourceFile: 'ScarletTide-ZeroEra-GameTables.zip', sourceTable: 'Hero', originalId: hero.ID },
       raw: hero
@@ -751,6 +984,7 @@ function main() {
     }
   }
   const dropById = new Map(dropRows.map((row) => [row.ID, row]));
+  const unitById = new Map(unitRows.map((row) => [row.ID, row]));
   const enemies = monsterRows.map((monster) => {
     const levels = monsterLevelRows.filter((row) => row.MonsterID === monster.ID).sort((a, b) => a.Level - b.Level);
     const skillIds = Array.isArray(monster.Skills) ? monster.Skills : [];
@@ -766,6 +1000,40 @@ function main() {
           }
         : { id, name: { zh: null, vi: null, en: null, key: null }, description: null, icon: null, raw: null };
     });
+    const unit = unitById.get(monster.UnitID) || null;
+    const combatSkillIds = [unit?.AttackSkill, unit?.Skill1, unit?.Skill2].filter((id) => id !== undefined && id !== null);
+    const combatSkills = combatSkillIds.map((id) => {
+      const row = skillById.get(id);
+      return row
+        ? {
+            id: row.ID,
+            resolved: true,
+            path: entityPath('skills', row.ID),
+            dataName: row.DataName || null,
+            cd: row.CD ?? null,
+            initCd: row.InitCD ?? null,
+            type: row.Type || null,
+            name: localized(row.Name, zhMap, viMap, enMap),
+            description: localized(row.Description, zhMap, viMap, enMap),
+            comment: row.Comment || null
+          }
+        : { id, resolved: false, path: null, dataName: null, cd: null, initCd: null, type: null, name: null, description: null, comment: null };
+    });
+    const growthRows = monsterGrowthRows
+      .filter((row) => row.CurveID === monster.GrowthCurve)
+      .sort((a, b) => a.Level - b.Level);
+    const growth = growthRows.map((row) => ({
+      level: row.Level,
+      hp: row.AttrTypeHp ?? null,
+      att: row.AttrTypeAtt ?? null,
+      def: row.AttrTypeDef ?? null,
+      criMil: row.AttrTypeCriMil ?? null,
+      criDmgMil: row.AttrTypeCriDmgMil ?? null,
+      criResMil: row.AttrTypeCriResMil ?? null,
+      blockMil: row.AttrTypeBlockMil ?? null,
+      hitMil: row.AttrTypeHitMil ?? null,
+      evaMil: row.AttrTypeEvaMil ?? null
+    }));
     const stages = stagesByMonster.get(String(monster.ID)) || [];
     const relatedDrops = [...new Set(stages.map((stage) => stage.DropID).filter((id) => dropById.has(id)))];
     return {
@@ -778,6 +1046,24 @@ function main() {
       rating: monster.Rating ?? null,
       career: monster.Career ?? null,
       unitId: monster.UnitID ?? null,
+      unit: unit
+        ? {
+            id: unit.ID,
+            dataName: unit.DataName || null,
+            comment: unit.Comment || null,
+            battleRole: unit.BattleRole ?? null,
+            damageType: unit.DamageType ?? null,
+            occupation: unit.Occupation ?? null,
+            position: unit.Position ?? null,
+            searchRadius: unit.SearchRadius ?? null,
+            moveSpeed: unit.MoveSpeed ?? null,
+            physResist: unit.PhysResist ?? null,
+            magicResist: unit.MagicResist ?? null,
+            rank: unit.Rank ?? null,
+            type: unit.Type ?? null,
+            raw: unit
+          }
+        : null,
       growthCurve: monster.GrowthCurve ?? null,
       strongElement: monster.StrongElement ?? null,
       weakElement: monster.WeakElement ?? null,
@@ -786,6 +1072,9 @@ function main() {
       defRate: monster.DefRate ?? null,
       icon: monster.MosterHeadIcon || null,
       skills: monsterSkills,
+      combatSkills,
+      growth,
+      growthRange: growth.length ? { min: growth[0].level, max: growth[growth.length - 1].level } : null,
       levels,
       levelRange: levels.length ? { min: levels[0].Level, max: levels[levels.length - 1].Level } : null,
       stages: stages.map((stage) => ({
@@ -805,6 +1094,8 @@ function main() {
       counts: {
         levels: levels.length,
         skills: monsterSkills.length,
+        combatSkills: combatSkills.length,
+        growthLevels: growth.length,
         stages: stages.length,
         drops: relatedDrops.length
       },
@@ -1280,8 +1571,30 @@ function main() {
       aliases: hero.dataName
     });
   }
-  for (const skill of skills) {
+  for (const tideScar of tideScars) {
     pushDoc({
+      key: `tide-scar:${tideScar.id}`,
+      type: 'tide-scar',
+      path: tideScar.path,
+      title: tideScar.name.zh || `Tide Scar #${tideScar.id}`,
+      titleVi: tideScar.name.vi,
+      titleEn: tideScar.name.en,
+      subtitle: `SubCard · ${tideScar.dataName || tideScar.id}`,
+      text: [
+        tideScar.name.zh,
+        tideScar.name.vi,
+        tideScar.description.zh,
+        tideScar.description.vi,
+        tideScar.story.zh,
+        tideScar.story.vi,
+        tideScar.hero?.name?.zh,
+        tideScar.hero?.name?.vi,
+        tideScar.dataName
+      ].filter(Boolean).join(' · '),
+      aliases: tideScar.dataName
+    });
+  }
+  for (const skill of skills) {    pushDoc({
       key: `skill:${skill.id}`,
       type: 'skill',
       path: skill.path,
@@ -1409,6 +1722,7 @@ function main() {
       tables: tableIndex.length,
       tableRecords: totalRecords,
       characters: characters.length,
+      tideScars: tideScars.length,
       skills: skills.length,
       equipment: equipment.length,
       items: items.length,
@@ -1439,6 +1753,11 @@ function main() {
         reuseCrowdinTexts: crowdinViText.byText.size,
         reuseCrowdinAmbiguousTexts: crowdinViText.ambiguous,
         sourceCounts: viSourceCounts,
+        corrections: {
+          total: [...viCorrectionCounts.values()].reduce((sum, count) => sum + count, 0),
+          byPair: Object.fromEntries(viCorrectionCounts),
+          rules: VI_CORRECTIONS
+        },
         directItemTranslations: secondaryViByItem.size,
         enSourceCounts: Object.fromEntries(
           [...enSourceByKey.values()].reduce((entries, source) => {
@@ -1459,6 +1778,7 @@ function main() {
     ],
     modules: [
       { key: 'characters', label: 'Characters', count: characters.length, href: '/characters' },
+      { key: 'tide-scars', label: 'Tide Scars', count: tideScars.length, href: '/tide-scars' },
       { key: 'skills', label: 'Skills', count: skills.length, href: '/skills' },
       { key: 'equipment', label: 'Weapons / Equipment', count: equipment.length, href: '/equipment' },
       { key: 'items', label: 'Items / Materials', count: items.length + sourceItems.length, href: '/items' },
@@ -1476,6 +1796,7 @@ function main() {
   sizes['meta.json'] = writeJson('meta.json', meta);
   sizes['tables-index.json'] = writeJson('tables-index.json', tableIndex);
   sizes['characters.json'] = writeJson('characters.json', characters);
+  sizes['tide-scars.json'] = writeJson('tide-scars.json', tideScars);
   sizes['skills.json'] = writeJson('skills.json', skills);
   sizes['equipment.json'] = writeJson('equipment.json', equipment);
   sizes['items.json'] = writeJson('items.json', items);
@@ -1491,6 +1812,11 @@ function main() {
     stats: meta.localization,
     vi: Object.fromEntries(viMap),
     viSources: Object.fromEntries(viSourceByKey),
+    corrections: {
+      total: [...viCorrectionCounts.values()].reduce((sum, count) => sum + count, 0),
+      byPair: Object.fromEntries(viCorrectionCounts),
+      rules: VI_CORRECTIONS
+    },
     secondary: {
       viRows: secondaryViRows.length,
       enRows: secondaryEnRows.length,

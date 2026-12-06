@@ -58,7 +58,8 @@ Deployment options (Netlify free subdomain, Render/Railway/Fly.io, VPS + Docker 
 | Route | Purpose |
 |---|---|
 | `/` | Dashboard, source status, module summary, featured characters, story |
-| `/characters`, `/characters/[id]` | Characters, stars, levels, skills, subcards, voices |
+| `/characters`, `/characters/[id]` | Characters, stars, levels, skills, resonance, subcards, voices |
+| `/tide-scars`, `/tide-scars/[id]` | Tide Scar cards, levels, breakthroughs, talents, tiered effects, story |
 | `/skills`, `/skills/[id]` | Skills, descriptions, cooldowns, owners |
 | `/equipment`, `/equipment/[id]` | Equipment, suits, main attribute references |
 | `/items`, `/items/[slug]` | Item catalog and source-item table browser |
@@ -87,6 +88,10 @@ Locales: Vietnamese (`vi`, default), Simplified Chinese (`zh`), English (`en`). 
 - Search index text is lowercased once and cached; raw-table filtering caches per-row haystacks.
 - `/api/raw/[table]` returns an ETag and supports `If-None-Match` / `304`, with a one-day cache and stale-while-revalidate.
 - Raw-table file paths are resolved and checked against the source-table directory boundary.
+- Character pages group skills into Normal Attack, Skill, Ultimate, and Resonance (1–5), with level sliders for character levels and skill scaling where `HeroTalentLevel` data exists.
+- Tide Scar pages expose level, breakthrough, talent, and tiered-effect sliders from `SubCard*` tables.
+- Enemy pages show Unit combat stats, resolved combat skills, and a MonsterGrowth stat slider.
+- Vietnamese name corrections (`Lưu Phong → Liufeng`, `Yongzhou → Oday`) are applied deterministically during normalization and recorded in `localization.json`; source files are not modified.
 
 ## Data model
 
@@ -111,7 +116,8 @@ Normalized files:
 |---|---|
 | `meta.json` | generation metadata, source verification, counts, localization stats, warnings |
 | `tables-index.json` | 156 table inventory with fields, counts, hashes |
-| `characters.json` | 22 character dossiers |
+| `characters.json` | 22 character dossiers with grouped skills, resonance variants, level/break tables, voices, and linked Tide Scars |
+| `tide-scars.json` | 20 Tide Scar cards (SubCard) with levels, breakthroughs, talents, tiered effects, story, and linked characters |
 | `skills.json` | 278 skills |
 | `equipment.json` | 54 equipment records |
 | `items.json` | 382 item-catalog records |
@@ -122,17 +128,17 @@ Normalized files:
 | `recipes.json` | 42 recipes + 30 ItemCompose records |
 | `stages.json` | 108 stages |
 | `story.json` | 1,214 story/lore records |
-| `search-index.json` | 2,553 search documents |
+| `search-index.json` | 2,573 search documents |
 | `localization.json` | resolved VI map, translation-source map, stats |
 
 Latest verified counts:
 
 - 156 tables / 14,286 source records
-- 22 characters, 278 skills, 54 equipment
+- 22 characters, 20 Tide Scars, 278 skills, 54 equipment
 - 382 item catalog records, 296 source item records
 - 59 enemies, 8 buffs, 168 drops
 - 72 recipes, 108 stages, 1,214 story records
-- 2,553 search documents
+- 2,573 search documents
 
 ## Localization policy
 
@@ -152,6 +158,7 @@ Latest coverage:
 - 669 secondary-source keys
 - 203 exact-text reuse keys
 - 382 item names and 356 item descriptions have secondary VI translations
+- 12 VI name occurrences corrected (`Lưu Phong → Liufeng`, `Yongzhou → Oday`) without modifying source files
 - 1,154 story records still have no Vietnamese text in any supplied source and remain Chinese with a fallback marker
 
 Translation provenance is exposed in `LocalizedText` tooltips, detail-page provenance panels, `localization.json`, and `/admin`.
@@ -175,11 +182,13 @@ Implemented:
 - in-memory ZIP dry-run analysis with strict limits: 4 MB archive, 1 MB per JSON entry, 8 MB total uncompressed, 256 entries
 - ZIP path-traversal rejection, duplicate-entry detection, oversized-entry reporting, ignored metadata detection, and per-entry JSON analysis
 - no archive member or uploaded file is written to disk
+- read-only Crowdin translation preview when `CROWDIN_PROJECT_ID` and `CROWDIN_API_TOKEN` are configured: fetches VI translations through the API and diffs them against the current localization without writing
 
 Not implemented:
 
 - authorization roles or multiple admin identities
 - persistent sessions or server-side session revocation
+- applying Crowdin translations to the site (requires authenticated staging/commit)
 - import commit or staging persistence
 - translation editing/approval
 - persistent change log
@@ -200,7 +209,7 @@ The UI states these limitations explicitly. Do not deploy the admin route public
 - No formal JSON Schemas exist for all 156 tables; the validator checks the normalized read model and inventory, not every source field.
 - Admin sessions are stateless: a copied cookie stays valid until expiry, and logout cannot revoke it server-side.
 - Admin login throttling is in-memory, resets on restart, and is not shared between server processes.
-- A local Git repository is initialized, but no remote has been configured and nothing has been pushed.
+- A local Git repository has an `origin` remote configured, but nothing has been pushed.
 
 ## Verification
 
@@ -208,12 +217,12 @@ Latest local checks:
 
 | Command | Result |
 |---|---|
-| `npm run data:build` | passed; 15 files, 9.60 MB |
+| `npm run data:build` | passed; 16 files, 13.48 MB |
 | `npm run data:validate` | passed; 2 warnings |
 | `npm run check` | 0 errors, 0 warnings |
-| `npm test` | 28 tests passed |
+| `npm test` | 32 tests passed |
 | `npm run build` | passed |
-| `npm run test:e2e` | 31 HTTP checks passed against the built adapter-node server |
+| `npm run test:e2e` | 34 HTTP checks passed against the built adapter-node server |
 | `npm run test:auth` | 9 auth checks passed: redirect, login, wrong password, session, dry-run access, denial, logout |
 | `npm run build:netlify` | passed; Netlify function generated |
 | Netlify function direct test | home, admin, login, character, story, raw API, 404, and JSON dry-run POST behaved correctly |

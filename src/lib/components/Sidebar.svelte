@@ -25,6 +25,7 @@
   const explore = [
     { key: 'nav.home', href: '/', icon: 'home' },
     { key: 'nav.characters', href: '/characters', icon: 'users' },
+    { key: 'nav.tideScars', href: '/tide-scars', icon: 'layers' },
     { key: 'nav.skills', href: '/skills', icon: 'sparkles' },
     { key: 'nav.equipment', href: '/equipment', icon: 'sword' },
     { key: 'nav.items', href: '/items', icon: 'package' },

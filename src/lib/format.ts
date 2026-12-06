@@ -114,6 +114,8 @@ export function typeTone(type: string): string {
   switch (type) {
     case 'character':
       return 'chip-ember';
+    case 'tide-scar':
+      return 'chip-gold';
     case 'skill':
       return 'chip-gold';
     case 'equipment':
@@ -139,6 +141,7 @@ export function typeTone(type: string): string {
 export function typeLabel(locale: Locale, type: string): string {
   const labels: Record<string, Record<Locale, string>> = {
     character: { vi: 'Nhân vật', en: 'Character', zh: '角色' },
+    'tide-scar': { vi: 'Vết Triều', en: 'Tide Scar', zh: '汐痕' },
     skill: { vi: 'Kỹ năng', en: 'Skill', zh: '技能' },
     equipment: { vi: 'Trang bị', en: 'Equipment', zh: '装备' },
     item: { vi: 'Vật phẩm', en: 'Item', zh: '物品' },

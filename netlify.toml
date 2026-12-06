@@ -6,4 +6,4 @@
   NODE_VERSION = "22"
 
 [functions]
-  included_files = ["data/normalized/**", "data/source/game-tables/**"]
+  included_files = ["data/normalized/**", "data/source/game-tables/**", "data/source/StringCn_zh-Hans.textmap.json"]

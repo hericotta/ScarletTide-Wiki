@@ -8,5 +8,17 @@ export const variables = defineEnvVars({
   ADMIN_SESSION_SECRET: {
     schema: (value) => value || undefined,
     description: 'at least 32 bytes of random data for signing admin sessions'
+  },
+  CROWDIN_PROJECT_ID: {
+    schema: (value) => value || undefined,
+    description: 'Crowdin project ID for the read-only translation preview'
+  },
+  CROWDIN_API_TOKEN: {
+    schema: (value) => value || undefined,
+    description: 'Crowdin personal API token with project.translation read access'
+  },
+  CROWDIN_LANGUAGE_ID: {
+    schema: (value) => value || 'vi',
+    description: 'Crowdin target language ID (default vi)'
   }
 });

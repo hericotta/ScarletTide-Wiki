@@ -5,6 +5,8 @@
   import JsonBlock from '#lib/components/JsonBlock.svelte';
   import EmptyState from '#lib/components/EmptyState.svelte';
   import Icon from '#lib/components/Icon.svelte';
+  import RangeControl from '#lib/components/RangeControl.svelte';
+  import StatChips from '#lib/components/StatChips.svelte';
 
   let { data }: { data: any } = $props();
   let locale: Locale = $derived(data.locale);
@@ -12,6 +14,9 @@
   let name = $derived(displayName(enemy, locale));
   let description = $derived(display(enemy.description, locale));
   let maxLevel = $derived(enemy.levels.length ? enemy.levels[enemy.levels.length - 1] : null);
+  let maxGrowth = $derived(Math.max(1, enemy.growth.length));
+  let growthLevel = $state(1);
+  let selectedGrowth = $derived(enemy.growth.find((row: any) => row.level === growthLevel) ?? enemy.growth[0] ?? null);
 </script>
 
 <svelte:head><title>{name.text ?? `Monster #${enemy.id}`} · {t(locale, 'enemies.title')}</title></svelte:head>
@@ -41,6 +46,63 @@
       <div class="stat"><p class="stat-label">AtkRate</p><p class="stat-value">{formatNumber(enemy.atkRate)}</p></div>
       <div class="stat"><p class="stat-label">DefRate</p><p class="stat-value">{formatNumber(enemy.defRate)}</p></div>
       <div class="stat"><p class="stat-label">Unit ID</p><p class="stat-value">{enemy.unitId ?? '—'}</p></div>
+    </div>
+
+    <div class="mt-5">
+      <h2 class="section-title mb-2">{t(locale, 'enemies.combat')}</h2>
+      <p class="mb-2 text-[11px] leading-5 text-ink-500">{t(locale, 'enemies.combatDesc')}</p>
+      {#if enemy.unit}
+        <div class="rounded-lg border border-ink-700/70 bg-ink-950/40 p-3">
+          <div class="mb-2 flex flex-wrap items-center gap-2 text-[11px]">
+            <span class="chip chip-jade">{t(locale, 'enemies.unit')} #{enemy.unit.id}</span>
+            {#if enemy.unit.dataName}<span class="chip font-mono">{enemy.unit.dataName}</span>{/if}
+            {#if enemy.unit.comment}<span class="text-[10px] text-ink-500">{enemy.unit.comment}</span>{/if}
+          </div>
+          <dl class="grid grid-cols-2 gap-2 text-[11px] sm:grid-cols-4">
+            <div class="stat"><dt class="stat-label">{t(locale, 'enemies.damageType')}</dt><dd class="stat-value text-base">{enemy.unit.damageType ?? '—'}</dd></div>
+            <div class="stat"><dt class="stat-label">{t(locale, 'enemies.occupation')}</dt><dd class="stat-value text-base">{enemy.unit.occupation ?? '—'}</dd></div>
+            <div class="stat"><dt class="stat-label">{t(locale, 'enemies.position')}</dt><dd class="stat-value text-base">{enemy.unit.position ?? '—'}</dd></div>
+            <div class="stat"><dt class="stat-label">{t(locale, 'enemies.rank')}</dt><dd class="stat-value text-base">{enemy.unit.rank ?? '—'}</dd></div>
+            <div class="stat"><dt class="stat-label">{t(locale, 'enemies.searchRadius')}</dt><dd class="stat-value text-base">{formatNumber(enemy.unit.searchRadius)}</dd></div>
+            <div class="stat"><dt class="stat-label">{t(locale, 'enemies.moveSpeed')}</dt><dd class="stat-value text-base">{formatNumber(enemy.unit.moveSpeed)}</dd></div>
+            <div class="stat"><dt class="stat-label">{t(locale, 'enemies.physResist')}</dt><dd class="stat-value text-base">{formatNumber(enemy.unit.physResist)}</dd></div>
+            <div class="stat"><dt class="stat-label">{t(locale, 'enemies.magicResist')}</dt><dd class="stat-value text-base">{formatNumber(enemy.unit.magicResist)}</dd></div>
+          </dl>
+        </div>
+      {:else}
+        <EmptyState icon="skull" title={t(locale, 'enemies.noUnit')} />
+      {/if}
+
+      <div class="mt-3 flex flex-wrap gap-1.5 text-[10px]">
+        <span class="chip chip-ember">{t(locale, 'enemies.strongElement')}: {enemy.strongElement ?? '—'}</span>
+        <span class="chip chip-missing">{t(locale, 'enemies.weakElement')}: {enemy.weakElement ?? '—'}</span>
+        <span class="chip">{t(locale, 'enemies.growth')}: curve {enemy.growthCurve ?? '—'}</span>
+      </div>
+
+      {#if enemy.combatSkills.length}
+        <div class="table-wrap mt-2">
+          <table class="data-table">
+            <thead><tr><th>ID</th><th>DataName</th><th>CD</th><th>InitCD</th><th>{t(locale, 'common.status')}</th></tr></thead>
+            <tbody>
+              {#each enemy.combatSkills as skill}
+                <tr>
+                  <td class="font-mono text-[11px] text-ink-500">{skill.id}</td>
+                  <td class="font-mono text-[10px] text-ink-300">{skill.dataName ?? '—'}</td>
+                  <td>{skill.cd ?? '—'}</td>
+                  <td>{skill.initCd ?? '—'}</td>
+                  <td>
+                    {#if skill.resolved}
+                      <a href={skill.path} class="chip chip-jade hover:border-jade-400">Skill #{skill.id}</a>
+                    {:else}
+                      <span class="chip chip-missing">{t(locale, 'enemies.unresolvedSkill')} #{skill.id}</span>
+                    {/if}
+                  </td>
+                </tr>
+              {/each}
+            </tbody>
+          </table>
+        </div>
+      {/if}
     </div>
 
     <div class="mt-5">
@@ -115,6 +177,21 @@
           <EmptyState icon="gift" />
         {/if}
       </div>
+    </div>
+
+    <div class="mt-5">
+      <h2 class="section-title mb-2">{t(locale, 'enemies.growth')}</h2>
+      <p class="mb-2 text-[11px] text-ink-500">{t(locale, 'enemies.growthDesc')}</p>
+      {#if enemy.growth.length}
+        <div class="grid gap-2 sm:grid-cols-[240px_minmax(0,1fr)]">
+          <RangeControl id="enemy-growth" label={t(locale, 'common.level')} min={enemy.growthRange?.min ?? 1} max={enemy.growthRange?.max ?? maxGrowth} bind:value={growthLevel} hint={`Curve ${enemy.growthCurve}`} />
+          <div class="rounded-lg border border-ink-700/70 bg-ink-900/50 p-2.5">
+            <StatChips value={selectedGrowth} columns={3} />
+          </div>
+        </div>
+      {:else}
+        <EmptyState icon="activity" title={t(locale, 'enemies.noGrowth')} />
+      {/if}
     </div>
 
     <div class="mt-5">

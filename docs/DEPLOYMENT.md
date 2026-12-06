@@ -46,7 +46,7 @@ The repository already contains:
     publish = "build"
 
   [functions]
-    included_files = ["data/normalized/**", "data/source/game-tables/**"]
+    included_files = ["data/normalized/**", "data/source/game-tables/**", "data/source/StringCn_zh-Hans.textmap.json"]
   ```
 - a `build:netlify` script that sets `DEPLOY_TARGET=netlify` for the build
 - adapter selection in `vite.config.ts`: Netlify only when
@@ -203,6 +203,7 @@ RUN npm ci --omit=dev && npm cache clean --force
 COPY --from=build /app/build ./build
 COPY --from=build /app/data/normalized ./data/normalized
 COPY --from=build /app/data/source/game-tables ./data/source/game-tables
+COPY --from=build /app/data/source/StringCn_zh-Hans.textmap.json ./data/source/StringCn_zh-Hans.textmap.json
 USER node
 EXPOSE 3000
 CMD ["node", "build"]

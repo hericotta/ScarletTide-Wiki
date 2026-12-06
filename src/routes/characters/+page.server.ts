@@ -43,6 +43,15 @@ export const load: PageServerLoad = ({ url }) => {
   const page = paginate(filtered, url.searchParams.get('page'), 24);
   return {
     ...page,
+    items: page.items.map((item) => ({
+      id: item.id,
+      path: item.path,
+      name: item.name,
+      description: item.description,
+      dataName: item.dataName,
+      rareLevel: item.rareLevel,
+      counts: item.counts
+    })),
     baseUrl: `${url.pathname}${url.search}`,
     filters: { q, rarity, sort },
     facets: { rarities: facetRarities },

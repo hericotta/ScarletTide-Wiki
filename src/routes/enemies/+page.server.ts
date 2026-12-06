@@ -30,8 +30,19 @@ export const load: PageServerLoad = ({ url }) => {
     return a.id - b.id;
   });
 
+  const page = paginate(filtered, url.searchParams.get('page'), 30);
   return {
-    ...paginate(filtered, url.searchParams.get('page'), 30),
+    ...page,
+    items: page.items.map((item) => ({
+      id: item.id,
+      path: item.path,
+      name: item.name,
+      description: item.description,
+      dataName: item.dataName,
+      rating: item.rating,
+      career: item.career,
+      counts: item.counts
+    })),
     baseUrl: `${url.pathname}${url.search}`,
     filters: { q, rating, career, sort },
     facets: { ratings, careers },

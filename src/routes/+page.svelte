@@ -12,6 +12,7 @@
   let coverage = $derived(((vi.usableKeys / vi.matchedKeys) * 100).toFixed(1));
   let moduleIcons: Record<string, string> = {
     characters: 'users',
+    'tide-scars': 'layers',
     skills: 'sparkles',
     equipment: 'sword',
     items: 'package',

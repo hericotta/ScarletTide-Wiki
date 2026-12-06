@@ -9,6 +9,7 @@ const read = (name) => JSON.parse(fs.readFileSync(path.join(DATA, name), 'utf8')
 const meta = read('meta.json');
 const tables = read('tables-index.json');
 const characters = read('characters.json');
+const tideScars = read('tide-scars.json');
 const skills = read('skills.json');
 const equipment = read('equipment.json');
 const items = read('items.json');
@@ -31,6 +32,7 @@ test('source inventory is complete and valid', () => {
 
 test('module counts match metadata', () => {
   assert.equal(characters.length, 22);
+  assert.equal(tideScars.length, 20);
   assert.equal(skills.length, 278);
   assert.equal(equipment.length, 54);
   assert.equal(items.length, 382);
@@ -41,8 +43,9 @@ test('module counts match metadata', () => {
   assert.equal(recipes.length, 72);
   assert.equal(stages.length, 108);
   assert.equal(story.length, 1214);
-  assert.equal(search.length, 2553);
+  assert.equal(search.length, meta.counts.searchDocs);
   assert.equal(meta.counts.tableRecords, 14286);
+  assert.equal(meta.counts.tideScars, tideScars.length);
   assert.equal(meta.counts.stages, stages.length);
 });
 

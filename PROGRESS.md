@@ -37,7 +37,7 @@ Completed:
 - error page and 404 handling
 - `scripts/build-data.mjs` with source hash verification
 
-Normalized output: 15 files, 9.60 MB.
+Normalized output at that phase: 15 files, 9.60 MB.
 
 ## Phase 2 — Translation pipeline, validation, and release checks ✅
 
@@ -145,6 +145,29 @@ Completed:
 - verified the Netlify function locally with Node (home, admin, character detail, raw API all returned 200); `netlify dev` itself cannot run on Termux because its cached Deno binary is not Android-compatible
 - initialized a local Git repository and committed the verified project state (`7c07206`); no remote has been configured
 
+## Phase 6 — Character, Tide Scar, and enemy depth ✅
+
+Completed:
+
+- identified Vết Triều as SubCard (汐痕) and Cộng Hưởng as HeroStar 0–5
+- added normalized `tide-scars.json` (20 cards) from `SubCard`, `SubCardLevel`, `SubCardBreak`, `SubCardTalent*`, and talent pools
+- enriched characters with grouped skills (Normal Attack, Skill, Ultimate), resonance variants 1–5, skill level scaling from `HeroTalentLevel`, breakthrough tables, localized voices, and linked Tide Scars
+- added `/tide-scars` and `/tide-scars/[id]` with level, breakthrough, talent, and effect-tier sliders
+- added Unit combat stats, resolved combat skills, and MonsterGrowth sliders to enemy detail pages
+- applied documented VI name corrections (`Lưu Phong → Liufeng`, `Yongzhou → Oday`) during normalization; source files remain untouched; corrections are reported in `localization.json`
+- added read-only Crowdin API preview (`CROWDIN_PROJECT_ID`, `CROWDIN_API_TOKEN`, `CROWDIN_LANGUAGE_ID`); it diffs translations and writes nothing
+- added 3 Crowdin matching tests and 1 name-correction test (32 tests total)
+- extended the HTTP smoke test to 34 checks with Tide Scar routes and the Crowdin preview action
+
+Not implemented:
+
+- applying Crowdin translations to the site (needs authenticated staging/commit)
+- continuous webhook/OTA translation delivery
+- admin authorization roles or persistent sessions
+- import commit and staging persistence
+- table-specific JSON Schema validation
+- translation editing/approval, persistent change log, rollback, or general CMS editing
+
 ## Verification log
 
 Commands run from the project root:
@@ -152,7 +175,7 @@ Commands run from the project root:
 ```text
 npm run data:build
   passed — 156 tables / 14,286 records
-  15 normalized files / 9.60 MB
+  16 normalized files / 13.48 MB
 
 npm run data:validate
   passed
@@ -165,14 +188,14 @@ npm run check
   0 errors, 0 warnings
 
 npm test
-  28 passed, 0 failed
+  32 passed, 0 failed
 
 npm run build
   passed — adapter-node production build
 
 npm run test:e2e
-  31 checks passed — 27 routes, 1 unknown-route 404, raw API ETag/304,
-  JSON dry-run, ZIP dry-run
+  34 checks passed — 29 routes, 1 unknown-route 404, raw API ETag/304,
+  JSON dry-run, ZIP dry-run, Crowdin preview (not configured)
 
 npm run test:auth
   9 checks passed — login redirect, login page, wrong password, session cookie,

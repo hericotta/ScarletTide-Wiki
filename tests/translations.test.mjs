@@ -45,6 +45,20 @@ test('untranslated text is not replaced with a copy of Chinese', () => {
   }
 });
 
+test('documented VI name corrections replace non-canonical hero names', () => {
+  assert.equal(localization.corrections.total, 12);
+  assert.deepEqual(localization.corrections.byPair, {
+    'Yongzhou → Oday': 8,
+    'Lưu Phong → Liufeng': 4
+  });
+  for (const value of Object.values(vi)) {
+    assert.ok(!String(value).includes('Yongzhou'), 'Yongzhou remains in VI text');
+    assert.ok(!String(value).includes('Lưu Phong'), 'Lưu Phong remains in VI text');
+  }
+  assert.equal(vi['Heroname.3007'], 'Oday');
+  assert.equal(vi['Heroname.4004'], 'Liufeng');
+});
+
 test('item catalog uses direct secondary translations when available', () => {
   assert.equal(items.filter((item) => item.name?.vi).length, 382);
   assert.equal(items.filter((item) => item.description?.vi).length, 356);

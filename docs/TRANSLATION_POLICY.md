@@ -49,6 +49,36 @@
 
 `/admin` exposes source counts. `LocalizedText` adds a tooltip with the translation source. Detail pages show translation provenance in the `Provenance` panel.
 
+## Documented name corrections
+
+Two VI display names in the secondary sources disagreed with canonical hero identifiers:
+
+| From | To | Basis |
+|---|---|---|
+| `Lưu Phong` | `Liufeng` | `Hero.DataName` is `Liufeng_Data`; Crowdin story text uses Liufeng |
+| `Yongzhou` | `Oday` | `Hero.DataName` is `Oday_Data`; Crowdin story text uses Oday |
+
+The correction is applied during normalization to resolved VI text, after the
+source-priority layers. Original source files are **not** modified. The applied
+rules and occurrence counts are stored in `localization.json` under
+`corrections`. This is a display-name correction, not a new translation.
+
+## Crowdin API preview
+
+The Crowdin editor URL cannot be scraped: it requires an authenticated browser
+session and dynamic editor state. Instead, `/admin` can query the Crowdin API
+read-only when these server variables are set:
+
+- `CROWDIN_PROJECT_ID`
+- `CROWDIN_API_TOKEN` (read access to translations)
+- `CROWDIN_LANGUAGE_ID` (default `vi`)
+
+The preview fetches project strings and language translations, matches them to
+TextMap keys by identifier or unique source text, and reports changed, new,
+unchanged, and ambiguous entries. It **does not write** translations. Applying
+them still requires an authenticated staging/commit workflow (or Crowdin OTA /
+webhook delivery), which is not implemented.
+
 ## Excluded conflicts
 
 Four TextMap keys have conflicting Crowdin units and are not imported directly:
