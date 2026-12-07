@@ -50,16 +50,16 @@
 
 <a
   {href}
-  class="group flex min-w-0 flex-col overflow-hidden rounded-xl border border-ink-700/80 bg-ink-900/60 transition hover:-translate-y-0.5 hover:border-ink-500 hover:bg-ink-850 focus-visible:border-ember-400"
+  class="zr-card group flex min-w-0 flex-col focus-visible:border-ember-400"
 >
-  <div class="relative aspect-square overflow-hidden border-b border-ink-800/80 bg-ink-950/75">
+  <div class="zr-card-media relative aspect-square overflow-hidden border-b border-ink-800/80 bg-ink-950/75">
     {#if showImage}
       <img
         src={resolvedImage ?? ''}
         alt={imageAlt || title}
         loading="lazy"
         decoding="async"
-        class="h-full w-full object-contain object-center p-2 transition duration-300 group-hover:scale-[1.03]"
+        class="h-full w-full object-contain object-center p-2"
         onerror={() => (broken = true)}
       />
     {:else}
@@ -73,7 +73,7 @@
   </div>
 
   <div class="flex min-h-0 flex-1 flex-col p-3">
-    <h3 class="truncate text-[13px] font-semibold text-ink-100 group-hover:text-ember-200">{title}</h3>
+    <h3 class="zr-card-title truncate text-[13px] font-semibold">{title}</h3>
     {#if subtitle}
       <p class="mt-0.5 truncate text-[10px] text-ink-500">{subtitle}</p>
     {/if}

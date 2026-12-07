@@ -99,9 +99,10 @@
             href={item.href}
             onclick={onclose}
             title={collapsed ? t(locale, item.key) : undefined}
-            class="group flex items-center gap-3 rounded-md px-2.5 py-2 text-[13px] transition {active(item.href)
-              ? 'bg-ember-500/10 text-ember-300'
-              : 'text-ink-300 hover:bg-ink-800/80 hover:text-ink-100'} {collapsed ? 'justify-center' : ''}"
+            aria-current={active(item.href) ? 'page' : undefined}
+            class="group flex items-center gap-3 rounded-md px-2.5 py-2 text-[13px] font-medium transition {active(item.href)
+              ? 'zr-nav-active'
+              : 'text-ink-300 hover:bg-ink-800/80 hover:text-white'} {collapsed ? 'justify-center' : ''}"
           >
             <span class="relative">
               <Icon name={item.icon} size={17} />
@@ -125,9 +126,10 @@
             href={item.href}
             onclick={onclose}
             title={collapsed ? t(locale, item.key) : undefined}
-            class="group flex items-center gap-3 rounded-md px-2.5 py-2 text-[13px] transition {active(item.href)
-              ? 'bg-gold-500/10 text-gold-300'
-              : 'text-ink-300 hover:bg-ink-800/80 hover:text-ink-100'} {collapsed ? 'justify-center' : ''}"
+            aria-current={active(item.href) ? 'page' : undefined}
+            class="group flex items-center gap-3 rounded-md px-2.5 py-2 text-[13px] font-medium transition {active(item.href)
+              ? 'bg-gold-500/10 text-gold-200'
+              : 'text-ink-300 hover:bg-ink-800/80 hover:text-white'} {collapsed ? 'justify-center' : ''}"
           >
             <Icon name={item.icon} size={17} />
             {#if !collapsed}<span class="truncate">{t(locale, item.key)}</span>{/if}

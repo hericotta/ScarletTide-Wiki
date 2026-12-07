@@ -2,7 +2,7 @@
   import { t, type Locale } from '#lib/i18n';
   import { display, formatNumber, rarityLabel } from '#lib/format';
   import EmptyState from '#lib/components/EmptyState.svelte';
-  import Icon from '#lib/components/Icon.svelte';
+  import Breadcrumbs from '#lib/components/Breadcrumbs.svelte';
   import SplashArt from '#lib/components/SplashArt.svelte';
   import RangeControl from '#lib/components/RangeControl.svelte';
   import StatChips from '#lib/components/StatChips.svelte';
@@ -34,11 +34,13 @@
 
 <svelte:head><title>{name.text ?? t(locale, 'tidemarks.title')} · {t(locale, 'tidemarks.title')}</title></svelte:head>
 
-<nav class="mb-3 flex flex-wrap items-center gap-1.5 text-[11px] text-ink-500">
-  <a href="/tide-scars" class="hover:text-ink-200">{t(locale, 'tidemarks.title')}</a>
-  <Icon name="chevron-right" size={11} />
-  <span class="min-w-0 truncate text-ink-300">{name.text ?? t(locale, 'tidemarks.title')}</span>
-</nav>
+<Breadcrumbs
+  {locale}
+  items={[
+    { label: t(locale, 'tidemarks.title'), href: '/tide-scars' },
+    { label: name.text ?? t(locale, 'tidemarks.title') }
+  ]}
+/>
 
 <section class="panel overflow-hidden">
   <div class="border-b border-ink-700/60 bg-gradient-to-br from-gold-500/10 via-ink-900 to-ink-900 p-3 sm:p-5">

@@ -2,6 +2,7 @@
   import { t, type Locale } from '#lib/i18n';
   import { display, displayName, formatNumber, rarityLabel } from '#lib/format';
   import EmptyState from '#lib/components/EmptyState.svelte';
+  import Breadcrumbs from '#lib/components/Breadcrumbs.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import SplashArt from '#lib/components/SplashArt.svelte';
   import RangeControl from '#lib/components/RangeControl.svelte';
@@ -30,11 +31,13 @@
 
 <svelte:head><title>{name.text ?? t(locale, 'characters.title')} · {t(locale, 'characters.title')}</title></svelte:head>
 
-<nav class="mb-3 flex flex-wrap items-center gap-1.5 text-[11px] text-ink-500">
-  <a href="/characters" class="hover:text-ink-200">{t(locale, 'characters.title')}</a>
-  <Icon name="chevron-right" size={11} />
-  <span class="min-w-0 truncate text-ink-300">{name.text ?? t(locale, 'characters.title')}</span>
-</nav>
+<Breadcrumbs
+  {locale}
+  items={[
+    { label: t(locale, 'characters.title'), href: '/characters' },
+    { label: name.text ?? t(locale, 'characters.title') }
+  ]}
+/>
 
 <section class="panel overflow-hidden">
   <div class="border-b border-ink-700/60 bg-gradient-to-br from-ember-500/10 via-ink-900 to-ink-900 p-3 sm:p-5">
