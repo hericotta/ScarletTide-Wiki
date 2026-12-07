@@ -1,5 +1,6 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
+  import { resolveAssetUrl } from '#lib/assets';
   import Icon from './Icon.svelte';
   import EntityPlaceholder from './EntityPlaceholder.svelte';
 
@@ -40,6 +41,15 @@
         : null
   );
   let isAnimated = $derived(Boolean(liveSrc && liveSrc === animatedSrc));
+  let imageSrc = $derived(
+    liveSrc
+      ? resolveAssetUrl({
+          category: kind === 'tidemark' ? 'tidemark/splash' : 'characters/splash',
+          filename: liveSrc.split('/').at(-1) ?? null,
+          localUrl: liveSrc
+        }).url
+      : null
+  );
   let modeLabel = $derived(
     liveSrc
       ? isAnimated
@@ -57,7 +67,7 @@
 <figure class="relative overflow-hidden rounded-xl border border-ink-700/70 bg-ink-950/60 shadow-inner {className}">
   {#if liveSrc}
     <img
-      src={liveSrc}
+      src={imageSrc}
       alt={title}
       {loading}
       decoding="async"

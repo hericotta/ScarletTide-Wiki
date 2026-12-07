@@ -7,14 +7,15 @@ import {
   placeholderFor
 } from '../src/lib/entity-display.ts';
 
-test('all seven entity categories have distinct placeholder identities', () => {
-  assert.equal(ENTITY_CATEGORIES.length, 7);
+test('all nine entity categories have distinct placeholder identities', () => {
+  assert.equal(ENTITY_CATEGORIES.length, 9);
   const icons = new Set(ENTITY_CATEGORIES.map((category) => ENTITY_PLACEHOLDERS[category].icon));
   assert.equal(icons.size, ENTITY_CATEGORIES.length);
   for (const category of ENTITY_CATEGORIES) {
     assert.equal(placeholderFor(category), ENTITY_PLACEHOLDERS[category]);
     assert.ok(ENTITY_PLACEHOLDERS[category].accent.includes('border-'));
     assert.ok(ENTITY_PLACEHOLDERS[category].label.length > 0);
+    assert.match(ENTITY_PLACEHOLDERS[category].placeholderPath, /^\/placeholders\/[a-z]+\.svg$/);
   }
 });
 

@@ -1,6 +1,7 @@
 <script lang="ts">
   import EntityPlaceholder from './EntityPlaceholder.svelte';
   import type { EntityCategory } from '#lib/entity-display';
+  import { resolveAssetUrl } from '#lib/assets';
 
   type MetaItem = { label: string; tone?: 'default' | 'ember' | 'gold' | 'jade' | 'missing' };
 
@@ -27,7 +28,16 @@
   } = $props();
 
   let broken = $state(false);
-  let showImage = $derived(Boolean(imageSrc && !broken));
+  let resolvedImage = $derived(
+    imageSrc && !broken
+      ? resolveAssetUrl({
+          category,
+          filename: imageSrc.split('/').at(-1) ?? null,
+          localUrl: imageSrc
+        }).url
+      : null
+  );
+  let showImage = $derived(Boolean(resolvedImage));
 
   function toneClass(tone: MetaItem['tone']): string {
     if (tone === 'ember') return 'chip-ember';
@@ -45,7 +55,7 @@
   <div class="relative aspect-square overflow-hidden border-b border-ink-800/80 bg-ink-950/75">
     {#if showImage}
       <img
-        src={imageSrc ?? ''}
+        src={resolvedImage ?? ''}
         alt={imageAlt || title}
         loading="lazy"
         decoding="async"

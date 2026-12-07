@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-07T19:12:45.164Z",
+  "source_inventory": "data/assets/asset-inventory.json",
+  "classification_rules": [
+    "Hero DataName match -> characters/splash",
+    "Hero DataName plus Sub1 naming convention -> tidemark/splash",
+    "Project copy differing from the approved source -> medium confidence, not eligible until reviewed",
+    "Unresolved reserve/preview render -> misc/quarantine, not eligible",
+    "Site-critical favicon -> misc/branding, local-only"
+  ],
+  "totals": {
+    "unique_assets": 65,
+    "eligible": 35,
+    "quarantined": 5,
+    "unclassified": 0
+  },
+  "categories": {
+    "characters/splash": {
+      "assets": 36,
+      "eligible": 20,
+      "bytes": 140278821,
+      "confidence": {
+        "high": 20,
+        "medium": 16,
+        "low": 0
+      },
+      "entities": {
+        "character:3006": "Andoni",
+        "character:5010": "Coviello",
+        "character:5002": "Fang",
+        "character:4006": "Joshua",
+        "character:3007": "Oday",
+        "character:5007": "Ricochet",
+        "character:5003": "Sacador",
+        "character:4001": "Serval",
+        "character:5004": "Severin",
+        "character:5006": "AXE"
+      }
+    },
+    "tidemark/splash": {
+      "assets": 23,
+      "eligible": 15,
+      "bytes": 188403630,
+      "confidence": {
+        "high": 15,
+        "medium": 8,
+        "low": 0
+      },
+      "entities": {
+        "tidemark:300301": "Andoni",
+        "tidemark:500201": "Fang",
+        "tidemark:300601": "Joshua",
+        "tidemark:400301": "Oday",
+        "tidemark:300101": "Ricochet",
+        "tidemark:500301": "Sacador",
+        "tidemark:400101": "Serval",
+        "tidemark:500401": "Severin",
+        "tidemark:500601": "AXE"
+      }
+    },
+    "misc/branding": {
+      "assets": 1,
+      "eligible": 0,
+      "bytes": 618,
+      "confidence": {
+        "high": 1,
+        "medium": 0,
+        "low": 0
+      },
+      "entities": {}
+    },
+    "misc/quarantine": {
+      "assets": 5,
+      "eligible": 0,
+      "bytes": 6832782,
+      "confidence": {
+        "high": 0,
+        "medium": 0,
+        "low": 5
+      },
+      "entities": {}
+    }
+  }
+}
