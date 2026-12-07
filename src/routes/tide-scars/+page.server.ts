@@ -1,5 +1,5 @@
 import type { PageServerLoad } from './$types';
-import { getTideScars } from '#lib/server/data';
+import { getTidemarks } from '#lib/server/data';
 import { paginate } from '#lib/pagination';
 
 function haystack(card: any): string {
@@ -28,7 +28,7 @@ export const load: PageServerLoad = ({ url }) => {
   const rare = url.searchParams.get('rare') ?? '';
   const hero = url.searchParams.get('hero') ?? '';
   const sort = url.searchParams.get('sort') ?? 'id';
-  const all = getTideScars();
+  const all = getTidemarks();
 
   const rares = [...new Set(all.map((card) => card.rareLevel).filter((value) => value !== null))].sort((a, b) => Number(a) - Number(b));
   const heroMap = new Map();

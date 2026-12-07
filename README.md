@@ -118,7 +118,7 @@ Normalized files:
 | `meta.json` | generation metadata, source verification, counts, localization stats, warnings |
 | `tables-index.json` | 156 table inventory with fields, counts, hashes |
 | `characters.json` | 22 character dossiers with grouped skills, resonance variants, level/break tables, voices, talents, and linked Tidemarks |
-| `tide-scars.json` | 20 Tidemark cards (SubCard system) with levels, breakthroughs, talents, tiered effects, story, and linked characters |
+| `tidemarks.json` | 20 Tidemark cards (SubCard system) with levels, breakthroughs, talents, tiered effects, story, and linked characters |
 | `skills.json` | 278 skills |
 | `equipment.json` | 54 equipment records |
 | `items.json` | 382 item-catalog records |

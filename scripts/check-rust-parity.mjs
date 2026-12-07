@@ -184,7 +184,7 @@ function main() {
 
   const metaCountsByFile = {
     'characters.json': 'characters',
-    'tide-scars.json': 'tideScars',
+    'tidemarks.json': 'tidemarks',
     'skills.json': 'skills',
     'equipment.json': 'equipment',
     'items.json': 'items',

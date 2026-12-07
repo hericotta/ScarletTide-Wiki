@@ -1,6 +1,6 @@
 export const ENTITY_CATEGORIES = [
   'character',
-  'tide-scar',
+  'tidemark',
   'skill',
   'resonance',
   'item',
@@ -24,7 +24,7 @@ export const ENTITY_PLACEHOLDERS: Record<EntityCategory, PlaceholderConfig> = {
     glow: 'from-ember-500/20',
     label: 'Character'
   },
-  'tide-scar': {
+  'tidemark': {
     icon: 'layers',
     accent: 'border-gold-500/40 bg-gold-500/10 text-gold-300',
     glow: 'from-gold-500/20',

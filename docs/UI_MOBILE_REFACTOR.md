@@ -21,7 +21,7 @@ Kept and reused:
 - `StatChips`
 - `SkillPanel`
 - `TalentPanel`
-- `TideTalent`
+- `TidemarkTalent`
 - `LocalizedText`
 - `Provenance` and `JsonBlock` remain available for Admin/Data Inspector.
 

@@ -22,7 +22,7 @@
   {#if description.text}<p class="mt-1 text-[11px] leading-5 text-ink-400">{description.text}</p>{/if}
   {#if talent.levels.length}
     <div class="mt-2 grid gap-2 sm:grid-cols-[220px_minmax(0,1fr)]">
-      <RangeControl id={`talent-${talent.id}`} label={t(locale, 'tideScars.talentLevel')} min={1} max={maxLevel} bind:value={level} />
+      <RangeControl id={`talent-${talent.id}`} label={t(locale, 'tidemarks.talentLevel')} min={1} max={maxLevel} bind:value={level} />
       <div>
         {#if selected}
           <StatChips value={selected.attrs?.reduce((acc: Record<string, unknown>, attr: any) => ({ ...acc, [`Attr ${attr.Type}`]: attr.Val }), {}) ?? {}} columns={2} />

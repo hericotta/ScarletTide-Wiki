@@ -578,8 +578,8 @@ function main() {
   }
   for (const rows of subCardTalentLevelsByTalent.values()) rows.sort((a, b) => a.Level - b.Level);
 
-  console.log('Building Tide Scars (SubCard)...');
-  const tideScars = subCardRows.map((card) => {
+  console.log('Building Tidemarks (SubCard)...');
+  const tidemarks = subCardRows.map((card) => {
     const levels = subCardLevelsByCard.get(card.ID) || [];
     const breaks = (subCardBreaksByCard.get(card.ID) || []).map((row) => ({
       ...row,
@@ -620,10 +620,10 @@ function main() {
       value: localized(key, zhMap, viMap, enMap)
     }));
     return {
-      kind: 'tide-scar',
+      kind: 'tidemark',
       id: card.ID,
       path: entityPath('tide-scars', card.ID),
-      slug: `tide-scar-${card.ID}`,
+      slug: `tidemark-${card.ID}`,
       name: localized(card.Name, zhMap, viMap, enMap),
       description: localized(card.Description, zhMap, viMap, enMap),
       baseinfo: localized(card.Baseinfo, zhMap, viMap, enMap),
@@ -657,7 +657,7 @@ function main() {
       raw: card
     };
   });
-  const tideScarById = new Map(tideScars.map((card) => [card.id, card]));
+  const tidemarkById = new Map(tidemarks.map((card) => [card.id, card]));
 
   const sourceItems = [];
   const sourceItemsById = new Map();
@@ -817,7 +817,7 @@ function main() {
         ...row,
         dialog: localized(row.Dialog, zhMap, viMap, enMap)
       }));
-    const subcards = tideScars
+    const subcards = tidemarks
       .filter((card) => card.heroId === hero.ID)
       .map((card) => ({
         id: card.id,
@@ -1604,27 +1604,27 @@ function main() {
       aliases: hero.dataName
     });
   }
-  for (const tideScar of tideScars) {
+  for (const tidemark of tidemarks) {
     pushDoc({
-      key: `tide-scar:${tideScar.id}`,
-      type: 'tide-scar',
-      path: tideScar.path,
-      title: tideScar.name.zh || `Tide Scar #${tideScar.id}`,
-      titleVi: tideScar.name.vi,
-      titleEn: tideScar.name.en,
-      subtitle: `SubCard · ${tideScar.dataName || tideScar.id}`,
+      key: `tidemark:${tidemark.id}`,
+      type: 'tidemark',
+      path: tidemark.path,
+      title: tidemark.name.zh || `Tidemark #${tidemark.id}`,
+      titleVi: tidemark.name.vi,
+      titleEn: tidemark.name.en,
+      subtitle: `SubCard · ${tidemark.dataName || tidemark.id}`,
       text: [
-        tideScar.name.zh,
-        tideScar.name.vi,
-        tideScar.description.zh,
-        tideScar.description.vi,
-        tideScar.story.zh,
-        tideScar.story.vi,
-        tideScar.hero?.name?.zh,
-        tideScar.hero?.name?.vi,
-        tideScar.dataName
+        tidemark.name.zh,
+        tidemark.name.vi,
+        tidemark.description.zh,
+        tidemark.description.vi,
+        tidemark.story.zh,
+        tidemark.story.vi,
+        tidemark.hero?.name?.zh,
+        tidemark.hero?.name?.vi,
+        tidemark.dataName
       ].filter(Boolean).join(' · '),
-      aliases: tideScar.dataName
+      aliases: tidemark.dataName
     });
   }
   for (const skill of skills) {    pushDoc({
@@ -1755,7 +1755,7 @@ function main() {
       tables: tableIndex.length,
       tableRecords: totalRecords,
       characters: characters.length,
-      tideScars: tideScars.length,
+      tidemarks: tidemarks.length,
       skills: skills.length,
       equipment: equipment.length,
       items: items.length,
@@ -1812,7 +1812,7 @@ function main() {
     ],
     modules: [
       { key: 'characters', label: 'Characters', count: characters.length, href: '/characters' },
-      { key: 'tide-scars', label: 'Tidemarks', count: tideScars.length, href: '/tide-scars' },
+      { key: 'tidemarks', label: 'Tidemarks', count: tidemarks.length, href: '/tide-scars' },
       { key: 'skills', label: 'Skills', count: skills.length, href: '/skills' },
       { key: 'equipment', label: 'Weapons / Equipment', count: equipment.length, href: '/equipment' },
       { key: 'items', label: 'Items / Materials', count: items.length + sourceItems.length, href: '/items' },
@@ -1830,7 +1830,7 @@ function main() {
   sizes['meta.json'] = writeJson('meta.json', meta);
   sizes['tables-index.json'] = writeJson('tables-index.json', tableIndex);
   sizes['characters.json'] = writeJson('characters.json', characters);
-  sizes['tide-scars.json'] = writeJson('tide-scars.json', tideScars);
+  sizes['tidemarks.json'] = writeJson('tidemarks.json', tidemarks);
   sizes['skills.json'] = writeJson('skills.json', skills);
   sizes['equipment.json'] = writeJson('equipment.json', equipment);
   sizes['items.json'] = writeJson('items.json', items);

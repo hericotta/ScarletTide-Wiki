@@ -223,7 +223,7 @@
       </section>
 
       <section>
-        <h2 class="section-title mb-2">{t(locale, 'characters.tideScarSection')}</h2>
+        <h2 class="section-title mb-2">{t(locale, 'characters.tidemarkSection')}</h2>
         {#if character.subcards.length}
           <div class="grid gap-2 sm:grid-cols-2">
             {#each character.subcards as card}
@@ -235,7 +235,7 @@
                   <span class="grid h-11 w-11 shrink-0 place-items-center rounded-md border border-ink-600 bg-ink-800 text-gold-300"><Icon name="layers" size={15} /></span>
                 {/if}
                 <div class="min-w-0">
-                  <p class="truncate text-[13px] text-ink-100">{cardName.text ?? t(locale, 'tideScars.title')}</p>
+                  <p class="truncate text-[13px] text-ink-100">{cardName.text ?? t(locale, 'tidemarks.title')}</p>
                   <p class="text-[10px] text-ink-500">{card.rareLevel ?? '—'}★ · Lv {card.levelRange?.min ?? '—'}–{card.levelRange?.max ?? '—'}</p>
                 </div>
                 <Icon name="arrow-right" size={13} className="ml-auto text-ink-600" />

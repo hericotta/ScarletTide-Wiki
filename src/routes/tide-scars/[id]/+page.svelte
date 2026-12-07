@@ -6,7 +6,7 @@
   import SplashArt from '#lib/components/SplashArt.svelte';
   import RangeControl from '#lib/components/RangeControl.svelte';
   import StatChips from '#lib/components/StatChips.svelte';
-  import TideTalent from '#lib/components/TideTalent.svelte';
+  import TidemarkTalent from '#lib/components/TidemarkTalent.svelte';
 
   let { data }: { data: any } = $props();
   let locale: Locale = $derived(data.locale);
@@ -32,12 +32,12 @@
   let tierValue = $derived(display(selectedTier?.value, locale));
 </script>
 
-<svelte:head><title>{name.text ?? t(locale, 'tideScars.title')} · {t(locale, 'tideScars.title')}</title></svelte:head>
+<svelte:head><title>{name.text ?? t(locale, 'tidemarks.title')} · {t(locale, 'tidemarks.title')}</title></svelte:head>
 
 <nav class="mb-3 flex flex-wrap items-center gap-1.5 text-[11px] text-ink-500">
-  <a href="/tide-scars" class="hover:text-ink-200">{t(locale, 'tideScars.title')}</a>
+  <a href="/tide-scars" class="hover:text-ink-200">{t(locale, 'tidemarks.title')}</a>
   <Icon name="chevron-right" size={11} />
-  <span class="min-w-0 truncate text-ink-300">{name.text ?? t(locale, 'tideScars.title')}</span>
+  <span class="min-w-0 truncate text-ink-300">{name.text ?? t(locale, 'tidemarks.title')}</span>
 </nav>
 
 <section class="panel overflow-hidden">
@@ -55,7 +55,7 @@
 
     <div class="mt-4 min-w-0">
       <div class="flex flex-wrap items-center gap-2">
-        <h1 class="min-w-0 text-2xl font-semibold text-ink-100 sm:text-3xl">{name.text ?? t(locale, 'tideScars.title')}</h1>
+        <h1 class="min-w-0 text-2xl font-semibold text-ink-100 sm:text-3xl">{name.text ?? t(locale, 'tidemarks.title')}</h1>
         {#if name.fallback}<span class="chip chip-missing">ZH</span>{/if}
         <span class="chip chip-gold">{rarityLabel(card.rareLevel)}</span>
       </div>
@@ -63,14 +63,14 @@
         {#if description.text}{description.text}{#if description.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}{:else}<span class="text-ink-500">{t(locale, 'common.noData')}</span>{/if}
       </p>
       <div class="mt-3 flex flex-wrap items-center gap-2 text-[11px]">
-        <span class="text-ink-500">{t(locale, 'tideScars.linkedCharacter')}:</span>
+        <span class="text-ink-500">{t(locale, 'tidemarks.linkedCharacter')}:</span>
         {#if card.hero}
           <a href={card.hero.path} class="chip chip-ember hover:border-ember-400">{heroName.text ?? t(locale, 'characters.title')}</a>
         {:else}
-          <span class="chip chip-missing">{t(locale, 'tideScars.noHero')}</span>
+          <span class="chip chip-missing">{t(locale, 'tidemarks.noHero')}</span>
         {/if}
         <span class="chip">{formatNumber(card.counts.levels)} {t(locale, 'common.levels')}</span>
-        <span class="chip">{card.counts.talents} {t(locale, 'tideScars.talents')}</span>
+        <span class="chip">{card.counts.talents} {t(locale, 'tidemarks.talents')}</span>
       </div>
     </div>
   </div>
@@ -78,22 +78,22 @@
   <div class="grid gap-4 p-4 lg:grid-cols-[minmax(0,1fr)_300px]">
     <div class="space-y-5">
       <section>
-        <h2 class="section-title mb-2">{t(locale, 'tideScars.equipEffect')}</h2>
-        <p class="mb-2 text-[11px] text-ink-500">{t(locale, 'tideScars.equipEffectDesc')}</p>
+        <h2 class="section-title mb-2">{t(locale, 'tidemarks.equipEffect')}</h2>
+        <p class="mb-2 text-[11px] text-ink-500">{t(locale, 'tidemarks.equipEffectDesc')}</p>
         {#if card.equipDesc.length}
           <div class="grid gap-2 sm:grid-cols-[240px_minmax(0,1fr)]">
-            <RangeControl id="equip-tier" label={t(locale, 'tideScars.equipEffect')} min={0} max={maxTier} bind:value={tier} />
+            <RangeControl id="equip-tier" label={t(locale, 'tidemarks.equipEffect')} min={0} max={maxTier} bind:value={tier} />
             <div class="rounded-lg border border-ink-700/70 bg-ink-900/50 p-3 text-[12px] leading-6 text-ink-200">
-              {#if tierValue.text}{tierValue.text}{#if tierValue.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}{:else}<span class="text-ink-500">{t(locale, 'tideScars.noDesc')}</span>{/if}
+              {#if tierValue.text}{tierValue.text}{#if tierValue.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}{:else}<span class="text-ink-500">{t(locale, 'tidemarks.noDesc')}</span>{/if}
             </div>
           </div>
         {:else}
-          <EmptyState icon="layers" title={t(locale, 'tideScars.noDesc')} />
+          <EmptyState icon="layers" title={t(locale, 'tidemarks.noDesc')} />
         {/if}
       </section>
 
       <section>
-        <h2 class="section-title mb-2">{t(locale, 'tideScars.levels')}</h2>
+        <h2 class="section-title mb-2">{t(locale, 'tidemarks.levels')}</h2>
         {#if card.levels.length}
           <div class="grid gap-2 sm:grid-cols-[240px_minmax(0,1fr)]">
             <RangeControl id="tide-level" label={t(locale, 'common.level')} min={1} max={maxLevel} bind:value={level} />
@@ -126,12 +126,12 @@
       </section>
 
       <section>
-        <h2 class="section-title mb-2">{t(locale, 'tideScars.breaks')}</h2>
+        <h2 class="section-title mb-2">{t(locale, 'tidemarks.breaks')}</h2>
         {#if card.breaks.length}
           <div class="grid gap-2 sm:grid-cols-[240px_minmax(0,1fr)]">
-            <RangeControl id="tide-break" label={t(locale, 'tideScars.breakLevel')} min={0} max={maxBreak} bind:value={breakLevel} />
+            <RangeControl id="tide-break" label={t(locale, 'tidemarks.breakLevel')} min={0} max={maxBreak} bind:value={breakLevel} />
             <div class="rounded-lg border border-ink-700/70 bg-ink-900/50 p-2.5">
-              <p class="mb-1 text-[11px] text-ink-400">{t(locale, 'tideScars.heroLevelLimit')}: <b class="text-ink-100">{selectedBreak?.HeroLevelUpLimit ?? '—'}</b></p>
+              <p class="mb-1 text-[11px] text-ink-400">{t(locale, 'tidemarks.heroLevelLimit')}: <b class="text-ink-100">{selectedBreak?.HeroLevelUpLimit ?? '—'}</b></p>
               {#if breakDes.text}<p class="mb-2 text-[11px] leading-5 text-ink-300">{breakDes.text}{#if breakDes.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}</p>{/if}
               <StatChips value={selectedBreak} columns={3} skip={['HeroLevelUpLimit', 'DeductList', 'StarDes']} />
             </div>
@@ -142,15 +142,15 @@
       </section>
 
       <section>
-        <h2 class="section-title mb-2">{t(locale, 'tideScars.talents')}</h2>
+        <h2 class="section-title mb-2">{t(locale, 'tidemarks.talents')}</h2>
         {#if card.talents.length}
           <div class="space-y-2">
             {#each card.talents as talent}
-              <TideTalent {talent} {locale} />
+              <TidemarkTalent {talent} {locale} />
             {/each}
           </div>
         {:else}
-          <EmptyState icon="sparkles" title={t(locale, 'tideScars.noTalents')} />
+          <EmptyState icon="sparkles" title={t(locale, 'tidemarks.noTalents')} />
         {/if}
       </section>
     </div>
@@ -158,14 +158,14 @@
     <aside class="space-y-3">
       {#if story.text}
         <details class="panel-flat p-3" open>
-          <summary class="text-[11px] font-medium text-ink-300">{t(locale, 'tideScars.story')}</summary>
+          <summary class="text-[11px] font-medium text-ink-300">{t(locale, 'tidemarks.story')}</summary>
           <div class="prose-data mt-2 max-h-[30rem] overflow-auto whitespace-pre-wrap text-[12px] leading-5 text-ink-300">{story.text}</div>
         </details>
       {/if}
 
       {#if baseinfo.text}
         <section class="panel-flat p-3">
-          <h3 class="mb-1 text-[11px] font-medium uppercase tracking-wider text-ink-400">{t(locale, 'tideScars.baseinfo')}</h3>
+          <h3 class="mb-1 text-[11px] font-medium uppercase tracking-wider text-ink-400">{t(locale, 'tidemarks.baseinfo')}</h3>
           <p class="whitespace-pre-wrap text-[11px] leading-5 text-ink-400">{baseinfo.text}</p>
         </section>
       {/if}

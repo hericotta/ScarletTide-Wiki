@@ -67,7 +67,7 @@
   {:else}
     <div class="flex h-full w-full items-center justify-center bg-gradient-to-br from-ember-500/15 via-ink-900 to-ink-950 p-3">
       <EntityPlaceholder
-        category={kind === 'tidemark' ? 'tide-scar' : 'character'}
+        category={kind === 'tidemark' ? 'tidemark' : 'character'}
         label={title}
         className="max-h-full max-w-full border-0"
       />
