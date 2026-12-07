@@ -13,6 +13,7 @@ const SOURCE_VALIDATE_SCHEMA: &str =
     include_str!("../../../contracts/v1/source-validate.schema.json");
 const NORMALIZE_TABLES_SCHEMA: &str =
     include_str!("../../../contracts/v1/normalize-tables.schema.json");
+const VERSION_DIFF_SCHEMA: &str = include_str!("../../../contracts/v1/version-diff.schema.json");
 
 const ENVELOPE_URN: &str = "urn:zeroera:contract:v1:operation-envelope";
 const SOURCE_VERIFY_URN: &str = "urn:zeroera:contract:v1:source-verify";
@@ -20,6 +21,7 @@ const INVENTORY_URN: &str = "urn:zeroera:contract:v1:inventory";
 const SCHEMA_DETECT_URN: &str = "urn:zeroera:contract:v1:schema-detect";
 const SOURCE_VALIDATE_URN: &str = "urn:zeroera:contract:v1:source-validate";
 const NORMALIZE_TABLES_URN: &str = "urn:zeroera:contract:v1:normalize-tables";
+const VERSION_DIFF_URN: &str = "urn:zeroera:contract:v1:version-diff";
 
 #[test]
 fn published_schemas_are_valid_json_schema_documents() {
@@ -30,6 +32,7 @@ fn published_schemas_are_valid_json_schema_documents() {
         SCHEMA_DETECT_SCHEMA,
         SOURCE_VALIDATE_SCHEMA,
         NORMALIZE_TABLES_SCHEMA,
+        VERSION_DIFF_SCHEMA,
     ] {
         let value: Value = serde_json::from_str(schema).expect("schema must be valid JSON");
         jsonschema::meta::validate(&value).expect("schema must pass JSON Schema meta-validation");
@@ -293,6 +296,73 @@ fn repository_normalize_tables_dry_run_conforms_to_the_published_contract() {
 }
 
 #[test]
+fn version_diff_envelopes_conform_to_the_published_contract() {
+    let root = fixture_root("version-diff");
+    let base = root.join("base");
+    let target = root.join("target");
+    fs::create_dir_all(&base).unwrap();
+    fs::create_dir_all(&target).unwrap();
+    fs::write(
+        base.join("Hero.json"),
+        br#"[{"ID":1,"Name":"A"},{"ID":2,"Name":"B"}]"#,
+    )
+    .unwrap();
+    fs::write(
+        target.join("Hero.json"),
+        br#"[{"ID":1,"Name":"B"},{"ID":3,"Name":"C"}]"#,
+    )
+    .unwrap();
+
+    let base_arg = base.to_str().expect("fixture path must be UTF-8");
+    let target_arg = target.to_str().expect("fixture path must be UTF-8");
+    let envelope = run_cli_raw(&[
+        "version", "diff", "--base", base_arg, "--target", target_arg,
+    ]);
+    validate_operation(VERSION_DIFF_URN, &envelope);
+    assert_eq!(envelope["operation"], "version.diff");
+    assert_eq!(envelope["summary"]["baseComplete"], false);
+    assert_eq!(envelope["summary"]["targetComplete"], false);
+    assert_eq!(envelope["summary"]["recordsChanged"], 1);
+    assert_eq!(envelope["summary"]["recordsRemoved"], 0);
+    assert_eq!(envelope["summary"]["recordsMissingInTarget"], 1);
+    assert_eq!(envelope["summary"]["recordsAdded"], 0);
+    assert_eq!(envelope["summary"]["recordsUnverifiedAdditions"], 1);
+    assert_eq!(envelope["summary"]["diff"][0]["status"], "compared");
+
+    let complete = run_cli_raw(&[
+        "version",
+        "diff",
+        "--base",
+        base_arg,
+        "--target",
+        target_arg,
+        "--base-complete",
+        "--target-complete",
+    ]);
+    validate_operation(VERSION_DIFF_URN, &complete);
+    assert_eq!(complete["summary"]["recordsRemoved"], 1);
+    assert_eq!(complete["summary"]["recordsAdded"], 1);
+    assert_eq!(complete["summary"]["recordsMissingInTarget"], 0);
+    assert_eq!(complete["summary"]["recordsUnverifiedAdditions"], 0);
+
+    fs::remove_dir_all(root).unwrap();
+}
+
+#[test]
+fn repository_version_diff_envelope_conforms_to_the_published_contract() {
+    let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("../..");
+    let root_arg = root.to_str().expect("repository path must be UTF-8");
+    let envelope = run_cli_raw(&["version", "diff", "--base", root_arg, "--target", root_arg]);
+    validate_operation(VERSION_DIFF_URN, &envelope);
+    assert_eq!(envelope["operation"], "version.diff");
+    assert_eq!(envelope["summary"]["baseTables"], 156);
+    assert_eq!(envelope["summary"]["targetTables"], 156);
+    assert_eq!(envelope["summary"]["recordsChanged"], 0);
+    assert_eq!(envelope["summary"]["recordsUnchanged"], 14_286);
+    assert_eq!(envelope["summary"]["tablesIncomplete"], 0);
+}
+
+#[test]
 fn contract_validator_rejects_nonconforming_envelopes() {
     let root = fixture_root("negative");
     fs::create_dir_all(root.join("data/source")).unwrap();
@@ -358,6 +428,7 @@ fn operation_error(schema_urn: &str, envelope: &Value) -> Option<String> {
     let schema_detect_schema: Value = serde_json::from_str(SCHEMA_DETECT_SCHEMA).unwrap();
     let source_validate_schema: Value = serde_json::from_str(SOURCE_VALIDATE_SCHEMA).unwrap();
     let normalize_tables_schema: Value = serde_json::from_str(NORMALIZE_TABLES_SCHEMA).unwrap();
+    let version_diff_schema: Value = serde_json::from_str(VERSION_DIFF_SCHEMA).unwrap();
 
     jsonschema::meta::validate(&envelope_schema).unwrap();
     jsonschema::meta::validate(&source_schema).unwrap();
@@ -365,6 +436,7 @@ fn operation_error(schema_urn: &str, envelope: &Value) -> Option<String> {
     jsonschema::meta::validate(&schema_detect_schema).unwrap();
     jsonschema::meta::validate(&source_validate_schema).unwrap();
     jsonschema::meta::validate(&normalize_tables_schema).unwrap();
+    jsonschema::meta::validate(&version_diff_schema).unwrap();
 
     let registry = Registry::new()
         .add(ENVELOPE_URN, envelope_schema)
@@ -379,6 +451,8 @@ fn operation_error(schema_urn: &str, envelope: &Value) -> Option<String> {
         .unwrap()
         .add(NORMALIZE_TABLES_URN, normalize_tables_schema)
         .unwrap()
+        .add(VERSION_DIFF_URN, version_diff_schema)
+        .unwrap()
         .prepare()
         .unwrap();
 
@@ -388,6 +462,7 @@ fn operation_error(schema_urn: &str, envelope: &Value) -> Option<String> {
         SCHEMA_DETECT_URN => serde_json::from_str::<Value>(SCHEMA_DETECT_SCHEMA).unwrap(),
         SOURCE_VALIDATE_URN => serde_json::from_str::<Value>(SOURCE_VALIDATE_SCHEMA).unwrap(),
         NORMALIZE_TABLES_URN => serde_json::from_str::<Value>(NORMALIZE_TABLES_SCHEMA).unwrap(),
+        VERSION_DIFF_URN => serde_json::from_str::<Value>(VERSION_DIFF_SCHEMA).unwrap(),
         _ => return Some(format!("unsupported schema URN {schema_urn}")),
     };
 
@@ -404,10 +479,16 @@ fn operation_error(schema_urn: &str, envelope: &Value) -> Option<String> {
 }
 
 fn run_cli(root: &Path, args: &[&str]) -> Value {
+    let root = root.to_str().expect("fixture path must be UTF-8");
+    let mut full_args = args.to_vec();
+    full_args.push("--root");
+    full_args.push(root);
+    run_cli_raw(&full_args)
+}
+
+fn run_cli_raw(args: &[&str]) -> Value {
     let output = Command::new(env!("CARGO_BIN_EXE_zeroera"))
         .args(args)
-        .arg("--root")
-        .arg(root)
         .output()
         .expect("the zeroera binary must run");
 

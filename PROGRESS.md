@@ -343,6 +343,43 @@ producer-parity gate remains in force.
 Documentation: `docs/RUST_PHASE_4.md`, `contracts/README.md`, and
 `tools/zeroera/README.md`.
 
+## Rust migration Phase 5 — Version diff and Beta-safe comparison ✅
+
+Completed and committed separately. The operation is read-only and preserves
+both snapshots unchanged.
+
+- added `zeroera version diff --base PATH --target PATH`; each path may be a
+  repository root or a direct JSON table directory
+- compares tables by name and records by exact `ID`/`id`/`Key`/`key` plus a
+  canonical content SHA-256
+- missing records and tables are classified as missing/incomplete by default;
+  only explicit `--base-complete`/`--target-complete` flags permit
+  added/removed classification
+- malformed snapshots always override a completeness flag
+- reports unkeyed tables, duplicate IDs, and unkeyed rows instead of matching
+  by position
+- added `contracts/v1/version-diff.schema.json` without changing the v1
+  envelope or existing operation contracts
+- added `npm run rust:version-diff`
+
+Verification:
+
+```text
+cargo fmt --check                  passed
+cargo clippy --all-targets -D warnings
+                                   passed
+cargo test                         22 unit + 14 contract tests passed, 0 failed
+version diff --base . --target .   156 tables / 14,286 records
+                                   14,286 unchanged / 0 changed
+                                   0 added / 0 removed / 0 missing / 0 unverified
+                                   0 errors / 0 warnings; exitCode: 0
+```
+
+No TypeScript code consumes the diff, and no source version was modified.
+
+Documentation: `docs/RUST_PHASE_5.md`, `contracts/README.md`, and
+`tools/zeroera/README.md`.
+
 ## Verification log
 
 Commands run from the project root:
@@ -426,4 +463,4 @@ Recommended next phase:
 3. Add screenshot/media mapping only after an authoritative manifest exists.
 4. Expand Vietnamese coverage only from human-reviewed sources, never by silent machine translation.
 5. Add browser-level end-to-end tests for locale switching, filters, pagination, and search.
-6. Rust Phase 5: add a read-only version diff that treats incomplete snapshots as incomplete, never as deletions, and preserves Beta and historical source versions separately.
+6. Rust Phase 6: add read-only asset inventory, metadata inspection, and manifest validation without overwriting, deleting, or renaming original assets.

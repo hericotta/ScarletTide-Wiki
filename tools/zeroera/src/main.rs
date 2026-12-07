@@ -11,6 +11,7 @@ mod source_verify;
 mod sums;
 mod time;
 mod validate;
+mod version_diff;
 
 use contract::{ArtifactRecord, Envelope, Issue};
 use std::env;
@@ -27,6 +28,7 @@ Usage:
   zeroera inventory [--root PATH]
   zeroera schema detect [--root PATH]
   zeroera normalize tables [--root PATH] [--out PATH]
+  zeroera version diff --base PATH --target PATH [--base-complete] [--target-complete]
   zeroera --help
   zeroera --version
 
@@ -43,6 +45,9 @@ Commands:
                   Plan a lossless canonical copy of every source table; with
                   --out, write it to a new staging directory. Never targets
                   data/source, data/normalized, .git, or the repository root.
+  version diff    Compare two source snapshots without treating missing
+                  records or tables as deletions unless the target snapshot is
+                  explicitly declared complete.
 
 Options:
   --root PATH     Repository root. Defaults to the current directory.
@@ -99,6 +104,15 @@ must not already exist and must not be inside data/source, data/normalized,
 dry-run.
 ";
 
+const VERSION_DIFF_HELP: &str = "\
+Usage: zeroera version diff --base PATH --target PATH [--base-complete] [--target-complete]
+
+Compares two source snapshots. Each PATH may be a repository root or a direct
+directory of JSON tables. Missing records and tables are classified as
+missing/incomplete by default; pass --base-complete or --target-complete only
+when that snapshot is known to be complete. The command is read-only.
+";
+
 fn main() -> ExitCode {
     let started_at = time::now_rfc3339();
     let operation_id = contract::new_operation_id();
@@ -119,7 +133,7 @@ fn run(args: &[OsString], operation_id: &str, started_at: &str) -> i32 {
             print!("{HELP}");
             0
         }
-        "-V" | "--version" | "version" => {
+        "-V" | "--version" => {
             println!("zeroera {}", env!("CARGO_PKG_VERSION"));
             0
         }
@@ -291,6 +305,41 @@ fn run(args: &[OsString], operation_id: &str, started_at: &str) -> i32 {
             };
 
             run_normalize_tables(options, operation_id, started_at)
+        }
+        "version" => {
+            if args.len() < 2 {
+                println!("zeroera {}", env!("CARGO_PKG_VERSION"));
+                return 0;
+            }
+
+            let subcommand = args[1].to_string_lossy();
+            if subcommand != "diff" {
+                return emit_usage_error(
+                    "version",
+                    operation_id,
+                    started_at,
+                    &format!(
+                        "Unknown version subcommand `{subcommand}`. Use `zeroera version diff`."
+                    ),
+                );
+            }
+
+            if args[2..]
+                .iter()
+                .any(|argument| matches!(argument.to_str(), Some("-h" | "--help")))
+            {
+                print!("{VERSION_DIFF_HELP}");
+                return 0;
+            }
+
+            let options = match parse_version_diff_options(&args[2..]) {
+                Ok(options) => options,
+                Err(message) => {
+                    return emit_usage_error("version.diff", operation_id, started_at, &message);
+                }
+            };
+
+            run_version_diff(options, operation_id, started_at)
         }
         _ => emit_usage_error(
             "cli",
@@ -615,6 +664,73 @@ fn run_normalize_tables(
 ) -> i32 {
     let outcome = normalize::normalize_tables(&options.root, options.out.as_deref());
     let mut envelope = Envelope::new("normalize.tables", operation_id, started_at);
+    envelope.inputs = outcome.inputs;
+    envelope.outputs = outcome.outputs;
+    envelope.summary = outcome.summary;
+    envelope.errors = outcome.errors;
+    envelope.warnings = outcome.warnings;
+
+    print_envelope(&envelope.finalize())
+}
+
+struct VersionDiffOptions {
+    base: PathBuf,
+    target: PathBuf,
+    base_complete: bool,
+    target_complete: bool,
+}
+
+fn parse_version_diff_options(args: &[OsString]) -> Result<VersionDiffOptions, String> {
+    let mut base = None;
+    let mut target = None;
+    let mut base_complete = false;
+    let mut target_complete = false;
+    let mut index = 0usize;
+
+    while index < args.len() {
+        let argument = args[index]
+            .to_str()
+            .ok_or_else(|| "Options must be valid UTF-8.".to_string())?;
+
+        match argument {
+            "--base" => {
+                index += 1;
+                let value = args
+                    .get(index)
+                    .ok_or_else(|| "--base requires a directory path.".to_string())?;
+                base = Some(PathBuf::from(value));
+            }
+            "--target" => {
+                index += 1;
+                let value = args
+                    .get(index)
+                    .ok_or_else(|| "--target requires a directory path.".to_string())?;
+                target = Some(PathBuf::from(value));
+            }
+            "--base-complete" => base_complete = true,
+            "--target-complete" => target_complete = true,
+            _ => return Err(format!("Unknown option `{argument}`.")),
+        }
+
+        index += 1;
+    }
+
+    Ok(VersionDiffOptions {
+        base: base.ok_or_else(|| "--base is required.".to_string())?,
+        target: target.ok_or_else(|| "--target is required.".to_string())?,
+        base_complete,
+        target_complete,
+    })
+}
+
+fn run_version_diff(options: VersionDiffOptions, operation_id: &str, started_at: &str) -> i32 {
+    let outcome = version_diff::diff(
+        &options.base,
+        &options.target,
+        options.base_complete,
+        options.target_complete,
+    );
+    let mut envelope = Envelope::new("version.diff", operation_id, started_at);
     envelope.inputs = outcome.inputs;
     envelope.outputs = outcome.outputs;
     envelope.summary = outcome.summary;

@@ -12,6 +12,7 @@ pub const SOURCE_TABLES_DIR: &str = "data/source/game-tables/ScarletTide-ZeroEra
 pub struct SourceTable {
     pub name: String,
     pub file: String,
+    pub display_directory: String,
     pub rows: Vec<Value>,
     pub sha256: String,
     pub bytes: u64,
@@ -19,7 +20,7 @@ pub struct SourceTable {
 
 impl SourceTable {
     pub fn display_path(&self) -> String {
-        format!("{SOURCE_TABLES_DIR}/{}", self.file)
+        format!("{}/{}", self.display_directory, self.file)
     }
 }
 
@@ -34,9 +35,8 @@ pub struct LoadedTables {
 /// read-only and preserves the complete parsed row objects, including fields
 /// that no current domain projection understands.
 pub fn load(root: &Path) -> LoadedTables {
-    let mut loaded = LoadedTables::default();
-
     if !root.is_dir() {
+        let mut loaded = LoadedTables::default();
         loaded.errors.push(
             Issue::error(
                 "SOURCE_ROOT_NOT_FOUND",
@@ -50,8 +50,15 @@ pub fn load(root: &Path) -> LoadedTables {
         return loaded;
     }
 
-    let directory = Path::new(SOURCE_TABLES_DIR);
-    let files = match json_files(&root.join(directory), directory) {
+    load_directory(&root.join(SOURCE_TABLES_DIR), SOURCE_TABLES_DIR)
+}
+
+/// Loads a directory of JSON tables directly. `display_directory` is used only
+/// in diagnostics and input records; it never affects which files are read.
+pub fn load_directory(directory: &Path, display_directory: &str) -> LoadedTables {
+    let mut loaded = LoadedTables::default();
+    let display = display_directory.to_string();
+    let files = match json_files(directory, &display) {
         Ok(files) => files,
         Err(issue) => {
             loaded.errors.push(*issue);
@@ -60,7 +67,7 @@ pub fn load(root: &Path) -> LoadedTables {
     };
 
     for (file, path) in files {
-        let display_path = format!("{SOURCE_TABLES_DIR}/{file}");
+        let display_path = format!("{display}/{file}");
         let bytes = match fs::read(&path) {
             Ok(bytes) => bytes,
             Err(error) => {
@@ -125,6 +132,7 @@ pub fn load(root: &Path) -> LoadedTables {
             SourceTable {
                 name,
                 file,
+                display_directory: display.clone(),
                 rows,
                 sha256,
                 bytes: byte_len,
@@ -137,9 +145,9 @@ pub fn load(root: &Path) -> LoadedTables {
 
 fn json_files(
     directory: &Path,
-    display_directory: &Path,
+    display_directory: &str,
 ) -> Result<Vec<(String, PathBuf)>, Box<Issue>> {
-    let display = display_directory.display().to_string().replace('\\', "/");
+    let display = display_directory.replace('\\', "/");
     let entries = match fs::read_dir(directory) {
         Ok(entries) => entries,
         Err(error) => {

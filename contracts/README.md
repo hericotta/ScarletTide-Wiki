@@ -25,6 +25,7 @@ existing SvelteKit/TypeScript application.
 | `v1/schema-detect.schema.json` | Additional result constraints for the read-only `schema.detect` operation. |
 | `v1/source-validate.schema.json` | Additional result constraints for the read-only `source.validate` operation. |
 | `v1/normalize-tables.schema.json` | Additional result constraints for the `normalize.tables` dry-run or explicitly staged write. |
+| `v1/version-diff.schema.json` | Additional result constraints for the read-only `version.diff` operation. |
 
 ## Envelope rules
 
@@ -53,6 +54,7 @@ cargo run --manifest-path tools/zeroera/Cargo.toml -- schema detect --root .
 cargo run --manifest-path tools/zeroera/Cargo.toml -- source validate --root .
 cargo run --manifest-path tools/zeroera/Cargo.toml -- normalize tables --root .
 cargo run --manifest-path tools/zeroera/Cargo.toml -- normalize tables --root . --out /data/data/com.termux/files/usr/tmp/opencode/zeroera-normalized
+cargo run --manifest-path tools/zeroera/Cargo.toml -- version diff --base . --target .
 ```
 
 The verifier reads `data/source/SHA256SUMS` and
@@ -80,6 +82,13 @@ canonicalizing JSON formatting. A write requires a new output directory and
 refuses the repository root, `data/source`, `data/normalized`, and `.git`. It
 does not produce the TypeScript domain entity files. See
 `docs/RUST_PHASE_4.md`.
+
+The version diff command compares two source snapshots without modifying
+either. Each snapshot path may be a repository root or a direct JSON table
+directory. Records or tables present only in the base are classified as
+missing/incomplete unless `--target-complete` is explicitly supplied; records
+or tables present only in the target are unverified additions unless
+`--base-complete` is supplied. See `docs/RUST_PHASE_5.md`.
 
 ## Validation
 

@@ -24,6 +24,9 @@ currently provides read-only operations only:
   Without `--out` it is a dry-run. With `--out PATH` it writes to a new staging
   directory plus a manifest, and refuses the repository root, `data/source`,
   `data/normalized`, and `.git`.
+- `version diff`: compares two source snapshots by table and exact ID. Missing
+  records and tables are classified as missing/incomplete unless the relevant
+  snapshot is explicitly declared complete.
 - Emits the versioned `contracts/v1` operation envelope as JSON on stdout.
 - Never rewrites source data, normalized JSON, static assets, or the TypeScript
   application.
@@ -53,6 +56,7 @@ cargo run --manifest-path tools/zeroera/Cargo.toml -- schema detect
 cargo run --manifest-path tools/zeroera/Cargo.toml -- source validate
 cargo run --manifest-path tools/zeroera/Cargo.toml -- normalize tables
 cargo run --manifest-path tools/zeroera/Cargo.toml -- normalize tables --out /data/data/com.termux/files/usr/tmp/opencode/zeroera-normalized
+cargo run --manifest-path tools/zeroera/Cargo.toml -- version diff --base . --target .
 ```
 
 Use `--root PATH` when running from another directory. The default root is the
@@ -115,6 +119,10 @@ future data integration.
   hashes.
 - Normalization never targets `data/source`, `data/normalized`, `.git`, or the
   repository root, and it never overwrites an existing output directory.
+- Version diff never writes to either snapshot. A missing table or record is
+  not called a deletion unless the user explicitly marks the target snapshot
+  complete. A record only in the target is an unverified addition unless the
+  base is explicitly marked complete.
 - The CLI does not download or upload data.
 - The CLI does not require network access after Cargo dependencies have been
   fetched and the binary has been built.
