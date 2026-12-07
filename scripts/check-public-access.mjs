@@ -4,8 +4,27 @@ import path from 'node:path';
 
 const ROOT = process.cwd();
 const URL_FILE = path.join(ROOT, '.runtime', 'public-url');
+const ZROK_URL_FILE = path.join(ROOT, '.runtime', 'zrok-url');
+const ZROK_PID_FILE = path.join(ROOT, '.runtime', 'zrok.pid');
 const PASSWORD_FILE = path.join(ROOT, '.runtime', 'admin-password.txt');
-const base = (process.argv[2] || (fs.existsSync(URL_FILE) ? fs.readFileSync(URL_FILE, 'utf8').trim() : '')).replace(/\/+$/, '');
+
+function pidAlive(file) {
+  try {
+    const pid = Number(fs.readFileSync(file, 'utf8').trim());
+    if (!Number.isInteger(pid) || pid <= 0) return false;
+    process.kill(pid, 0);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+const primaryFile =
+  pidAlive(ZROK_PID_FILE) && fs.existsSync(ZROK_URL_FILE) ? ZROK_URL_FILE : URL_FILE;
+const base = (
+  process.argv[2] ||
+  (fs.existsSync(primaryFile) ? fs.readFileSync(primaryFile, 'utf8').trim() : '')
+).replace(/\/+$/, '');
 if (!base) {
   console.error('Usage: node scripts/check-public-access.mjs https://your-tunnel.example');
   process.exit(2);

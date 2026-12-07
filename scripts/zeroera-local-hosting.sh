@@ -29,6 +29,10 @@ SERVER_RESTARTS="$RUNTIME_DIR/server-restarts"
 TUNNEL_RESTARTS="$RUNTIME_DIR/tunnel-restarts"
 LAST_SERVER_RESTART="$RUNTIME_DIR/last-server-restart"
 LAST_TUNNEL_RESTART="$RUNTIME_DIR/last-tunnel-restart"
+ZROK_MODULE="$ROOT/scripts/zeroera-zrok-tunnel.sh"
+ZROK_RESERVATION_FILE="$RUNTIME_DIR/zrok-reservation.json"
+ZROK_URL_FILE="$RUNTIME_DIR/zrok-url"
+ZROK_PID_FILE="$RUNTIME_DIR/zrok.pid"
 
 mkdir -p "$RUNTIME_DIR"
 chmod 700 "$RUNTIME_DIR"
@@ -55,15 +59,17 @@ Local application:
   logs [app|tunnel|supervisor|tunnel-supervisor]
                      Show the last 100 log lines
 
-Secure tunnel:
-  tunnel-start       Start the supervised Cloudflare Quick Tunnel
-  tunnel-stop        Stop the tunnel and its supervisor
-  url                Print the current public URL
+Secure tunnels:
+  zrok-start         Start the supervised zrok Reserved Share (primary)
+  zrok-stop          Stop the zrok share and supervisor
+  tunnel-start       Start the supervised Cloudflare Quick Tunnel (fallback)
+  tunnel-stop        Stop the Cloudflare tunnel and its supervisor
+  url                Print the active primary public URL
 
 Combined:
-  up                 Start/recover the server, then the tunnel
+  up                 Start/recover the server, prefer zrok, fall back to Cloudflare
   recover            Alias for up; restarts only unhealthy components
-  down               Stop the tunnel and server, then release the wake lock
+  down               Stop both tunnels and server, then release the wake lock
 
 The server always binds to 127.0.0.1. The tunnel is outbound-only and does not
 require router port forwarding. Both processes have bounded restart backoff.
@@ -194,6 +200,20 @@ recent_errors() {
 public_url() {
   [ -f "$URL_FILE" ] || return 1
   cat "$URL_FILE"
+}
+
+zrok_available() {
+  [ -x "$ZROK_MODULE" ] && [ -f "$ZROK_RESERVATION_FILE" ]
+}
+
+zrok_url() {
+  pid_running "$ZROK_PID_FILE" || return 1
+  [ -s "$ZROK_URL_FILE" ] || return 1
+  cat "$ZROK_URL_FILE"
+}
+
+primary_url() {
+  zrok_url 2>/dev/null || public_url
 }
 
 start_app() {
@@ -378,9 +398,9 @@ health() {
     printf 'local:  FAIL http://%s:%s/\n' "$APP_HOST" "$APP_PORT"
   fi
 
-  if public_url >/dev/null; then
+  if primary_url >/dev/null; then
     local url
-    url=$(public_url)
+    url=$(primary_url)
     public_code=$(curl -sS --max-time 20 -o /dev/null -w '%{http_code}' "$url/" 2>/dev/null || true)
     if [ "$public_code" = "200" ]; then
       printf 'public: ok %s/ (HTTPS)\n' "$url"
@@ -406,8 +426,13 @@ status_json() {
   local tunnel_running=false
   local tunnel_supervisor_running=false
   local app_healthy=false
+  local zrok_running=false
+  local zrok_supervisor_running=false
+  local zrok_healthy=false
+  local zrok_status='null'
   local connections
   local public
+  local cloudflare_public
   local public_code=''
 
   if pid_running "$APP_PID_FILE"; then app_running=true; fi
@@ -415,8 +440,15 @@ status_json() {
   if pid_running "$TUNNEL_PID_FILE"; then tunnel_running=true; fi
   if pid_running "$TUNNEL_SUPERVISOR_PID_FILE"; then tunnel_supervisor_running=true; fi
   if app_health; then app_healthy=true; fi
+  if [ -x "$ZROK_MODULE" ]; then
+    zrok_status=$(bash "$ZROK_MODULE" status 2>/dev/null || printf 'null')
+    if printf '%s' "$zrok_status" | jq -e '.running == true' >/dev/null 2>&1; then zrok_running=true; fi
+    if printf '%s' "$zrok_status" | jq -e '.supervisorRunning == true' >/dev/null 2>&1; then zrok_supervisor_running=true; fi
+    if printf '%s' "$zrok_status" | jq -e '.healthy == true' >/dev/null 2>&1; then zrok_healthy=true; fi
+  fi
   connections=$(tunnel_connections || true)
-  public=$(public_url 2>/dev/null || true)
+  cloudflare_public=$(public_url 2>/dev/null || true)
+  public=$(primary_url 2>/dev/null || true)
   if [ -n "$public" ]; then
     public_code=$(curl -sS --max-time 8 -o /dev/null -w '%{http_code}' "$public/" 2>/dev/null || true)
   fi
@@ -437,8 +469,13 @@ status_json() {
     --argjson appSupervisorPid "$(pid_json "$SUPERVISOR_PID_FILE")" \
     --argjson tunnelPid "$(pid_json "$TUNNEL_PID_FILE")" \
     --argjson tunnelSupervisorPid "$(pid_json "$TUNNEL_SUPERVISOR_PID_FILE")" \
+    --argjson zrokRunning "$zrok_running" \
+    --argjson zrokSupervisorRunning "$zrok_supervisor_running" \
+    --argjson zrokHealthy "$zrok_healthy" \
+    --argjson zrok "$zrok_status" \
     --arg connections "$connections" \
     --arg public "$public" \
+    --arg cloudflarePublic "$cloudflare_public" \
     --arg publicCode "$public_code" \
     --arg host "$APP_HOST" \
     --argjson port "$APP_PORT" \
@@ -472,8 +509,10 @@ status_json() {
          supervisorRunning: $tunnelSupervisorRunning,
          connections: ($connections | if . == "" then null else tonumber end),
          connected: ($connections | if . == "" then null else (tonumber > 0) end),
-         publicUrl: ($public | nonempty)
+         publicUrl: (if $tunnelRunning then ($cloudflarePublic | nonempty) else null end)
        },
+       zrok: $zrok,
+       primary: ($public | nonempty),
        recovery: {
          serverRestarts: $serverRestarts,
          tunnelRestarts: $tunnelRestarts,
@@ -494,11 +533,15 @@ status_json() {
        issues: ([
          (if $appRunning then empty else "server-process-down" end),
          (if $appHealthy then empty else "server-http-unhealthy" end),
-         (if $tunnelRunning then empty else "tunnel-process-down" end),
-         (if $tunnelSupervisorRunning then empty else "tunnel-supervisor-down" end),
-         (if $connections == "" then "tunnel-connection-unknown"
-          elif ($connections | tonumber) > 0 then empty
-          else "tunnel-no-active-connector" end),
+         (if ($tunnelRunning or $zrokRunning) then empty else "tunnel-process-down" end),
+         (if ($tunnelSupervisorRunning or $zrokSupervisorRunning) then empty else "tunnel-supervisor-down" end),
+         (if $zrokRunning then
+            (if $zrokHealthy then empty else "zrok-unhealthy" end)
+          elif $tunnelRunning then
+            (if $connections == "" then "tunnel-connection-unknown"
+             elif ($connections | tonumber) > 0 then empty
+             else "tunnel-no-active-connector" end)
+          else empty end),
          (if $public == "" then "public-url-unknown" else empty end),
          (if $publicCode == "" or $publicCode == "200" then empty else "public-http-" + $publicCode end)
        ])
@@ -510,7 +553,7 @@ status() {
   local data
   data=$(status_json)
   if [ "$mode" = "--human" ] || [ "$mode" = "human" ]; then
-    printf '%s\n' "$data" | jq -r '"server:     \(if .server.running then "running" else "stopped" end) pid=\(.server.pid // "-") supervisor=\(.server.supervisorPid // "-") healthy=\(.server.healthy)\ntunnel:     \(if .tunnel.running then "running" else "stopped" end) pid=\(.tunnel.pid // "-") supervisor=\(.tunnel.supervisorPid // "-") connections=\(.tunnel.connections // "unknown")\nurl:        \(.tunnel.publicUrl // "none")\nlast ok:    \(.health.lastSuccess // "none")\nlast fail:  \(.health.lastFailure // "none")\nrestarts:   server=\(.recovery.serverRestarts) tunnel=\(.recovery.tunnelRestarts)\nissues:     \(if (.issues | length) == 0 then "none" else (.issues | join(", ")) end)"'
+    printf '%s\n' "$data" | jq -r '"server:     \(if .server.running then "running" else "stopped" end) pid=\(.server.pid // "-") supervisor=\(.server.supervisorPid // "-") healthy=\(.server.healthy)\ntunnel:     \(if .tunnel.running then "running" else "stopped" end) pid=\(.tunnel.pid // "-") supervisor=\(.tunnel.supervisorPid // "-") connections=\(.tunnel.connections // "unknown")\nzrok:       \(if .zrok == null then "not-installed" elif .zrok.running then "running" else "stopped" end) pid=\(.zrok.pid // "-") supervisor=\(.zrok.supervisorPid // "-") healthy=\(.zrok.healthy // false)\nprimary:    \(.primary // "none")\nlast ok:    \(.health.lastSuccess // "none")\nlast fail:  \(.health.lastFailure // "none")\nrestarts:   server=\(.recovery.serverRestarts) cloudflare=\(.recovery.tunnelRestarts) zrok=\(.zrok.restarts // 0)\nissues:     \(if (.issues | length) == 0 then "none" else (.issues | join(", ")) end)"'
   else
     printf '%s\n' "$data"
   fi
@@ -535,7 +578,8 @@ __supervise() {
   export NODE_ENV=production
   export PROTOCOL_HEADER=x-forwarded-proto
   export HOST_HEADER=host
-  export ADDRESS_HEADER=CF-Connecting-IP
+  export ADDRESS_HEADER=X-Forwarded-For
+  export XFF_DEPTH=1
   export BODY_SIZE_LIMIT=8M
   export SHUTDOWN_TIMEOUT=30
 
@@ -689,12 +733,29 @@ case "${1:-}" in
   logs) logs "${2:-app}" ;;
   tunnel-start) start_tunnel ;;
   tunnel-stop) stop_tunnel ;;
-  url) public_url || die "No active tunnel URL" ;;
+  zrok-start)
+    [ -x "$ZROK_MODULE" ] || die "zrok module is not installed"
+    bash "$ZROK_MODULE" start
+    ;;
+  zrok-stop)
+    [ -x "$ZROK_MODULE" ] || die "zrok module is not installed"
+    bash "$ZROK_MODULE" stop
+    ;;
+  url) primary_url || die "No active tunnel URL" ;;
   up | recover)
     start_app
-    start_tunnel
+    if zrok_available && bash "$ZROK_MODULE" start; then
+      if pid_running "$TUNNEL_SUPERVISOR_PID_FILE" || pid_running "$TUNNEL_PID_FILE"; then
+        log "zrok is primary; stopping the Cloudflare tunnel (fallback configuration remains)"
+        stop_tunnel || true
+      fi
+    else
+      log "zrok is unavailable; starting the Cloudflare fallback"
+      start_tunnel
+    fi
     ;;
   down)
+    if [ -x "$ZROK_MODULE" ]; then bash "$ZROK_MODULE" stop || true; fi
     stop_tunnel || true
     stop_app
     release_wake_lock
