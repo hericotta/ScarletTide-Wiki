@@ -32,7 +32,7 @@
 </script>
 
 {#if entries.length}
-  <div class="grid gap-1.5" style={`grid-template-columns: repeat(${columns}, minmax(0, 1fr))`}>
+  <div class="grid gap-1.5" style={`grid-template-columns: repeat(auto-fit, minmax(min(${columns <= 2 ? '180px' : '150px'}, 100%), 1fr))`}>
     {#each entries as [field, item]}
       <div class="rounded border border-ink-800/80 bg-ink-900/50 px-2 py-1">
         <p class="truncate text-[9px] uppercase tracking-wide text-ink-500" title={field}>{label(field)}</p>

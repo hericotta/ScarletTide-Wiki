@@ -1,10 +1,10 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
   import { display, displayName, formatNumber, rarityLabel } from '#lib/format';
-  import Provenance from '#lib/components/Provenance.svelte';
-  import JsonBlock from '#lib/components/JsonBlock.svelte';
   import EmptyState from '#lib/components/EmptyState.svelte';
+  import Breadcrumbs from '#lib/components/Breadcrumbs.svelte';
   import Icon from '#lib/components/Icon.svelte';
+  import SplashArt from '#lib/components/SplashArt.svelte';
   import RangeControl from '#lib/components/RangeControl.svelte';
   import StatChips from '#lib/components/StatChips.svelte';
   import SkillPanel from '#lib/components/SkillPanel.svelte';
@@ -29,48 +29,53 @@
   );
 </script>
 
-<svelte:head><title>{name.text ?? `Hero #${character.id}`} · {t(locale, 'characters.title')}</title></svelte:head>
+<svelte:head><title>{name.text ?? t(locale, 'characters.title')} · {t(locale, 'characters.title')}</title></svelte:head>
 
-<nav class="mb-3 flex items-center gap-1.5 text-[11px] text-ink-500">
-  <a href="/characters" class="hover:text-ink-200">{t(locale, 'characters.title')}</a>
-  <Icon name="chevron-right" size={11} />
-  <span class="text-ink-300">{name.text ?? character.id}</span>
-</nav>
+<Breadcrumbs
+  {locale}
+  items={[
+    { label: t(locale, 'characters.title'), href: '/characters' },
+    { label: name.text ?? t(locale, 'characters.title') }
+  ]}
+/>
 
 <section class="panel overflow-hidden">
-  <div class="relative border-b border-ink-700/60 bg-gradient-to-r from-ember-500/10 via-ink-900 to-ink-900 p-5">
-    <div class="flex flex-col gap-4 sm:flex-row sm:items-start">
-      <div class="grid h-24 w-24 shrink-0 place-items-center rounded-xl border border-ember-500/30 bg-ink-950/60 text-4xl font-semibold text-ember-200 shadow-inner">
-        {(name.text ?? '?').slice(0, 1)}
+  <div class="border-b border-ink-700/60 bg-gradient-to-br from-ember-500/10 via-ink-900 to-ink-900 p-3 sm:p-5">
+    <SplashArt
+      assets={character.assets}
+      kind="hero"
+      title={name.text ?? ''}
+      {locale}
+      className="aspect-[4/3] w-full sm:aspect-[16/9] lg:aspect-[21/9]"
+      fit="contain"
+      showBadge={false}
+      loading="eager"
+    />
+
+    <div class="mt-4 min-w-0">
+      <div class="flex flex-wrap items-center gap-2">
+        <h1 class="min-w-0 text-2xl font-semibold text-ink-100 sm:text-3xl">{name.text ?? t(locale, 'characters.title')}</h1>
+        {#if name.fallback}<span class="chip chip-missing">ZH</span>{/if}
+        <span class="chip chip-ember">{rarityLabel(character.rareLevel)}</span>
       </div>
-      <div class="min-w-0 flex-1">
-        <div class="flex flex-wrap items-center gap-2">
-          <h1 class="text-2xl font-semibold text-ink-100">{name.text ?? `Hero #${character.id}`}</h1>
-          {#if name.fallback}<span class="chip chip-missing">ZH</span>{/if}
-          <span class="chip chip-ember">{rarityLabel(character.rareLevel)}</span>
-          <span class="chip">ID {character.id}</span>
-          {#if character.dataName}<span class="chip font-mono">{character.dataName}</span>{/if}
-        </div>
-        <p class="mt-2 max-w-3xl text-[13px] leading-5 text-ink-300">
-          {#if description.text}{description.text}{#if description.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}{:else}<span class="text-ink-500">{t(locale, 'common.noData')}</span>{/if}
-        </p>
-        <dl class="mt-3 grid grid-cols-2 gap-x-4 gap-y-1.5 text-[11px] sm:grid-cols-4">
-          <div><dt class="text-ink-500">{t(locale, 'characters.birthday')}</dt><dd class="text-ink-200">{character.birthday ?? '—'}</dd></div>
-          <div><dt class="text-ink-500">{t(locale, 'characters.cv')}</dt><dd class="text-ink-200">{cv.text ?? '—'}</dd></div>
-          <div><dt class="text-ink-500">{t(locale, 'characters.power')}</dt><dd class="text-ink-200">{character.power ?? '—'}</dd></div>
-          <div><dt class="text-ink-500">{t(locale, 'characters.unit')}</dt><dd class="text-ink-200">{character.unitId ?? '—'}</dd></div>
-        </dl>
-      </div>
-      <a href="/database/Hero" class="btn btn-ghost shrink-0 text-[11px]"><Icon name="table" size={13} /> Hero</a>
+      <p class="mt-2 max-w-3xl text-[13px] leading-5 text-ink-300">
+        {#if description.text}{description.text}{#if description.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}{:else}<span class="text-ink-500">{t(locale, 'common.noData')}</span>{/if}
+      </p>
+      <dl class="mt-3 grid grid-cols-2 gap-x-4 gap-y-2 text-[11px] sm:grid-cols-4">
+        <div><dt class="text-ink-500">{t(locale, 'characters.birthday')}</dt><dd class="mt-0.5 text-ink-200">{character.birthday ?? '—'}</dd></div>
+        <div><dt class="text-ink-500">{t(locale, 'characters.cv')}</dt><dd class="mt-0.5 text-ink-200">{cv.text ?? '—'}</dd></div>
+        <div><dt class="text-ink-500">{t(locale, 'characters.power')}</dt><dd class="mt-0.5 text-ink-200">{character.power ?? '—'}</dd></div>
+        <div><dt class="text-ink-500">{t(locale, 'characters.subcards')}</dt><dd class="mt-0.5 text-ink-200">{character.subcards.length}</dd></div>
+      </dl>
     </div>
   </div>
 
-  <div class="grid gap-4 p-4 lg:grid-cols-[minmax(0,1fr)_300px]">
-    <div class="space-y-4">
+  <div class="grid gap-4 p-4 lg:grid-cols-[minmax(0,1fr)_320px]">
+    <div class="space-y-5">
       <section>
-        <div class="mb-2 flex items-center justify-between">
+        <div class="mb-2 flex items-center justify-between gap-2">
           <h2 class="section-title">{t(locale, 'characters.skills')}</h2>
-          <span class="text-[10px] text-ink-500">{character.skills.length} unique</span>
+          <span class="chip">{character.skills.length}</span>
         </div>
         <div class="space-y-2">
           {#if character.skillGroups.normal}
@@ -95,7 +100,6 @@
             min={1}
             max={character.skillGroups.resonance.length}
             bind:value={resonanceLevel}
-            hint={selectedResonance?.dataName ?? ''}
           />
           {#if selectedResonance?.skillId}
             <div class="mt-2">
@@ -121,9 +125,9 @@
       </section>
 
       <section>
-        <div class="mb-2 flex items-center justify-between">
+        <div class="mb-2 flex items-center justify-between gap-2">
           <h2 class="section-title">{t(locale, 'characters.talents')}</h2>
-          <span class="text-[10px] text-ink-500">{character.talents.length}</span>
+          <span class="chip">{character.talents.length}</span>
         </div>
         {#if character.talents.length}
           <div class="space-y-2">
@@ -159,12 +163,11 @@
               </summary>
               <div class="mt-2 max-h-[24rem] overflow-auto rounded border border-ink-700">
                 <table class="data-table">
-                  <thead><tr><th>Lv</th><th>ID</th><th>BaseHp</th><th>HP</th><th>ATK</th><th>DEF</th><th>ReqExp</th><th>ReqGold</th></tr></thead>
+                  <thead><tr><th>Lv</th><th>BaseHp</th><th>HP</th><th>ATK</th><th>DEF</th><th>ReqExp</th><th>ReqGold</th></tr></thead>
                   <tbody>
                     {#each character.levels as row}
                       <tr class={row.Level === level ? 'bg-gold-500/10' : ''}>
                         <td>{row.Level}</td>
-                        <td class="font-mono text-[10px] text-ink-500">{row.ID}</td>
                         <td>{formatNumber(row.BaseHp)}</td>
                         <td>{formatNumber(row.AttrTypeHp)}</td>
                         <td>{formatNumber(row.AttrTypeAtt)}</td>
@@ -181,7 +184,7 @@
         </div>
         {#if character.levels.length}
           <div class="grid gap-2 sm:grid-cols-[240px_minmax(0,1fr)]">
-            <RangeControl id="hero-level" label={t(locale, 'characters.levelPicker')} min={1} max={maxLevel} bind:value={level} hint={`ID ${selectedLevel?.ID ?? '—'}`} />
+            <RangeControl id="hero-level" label={t(locale, 'characters.levelPicker')} min={1} max={maxLevel} bind:value={level} />
             <div class="rounded-lg border border-ink-700/70 bg-ink-900/50 p-2.5">
               <StatChips value={selectedLevel} columns={3} skip={['RequireExp', 'RequireGold', 'MaxSan', 'Maxhungury', 'Basehungury']} />
               <p class="mt-1.5 text-[10px] text-ink-500">
@@ -201,12 +204,11 @@
             <summary class="px-3 py-2 text-[11px] text-ink-300">{character.breaks.length} · Lv {character.breakRange?.min}–{character.breakRange?.max}</summary>
             <div class="max-h-72 overflow-auto border-t border-ink-800/80">
               <table class="data-table">
-                <thead><tr><th>Break</th><th>ID</th><th>Lv limit</th><th>ATK</th><th>HP</th><th>DEF</th><th>Dialog</th></tr></thead>
+                <thead><tr><th>Break</th><th>Lv limit</th><th>ATK</th><th>HP</th><th>DEF</th><th>Dialog</th></tr></thead>
                 <tbody>
                   {#each character.breaks as row}
                     <tr>
                       <td>{row.BreakLevel}</td>
-                      <td class="font-mono text-[10px] text-ink-500">{row.ID}</td>
                       <td>{row.HeroLevelUpLimit ?? '—'}</td>
                       <td>{formatNumber(row.AttrTypeAtt)}</td>
                       <td>{formatNumber(row.AttrTypeHp)}</td>
@@ -224,16 +226,20 @@
       </section>
 
       <section>
-        <h2 class="section-title mb-2">{t(locale, 'characters.tideScarSection')}</h2>
+        <h2 class="section-title mb-2">{t(locale, 'characters.tidemarkSection')}</h2>
         {#if character.subcards.length}
           <div class="grid gap-2 sm:grid-cols-2">
             {#each character.subcards as card}
               {@const cardName = display(card.name, locale)}
               <a href={card.path} class="panel-flat flex items-center gap-3 p-3 transition hover:border-gold-500/40">
-                <span class="grid h-9 w-9 place-items-center rounded-md border border-ink-600 bg-ink-800 text-gold-300"><Icon name="layers" size={15} /></span>
+                {#if card.thumbSrc}
+                  <img src={card.thumbSrc} alt="" loading="lazy" class="h-11 w-11 shrink-0 rounded-md border border-ink-600 object-cover object-top" />
+                {:else}
+                  <span class="grid h-11 w-11 shrink-0 place-items-center rounded-md border border-ink-600 bg-ink-800 text-gold-300"><Icon name="layers" size={15} /></span>
+                {/if}
                 <div class="min-w-0">
-                  <p class="truncate text-[13px] text-ink-100">{cardName.text ?? `SubCard #${card.id}`}</p>
-                  <p class="text-[10px] text-ink-500">ID {card.id} · {card.rareLevel ?? '—'}★ · Lv {card.levelRange?.min ?? '—'}–{card.levelRange?.max ?? '—'}</p>
+                  <p class="truncate text-[13px] text-ink-100">{cardName.text ?? t(locale, 'tidemarks.title')}</p>
+                  <p class="text-[10px] text-ink-500">{card.rareLevel ?? '—'}★ · Lv {card.levelRange?.min ?? '—'}–{card.levelRange?.max ?? '—'}</p>
                 </div>
                 <Icon name="arrow-right" size={13} className="ml-auto text-ink-600" />
               </a>
@@ -243,16 +249,9 @@
           <EmptyState icon="layers" />
         {/if}
       </section>
-
-      <section>
-        <h2 class="section-title mb-2">{t(locale, 'common.rawData')}</h2>
-        <JsonBlock value={character.raw} {locale} label={`Hero #${character.id} · raw JSON`} />
-      </section>
     </div>
 
     <aside class="space-y-3">
-      <Provenance entity={character} {locale} />
-
       {#if story.text}
         <details class="panel-flat p-3" open>
           <summary class="text-[11px] font-medium text-ink-300">{t(locale, 'characters.storySection')}</summary>
@@ -273,7 +272,7 @@
           <ul class="space-y-1.5">
             {#each character.topics as topic}
               {@const topicName = display(topic.title, locale)}
-              <li><a href={`/story/crew-topic-${topic.id}`} class="link text-[12px]">{topicName.text ?? `Crew topic #${topic.id}`}</a></li>
+              <li><a href={`/story/crew-topic-${topic.id}`} class="link text-[12px]">{topicName.text ?? t(locale, 'story.kind.crew-topic')}</a></li>
             {/each}
           </ul>
         </section>
@@ -288,15 +287,11 @@
               {@const voiceName = display(voice.name, locale)}
               {@const voiceDes = display(voice.description, locale)}
               <div class="border-b border-ink-800/60 py-1 text-[10px]">
-                <div class="flex items-center justify-between gap-2">
-                  <span class="truncate text-ink-300">{voiceName.text ?? voice.Comment ?? voice.FileName ?? `Voice #${voice.ID}`}</span>
-                  <span class="font-mono text-ink-600">{voice.ID}</span>
-                </div>
+                <span class="block truncate text-ink-300">{voiceName.text ?? voice.Comment ?? t(locale, 'characters.voicesProfile')}</span>
                 {#if voiceDes.text}<p class="mt-0.5 line-clamp-2 text-ink-500">{voiceDes.text}</p>{/if}
               </div>
             {/each}
           </div>
-          <a href="/database/Voice" class="mt-2 block text-[10px] text-gold-400 hover:text-gold-300">{t(locale, 'common.viewRawTable')}</a>
         </section>
       {/if}
     </aside>

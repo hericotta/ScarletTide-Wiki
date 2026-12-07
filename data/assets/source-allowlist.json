@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "directories": [
+    {
+      "id": "project-static",
+      "path": "static",
+      "origin": "project",
+      "recursive": true
+    },
+    {
+      "id": "zeroera-source-assets",
+      "path": "/storage/emulated/0/ MyDocuments/Zeroera Asset",
+      "origin": "approved-game-source",
+      "recursive": true
+    }
+  ],
+  "imageExtensions": [
+    ".png",
+    ".jpg",
+    ".jpeg",
+    ".webp",
+    ".gif",
+    ".svg",
+    ".bmp",
+    ".tif",
+    ".tiff"
+  ],
+  "excludedDirectoryNames": [
+    ".git",
+    ".runtime",
+    "node_modules",
+    "build",
+    ".svelte-kit",
+    "target",
+    "logs",
+    "log",
+    "cache",
+    ".cache",
+    "backups",
+    "backup"
+  ],
+  "excludedFileNames": [
+    ".env",
+    ".env.local",
+    ".env.production",
+    "id_rsa",
+    "id_ed25519"
+  ],
+  "excludedExtensions": [
+    ".pem",
+    ".key",
+    ".crt",
+    ".pat",
+    ".token",
+    ".log"
+  ]
+}

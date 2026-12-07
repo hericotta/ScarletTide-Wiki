@@ -1,0 +1,254 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:zeroera:contract:v1:version-diff",
+  "title": "ZeroERA source version diff operation",
+  "description": "Additional constraints for the read-only version.diff operation. The base envelope remains required and unmodified.",
+  "allOf": [
+    {
+      "$ref": "urn:zeroera:contract:v1:operation-envelope"
+    },
+    {
+      "type": "object",
+      "required": [
+        "operation",
+        "summary"
+      ],
+      "properties": {
+        "operation": {
+          "const": "version.diff"
+        },
+        "status": {
+          "enum": [
+            "ok",
+            "warning",
+            "failed"
+          ]
+        },
+        "summary": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "base",
+            "target",
+            "baseComplete",
+            "targetComplete",
+            "baseTables",
+            "targetTables",
+            "baseRecords",
+            "targetRecords",
+            "tables",
+            "tablesAdded",
+            "tablesRemoved",
+            "tablesIncomplete",
+            "tablesUnkeyed",
+            "tablesWithDuplicateIds",
+            "recordsAdded",
+            "recordsRemoved",
+            "recordsChanged",
+            "recordsUnchanged",
+            "recordsMissingInTarget",
+            "recordsUnverifiedAdditions",
+            "diff",
+            "errors",
+            "warnings"
+          ],
+          "properties": {
+            "base": {
+              "type": "string",
+              "minLength": 1
+            },
+            "target": {
+              "type": "string",
+              "minLength": 1
+            },
+            "baseComplete": {
+              "type": "boolean"
+            },
+            "targetComplete": {
+              "type": "boolean"
+            },
+            "baseTables": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "targetTables": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "baseRecords": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "targetRecords": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "tables": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "tablesAdded": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "tablesRemoved": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "tablesIncomplete": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "tablesUnkeyed": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "tablesWithDuplicateIds": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "recordsAdded": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "recordsRemoved": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "recordsChanged": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "recordsUnchanged": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "recordsMissingInTarget": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "recordsUnverifiedAdditions": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "diff": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/tableDiff"
+              }
+            },
+            "errors": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "warnings": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "tableDiff": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "status",
+        "identity",
+        "baseRecords",
+        "targetRecords",
+        "added",
+        "removed",
+        "changed",
+        "unchanged",
+        "missingInTarget",
+        "unverifiedAdditions",
+        "addedIds",
+        "removedIds",
+        "changedIds",
+        "missingInTargetIds",
+        "unverifiedAdditionIds"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "compared",
+            "addedTable",
+            "removedTable",
+            "incompleteTable",
+            "unverifiedTable",
+            "unkeyed",
+            "unkeyedRows",
+            "duplicateIds"
+          ]
+        },
+        "identity": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "baseRecords": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "targetRecords": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "added": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "removed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "changed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unchanged": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "missingInTarget": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unverifiedAdditions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "addedIds": {
+          "$ref": "#/$defs/idList"
+        },
+        "removedIds": {
+          "$ref": "#/$defs/idList"
+        },
+        "changedIds": {
+          "$ref": "#/$defs/idList"
+        },
+        "missingInTargetIds": {
+          "$ref": "#/$defs/idList"
+        },
+        "unverifiedAdditionIds": {
+          "$ref": "#/$defs/idList"
+        }
+      }
+    },
+    "idList": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

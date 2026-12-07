@@ -1,0 +1,222 @@
+name: Crowdin localization sync
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Run a read-only dry-run or a real Crowdin sync
+        type: choice
+        options:
+          - dry-run
+          - sync
+        default: dry-run
+  pull_request:
+    paths:
+      - 'data/crowdin/**'
+      - 'scripts/crowdin/**'
+      - 'tests/crowdin-validation.test.mjs'
+      - 'crowdin.yml'
+      - '.github/workflows/crowdin-sync.yml'
+
+permissions:
+  contents: read
+
+env:
+  CROWDIN_PROJECT_ID: ${{ vars.CROWDIN_PROJECT_ID || '950551' }}
+  DEPLOYMENT_BRANCH: dev/zeroera-hosting
+  AUTOMATION_BRANCH: automation/crowdin-sync
+
+jobs:
+  sync:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency:
+      group: crowdin-sync
+      cancel-in-progress: false
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Decide whether to run
+        id: gate
+        env:
+          MODE: ${{ inputs.mode || 'sync' }}
+          SYNC_ENABLED: ${{ vars.CROWDIN_SYNC_ENABLED }}
+        run: |
+          if [ "$MODE" = "sync" ] && [ "$SYNC_ENABLED" != "true" ]; then
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::Real Crowdin sync is disabled. Set repository variable CROWDIN_SYNC_ENABLED=true after reviewing a dry-run."
+          else
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          fi
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout deployment branch
+        if: steps.gate.outputs.enabled == 'true'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ env.DEPLOYMENT_BRANCH }}
+          fetch-depth: 0
+          token: ${{ github.token }}
+
+      - name: Validate Crowdin project and token
+        if: steps.gate.outputs.enabled == 'true'
+        env:
+          CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
+        run: node scripts/crowdin/preflight.mjs --require-token --verify-api
+
+      - name: Prepare translation branch
+        if: steps.gate.outputs.enabled == 'true' && steps.gate.outputs.mode == 'sync'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin "$DEPLOYMENT_BRANCH"
+          if git fetch origin "$AUTOMATION_BRANCH"; then
+            git checkout -B "$AUTOMATION_BRANCH" "origin/$AUTOMATION_BRANCH"
+            git merge --no-edit "origin/$DEPLOYMENT_BRANCH"
+          else
+            git checkout -B "$AUTOMATION_BRANCH" "origin/$DEPLOYMENT_BRANCH"
+          fi
+
+      - name: Crowdin dry-run
+        if: steps.gate.outputs.enabled == 'true' && steps.gate.outputs.mode == 'dry-run'
+        uses: crowdin/github-action@c056ce8775da27bb0648edc1b2164349b2a25cc0 # v3.6.1
+        with:
+          upload_sources: true
+          upload_translations: false
+          download_translations: false
+          dryrun_action: true
+          config: crowdin.yml
+          token: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
+          project_id: ${{ env.CROWDIN_PROJECT_ID }}
+          user: auto
+
+      - name: Crowdin sync
+        if: steps.gate.outputs.enabled == 'true' && steps.gate.outputs.mode == 'sync'
+        uses: crowdin/github-action@c056ce8775da27bb0648edc1b2164349b2a25cc0 # v3.6.1
+        with:
+          upload_sources: ${{ vars.CROWDIN_UPLOAD_SOURCES == 'true' }}
+          upload_translations: false
+          download_translations: true
+          export_only_approved: true
+          skip_untranslated_strings: true
+          push_translations: false
+          create_pull_request: false
+          config: crowdin.yml
+          token: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
+          project_id: ${{ env.CROWDIN_PROJECT_ID }}
+          user: auto
+
+      - name: Detect translation changes
+        id: changes
+        if: steps.gate.outputs.enabled == 'true' && steps.gate.outputs.mode == 'sync'
+        run: |
+          if [ -n "$(git status --porcelain -- data/crowdin)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::Crowdin returned no changed Vietnamese translation files."
+          fi
+
+      - name: Validate downloaded translations
+        if: steps.changes.outputs.changed == 'true'
+        run: node scripts/crowdin/validate-translations.mjs --report "$RUNNER_TEMP/crowdin-validation.json"
+
+      - name: Run Crowdin validation tests
+        if: steps.changes.outputs.changed == 'true'
+        run: node --test tests/crowdin-validation.test.mjs
+
+      - name: Write sync status
+        if: steps.changes.outputs.changed == 'true'
+        env:
+          SOURCE_COMMIT: ${{ github.sha }}
+          WORKFLOW_RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          node --input-type=module - <<'NODE'
+          import fs from 'node:fs';
+          const status = {
+            lastSyncAt: new Date().toISOString(),
+            sourceCommit: process.env.SOURCE_COMMIT,
+            workflowRun: process.env.WORKFLOW_RUN,
+            projectSlug: 'sca-tid-zeroera',
+            sourceLanguage: 'zh-CN',
+            targetLanguages: ['en', 'vi'],
+            validation: 'passed'
+          };
+          fs.writeFileSync('data/crowdin/sync-status.json', `${JSON.stringify(status, null, 2)}\n`);
+          NODE
+
+      - name: Commit and push translation branch
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          git add -- data/crowdin
+          if git diff --cached --quiet; then
+            echo "No staged translation changes."
+            exit 0
+          fi
+          git commit -m "chore(i18n): sync approved Crowdin translations"
+          git push origin "HEAD:$AUTOMATION_BRANCH"
+
+      - name: Create or update translation pull request
+        id: pr
+        if: steps.changes.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          PR_NUMBER=$(gh pr list --head "$AUTOMATION_BRANCH" --base "$DEPLOYMENT_BRANCH" --state open --json number --jq '.[0].number')
+          BODY_FILE="$RUNNER_TEMP/crowdin-pr-body.md"
+          cat > "$BODY_FILE" <<EOF
+          ## Crowdin translation sync
+
+          - Project: \`sca-tid-zeroera\`
+          - Source: \`zh-CN\`
+          - Targets: \`en\`, \`vi\`
+          - Sync time: $(date -u +%Y-%m-%dT%H:%M:%SZ)
+          - Workflow run: $RUN_URL
+          - Validation: passed (keys, placeholders, markup, UTF-8, secrets)
+          - Changed files: $(git diff --name-only "origin/$DEPLOYMENT_BRANCH"...HEAD -- data/crowdin | wc -l)
+
+          This PR is generated from Crowdin-approved English and Vietnamese translations only.
+          EOF
+          if [ -z "$PR_NUMBER" ]; then
+            gh pr create \
+              --base "$DEPLOYMENT_BRANCH" \
+              --head "$AUTOMATION_BRANCH" \
+              --title "chore(i18n): sync approved Crowdin translations" \
+              --body-file "$BODY_FILE" >/dev/null
+            PR_NUMBER=$(gh pr list --head "$AUTOMATION_BRANCH" --base "$DEPLOYMENT_BRANCH" --state open --json number --jq '.[0].number')
+          else
+            gh pr edit "$PR_NUMBER" --body-file "$BODY_FILE"
+          fi
+          [ -n "$PR_NUMBER" ]
+          echo "number=$PR_NUMBER" >> "$GITHUB_OUTPUT"
+
+      - name: Enable auto-merge
+        if: steps.changes.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh pr merge "${{ steps.pr.outputs.number }}" --auto --squash --delete-branch
+
+  validate-pr:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout pull request
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Validate Crowdin files
+        run: node scripts/crowdin/validate-translations.mjs
+
+      - name: Run Crowdin validation tests
+        run: node --test tests/crowdin-validation.test.mjs

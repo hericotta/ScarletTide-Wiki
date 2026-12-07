@@ -3,7 +3,7 @@
   publish = "build"
 
 [build.environment]
-  NODE_VERSION = "22"
+  NODE_VERSION = "24"
 
 [functions]
   included_files = ["data/normalized/**", "data/source/game-tables/**", "data/source/StringCn_zh-Hans.textmap.json"]

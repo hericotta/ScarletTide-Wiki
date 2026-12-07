@@ -3,6 +3,7 @@
   import { display, storyKindLabel, translationSourceLabel } from '#lib/format';
   import Provenance from '#lib/components/Provenance.svelte';
   import JsonBlock from '#lib/components/JsonBlock.svelte';
+  import Breadcrumbs from '#lib/components/Breadcrumbs.svelte';
   import Icon from '#lib/components/Icon.svelte';
 
   let { data }: { data: any } = $props();
@@ -21,11 +22,13 @@
 
 <svelte:head><title>{title.text ?? `Story #${entry.id}`} · {t(locale, 'story.title')}</title></svelte:head>
 
-<nav class="mb-3 flex items-center gap-1.5 text-[11px] text-ink-500">
-  <a href="/story" class="hover:text-ink-200">{t(locale, 'story.title')}</a>
-  <Icon name="chevron-right" size={11} />
-  <span class="truncate text-ink-300">{title.text ?? entry.id}</span>
-</nav>
+<Breadcrumbs
+  {locale}
+  items={[
+    { label: t(locale, 'story.title'), href: '/story' },
+    { label: title.text ?? t(locale, 'story.title') }
+  ]}
+/>
 
 <div class="grid gap-4 lg:grid-cols-[minmax(0,1fr)_300px]">
   <section class="space-y-4">
@@ -53,9 +56,9 @@
     </div>
 
     {#if body.text}
-      <section class="panel p-5">
+      <section class="surface-light rounded-md border p-5">
         <h2 class="section-title mb-3">{t(locale, 'common.description')}</h2>
-        <div class="prose-data whitespace-pre-wrap text-[13px] leading-6 text-ink-300">{body.text}{#if body.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}</div>
+        <div class="prose-data whitespace-pre-wrap text-[13px] leading-6">{body.text}{#if body.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}</div>
       </section>
     {/if}
 

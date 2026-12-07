@@ -1,0 +1,37 @@
+{
+  "projectSlug": "sca-tid-zeroera",
+  "projectId": 950551,
+  "projectIdVerification": "Crowdin public project page exposes GLOBAL_CURRENT_PROJECT_ID=950551 for sca-tid-zeroera; the existing XLIFF export also records project-id=950551. The GitHub workflow rechecks the project identifier and languages through the Crowdin API before any upload.",
+  "sourceLanguage": "zh-CN",
+  "targetLanguages": [
+    "en",
+    "vi"
+  ],
+  "translationRoot": "data/crowdin",
+  "files": [
+    {
+      "source": "data/source/StringCn_zh-Hans.textmap.json",
+      "crowdinPath": "/StringCn_zh-Hans.textmap.json"
+    },
+    {
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json"
+    },
+    {
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json"
+    },
+    {
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json"
+    },
+    {
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json"
+    },
+    {
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json"
+    }
+  ]
+}

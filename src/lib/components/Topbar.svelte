@@ -13,8 +13,8 @@
   let query = $derived(page.url.searchParams.get('q') ?? '');
 </script>
 
-<header class="sticky top-0 z-20 border-b border-ink-700/60 bg-ink-950/80 backdrop-blur-xl">
-  <div class="flex h-16 items-center gap-3 px-4 sm:px-6 lg:px-8">
+<header class="sticky top-0 z-20 border-b border-ink-700/60 bg-ink-950/80 shadow-(--shadow-nav) backdrop-blur-xl">
+  <div class="flex h-14 items-center gap-2 px-3 sm:h-16 sm:gap-3 sm:px-6 lg:px-8">
     <button
       class="rounded-md p-2 text-ink-300 hover:bg-ink-800 hover:text-ink-100 lg:hidden"
       onclick={onmenu}
@@ -42,7 +42,7 @@
       <kbd class="pointer-events-none absolute right-2.5 top-1/2 hidden -translate-y-1/2 rounded border border-ink-600 bg-ink-800 px-1.5 py-0.5 text-[10px] text-ink-400 sm:block">/</kbd>
     </form>
 
-    <div class="ml-auto flex items-center gap-1 sm:gap-2">
+      <div class="ml-auto flex shrink-0 items-center gap-1 sm:gap-2">
       <a href="/admin" class="hidden items-center gap-1.5 rounded-md border border-jade-500/30 bg-jade-500/5 px-2.5 py-1.5 text-[11px] text-jade-400 hover:border-jade-500/60 sm:flex">
         <span class="h-1.5 w-1.5 rounded-full bg-jade-400"></span>
         {t(locale, 'common.verified')}
@@ -52,8 +52,8 @@
           <a
             href={`/api/locale/${item.code}?redirect=${encodeURIComponent(current)}`}
             class="rounded px-1.5 py-1 text-[10px] font-semibold tracking-wide transition {locale === item.code
-              ? 'bg-ink-700 text-ink-100'
-              : 'text-ink-400 hover:text-ink-100'}"
+              ? 'bg-ember-500 text-white shadow-[0_0_14px_rgb(196_29_59/0.35)]'
+              : 'text-ink-400 hover:bg-ink-800 hover:text-white'}"
             title={item.label}
             aria-label={item.label}
             aria-current={locale === item.code ? 'true' : undefined}

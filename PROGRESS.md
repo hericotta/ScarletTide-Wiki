@@ -177,6 +177,479 @@ Completed:
 - kept semantic jade/gold accents for verified/warning status but retuned them to the new palette
 - re-ran data validation, type checks, unit tests, production build, HTTP smoke test, and auth smoke test
 
+## Phase 8 — Splash art integration ✅
+
+Completed:
+
+- copied 30 splash files from Downloads into `static/assets/splash/` (9 heroes with animated + still art; 8 Tidemarks with still Sub1 art; 4 Tidemarks with animated Sub1 art)
+- resized still PNG artwork to at most 1400 px on the longest side where readable; animated WebP files are kept as supplied
+- embedded an asset manifest into normalized character/Tidemark records during `npm run data:build` (hero base from `DataName`, Tidemark assets keyed by linked hero)
+- added `SplashArt` component: animated WebP → still PNG → placeholder panel, with a mode badge and broken-image fallback
+- added splash art to character and Tidemark detail headers plus Tidemark thumbnails on character pages
+
+## Rust migration Phase 1 — Toolchain, contracts, source verification ✅
+
+Approved separately from the application phases. This phase did not replace or
+modify any TypeScript workflow.
+
+Completed:
+
+- installed Rust 1.100.1, Cargo 1.100.1, rustfmt 1.11.0, and clippy 0.1.100 in Termux
+- added the isolated `tools/zeroera/` workspace and `contracts/v1/` JSON Schemas
+- added the read-only `zeroera source verify` operation for both source manifests
+- verifies primary paths relative to the repository root and secondary paths relative to `data/secondary`
+- rejects absolute paths and parent-directory traversal in manifest entries
+- emits a versioned envelope with operation IDs, timestamps, inputs, summary, reports, structured errors, and warnings
+- added `npm run rust:build`, `npm run rust:test`, and `npm run rust:source-verify`
+- added `tools/zeroera/.gitignore` for the Rust build directory
+- tested the mismatch path with a temporary fixture: `status: failed`, `exitCode: 1`, `SOURCE_HASH_MISMATCH`
+
+Verification:
+
+```text
+cargo fmt --check                  passed
+cargo clippy --all-targets -D warnings
+                                   passed
+cargo test                         10 passed, 0 failed
+npm run rust:source-verify         8/8 listed files verified, 0 errors
+temporary mismatch fixture         exit 1, SOURCE_HASH_MISMATCH
+```
+
+The contract schemas parse as JSON, but a full JSON Schema validator is not
+installed; schema validation and TypeScript consumption remain Phase 2 work.
+Rust is not in the SvelteKit, Netlify, or runtime path yet.
+
+Documentation: `docs/RUST_PHASE_1.md` and `contracts/README.md`.
+
+## Rust migration Phase 2 — Contract validation, inventory, artifact parity ✅
+
+Scope approved separately from the application phases and from deployment.
+
+Completed:
+
+- added full draft 2020-12 JSON Schema validation through the `jsonschema` Rust crate as a test-only dependency
+- meta-validated the published envelope, `source.verify`, and `inventory` schemas
+- validated successful, failed, warning-only, fixture, and real-repository operation envelopes against the published schemas using an offline schema registry
+- added `contracts/v1/inventory.schema.json` without changing the v1 envelope or `source.verify` contract
+- added the read-only `zeroera inventory` command for 156 source tables and 16 existing normalized files
+- added `scripts/check-rust-parity.mjs` and `npm run rust:parity`
+- added `npm run rust:inventory`
+
+Verification:
+
+```text
+cargo fmt --check                  passed
+cargo clippy --all-targets -D warnings
+                                   passed
+cargo test                         12 unit + 6 contract tests passed, 0 failed
+npm run rust:inventory             156 tables / 14,286 records; 16 normalized files;
+                                   status warning; 0 errors; 5 known empty-table warnings
+npm run rust:parity                source table index exact match;
+                                   normalized hashes/counts and meta counts exact match;
+                                   no files written
+npm run rust:source-verify         8/8 listed files verified, 0 errors
+```
+
+Rust now reproduces the TypeScript source table index exactly and fingerprints
+the existing normalized artifacts. Rust does not yet generate the normalized
+entity files, so full producer parity remains unproven and no data integration
+is authorized. The TypeScript pipeline remains authoritative.
+
+Documentation: `docs/RUST_PHASE_2.md`, `contracts/README.md`, and
+`tools/zeroera/README.md`.
+
+## Rust migration Phase 3 — Source importer and schema detection ✅
+
+Completed and committed separately. The operation is read-only and does not
+produce normalized domain entities.
+
+- added `zeroera schema detect --root PATH`, reading all 156 extracted source
+  tables and inferring field presence, nullability, JSON type counts, array item
+  types, object keys, nesting depth, exact ID fields, duplicate IDs, and ID
+  uniqueness
+- added `contracts/v1/schema-detect.schema.json` without changing the v1
+  envelope, `source.verify`, or `inventory` contracts
+- added fixture and real-repository contract-conformance tests, including nested
+  shapes, nulls, duplicates, non-object rows, and empty tables
+- extended `npm run rust:parity` with schema-level comparisons against
+  `tables-index.json`
+- added `npm run rust:schema-detect`
+
+Verification:
+
+```text
+cargo fmt --check                  passed
+cargo clippy --all-targets -D warnings
+                                   passed
+cargo test                         15 unit + 8 contract tests passed, 0 failed
+schema detect                      156 tables / 14,286 records
+                                   1,413 field entries / 664 unique field names
+                                   0 duplicate-ID tables / 0 mixed-type fields
+                                   5 known empty-table warnings
+                                   errors: 0; exitCode: 0
+npm run rust:parity                schema counts, field names, ID fields,
+                                   records, bytes, and empty-table flags exact
+```
+
+Documentation: `docs/RUST_PHASE_3.md`, `contracts/README.md`, and
+`tools/zeroera/README.md`.
+
+## Rust migration Phase 4 — Source validation and non-destructive normalization ✅
+
+Completed and committed separately. The default paths are read-only; writes
+require an explicit new `--out` directory.
+
+- added a shared source-table importer that preserves complete rows and unknown
+  fields
+- added `zeroera source validate --root PATH` with the Phase 3 structural checks
+  plus 17 explicit referential checks; unresolved references are warnings
+- added `zeroera normalize tables [--root PATH] [--out PATH]`: dry-run by
+  default, canonical lossless staging copy only when `--out` is supplied
+- the staging writer refuses the repository root, `data/source`,
+  `data/normalized`, and `.git`, requires a new output path, and finalizes by
+  rename only after every file and the manifest are written
+- added `contracts/v1/source-validate.schema.json` and
+  `contracts/v1/normalize-tables.schema.json` without changing the v1 envelope
+  or existing operation contracts
+- added `npm run rust:source-validate` and `npm run rust:normalize-tables`
+
+Verification:
+
+```text
+cargo fmt --check                  passed
+cargo clippy --all-targets -D warnings
+                                   passed
+cargo test                         20 unit + 12 contract tests passed, 0 failed
+source validate                    156 tables / 14,286 records
+                                   7,581 references checked / 12 unresolved
+                                   0 structural errors; 5 known empty tables
+                                   7 warnings; errors: 0; exitCode: 0
+normalize tables (dry-run)         156 tables / 14,286 records
+                                   156 planned files
+                                   source 5,928,775 bytes
+                                   normalized 6,573,572 bytes
+                                   0 errors / 0 warnings; outputs: 0
+npm run rust:parity                existing parity checks still exact
+```
+
+Unresolved references are 9 `Stage.MonsterPreview` values and 3
+`Drop.DropPoolIds` values. The former is the known source gap; the latter is
+reported rather than silently repaired and is not checked by the current
+TypeScript validator.
+
+Rust still does not produce the TypeScript domain entity files. The Phase 2
+producer-parity gate remains in force.
+
+Documentation: `docs/RUST_PHASE_4.md`, `contracts/README.md`, and
+`tools/zeroera/README.md`.
+
+## Rust migration Phase 5 — Version diff and Beta-safe comparison ✅
+
+Completed and committed separately. The operation is read-only and preserves
+both snapshots unchanged.
+
+- added `zeroera version diff --base PATH --target PATH`; each path may be a
+  repository root or a direct JSON table directory
+- compares tables by name and records by exact `ID`/`id`/`Key`/`key` plus a
+  canonical content SHA-256
+- missing records and tables are classified as missing/incomplete by default;
+  only explicit `--base-complete`/`--target-complete` flags permit
+  added/removed classification
+- malformed snapshots always override a completeness flag
+- reports unkeyed tables, duplicate IDs, and unkeyed rows instead of matching
+  by position
+- added `contracts/v1/version-diff.schema.json` without changing the v1
+  envelope or existing operation contracts
+- added `npm run rust:version-diff`
+
+Verification:
+
+```text
+cargo fmt --check                  passed
+cargo clippy --all-targets -D warnings
+                                   passed
+cargo test                         22 unit + 14 contract tests passed, 0 failed
+version diff --base . --target .   156 tables / 14,286 records
+                                   14,286 unchanged / 0 changed
+                                   0 added / 0 removed / 0 missing / 0 unverified
+                                   0 errors / 0 warnings; exitCode: 0
+```
+
+No TypeScript code consumes the diff, and no source version was modified.
+
+Documentation: `docs/RUST_PHASE_5.md`, `contracts/README.md`, and
+`tools/zeroera/README.md`.
+
+## Rust migration Phase 6 — Asset inventory and metadata validation ✅
+
+Completed and committed separately. The operation is read-only; no asset was
+overwritten, deleted, or renamed.
+
+- added `zeroera assets inventory` with SHA-256 and byte inventory of `static`
+- added PNG/APNG metadata inspection: chunk bounds, CRC-32, IHDR dimensions,
+  color/transparency, acTL frames/loops, fcTL durations, IEND, trailing bytes
+- added WebP/animated WebP metadata inspection: RIFF size, chunk bounds, VP8X
+  canvas/flags, ANIM loop, ANMF frames/durations, alpha
+- added SVG root and width/height/`viewBox` inspection
+- added optional manifest validation: path existence, unique paths, hash/byte
+  match, declared total, and unmanifested static assets
+- added optional `--source` validation of original hashes; requires
+  `--manifest`, resolves paths under `--root` unless absolute, and never deletes
+  or moves source files
+- added `contracts/v1/assets-inventory.schema.json` without changing the v1
+  envelope or existing operation contracts
+- added `npm run rust:assets-inventory`
+
+Verification:
+
+```text
+cargo fmt --check                  passed
+cargo clippy --all-targets -D warnings
+                                   passed
+cargo test                         25 unit + 15 contract tests passed, 0 failed
+assets inventory                   36 files / 129,866,341 bytes
+                                   16 animations / 16 infinite loops
+                                   1 vector / 1,768 total frames
+                                   0 invalid
+                                   36 manifest entries; 0 missing, 0 hash
+                                   mismatches, 0 unlisted, 0 total mismatches
+                                   0 errors / 0 warnings; exitCode: 0
+```
+
+The optional source comparison was covered by a temporary fixture test, not by
+a full read of the 294.8 MiB original asset directory. No TypeScript code
+consumes the Rust inventory, and the existing `npm run assets:validate`
+workflow remains active.
+
+Documentation: `docs/RUST_PHASE_6.md`, `contracts/README.md`, and
+`tools/zeroera/README.md`.
+
+## Rust migration Phase 7 — Localization layering and gap analysis ✅
+
+Completed and committed separately. The operation is read-only and generates no
+translation text.
+
+- added `zeroera localization audit` over TextMap, XLIFF, secondary VI/EN,
+  legacy VI, item catalog, and Hero names
+- reimplemented VI precedence: Crowdin → secondary text → exact Crowdin reuse →
+  legacy → exact legacy reuse
+- applied only the documented `Lưu Phong → Liufeng` and `Yongzhou → Oday`
+  corrections
+- recomputed XLIFF coverage/context/conflict statistics and EN coverage
+- reported story gaps from the existing TypeScript story projection when
+  available
+- compared all major counts with `data/normalized/localization.json` and
+  reported mismatches instead of normalizing them away
+- added `contracts/v1/localization-audit.schema.json` without changing the v1
+  envelope or existing operation contracts
+- added `npm run rust:localization-audit`
+
+Verification:
+
+```text
+cargo fmt --check                  passed
+cargo clippy --all-targets -D warnings
+                                   passed
+cargo test                         26 unit + 16 contract tests passed, 0 failed
+localization audit                 10,396 zh keys
+                                   10,237 VI usable / 159 missing
+                                   Crowdin 1,164; secondary 669;
+                                   reuse-crowdin 203; legacy 8,201
+                                   60 corrections (52 + 8)
+                                   858 EN keys
+                                   1,214 story records / 528 without VI
+                                   oracle mismatches: 0
+                                   0 errors / 0 warnings; exitCode: 0
+```
+
+The story-gap count depends on the existing TypeScript story projection. Rust
+does not yet produce story records independently, and the TypeScript i18n path
+remains authoritative.
+
+Documentation: `docs/RUST_PHASE_7.md`, `contracts/README.md`, and
+`tools/zeroera/README.md`.
+
+## Rust migration Phase 8 — TypeScript-facing operation runner ✅
+
+Completed and committed separately. The runner is not wired into any request
+path.
+
+- added `src/lib/server/rust-operations.js` with an explicit Rust operation
+  whitelist and `execFile` argument arrays (no shell)
+- enforced positive timeouts and bounded output buffers
+- added a lightweight v1 envelope guard; full JSON Schema validation remains
+  in Rust contract tests
+- returned structured errors for missing binaries, timeouts, oversized output,
+  invalid JSON, invalid contracts, and failed Rust operations
+- added explicit caller-provided TypeScript fallback that retains the Rust
+  error; no implicit fallback
+- added six runner tests
+
+Verification:
+
+```text
+npm run check                     0 errors, 0 warnings
+node --test tests/rust-operations.test.mjs
+                                  6 passed, 0 failed
+npm test                          41 tests: 40 passed, 0 failed, 1 skipped
+```
+
+No route, loader, form action, admin endpoint, or UI imports the runner, and no
+Rust operation is in an HTTP request path.
+
+Documentation: `docs/RUST_PHASE_8.md`.
+
+## Rust migration Phase 9 — Documentation reconciliation and Node runtime decision ✅
+
+Completed and committed separately. No data, normalized output, or asset was
+modified.
+
+- reconciled `README.md` VI coverage from 2,036 to 10,237 usable keys of 10,396
+- reconciled VI canonical-name corrections from 12 to 60 occurrences
+- reconciled the story gap from 1,154 to 528 records
+- set `netlify.toml` `NODE_VERSION` to `24`, matching the local runtime,
+  `@types/node` 24, the Dockerfiles, and `docs/DEPLOYMENT.md`
+- documented the remaining stale UI media claims and why they are deferred:
+  the Svelte/i18n files contain uncommitted work, the `428` denominator is
+  unverified, and the UI direction awaits the Nanoka reference analysis
+- marked `docs/PHASE_0_AUDIT.md` as historical and `docs/UI_ENGINEERING_AUDIT.md`
+  as pending Nanoka reconciliation
+
+Verification:
+
+```text
+npm run build:netlify              passed; Netlify function generated
+```
+
+The home/admin `0` verified-media display, the `428 slots registered` hint, and
+the placeholder-only admin media text remain intentionally deferred. Verified
+asset evidence is 36 delivered files (35 mapped splash assets plus favicon).
+
+Documentation: `docs/DOCUMENTATION_RECONCILIATION.md`.
+
+## Rust migration Phase 10 — Full local verification ✅
+
+Completed and committed separately. No deployment was performed.
+
+- rebuilt adapter-node and Netlify production outputs
+- ran the complete JavaScript, Rust, data, HTTP smoke, auth smoke, parity, and
+  source-manifest checks
+- recorded the remaining browser-only QA items
+
+Verification:
+
+```text
+npm run check                     0 errors, 0 warnings
+npm test (ZEROERA_ASSET_DIR set)   41 passed, 0 failed, 0 skipped
+npm run data:validate             passed; 2 known warnings
+npm run build                     passed
+npm run test:e2e                  39 HTTP checks passed
+npm run test:auth                 9 auth checks passed
+npm run build:netlify             passed
+cargo fmt --check                 passed
+cargo clippy --all-targets -D warnings
+                                  passed
+cargo test                        26 unit + 16 contract tests passed, 0 failed
+npm run rust:parity               PASS; no repository files written
+npm run rust:source-verify        8/8 verified; 0 errors
+```
+
+Not verified: real browser animation playback, reduced-motion behavior,
+navigation/refresh, console errors, mobile performance, and production
+headers/ETag/MIME/cache behavior. No browser automation is available, and no
+deployment was performed.
+
+Documentation: `docs/RUST_PHASE_10.md`.
+
+## Rust migration Phase 11 — Nanoka UI/UX reference analysis ✅
+
+Completed and committed separately. This is analysis only; no redesign was
+implemented.
+
+- reviewed the public HTML shell, CSS bundles, navigation layout, home route,
+  character catalog, and version-diff route of `https://hsr.nanoka.cc/`
+- documented a 14-point analysis covering IA, home hierarchy, catalogs,
+  filtering, cards/media, detail density, typography, color/status, spacing,
+  responsive behavior, loading/error states, motion/accessibility,
+  localization, and performance/SEO/monetization
+- recorded what to adopt, adapt, and avoid for Scarlet Tide
+- explicitly limited conclusions to code and design tokens because no browser
+  automation or screenshot capture was available
+
+Key reference patterns: URL-backed filter state, active filter chips,
+`aria-live` result counts, combined-mobile/split-desktop version diffs,
+grouped field-level changes, semantic status colors, 44px controls, and
+reduced-motion support. Key anti-patterns: a ten-item top-level navigation,
+client-only rendering with a megabyte-scale inline payload, generic route
+metadata, five unsubsetted Google font families, and color-only diff status.
+
+Documentation: `docs/NANOKA_UI_UX_ANALYSIS.md`.
+
+## Local hosting and secure remote access ✅
+
+Completed on 2026-12-07. No source data or asset was moved or uploaded.
+
+- audited the Termux/Android runtime, SvelteKit build, auth, network, and tunnel options
+- configured the existing admin auth with a generated scrypt password verifier and 32-byte HMAC secret; the one-time password is in gitignored `.runtime/admin-password.txt`
+- added a supervised production server bound to `127.0.0.1:3000`
+- added a Cloudflare Quick Tunnel workflow with HTTPS at the Cloudflare edge
+- verified public HTML routes, nested admin login, static WebP delivery, HTTPS admin redirect, Secure/HttpOnly session cookies, and rejection of unauthenticated admin actions
+- verified direct access to the internal port from the device network address is refused
+- added response hardening: nosniff, frame denial, referrer policy, permissions policy, minimal CSP, and HSTS
+- added `scripts/zeroera-local-hosting.sh`, `scripts/setup-local-admin-auth.mjs`, and `scripts/check-public-access.mjs`
+- documented the audit, startup/shutdown/recovery, domain limitations, and Termux reliability
+
+Current public URL is stored in `.runtime/public-url`; Quick Tunnel hostnames change when the tunnel restarts. A stable hostname requires a user-owned Cloudflare account, domain, and named tunnel, which were not configured.
+
+Verification:
+
+```text
+node scripts/check-public-access.mjs   passed (routes, asset, headers, admin)
+hosting status                        app + supervisor + tunnel running
+internal port direct access            connection refused (expected)
+npm run test:e2e                      39 checks passed
+npm run test:auth                     9 checks passed
+npm run check                         0 errors, 0 warnings
+```
+
+Documentation: `docs/LOCAL_HOSTING_INFRASTRUCTURE_AUDIT.md` and
+`docs/LOCAL_HOSTING_AND_TUNNEL.md`.
+
+## Cloudflare 1033 diagnosis and tunnel auto-recovery ✅
+
+Completed on 2026-12-07. The SvelteKit server was healthy; the failure was
+intermittent loss of the Cloudflare Tunnel connector.
+
+- diagnosed server and tunnel separately before restarting anything
+- found repeated cloudflared QUIC `no recent network activity` timeouts followed by successful reconnects
+- added an independent tunnel supervisor with 5–60 second bounded restart backoff
+- added connector-loss detection: three consecutive 30-second checks with zero HA connections replaces cloudflared
+- added server HTTP-health detection: three failures 90 seconds apart restarts a hung Node process
+- added URL tracking in `.runtime/public-url` plus `.runtime/url-changes.log`
+- added restart counters and timestamps to the structured `status` JSON
+- added last health success/failure and recent error lines to `status`
+- changed logs to append and rotate at 5 MiB instead of truncating on restart
+- added `recover` and kept `down`/`up` as full lifecycle commands
+
+Verification:
+
+```text
+kill cloudflared                  supervisor restarted it; URL updated
+kill node                          server supervisor restarted it
+recover on healthy processes       no duplicates, no URL churn
+full down -> up                   both supervisors restarted cleanly
+host:status                        valid JSON, no issues
+public access check               passed (routes, headers, admin auth)
+external fetch of current URL     succeeded
+old URL after hostname change      HTTP 530 / 1033-class failure
+```
+
+Current URL is runtime state, not documentation: `scripts/zeroera-local-hosting.sh url`.
+Quick Tunnel hostnames still change after a tunnel restart. Android may still terminate Termux; no 24/7 guarantee is claimed.
+
+Documentation: `docs/TUNNEL_1033_DIAGNOSIS_AND_RECOVERY.md` and
+`docs/LOCAL_HOSTING_AND_TUNNEL.md`.
+
 ## Verification log
 
 Commands run from the project root:
@@ -197,7 +670,7 @@ npm run check
   0 errors, 0 warnings
 
 npm test
-  29 passed, 0 failed
+  30 passed, 0 failed
 
 npm run build
   passed — adapter-node production build
@@ -260,3 +733,4 @@ Recommended next phase:
 3. Add screenshot/media mapping only after an authoritative manifest exists.
 4. Expand Vietnamese coverage only from human-reviewed sources, never by silent machine translation.
 5. Add browser-level end-to-end tests for locale switching, filters, pagination, and search.
+6. Complete manual browser QA (animation playback, reduced motion, navigation/refresh, console errors, mobile performance) and, after deployment approval, verify production headers, MIME types, ETag behavior, and splash caching.

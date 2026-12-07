@@ -25,8 +25,7 @@
   const explore = [
     { key: 'nav.home', href: '/', icon: 'home' },
     { key: 'nav.characters', href: '/characters', icon: 'users' },
-    { key: 'nav.tideScars', href: '/tide-scars', icon: 'layers' },
-    { key: 'nav.skills', href: '/skills', icon: 'sparkles' },
+    { key: 'nav.tidemarks', href: '/tide-scars', icon: 'layers' },
     { key: 'nav.equipment', href: '/equipment', icon: 'sword' },
     { key: 'nav.items', href: '/items', icon: 'package' },
     { key: 'nav.enemies', href: '/enemies', icon: 'skull' },
@@ -59,7 +58,7 @@
 <aside
   id="app-sidebar"
   aria-label={t(locale, 'site.title')}
-  class="fixed inset-y-0 left-0 z-40 flex w-[260px] flex-col border-r border-ink-700/70 bg-ink-900/95 backdrop-blur transition-[width,transform,visibility] duration-200 lg:sticky lg:top-0 lg:h-dvh lg:translate-x-0 lg:visible {mobileOpen
+  class="fixed inset-y-0 left-0 z-40 flex w-[min(88vw,320px)] flex-col border-r border-ink-700/70 bg-ink-900/95 backdrop-blur transition-[width,transform,visibility] duration-200 lg:sticky lg:top-0 lg:h-dvh lg:translate-x-0 lg:visible {mobileOpen
     ? 'visible translate-x-0'
     : 'invisible -translate-x-full'} {collapsed ? 'lg:w-[74px]' : 'lg:w-[260px]'}"
 >
@@ -100,9 +99,10 @@
             href={item.href}
             onclick={onclose}
             title={collapsed ? t(locale, item.key) : undefined}
-            class="group flex items-center gap-3 rounded-md px-2.5 py-2 text-[13px] transition {active(item.href)
-              ? 'bg-ember-500/10 text-ember-300'
-              : 'text-ink-300 hover:bg-ink-800/80 hover:text-ink-100'} {collapsed ? 'justify-center' : ''}"
+            aria-current={active(item.href) ? 'page' : undefined}
+            class="group flex items-center gap-3 rounded-md px-2.5 py-2 text-[13px] font-medium transition {active(item.href)
+              ? 'zr-nav-active'
+              : 'text-ink-300 hover:bg-ink-800/80 hover:text-white'} {collapsed ? 'justify-center' : ''}"
           >
             <span class="relative">
               <Icon name={item.icon} size={17} />
@@ -126,9 +126,10 @@
             href={item.href}
             onclick={onclose}
             title={collapsed ? t(locale, item.key) : undefined}
-            class="group flex items-center gap-3 rounded-md px-2.5 py-2 text-[13px] transition {active(item.href)
-              ? 'bg-gold-500/10 text-gold-300'
-              : 'text-ink-300 hover:bg-ink-800/80 hover:text-ink-100'} {collapsed ? 'justify-center' : ''}"
+            aria-current={active(item.href) ? 'page' : undefined}
+            class="group flex items-center gap-3 rounded-md px-2.5 py-2 text-[13px] font-medium transition {active(item.href)
+              ? 'bg-gold-500/10 text-gold-200'
+              : 'text-ink-300 hover:bg-ink-800/80 hover:text-white'} {collapsed ? 'justify-center' : ''}"
           >
             <Icon name={item.icon} size={17} />
             {#if !collapsed}<span class="truncate">{t(locale, item.key)}</span>{/if}

@@ -40,12 +40,12 @@ export function getCharacters(): any[] {
   return normalized('characters.json');
 }
 
-export function getTideScars(): any[] {
-  return normalized('tide-scars.json');
+export function getTidemarks(): any[] {
+  return normalized('tidemarks.json');
 }
 
-export function getTideScar(id: string | number): any | null {
-  return getTideScars().find((item) => String(item.id) === String(id)) ?? null;
+export function getTidemark(id: string | number): any | null {
+  return getTidemarks().find((item) => String(item.id) === String(id)) ?? null;
 }
 
 export function getCharacter(id: string | number): any | null {

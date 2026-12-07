@@ -12,3 +12,11 @@ data/imports
 
 # Local Netlify folder
 .netlify
+
+# Oversized animated splash files stay local-only (still PNG versions are tracked)
+static/assets/splash/FangSub1_idle.webp
+static/assets/splash/OdaySub1_idle.webp
+static/assets/splash/Ricochet_idle.webp
+static/assets/splash/SacadorSub1_idle.webp
+static/assets/splash/ServalSub1_idle.webp
+static/assets/splash/Severin_idle.webp

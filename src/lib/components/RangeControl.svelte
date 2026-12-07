@@ -25,7 +25,7 @@
   </div>
   <input
     {id}
-    class="mt-2 h-1.5 w-full cursor-pointer appearance-none rounded-full bg-ink-700 accent-gold-500"
+    class="mt-2 h-6 w-full cursor-pointer accent-gold-500"
     type="range"
     {min}
     {max}

@@ -3,8 +3,10 @@
 
 @theme {
   --font-sans: 'Noto Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-display: 'Archivo Black', 'Noto Sans SC', 'Noto Sans JP', sans-serif;
+  --font-display: 'Archivo Black', 'Noto Sans', system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, monospace;
+  --font-cjk-zh: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', var(--font-sans);
+  --font-cjk-jp: 'Noto Sans JP', var(--font-sans);
 
   --color-ink-950: #0d0f14;
   --color-ink-900: #12151b;
@@ -32,8 +34,28 @@
   --color-sky-500: #5b8fb9;
   --color-violet-500: #9b8ac4;
 
+  /* Source-confirmed official ZeroERA palette. */
+  --color-zr-bg-dark: #0d0f14;
+  --color-zr-bg-primary: #1b1b1d;
+  --color-zr-bg-light: #f2f2f2;
+  --color-zr-accent: #c41d3b;
+  --color-zr-accent-bright: #e2334f;
+  --color-zr-accent-deep: #cb2043;
+  --color-zr-text-light: #f6ece3;
+  --color-zr-text-white: #ffffff;
+  --color-zr-text-dark: #313133;
+  --color-zr-text-muted: #a9a6a2;
+  --color-zr-border-light: #d4d4d4;
+
+  /* Wiki-specific derived tokens, not official brand values. */
+  --color-zr-surface-raised: #202126;
+  --color-zr-surface-muted: #17181c;
+  --color-zr-accent-soft: #7e1830;
   --shadow-panel: 0 22px 70px rgb(0 0 0 / 0.42);
-  --radius-panel: 0.625rem;
+  --shadow-card: 0 14px 34px rgb(0 0 0 / 0.28);
+  --shadow-nav: 0 14px 36px rgb(0 0 0 / 0.24);
+  --radius-panel: 0.5rem;
+  --radius-card: 0.5rem;
 }
 
 @layer base {
@@ -44,12 +66,36 @@
 
   body {
     min-height: 100dvh;
+    overflow-x: hidden;
+    overflow-x: clip;
     background:
       radial-gradient(1200px 700px at 85% -10%, rgb(196 29 59 / 0.18), transparent 62%),
       radial-gradient(900px 520px at -10% 18%, rgb(226 51 79 / 0.08), transparent 60%),
       linear-gradient(180deg, var(--color-ink-950) 0%, #0a0c10 72%, #08090c 100%);
     background-attachment: fixed;
     color: var(--color-ink-100);
+  }
+
+  html:lang(zh) {
+    --font-sans: var(--font-cjk-zh);
+  }
+
+  html:lang(ja) {
+    --font-sans: var(--font-cjk-jp);
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    text-wrap: balance;
+  }
+
+  p,
+  li,
+  dd,
+  td {
+    text-wrap: pretty;
   }
 
   h1,
@@ -178,6 +224,17 @@
     @apply w-full min-w-[640px] border-collapse text-left text-[13px];
   }
 
+  @media (max-width: 767px) {
+    .data-table {
+      min-width: 560px;
+      font-size: 12px;
+    }
+    .data-table th,
+    .data-table td {
+      padding: 0.45rem 0.55rem;
+    }
+  }
+
   .data-table thead {
     @apply bg-ink-850 text-[11px] uppercase tracking-wider text-ink-400;
   }
@@ -245,5 +302,71 @@
 
   .skeleton {
     @apply animate-pulse rounded bg-ink-700/60;
+  }
+
+  .zr-card {
+    border-radius: 0 1.125rem 0 1.125rem;
+    @apply relative overflow-hidden border border-ink-700/80 bg-ink-900/70 shadow-(--shadow-card) transition duration-200;
+  }
+
+  .zr-card:hover {
+    @apply border-ember-500/35 bg-ink-850;
+  }
+
+  .zr-card-media img {
+    transition: transform 350ms cubic-bezier(0.2, 0, 0, 1);
+  }
+
+  .zr-card:hover .zr-card-media img {
+    transform: scale(1.04);
+  }
+
+  .zr-card-title {
+    @apply text-ink-100 transition-colors duration-200;
+  }
+
+  .zr-card:hover .zr-card-title {
+    @apply text-ember-300;
+  }
+
+  .zr-nav-active {
+    @apply bg-ember-500/10 text-white;
+    text-shadow: 0 1px 12px rgb(0 0 0 / 0.55);
+  }
+
+  .zr-hero {
+    border-radius: 0 2rem 0 2rem;
+    @apply relative overflow-hidden border border-ink-700/70 bg-ink-900/60 shadow-(--shadow-panel);
+  }
+
+  .surface-light {
+    background: var(--color-zr-bg-light);
+    border-color: var(--color-zr-border-light);
+    color: var(--color-zr-text-dark);
+  }
+
+  .surface-light .section-title,
+  .surface-light .prose-data,
+  .surface-light .prose-data strong {
+    color: var(--color-zr-text-dark);
+  }
+
+  .surface-light .section-title::before {
+    background: var(--color-zr-accent);
+  }
+
+  .zr-enter {
+    animation: zr-rise 400ms cubic-bezier(0.2, 0, 0, 1) both;
+  }
+}
+
+@keyframes zr-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }

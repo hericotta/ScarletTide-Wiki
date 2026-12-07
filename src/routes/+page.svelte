@@ -2,6 +2,7 @@
   import { t, tf, type Locale } from '#lib/i18n';
   import { display, displayName, formatNumber, typeLabel, typeTone } from '#lib/format';
   import StatCard from '#lib/components/StatCard.svelte';
+  import EntityCard from '#lib/components/EntityCard.svelte';
   import Icon from '#lib/components/Icon.svelte';
 
   let { data }: { data: any } = $props();
@@ -12,7 +13,7 @@
   let coverage = $derived(((vi.usableKeys / vi.matchedKeys) * 100).toFixed(1));
   let moduleIcons: Record<string, string> = {
     characters: 'users',
-    'tide-scars': 'layers',
+    'tidemarks': 'layers',
     skills: 'sparkles',
     equipment: 'sword',
     items: 'package',
@@ -28,7 +29,7 @@
   <title>{t(locale, 'home.title')} · {t(locale, 'site.subtitle')}</title>
 </svelte:head>
 
-<section class="relative overflow-hidden rounded-2xl border border-ink-700/70 bg-ink-900/60 p-5 shadow-(--shadow-panel) sm:p-7">
+<section class="zr-hero zr-enter p-5 sm:p-7">
   <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(700px_280px_at_85%_-20%,rgba(196,29,59,0.24),transparent_65%),radial-gradient(500px_240px_at_5%_120%,rgba(255,90,116,0.10),transparent_70%)]"></div>
   <div class="relative">
     <p class="kicker">{t(locale, 'home.kicker')}</p>
@@ -51,7 +52,9 @@
       <StatCard label={t(locale, 'home.tables')} value={meta.counts.tables} hint={t(locale, 'home.jsonArrays')} icon="table" tone="gold" />
       <StatCard label={t(locale, 'home.languages')} value="3" hint="VI · ZH · EN" icon="translate" tone="jade" />
       <StatCard label={t(locale, 'home.viCoverage')} value={`${coverage}%`} hint={`${formatNumber(vi.usableKeys)} / ${formatNumber(vi.matchedKeys)} ${t(locale, 'home.keys')}`} icon="translate" />
-      <StatCard label={t(locale, 'home.verifiedMedia')} value="0" hint={t(locale, 'home.slotsRegistered')} icon="image" tone="ember" />
+      <div class="col-span-2 sm:col-span-1 [&>div]:h-full">
+        <StatCard label={t(locale, 'home.verifiedMedia')} value="0" hint={t(locale, 'home.slotsRegistered')} icon="image" tone="ember" />
+      </div>
     </div>
   </div>
 </section>
@@ -86,32 +89,24 @@
         <h2 class="section-title">{t(locale, 'home.featuredCharacters')}</h2>
         <a href="/characters" class="text-[11px] text-gold-400 hover:text-gold-300">{t(locale, 'common.viewAll')} →</a>
       </div>
-      <div class="grid gap-2.5 sm:grid-cols-2 2xl:grid-cols-3">
+      <div class="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
         {#each data.characters as character}
           {@const name = displayName(character, locale)}
-          <a href={character.path} class="group panel-flat flex items-center gap-3 p-3 transition hover:border-ember-500/40">
-            <span class="grid h-12 w-12 shrink-0 place-items-center rounded-lg border border-ember-500/30 bg-gradient-to-br from-ember-500/20 to-ember-400/5 text-lg font-semibold text-ember-200">
-              {(name.text ?? '?').slice(0, 1)}
-            </span>
-            <span class="min-w-0 flex-1">
-              <span class="flex items-center gap-2">
-                <span class="truncate text-sm font-medium text-ink-100">{name.text ?? `Hero #${character.id}`}</span>
-                {#if name.fallback}<span class="text-[9px] text-ink-500">ZH</span>{/if}
-              </span>
-              <span class="mt-0.5 flex flex-wrap items-center gap-1.5 text-[10px] text-ink-400">
-                <span class="chip chip-ember">{character.rareLevel ?? '—'}★</span>
-                <span>{character.dataName ?? `#${character.id}`}</span>
-              </span>
-              <span class="mt-1 flex gap-2 text-[10px] text-ink-500">
-                <span>{character.counts.skills} {t(locale, 'characters.skills')}</span>
-                <span>·</span>
-                <span>{character.counts.subcards} {t(locale, 'characters.subcards')}</span>
-                <span>·</span>
-                <span>{character.counts.levels} {t(locale, 'characters.levels')}</span>
-              </span>
-            </span>
-            <Icon name="arrow-right" size={14} className="text-ink-600 transition group-hover:text-ember-400" />
-          </a>
+          <EntityCard
+            href={character.path}
+            title={name.text ?? t(locale, 'characters.title')}
+            subtitle={`${character.rareLevel ?? '—'}★`}
+            summary={display(character.description, locale).text ?? t(locale, 'common.noData')}
+            imageSrc={character.assets?.staticSrc ?? character.assets?.animatedSrc ?? null}
+            imageAlt={name.text ?? ''}
+            category="character"
+            badge={`${character.rareLevel ?? '—'}★`}
+            meta={[
+              { label: `${character.counts.skills} ${t(locale, 'characters.skills')}` },
+              { label: `${character.counts.subcards} ${t(locale, 'characters.subcards')}`, tone: 'gold' },
+              { label: `${character.counts.levels} ${t(locale, 'characters.levels')}` }
+            ]}
+          />
         {/each}
       </div>
     </section>
