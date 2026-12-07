@@ -585,6 +585,36 @@ metadata, five unsubsetted Google font families, and color-only diff status.
 
 Documentation: `docs/NANOKA_UI_UX_ANALYSIS.md`.
 
+## Local hosting and secure remote access ✅
+
+Completed on 2026-12-07. No source data or asset was moved or uploaded.
+
+- audited the Termux/Android runtime, SvelteKit build, auth, network, and tunnel options
+- configured the existing admin auth with a generated scrypt password verifier and 32-byte HMAC secret; the one-time password is in gitignored `.runtime/admin-password.txt`
+- added a supervised production server bound to `127.0.0.1:3000`
+- added a Cloudflare Quick Tunnel workflow with HTTPS at the Cloudflare edge
+- verified public HTML routes, nested admin login, static WebP delivery, HTTPS admin redirect, Secure/HttpOnly session cookies, and rejection of unauthenticated admin actions
+- verified direct access to the internal port from the device network address is refused
+- added response hardening: nosniff, frame denial, referrer policy, permissions policy, minimal CSP, and HSTS
+- added `scripts/zeroera-local-hosting.sh`, `scripts/setup-local-admin-auth.mjs`, and `scripts/check-public-access.mjs`
+- documented the audit, startup/shutdown/recovery, domain limitations, and Termux reliability
+
+Current public URL is stored in `.runtime/public-url`; Quick Tunnel hostnames change when the tunnel restarts. A stable hostname requires a user-owned Cloudflare account, domain, and named tunnel, which were not configured.
+
+Verification:
+
+```text
+node scripts/check-public-access.mjs   passed (routes, asset, headers, admin)
+hosting status                        app + supervisor + tunnel running
+internal port direct access            connection refused (expected)
+npm run test:e2e                      39 checks passed
+npm run test:auth                     9 checks passed
+npm run check                         0 errors, 0 warnings
+```
+
+Documentation: `docs/LOCAL_HOSTING_INFRASTRUCTURE_AUDIT.md` and
+`docs/LOCAL_HOSTING_AND_TUNNEL.md`.
+
 ## Verification log
 
 Commands run from the project root:
