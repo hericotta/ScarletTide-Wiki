@@ -424,6 +424,51 @@ workflow remains active.
 Documentation: `docs/RUST_PHASE_6.md`, `contracts/README.md`, and
 `tools/zeroera/README.md`.
 
+## Rust migration Phase 7 — Localization layering and gap analysis ✅
+
+Completed and committed separately. The operation is read-only and generates no
+translation text.
+
+- added `zeroera localization audit` over TextMap, XLIFF, secondary VI/EN,
+  legacy VI, item catalog, and Hero names
+- reimplemented VI precedence: Crowdin → secondary text → exact Crowdin reuse →
+  legacy → exact legacy reuse
+- applied only the documented `Lưu Phong → Liufeng` and `Yongzhou → Oday`
+  corrections
+- recomputed XLIFF coverage/context/conflict statistics and EN coverage
+- reported story gaps from the existing TypeScript story projection when
+  available
+- compared all major counts with `data/normalized/localization.json` and
+  reported mismatches instead of normalizing them away
+- added `contracts/v1/localization-audit.schema.json` without changing the v1
+  envelope or existing operation contracts
+- added `npm run rust:localization-audit`
+
+Verification:
+
+```text
+cargo fmt --check                  passed
+cargo clippy --all-targets -D warnings
+                                   passed
+cargo test                         26 unit + 16 contract tests passed, 0 failed
+localization audit                 10,396 zh keys
+                                   10,237 VI usable / 159 missing
+                                   Crowdin 1,164; secondary 669;
+                                   reuse-crowdin 203; legacy 8,201
+                                   60 corrections (52 + 8)
+                                   858 EN keys
+                                   1,214 story records / 528 without VI
+                                   oracle mismatches: 0
+                                   0 errors / 0 warnings; exitCode: 0
+```
+
+The story-gap count depends on the existing TypeScript story projection. Rust
+does not yet produce story records independently, and the TypeScript i18n path
+remains authoritative.
+
+Documentation: `docs/RUST_PHASE_7.md`, `contracts/README.md`, and
+`tools/zeroera/README.md`.
+
 ## Verification log
 
 Commands run from the project root:
@@ -507,4 +552,4 @@ Recommended next phase:
 3. Add screenshot/media mapping only after an authoritative manifest exists.
 4. Expand Vietnamese coverage only from human-reviewed sources, never by silent machine translation.
 5. Add browser-level end-to-end tests for locale switching, filters, pagination, and search.
-6. Rust Phase 7: add read-only localization layering and gap analysis while preserving source precedence, provenance, and Chinese display fallback.
+6. Rust Phase 8: add a TypeScript-facing operation runner for verified Rust outputs with explicit timeouts, structured errors, and TypeScript fallback, keeping Rust outside the request path until parity is proven.

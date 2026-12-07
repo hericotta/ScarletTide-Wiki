@@ -30,6 +30,10 @@ currently provides read-only operations only:
 - `assets inventory`: scans `static`, inspects PNG/WebP/SVG container metadata,
   and validates an optional asset manifest and original-source hashes. It never
   modifies assets.
+- `localization audit`: recomputes the VI/EN source layers with the documented
+  precedence, reports missing coverage, and compares counts with the existing
+  normalized localization artifact when available. It never machine-translates
+  or writes text.
 - Emits the versioned `contracts/v1` operation envelope as JSON on stdout.
 - Never rewrites source data, normalized JSON, static assets, or the TypeScript
   application.
@@ -62,6 +66,7 @@ cargo run --manifest-path tools/zeroera/Cargo.toml -- normalize tables --out /da
 cargo run --manifest-path tools/zeroera/Cargo.toml -- version diff --base . --target .
 cargo run --manifest-path tools/zeroera/Cargo.toml -- assets inventory --manifest docs/asset-manifest.json
 cargo run --manifest-path tools/zeroera/Cargo.toml -- assets inventory --manifest docs/asset-manifest.json --source "/storage/emulated/0/ MyDocuments/Zeroera Asset"
+cargo run --manifest-path tools/zeroera/Cargo.toml -- localization audit
 ```
 
 Use `--root PATH` when running from another directory. The default root is the
@@ -134,6 +139,11 @@ future data integration.
   limited to the root element and dimensions.
 - `--manifest` and `--source` are resolved relative to `--root` unless absolute.
   The source directory is only read when supplied and never modified.
+- Localization precedence is Crowdin, secondary text, exact Crowdin reuse,
+  legacy TextMap, then exact legacy reuse. Missing text falls back to Chinese at
+  display time; the audit never substitutes machine translation.
+- The localization audit's story-gap count reads the existing TypeScript story
+  projection when present. It does not yet produce story records independently.
 - The CLI does not download or upload data.
 - The CLI does not require network access after Cargo dependencies have been
   fetched and the binary has been built.

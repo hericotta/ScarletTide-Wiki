@@ -27,6 +27,7 @@ existing SvelteKit/TypeScript application.
 | `v1/normalize-tables.schema.json` | Additional result constraints for the `normalize.tables` dry-run or explicitly staged write. |
 | `v1/version-diff.schema.json` | Additional result constraints for the read-only `version.diff` operation. |
 | `v1/assets-inventory.schema.json` | Additional result constraints for the read-only `assets.inventory` operation. |
+| `v1/localization-audit.schema.json` | Additional result constraints for the read-only `localization.audit` operation. |
 
 ## Envelope rules
 
@@ -57,6 +58,7 @@ cargo run --manifest-path tools/zeroera/Cargo.toml -- normalize tables --root .
 cargo run --manifest-path tools/zeroera/Cargo.toml -- normalize tables --root . --out /data/data/com.termux/files/usr/tmp/opencode/zeroera-normalized
 cargo run --manifest-path tools/zeroera/Cargo.toml -- version diff --base . --target .
 cargo run --manifest-path tools/zeroera/Cargo.toml -- assets inventory --manifest docs/asset-manifest.json
+cargo run --manifest-path tools/zeroera/Cargo.toml -- localization audit
 ```
 
 The verifier reads `data/source/SHA256SUMS` and
@@ -96,6 +98,11 @@ The asset inventory command reads `static` assets, inspects PNG/WebP/SVG
 container metadata, and validates an optional asset manifest. `--manifest` and
 `--source` are resolved relative to `--root` unless absolute. It never writes
 or modifies assets. See `docs/RUST_PHASE_6.md`.
+
+The localization audit recomputes the VI/EN source layers with the documented
+precedence, reports coverage gaps, and compares its counts with
+`data/normalized/localization.json` when present. It never invents translations
+and is read-only. See `docs/RUST_PHASE_7.md`.
 
 ## Validation
 

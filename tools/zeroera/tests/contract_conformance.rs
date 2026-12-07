@@ -16,6 +16,8 @@ const NORMALIZE_TABLES_SCHEMA: &str =
 const VERSION_DIFF_SCHEMA: &str = include_str!("../../../contracts/v1/version-diff.schema.json");
 const ASSETS_INVENTORY_SCHEMA: &str =
     include_str!("../../../contracts/v1/assets-inventory.schema.json");
+const LOCALIZATION_AUDIT_SCHEMA: &str =
+    include_str!("../../../contracts/v1/localization-audit.schema.json");
 
 const ENVELOPE_URN: &str = "urn:zeroera:contract:v1:operation-envelope";
 const SOURCE_VERIFY_URN: &str = "urn:zeroera:contract:v1:source-verify";
@@ -25,6 +27,7 @@ const SOURCE_VALIDATE_URN: &str = "urn:zeroera:contract:v1:source-validate";
 const NORMALIZE_TABLES_URN: &str = "urn:zeroera:contract:v1:normalize-tables";
 const VERSION_DIFF_URN: &str = "urn:zeroera:contract:v1:version-diff";
 const ASSETS_INVENTORY_URN: &str = "urn:zeroera:contract:v1:assets-inventory";
+const LOCALIZATION_AUDIT_URN: &str = "urn:zeroera:contract:v1:localization-audit";
 
 #[test]
 fn published_schemas_are_valid_json_schema_documents() {
@@ -37,6 +40,7 @@ fn published_schemas_are_valid_json_schema_documents() {
         NORMALIZE_TABLES_SCHEMA,
         VERSION_DIFF_SCHEMA,
         ASSETS_INVENTORY_SCHEMA,
+        LOCALIZATION_AUDIT_SCHEMA,
     ] {
         let value: Value = serde_json::from_str(schema).expect("schema must be valid JSON");
         jsonschema::meta::validate(&value).expect("schema must pass JSON Schema meta-validation");
@@ -403,6 +407,40 @@ fn repository_assets_inventory_envelope_conforms_to_the_published_contract() {
 }
 
 #[test]
+fn repository_localization_audit_envelope_conforms_to_the_published_contract() {
+    let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("../..");
+    let envelope = run_cli(&root, &["localization", "audit"]);
+    validate_operation(LOCALIZATION_AUDIT_URN, &envelope);
+    assert_eq!(envelope["operation"], "localization.audit");
+    assert_eq!(envelope["errors"], serde_json::json!([]));
+    assert_eq!(envelope["summary"]["zhRawKeys"], 10_396);
+    assert_eq!(envelope["summary"]["vi"]["usableKeys"], 10_237);
+    assert_eq!(envelope["summary"]["vi"]["missingKeys"], 159);
+    assert_eq!(envelope["summary"]["vi"]["translatedKeys"], 10_237);
+    assert_eq!(envelope["summary"]["vi"]["crowdinUsableKeys"], 1_164);
+    assert_eq!(envelope["summary"]["vi"]["sourceCounts"]["secondary"], 669);
+    assert_eq!(
+        envelope["summary"]["vi"]["sourceCounts"]["reuse-crowdin"],
+        203
+    );
+    assert_eq!(
+        envelope["summary"]["vi"]["sourceCounts"]["legacy-dist-v30"],
+        8_201
+    );
+    assert_eq!(envelope["summary"]["enKeys"], 858);
+    assert_eq!(envelope["summary"]["story"]["records"], 1_214);
+    assert_eq!(
+        envelope["summary"]["story"]["recordsWithoutVietnamese"],
+        528
+    );
+    assert_eq!(envelope["summary"]["oracle"]["available"], true);
+    assert_eq!(
+        envelope["summary"]["oracle"]["mismatches"],
+        serde_json::json!([])
+    );
+}
+
+#[test]
 fn contract_validator_rejects_nonconforming_envelopes() {
     let root = fixture_root("negative");
     fs::create_dir_all(root.join("data/source")).unwrap();
@@ -470,6 +508,7 @@ fn operation_error(schema_urn: &str, envelope: &Value) -> Option<String> {
     let normalize_tables_schema: Value = serde_json::from_str(NORMALIZE_TABLES_SCHEMA).unwrap();
     let version_diff_schema: Value = serde_json::from_str(VERSION_DIFF_SCHEMA).unwrap();
     let assets_inventory_schema: Value = serde_json::from_str(ASSETS_INVENTORY_SCHEMA).unwrap();
+    let localization_audit_schema: Value = serde_json::from_str(LOCALIZATION_AUDIT_SCHEMA).unwrap();
 
     jsonschema::meta::validate(&envelope_schema).unwrap();
     jsonschema::meta::validate(&source_schema).unwrap();
@@ -479,6 +518,7 @@ fn operation_error(schema_urn: &str, envelope: &Value) -> Option<String> {
     jsonschema::meta::validate(&normalize_tables_schema).unwrap();
     jsonschema::meta::validate(&version_diff_schema).unwrap();
     jsonschema::meta::validate(&assets_inventory_schema).unwrap();
+    jsonschema::meta::validate(&localization_audit_schema).unwrap();
 
     let registry = Registry::new()
         .add(ENVELOPE_URN, envelope_schema)
@@ -497,6 +537,8 @@ fn operation_error(schema_urn: &str, envelope: &Value) -> Option<String> {
         .unwrap()
         .add(ASSETS_INVENTORY_URN, assets_inventory_schema)
         .unwrap()
+        .add(LOCALIZATION_AUDIT_URN, localization_audit_schema)
+        .unwrap()
         .prepare()
         .unwrap();
 
@@ -508,6 +550,7 @@ fn operation_error(schema_urn: &str, envelope: &Value) -> Option<String> {
         NORMALIZE_TABLES_URN => serde_json::from_str::<Value>(NORMALIZE_TABLES_SCHEMA).unwrap(),
         VERSION_DIFF_URN => serde_json::from_str::<Value>(VERSION_DIFF_SCHEMA).unwrap(),
         ASSETS_INVENTORY_URN => serde_json::from_str::<Value>(ASSETS_INVENTORY_SCHEMA).unwrap(),
+        LOCALIZATION_AUDIT_URN => serde_json::from_str::<Value>(LOCALIZATION_AUDIT_SCHEMA).unwrap(),
         _ => return Some(format!("unsupported schema URN {schema_urn}")),
     };
 

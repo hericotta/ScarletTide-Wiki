@@ -5,6 +5,7 @@ mod contract;
 mod hashing;
 mod inventory;
 mod js;
+mod localization;
 mod normalize;
 mod schema_detect;
 mod source_tables;
@@ -31,6 +32,7 @@ Usage:
   zeroera normalize tables [--root PATH] [--out PATH]
   zeroera version diff --base PATH --target PATH [--base-complete] [--target-complete]
   zeroera assets inventory [--root PATH] [--manifest PATH] [--source PATH]
+  zeroera localization audit [--root PATH]
   zeroera --help
   zeroera --version
 
@@ -53,6 +55,9 @@ Commands:
   assets inventory
                   Inventory static assets, inspect PNG/WebP/SVG metadata, and
                   validate an optional asset manifest without writing files.
+  localization audit
+                  Recompute the VI/EN source layers and report gaps without
+                  inventing translations or writing files.
 
 Options:
   --root PATH     Repository root. Defaults to the current directory.
@@ -125,6 +130,15 @@ Inventories static assets, inspects PNG/WebP/SVG container metadata, and
 validates an optional asset manifest. --source additionally checks the
 manifest's original asset hashes and requires --manifest. The command is
 read-only and never modifies assets.
+";
+
+const LOCALIZATION_AUDIT_HELP: &str = "\
+Usage: zeroera localization audit [--root PATH]
+
+Recomputes the Vietnamese and English localization layers from the supplied
+sources using the documented precedence, reports missing coverage, and compares
+the counts with data/normalized/localization.json when it exists. No text is
+machine-translated and no file is written.
 ";
 
 fn main() -> ExitCode {
@@ -398,6 +412,50 @@ fn run(args: &[OsString], operation_id: &str, started_at: &str) -> i32 {
             };
 
             run_assets_inventory(options, operation_id, started_at)
+        }
+        "localization" => {
+            if args.len() < 2 {
+                return emit_usage_error(
+                    "localization",
+                    operation_id,
+                    started_at,
+                    "The localization command requires a subcommand. Use `zeroera localization audit`.",
+                );
+            }
+
+            let subcommand = args[1].to_string_lossy();
+            if subcommand != "audit" {
+                return emit_usage_error(
+                    "localization",
+                    operation_id,
+                    started_at,
+                    &format!(
+                        "Unknown localization subcommand `{subcommand}`. Use `zeroera localization audit`."
+                    ),
+                );
+            }
+
+            if args[2..]
+                .iter()
+                .any(|argument| matches!(argument.to_str(), Some("-h" | "--help")))
+            {
+                print!("{LOCALIZATION_AUDIT_HELP}");
+                return 0;
+            }
+
+            let options = match parse_localization_audit_options(&args[2..]) {
+                Ok(options) => options,
+                Err(message) => {
+                    return emit_usage_error(
+                        "localization.audit",
+                        operation_id,
+                        started_at,
+                        &message,
+                    );
+                }
+            };
+
+            run_localization_audit(options, operation_id, started_at)
         }
         _ => emit_usage_error(
             "cli",
@@ -871,6 +929,58 @@ fn run_assets_inventory(
         options.manifest.as_deref(),
     );
     let mut envelope = Envelope::new("assets.inventory", operation_id, started_at);
+    envelope.inputs = outcome.inputs;
+    envelope.outputs = outcome.outputs;
+    envelope.summary = outcome.summary;
+    envelope.errors = outcome.errors;
+    envelope.warnings = outcome.warnings;
+
+    print_envelope(&envelope.finalize())
+}
+
+struct LocalizationAuditOptions {
+    root: PathBuf,
+}
+
+fn parse_localization_audit_options(args: &[OsString]) -> Result<LocalizationAuditOptions, String> {
+    let mut root = None;
+    let mut index = 0usize;
+
+    while index < args.len() {
+        let argument = args[index]
+            .to_str()
+            .ok_or_else(|| "Options must be valid UTF-8.".to_string())?;
+
+        match argument {
+            "--root" => {
+                index += 1;
+                let value = args
+                    .get(index)
+                    .ok_or_else(|| "--root requires a directory path.".to_string())?;
+                root = Some(PathBuf::from(value));
+            }
+            _ => return Err(format!("Unknown option `{argument}`.")),
+        }
+
+        index += 1;
+    }
+
+    let root = match root {
+        Some(root) => root,
+        None => env::current_dir()
+            .map_err(|error| format!("Could not determine the current directory: {error}"))?,
+    };
+
+    Ok(LocalizationAuditOptions { root })
+}
+
+fn run_localization_audit(
+    options: LocalizationAuditOptions,
+    operation_id: &str,
+    started_at: &str,
+) -> i32 {
+    let outcome = localization::audit(&options.root);
+    let mut envelope = Envelope::new("localization.audit", operation_id, started_at);
     envelope.inputs = outcome.inputs;
     envelope.outputs = outcome.outputs;
     envelope.summary = outcome.summary;

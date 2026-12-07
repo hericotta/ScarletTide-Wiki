@@ -1,0 +1,306 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:zeroera:contract:v1:localization-audit",
+  "title": "ZeroERA localization audit operation",
+  "description": "Additional constraints for the read-only localization.audit operation. The base envelope remains required and unmodified.",
+  "allOf": [
+    {
+      "$ref": "urn:zeroera:contract:v1:operation-envelope"
+    },
+    {
+      "type": "object",
+      "required": [
+        "operation",
+        "summary"
+      ],
+      "properties": {
+        "operation": {
+          "const": "localization.audit"
+        },
+        "status": {
+          "enum": [
+            "ok",
+            "warning",
+            "failed"
+          ]
+        },
+        "summary": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sourceDirectory",
+            "secondaryDirectory",
+            "zhRawKeys",
+            "zhUniqueTrimmedKeys",
+            "zhWhitespaceKeys",
+            "vi",
+            "enKeys",
+            "story",
+            "oracle",
+            "errors",
+            "warnings"
+          ],
+          "properties": {
+            "sourceDirectory": {
+              "const": "data/source"
+            },
+            "secondaryDirectory": {
+              "const": "data/secondary"
+            },
+            "zhRawKeys": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "zhUniqueTrimmedKeys": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "zhWhitespaceKeys": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "vi": {
+              "$ref": "#/$defs/viSummary"
+            },
+            "enKeys": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "story": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "records",
+                "recordsWithoutVietnamese",
+                "source"
+              ],
+              "properties": {
+                "records": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0
+                },
+                "recordsWithoutVietnamese": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0
+                },
+                "source": {
+                  "enum": [
+                    "data/normalized/story.json",
+                    "unavailable"
+                  ]
+                }
+              }
+            },
+            "oracle": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "available",
+                "mismatches"
+              ],
+              "properties": {
+                "available": {
+                  "type": "boolean"
+                },
+                "mismatches": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/oracleMismatch"
+                  }
+                }
+              }
+            },
+            "errors": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "warnings": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "countMap": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "viSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "units",
+        "rawResnames",
+        "quotedResnames",
+        "normalizedKeys",
+        "matchedKeys",
+        "contextKeys",
+        "whitespaceOnlyKeys",
+        "duplicateKeys",
+        "duplicateExtraUnits",
+        "conflicts",
+        "states",
+        "targetEqualsSource",
+        "usableKeys",
+        "missingKeys",
+        "sourceMismatches",
+        "crowdinUsableKeys",
+        "secondaryTextKeys",
+        "secondaryAmbiguousTexts",
+        "reuseCrowdinTexts",
+        "reuseCrowdinAmbiguousTexts",
+        "sourceCounts",
+        "translatedKeys",
+        "unmatchedKeys",
+        "corrections",
+        "directItemTranslations",
+        "enSourceCounts"
+      ],
+      "properties": {
+        "units": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "rawResnames": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "quotedResnames": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "normalizedKeys": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "matchedKeys": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "contextKeys": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "whitespaceOnlyKeys": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "duplicateKeys": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "duplicateExtraUnits": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "conflicts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "states": {
+          "$ref": "#/$defs/countMap"
+        },
+        "targetEqualsSource": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "usableKeys": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "missingKeys": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sourceMismatches": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "crowdinUsableKeys": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "secondaryTextKeys": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "secondaryAmbiguousTexts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "reuseCrowdinTexts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "reuseCrowdinAmbiguousTexts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sourceCounts": {
+          "$ref": "#/$defs/countMap"
+        },
+        "translatedKeys": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unmatchedKeys": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "corrections": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "total",
+            "byPair"
+          ],
+          "properties": {
+            "total": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "byPair": {
+              "$ref": "#/$defs/countMap"
+            }
+          }
+        },
+        "directItemTranslations": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "enSourceCounts": {
+          "$ref": "#/$defs/countMap"
+        }
+      }
+    },
+    "oracleMismatch": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "rust",
+        "typescript"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rust": true,
+        "typescript": true
+      }
+    }
+  }
+}
