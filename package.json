@@ -20,6 +20,7 @@
     "rust:source-validate": "cargo run --quiet --manifest-path tools/zeroera/Cargo.toml -- source validate",
     "rust:normalize-tables": "cargo run --quiet --manifest-path tools/zeroera/Cargo.toml -- normalize tables",
     "rust:version-diff": "cargo run --quiet --manifest-path tools/zeroera/Cargo.toml -- version diff",
+    "rust:assets-inventory": "cargo run --quiet --manifest-path tools/zeroera/Cargo.toml -- assets inventory --manifest docs/asset-manifest.json",
     "rust:parity": "node scripts/check-rust-parity.mjs",
     "admin:hash": "node scripts/hash-admin-password.mjs",
     "test": "node --test tests/*.test.mjs",

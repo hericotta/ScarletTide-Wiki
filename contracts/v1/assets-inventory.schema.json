@@ -1,0 +1,267 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:zeroera:contract:v1:assets-inventory",
+  "title": "ZeroERA asset inventory operation",
+  "description": "Additional constraints for the read-only assets.inventory operation. The base envelope remains required and unmodified.",
+  "allOf": [
+    {
+      "$ref": "urn:zeroera:contract:v1:operation-envelope"
+    },
+    {
+      "type": "object",
+      "required": [
+        "operation",
+        "summary"
+      ],
+      "properties": {
+        "operation": {
+          "const": "assets.inventory"
+        },
+        "status": {
+          "enum": [
+            "ok",
+            "warning",
+            "failed"
+          ]
+        },
+        "summary": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "assetDirectory",
+            "manifest",
+            "source",
+            "files",
+            "bytes",
+            "images",
+            "animations",
+            "vectors",
+            "infiniteAnimations",
+            "totalFrames",
+            "invalid",
+            "manifestEntries",
+            "manifestMissingPaths",
+            "manifestHashMismatches",
+            "manifestUnlistedAssets",
+            "manifestTotalMismatches",
+            "sourceChecked",
+            "sourceHashMismatches",
+            "sourceMissing",
+            "sourceUnlistedFiles",
+            "assets",
+            "errors",
+            "warnings"
+          ],
+          "properties": {
+            "assetDirectory": {
+              "const": "static"
+            },
+            "manifest": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "files": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "bytes": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "images": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "animations": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "vectors": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "infiniteAnimations": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "totalFrames": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "invalid": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "manifestEntries": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "manifestMissingPaths": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "manifestHashMismatches": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "manifestUnlistedAssets": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "manifestTotalMismatches": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "sourceChecked": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "sourceHashMismatches": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "sourceMissing": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "sourceUnlistedFiles": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "assets": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/asset"
+              }
+            },
+            "errors": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "warnings": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "asset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "publicPath",
+        "file",
+        "sha256",
+        "bytes",
+        "mimeType",
+        "format",
+        "width",
+        "height",
+        "frames",
+        "durationMs",
+        "loopCount",
+        "alpha",
+        "animated",
+        "status",
+        "problems"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "publicPath": {
+          "type": "string",
+          "pattern": "^/"
+        },
+        "file": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mimeType": {
+          "type": "string",
+          "minLength": 1
+        },
+        "format": {
+          "type": "string",
+          "minLength": 1
+        },
+        "width": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "height": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "frames": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "durationMs": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "loopCount": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "alpha": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "animated": {
+          "type": "boolean"
+        },
+        "status": {
+          "enum": [
+            "ok",
+            "warning",
+            "error"
+          ]
+        },
+        "problems": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,5 +1,6 @@
 #![forbid(unsafe_code)]
 
+mod assets;
 mod contract;
 mod hashing;
 mod inventory;
@@ -29,6 +30,7 @@ Usage:
   zeroera schema detect [--root PATH]
   zeroera normalize tables [--root PATH] [--out PATH]
   zeroera version diff --base PATH --target PATH [--base-complete] [--target-complete]
+  zeroera assets inventory [--root PATH] [--manifest PATH] [--source PATH]
   zeroera --help
   zeroera --version
 
@@ -48,6 +50,9 @@ Commands:
   version diff    Compare two source snapshots without treating missing
                   records or tables as deletions unless the target snapshot is
                   explicitly declared complete.
+  assets inventory
+                  Inventory static assets, inspect PNG/WebP/SVG metadata, and
+                  validate an optional asset manifest without writing files.
 
 Options:
   --root PATH     Repository root. Defaults to the current directory.
@@ -111,6 +116,15 @@ Compares two source snapshots. Each PATH may be a repository root or a direct
 directory of JSON tables. Missing records and tables are classified as
 missing/incomplete by default; pass --base-complete or --target-complete only
 when that snapshot is known to be complete. The command is read-only.
+";
+
+const ASSETS_INVENTORY_HELP: &str = "\
+Usage: zeroera assets inventory [--root PATH] [--manifest PATH] [--source PATH]
+
+Inventories static assets, inspects PNG/WebP/SVG container metadata, and
+validates an optional asset manifest. --source additionally checks the
+manifest's original asset hashes and requires --manifest. The command is
+read-only and never modifies assets.
 ";
 
 fn main() -> ExitCode {
@@ -340,6 +354,50 @@ fn run(args: &[OsString], operation_id: &str, started_at: &str) -> i32 {
             };
 
             run_version_diff(options, operation_id, started_at)
+        }
+        "assets" => {
+            if args.len() < 2 {
+                return emit_usage_error(
+                    "assets",
+                    operation_id,
+                    started_at,
+                    "The assets command requires a subcommand. Use `zeroera assets inventory`.",
+                );
+            }
+
+            let subcommand = args[1].to_string_lossy();
+            if subcommand != "inventory" {
+                return emit_usage_error(
+                    "assets",
+                    operation_id,
+                    started_at,
+                    &format!(
+                        "Unknown assets subcommand `{subcommand}`. Use `zeroera assets inventory`."
+                    ),
+                );
+            }
+
+            if args[2..]
+                .iter()
+                .any(|argument| matches!(argument.to_str(), Some("-h" | "--help")))
+            {
+                print!("{ASSETS_INVENTORY_HELP}");
+                return 0;
+            }
+
+            let options = match parse_assets_inventory_options(&args[2..]) {
+                Ok(options) => options,
+                Err(message) => {
+                    return emit_usage_error(
+                        "assets.inventory",
+                        operation_id,
+                        started_at,
+                        &message,
+                    );
+                }
+            };
+
+            run_assets_inventory(options, operation_id, started_at)
         }
         _ => emit_usage_error(
             "cli",
@@ -731,6 +789,88 @@ fn run_version_diff(options: VersionDiffOptions, operation_id: &str, started_at:
         options.target_complete,
     );
     let mut envelope = Envelope::new("version.diff", operation_id, started_at);
+    envelope.inputs = outcome.inputs;
+    envelope.outputs = outcome.outputs;
+    envelope.summary = outcome.summary;
+    envelope.errors = outcome.errors;
+    envelope.warnings = outcome.warnings;
+
+    print_envelope(&envelope.finalize())
+}
+
+struct AssetsInventoryOptions {
+    root: PathBuf,
+    source: Option<PathBuf>,
+    manifest: Option<PathBuf>,
+}
+
+fn parse_assets_inventory_options(args: &[OsString]) -> Result<AssetsInventoryOptions, String> {
+    let mut root = None;
+    let mut source = None;
+    let mut manifest = None;
+    let mut index = 0usize;
+
+    while index < args.len() {
+        let argument = args[index]
+            .to_str()
+            .ok_or_else(|| "Options must be valid UTF-8.".to_string())?;
+
+        match argument {
+            "--root" => {
+                index += 1;
+                let value = args
+                    .get(index)
+                    .ok_or_else(|| "--root requires a directory path.".to_string())?;
+                root = Some(PathBuf::from(value));
+            }
+            "--source" => {
+                index += 1;
+                let value = args
+                    .get(index)
+                    .ok_or_else(|| "--source requires a directory path.".to_string())?;
+                source = Some(PathBuf::from(value));
+            }
+            "--manifest" => {
+                index += 1;
+                let value = args
+                    .get(index)
+                    .ok_or_else(|| "--manifest requires a file path.".to_string())?;
+                manifest = Some(PathBuf::from(value));
+            }
+            _ => return Err(format!("Unknown option `{argument}`.")),
+        }
+
+        index += 1;
+    }
+
+    if source.is_some() && manifest.is_none() {
+        return Err("--source requires --manifest.".to_string());
+    }
+
+    let root = match root {
+        Some(root) => root,
+        None => env::current_dir()
+            .map_err(|error| format!("Could not determine the current directory: {error}"))?,
+    };
+
+    Ok(AssetsInventoryOptions {
+        root,
+        source,
+        manifest,
+    })
+}
+
+fn run_assets_inventory(
+    options: AssetsInventoryOptions,
+    operation_id: &str,
+    started_at: &str,
+) -> i32 {
+    let outcome = assets::inventory(
+        &options.root,
+        options.source.as_deref(),
+        options.manifest.as_deref(),
+    );
+    let mut envelope = Envelope::new("assets.inventory", operation_id, started_at);
     envelope.inputs = outcome.inputs;
     envelope.outputs = outcome.outputs;
     envelope.summary = outcome.summary;

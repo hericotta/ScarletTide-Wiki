@@ -380,6 +380,50 @@ No TypeScript code consumes the diff, and no source version was modified.
 Documentation: `docs/RUST_PHASE_5.md`, `contracts/README.md`, and
 `tools/zeroera/README.md`.
 
+## Rust migration Phase 6 — Asset inventory and metadata validation ✅
+
+Completed and committed separately. The operation is read-only; no asset was
+overwritten, deleted, or renamed.
+
+- added `zeroera assets inventory` with SHA-256 and byte inventory of `static`
+- added PNG/APNG metadata inspection: chunk bounds, CRC-32, IHDR dimensions,
+  color/transparency, acTL frames/loops, fcTL durations, IEND, trailing bytes
+- added WebP/animated WebP metadata inspection: RIFF size, chunk bounds, VP8X
+  canvas/flags, ANIM loop, ANMF frames/durations, alpha
+- added SVG root and width/height/`viewBox` inspection
+- added optional manifest validation: path existence, unique paths, hash/byte
+  match, declared total, and unmanifested static assets
+- added optional `--source` validation of original hashes; requires
+  `--manifest`, resolves paths under `--root` unless absolute, and never deletes
+  or moves source files
+- added `contracts/v1/assets-inventory.schema.json` without changing the v1
+  envelope or existing operation contracts
+- added `npm run rust:assets-inventory`
+
+Verification:
+
+```text
+cargo fmt --check                  passed
+cargo clippy --all-targets -D warnings
+                                   passed
+cargo test                         25 unit + 15 contract tests passed, 0 failed
+assets inventory                   36 files / 129,866,341 bytes
+                                   16 animations / 16 infinite loops
+                                   1 vector / 1,768 total frames
+                                   0 invalid
+                                   36 manifest entries; 0 missing, 0 hash
+                                   mismatches, 0 unlisted, 0 total mismatches
+                                   0 errors / 0 warnings; exitCode: 0
+```
+
+The optional source comparison was covered by a temporary fixture test, not by
+a full read of the 294.8 MiB original asset directory. No TypeScript code
+consumes the Rust inventory, and the existing `npm run assets:validate`
+workflow remains active.
+
+Documentation: `docs/RUST_PHASE_6.md`, `contracts/README.md`, and
+`tools/zeroera/README.md`.
+
 ## Verification log
 
 Commands run from the project root:
@@ -463,4 +507,4 @@ Recommended next phase:
 3. Add screenshot/media mapping only after an authoritative manifest exists.
 4. Expand Vietnamese coverage only from human-reviewed sources, never by silent machine translation.
 5. Add browser-level end-to-end tests for locale switching, filters, pagination, and search.
-6. Rust Phase 6: add read-only asset inventory, metadata inspection, and manifest validation without overwriting, deleting, or renaming original assets.
+6. Rust Phase 7: add read-only localization layering and gap analysis while preserving source precedence, provenance, and Chinese display fallback.

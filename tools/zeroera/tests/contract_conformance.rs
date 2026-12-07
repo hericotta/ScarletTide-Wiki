@@ -14,6 +14,8 @@ const SOURCE_VALIDATE_SCHEMA: &str =
 const NORMALIZE_TABLES_SCHEMA: &str =
     include_str!("../../../contracts/v1/normalize-tables.schema.json");
 const VERSION_DIFF_SCHEMA: &str = include_str!("../../../contracts/v1/version-diff.schema.json");
+const ASSETS_INVENTORY_SCHEMA: &str =
+    include_str!("../../../contracts/v1/assets-inventory.schema.json");
 
 const ENVELOPE_URN: &str = "urn:zeroera:contract:v1:operation-envelope";
 const SOURCE_VERIFY_URN: &str = "urn:zeroera:contract:v1:source-verify";
@@ -22,6 +24,7 @@ const SCHEMA_DETECT_URN: &str = "urn:zeroera:contract:v1:schema-detect";
 const SOURCE_VALIDATE_URN: &str = "urn:zeroera:contract:v1:source-validate";
 const NORMALIZE_TABLES_URN: &str = "urn:zeroera:contract:v1:normalize-tables";
 const VERSION_DIFF_URN: &str = "urn:zeroera:contract:v1:version-diff";
+const ASSETS_INVENTORY_URN: &str = "urn:zeroera:contract:v1:assets-inventory";
 
 #[test]
 fn published_schemas_are_valid_json_schema_documents() {
@@ -33,6 +36,7 @@ fn published_schemas_are_valid_json_schema_documents() {
         SOURCE_VALIDATE_SCHEMA,
         NORMALIZE_TABLES_SCHEMA,
         VERSION_DIFF_SCHEMA,
+        ASSETS_INVENTORY_SCHEMA,
     ] {
         let value: Value = serde_json::from_str(schema).expect("schema must be valid JSON");
         jsonschema::meta::validate(&value).expect("schema must pass JSON Schema meta-validation");
@@ -363,6 +367,42 @@ fn repository_version_diff_envelope_conforms_to_the_published_contract() {
 }
 
 #[test]
+fn repository_assets_inventory_envelope_conforms_to_the_published_contract() {
+    let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("../..");
+    let envelope = run_cli(
+        &root,
+        &[
+            "assets",
+            "inventory",
+            "--manifest",
+            "docs/asset-manifest.json",
+        ],
+    );
+    validate_operation(ASSETS_INVENTORY_URN, &envelope);
+    assert_eq!(envelope["operation"], "assets.inventory");
+    assert_eq!(envelope["errors"], serde_json::json!([]));
+    assert_eq!(envelope["summary"]["files"], 36);
+    assert_eq!(envelope["summary"]["animations"], 16);
+    assert_eq!(envelope["summary"]["infiniteAnimations"], 16);
+    assert_eq!(envelope["summary"]["vectors"], 1);
+    assert_eq!(envelope["summary"]["invalid"], 0);
+    assert_eq!(envelope["summary"]["manifestEntries"], 36);
+    assert_eq!(envelope["summary"]["manifestMissingPaths"], 0);
+    assert_eq!(envelope["summary"]["manifestHashMismatches"], 0);
+    assert_eq!(envelope["summary"]["manifestUnlistedAssets"], 0);
+    for asset in envelope["summary"]["assets"].as_array().unwrap() {
+        if asset["animated"] == true {
+            assert_eq!(asset["loopCount"], 0);
+            assert_eq!(asset["alpha"], true);
+            assert!(
+                asset["frames"].as_u64().is_some_and(|frames| frames > 1),
+                "animated assets must have more than one frame"
+            );
+        }
+    }
+}
+
+#[test]
 fn contract_validator_rejects_nonconforming_envelopes() {
     let root = fixture_root("negative");
     fs::create_dir_all(root.join("data/source")).unwrap();
@@ -429,6 +469,7 @@ fn operation_error(schema_urn: &str, envelope: &Value) -> Option<String> {
     let source_validate_schema: Value = serde_json::from_str(SOURCE_VALIDATE_SCHEMA).unwrap();
     let normalize_tables_schema: Value = serde_json::from_str(NORMALIZE_TABLES_SCHEMA).unwrap();
     let version_diff_schema: Value = serde_json::from_str(VERSION_DIFF_SCHEMA).unwrap();
+    let assets_inventory_schema: Value = serde_json::from_str(ASSETS_INVENTORY_SCHEMA).unwrap();
 
     jsonschema::meta::validate(&envelope_schema).unwrap();
     jsonschema::meta::validate(&source_schema).unwrap();
@@ -437,6 +478,7 @@ fn operation_error(schema_urn: &str, envelope: &Value) -> Option<String> {
     jsonschema::meta::validate(&source_validate_schema).unwrap();
     jsonschema::meta::validate(&normalize_tables_schema).unwrap();
     jsonschema::meta::validate(&version_diff_schema).unwrap();
+    jsonschema::meta::validate(&assets_inventory_schema).unwrap();
 
     let registry = Registry::new()
         .add(ENVELOPE_URN, envelope_schema)
@@ -453,6 +495,8 @@ fn operation_error(schema_urn: &str, envelope: &Value) -> Option<String> {
         .unwrap()
         .add(VERSION_DIFF_URN, version_diff_schema)
         .unwrap()
+        .add(ASSETS_INVENTORY_URN, assets_inventory_schema)
+        .unwrap()
         .prepare()
         .unwrap();
 
@@ -463,6 +507,7 @@ fn operation_error(schema_urn: &str, envelope: &Value) -> Option<String> {
         SOURCE_VALIDATE_URN => serde_json::from_str::<Value>(SOURCE_VALIDATE_SCHEMA).unwrap(),
         NORMALIZE_TABLES_URN => serde_json::from_str::<Value>(NORMALIZE_TABLES_SCHEMA).unwrap(),
         VERSION_DIFF_URN => serde_json::from_str::<Value>(VERSION_DIFF_SCHEMA).unwrap(),
+        ASSETS_INVENTORY_URN => serde_json::from_str::<Value>(ASSETS_INVENTORY_SCHEMA).unwrap(),
         _ => return Some(format!("unsupported schema URN {schema_urn}")),
     };
 

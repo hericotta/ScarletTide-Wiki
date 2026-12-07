@@ -26,6 +26,7 @@ existing SvelteKit/TypeScript application.
 | `v1/source-validate.schema.json` | Additional result constraints for the read-only `source.validate` operation. |
 | `v1/normalize-tables.schema.json` | Additional result constraints for the `normalize.tables` dry-run or explicitly staged write. |
 | `v1/version-diff.schema.json` | Additional result constraints for the read-only `version.diff` operation. |
+| `v1/assets-inventory.schema.json` | Additional result constraints for the read-only `assets.inventory` operation. |
 
 ## Envelope rules
 
@@ -55,6 +56,7 @@ cargo run --manifest-path tools/zeroera/Cargo.toml -- source validate --root .
 cargo run --manifest-path tools/zeroera/Cargo.toml -- normalize tables --root .
 cargo run --manifest-path tools/zeroera/Cargo.toml -- normalize tables --root . --out /data/data/com.termux/files/usr/tmp/opencode/zeroera-normalized
 cargo run --manifest-path tools/zeroera/Cargo.toml -- version diff --base . --target .
+cargo run --manifest-path tools/zeroera/Cargo.toml -- assets inventory --manifest docs/asset-manifest.json
 ```
 
 The verifier reads `data/source/SHA256SUMS` and
@@ -89,6 +91,11 @@ directory. Records or tables present only in the base are classified as
 missing/incomplete unless `--target-complete` is explicitly supplied; records
 or tables present only in the target are unverified additions unless
 `--base-complete` is supplied. See `docs/RUST_PHASE_5.md`.
+
+The asset inventory command reads `static` assets, inspects PNG/WebP/SVG
+container metadata, and validates an optional asset manifest. `--manifest` and
+`--source` are resolved relative to `--root` unless absolute. It never writes
+or modifies assets. See `docs/RUST_PHASE_6.md`.
 
 ## Validation
 

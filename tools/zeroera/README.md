@@ -27,6 +27,9 @@ currently provides read-only operations only:
 - `version diff`: compares two source snapshots by table and exact ID. Missing
   records and tables are classified as missing/incomplete unless the relevant
   snapshot is explicitly declared complete.
+- `assets inventory`: scans `static`, inspects PNG/WebP/SVG container metadata,
+  and validates an optional asset manifest and original-source hashes. It never
+  modifies assets.
 - Emits the versioned `contracts/v1` operation envelope as JSON on stdout.
 - Never rewrites source data, normalized JSON, static assets, or the TypeScript
   application.
@@ -57,6 +60,8 @@ cargo run --manifest-path tools/zeroera/Cargo.toml -- source validate
 cargo run --manifest-path tools/zeroera/Cargo.toml -- normalize tables
 cargo run --manifest-path tools/zeroera/Cargo.toml -- normalize tables --out /data/data/com.termux/files/usr/tmp/opencode/zeroera-normalized
 cargo run --manifest-path tools/zeroera/Cargo.toml -- version diff --base . --target .
+cargo run --manifest-path tools/zeroera/Cargo.toml -- assets inventory --manifest docs/asset-manifest.json
+cargo run --manifest-path tools/zeroera/Cargo.toml -- assets inventory --manifest docs/asset-manifest.json --source "/storage/emulated/0/ MyDocuments/Zeroera Asset"
 ```
 
 Use `--root PATH` when running from another directory. The default root is the
@@ -123,6 +128,12 @@ future data integration.
   not called a deletion unless the user explicitly marks the target snapshot
   complete. A record only in the target is an unverified addition unless the
   base is explicitly marked complete.
+- Asset inventory validates container structure and metadata, not decoded
+  pixels. PNG chunk CRCs, IEND presence, WebP RIFF/chunk bounds, animation frame
+  counts, durations, alpha flags, and loop counts are checked. SVG inspection is
+  limited to the root element and dimensions.
+- `--manifest` and `--source` are resolved relative to `--root` unless absolute.
+  The source directory is only read when supplied and never modified.
 - The CLI does not download or upload data.
 - The CLI does not require network access after Cargo dependencies have been
   fetched and the binary has been built.
