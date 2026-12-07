@@ -24,6 +24,13 @@
     "rust:localization-audit": "cargo run --quiet --manifest-path tools/zeroera/Cargo.toml -- localization audit",
     "rust:parity": "node scripts/check-rust-parity.mjs",
     "admin:hash": "node scripts/hash-admin-password.mjs",
+    "admin:bootstrap": "node scripts/setup-local-admin-auth.mjs",
+    "host:up": "bash scripts/zeroera-local-hosting.sh up",
+    "host:down": "bash scripts/zeroera-local-hosting.sh down",
+    "host:status": "bash scripts/zeroera-local-hosting.sh status",
+    "host:health": "bash scripts/zeroera-local-hosting.sh health",
+    "host:logs": "bash scripts/zeroera-local-hosting.sh logs",
+    "host:check": "node scripts/check-public-access.mjs",
     "test": "node --test tests/*.test.mjs",
     "test:e2e": "node scripts/smoke-test.mjs",
     "test:auth": "node scripts/auth-smoke-test.mjs"
