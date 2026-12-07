@@ -4,10 +4,13 @@ mod contract;
 mod hashing;
 mod inventory;
 mod js;
+mod normalize;
 mod schema_detect;
+mod source_tables;
 mod source_verify;
 mod sums;
 mod time;
+mod validate;
 
 use contract::{ArtifactRecord, Envelope, Issue};
 use std::env;
@@ -20,21 +23,31 @@ zeroera - local-first read-only operations for the Scarlet Tide wiki
 
 Usage:
   zeroera source verify [--root PATH] [--report PATH]
+  zeroera source validate [--root PATH]
   zeroera inventory [--root PATH]
   zeroera schema detect [--root PATH]
+  zeroera normalize tables [--root PATH] [--out PATH]
   zeroera --help
   zeroera --version
 
 Commands:
   source verify   Verify data/source/SHA256SUMS and
                   data/secondary/SHA256SUMS without modifying data.
+  source validate Run structural and explicit referential checks over the
+                  source tables without modifying data.
   inventory       Fingerprint source tables and existing normalized artifacts
                   without modifying data.
   schema detect   Infer source-table fields, types, ID candidates, and nested
                   shapes without modifying data.
+  normalize tables
+                  Plan a lossless canonical copy of every source table; with
+                  --out, write it to a new staging directory. Never targets
+                  data/source, data/normalized, .git, or the repository root.
 
 Options:
   --root PATH     Repository root. Defaults to the current directory.
+  --out PATH      New output directory for `normalize tables`; omit for a
+                  read-only dry-run.
   --report PATH   Also write the versioned JSON operation envelope to PATH
                   (source verify only).
 
@@ -49,6 +62,14 @@ Usage: zeroera source verify [--root PATH] [--report PATH]
 
 Reads both source manifests, computes SHA-256 for every listed file, and
 emits a versioned JSON operation envelope. No project data is modified.
+";
+
+const SOURCE_VALIDATE_HELP: &str = "\
+Usage: zeroera source validate [--root PATH]
+
+Runs structural checks and explicit source-table referential checks, then
+emits a versioned JSON operation envelope. Unresolved references are warnings;
+malformed source files are errors. No project data is modified.
 ";
 
 const INVENTORY_HELP: &str = "\
@@ -66,6 +87,16 @@ Reads every extracted source table, infers field presence, nullability, JSON
 types, array item types, object keys, nesting depth, and exact ID fields, and
 emits a versioned JSON operation envelope. The command does not write to the
 repository.
+";
+
+const NORMALIZE_TABLES_HELP: &str = "\
+Usage: zeroera normalize tables [--root PATH] [--out PATH]
+
+Plans a lossless canonical copy of every extracted source table. With --out,
+writes to a new staging directory and a normalization manifest. The output path
+must not already exist and must not be inside data/source, data/normalized,
+.git, or the repository root. Without --out, the operation is a read-only
+dry-run.
 ";
 
 fn main() -> ExitCode {
@@ -98,38 +129,67 @@ fn run(args: &[OsString], operation_id: &str, started_at: &str) -> i32 {
                     "source",
                     operation_id,
                     started_at,
-                    "The source command requires a subcommand. Use `zeroera source verify`.",
+                    "The source command requires a subcommand. Use `zeroera source verify` or `zeroera source validate`.",
                 );
             }
 
             let subcommand = args[1].to_string_lossy();
-            if subcommand != "verify" {
-                return emit_usage_error(
+            match subcommand.as_ref() {
+                "verify" => {
+                    if args[2..]
+                        .iter()
+                        .any(|argument| matches!(argument.to_str(), Some("-h" | "--help")))
+                    {
+                        print!("{SOURCE_VERIFY_HELP}");
+                        return 0;
+                    }
+
+                    let options = match parse_verify_options(&args[2..]) {
+                        Ok(options) => options,
+                        Err(message) => {
+                            return emit_usage_error(
+                                "source.verify",
+                                operation_id,
+                                started_at,
+                                &message,
+                            );
+                        }
+                    };
+
+                    run_verify(options, operation_id, started_at)
+                }
+                "validate" => {
+                    if args[2..]
+                        .iter()
+                        .any(|argument| matches!(argument.to_str(), Some("-h" | "--help")))
+                    {
+                        print!("{SOURCE_VALIDATE_HELP}");
+                        return 0;
+                    }
+
+                    let options = match parse_source_validate_options(&args[2..]) {
+                        Ok(options) => options,
+                        Err(message) => {
+                            return emit_usage_error(
+                                "source.validate",
+                                operation_id,
+                                started_at,
+                                &message,
+                            );
+                        }
+                    };
+
+                    run_source_validate(options, operation_id, started_at)
+                }
+                _ => emit_usage_error(
                     "source",
                     operation_id,
                     started_at,
                     &format!(
-                        "Unknown source subcommand `{subcommand}`. Use `zeroera source verify`."
+                        "Unknown source subcommand `{subcommand}`. Use `zeroera source verify` or `zeroera source validate`."
                     ),
-                );
+                ),
             }
-
-            if args[2..]
-                .iter()
-                .any(|argument| matches!(argument.to_str(), Some("-h" | "--help")))
-            {
-                print!("{SOURCE_VERIFY_HELP}");
-                return 0;
-            }
-
-            let options = match parse_verify_options(&args[2..]) {
-                Ok(options) => options,
-                Err(message) => {
-                    return emit_usage_error("source.verify", operation_id, started_at, &message);
-                }
-            };
-
-            run_verify(options, operation_id, started_at)
         }
         "inventory" => {
             if args[1..]
@@ -187,6 +247,50 @@ fn run(args: &[OsString], operation_id: &str, started_at: &str) -> i32 {
             };
 
             run_schema_detect(options, operation_id, started_at)
+        }
+        "normalize" => {
+            if args.len() < 2 {
+                return emit_usage_error(
+                    "normalize",
+                    operation_id,
+                    started_at,
+                    "The normalize command requires a subcommand. Use `zeroera normalize tables`.",
+                );
+            }
+
+            let subcommand = args[1].to_string_lossy();
+            if subcommand != "tables" {
+                return emit_usage_error(
+                    "normalize",
+                    operation_id,
+                    started_at,
+                    &format!(
+                        "Unknown normalize subcommand `{subcommand}`. Use `zeroera normalize tables`."
+                    ),
+                );
+            }
+
+            if args[2..]
+                .iter()
+                .any(|argument| matches!(argument.to_str(), Some("-h" | "--help")))
+            {
+                print!("{NORMALIZE_TABLES_HELP}");
+                return 0;
+            }
+
+            let options = match parse_normalize_tables_options(&args[2..]) {
+                Ok(options) => options,
+                Err(message) => {
+                    return emit_usage_error(
+                        "normalize.tables",
+                        operation_id,
+                        started_at,
+                        &message,
+                    );
+                }
+            };
+
+            run_normalize_tables(options, operation_id, started_at)
         }
         _ => emit_usage_error(
             "cli",
@@ -398,6 +502,119 @@ fn parse_schema_detect_options(args: &[OsString]) -> Result<SchemaDetectOptions,
 fn run_schema_detect(options: SchemaDetectOptions, operation_id: &str, started_at: &str) -> i32 {
     let outcome = schema_detect::detect(&options.root);
     let mut envelope = Envelope::new("schema.detect", operation_id, started_at);
+    envelope.inputs = outcome.inputs;
+    envelope.outputs = outcome.outputs;
+    envelope.summary = outcome.summary;
+    envelope.errors = outcome.errors;
+    envelope.warnings = outcome.warnings;
+
+    print_envelope(&envelope.finalize())
+}
+
+struct SourceValidateOptions {
+    root: PathBuf,
+}
+
+fn parse_source_validate_options(args: &[OsString]) -> Result<SourceValidateOptions, String> {
+    let mut root = None;
+    let mut index = 0usize;
+
+    while index < args.len() {
+        let argument = args[index]
+            .to_str()
+            .ok_or_else(|| "Options must be valid UTF-8.".to_string())?;
+
+        match argument {
+            "--root" => {
+                index += 1;
+                let value = args
+                    .get(index)
+                    .ok_or_else(|| "--root requires a directory path.".to_string())?;
+                root = Some(PathBuf::from(value));
+            }
+            _ => return Err(format!("Unknown option `{argument}`.")),
+        }
+
+        index += 1;
+    }
+
+    let root = match root {
+        Some(root) => root,
+        None => env::current_dir()
+            .map_err(|error| format!("Could not determine the current directory: {error}"))?,
+    };
+
+    Ok(SourceValidateOptions { root })
+}
+
+fn run_source_validate(
+    options: SourceValidateOptions,
+    operation_id: &str,
+    started_at: &str,
+) -> i32 {
+    let outcome = validate::validate(&options.root);
+    let mut envelope = Envelope::new("source.validate", operation_id, started_at);
+    envelope.inputs = outcome.inputs;
+    envelope.outputs = outcome.outputs;
+    envelope.summary = outcome.summary;
+    envelope.errors = outcome.errors;
+    envelope.warnings = outcome.warnings;
+
+    print_envelope(&envelope.finalize())
+}
+
+struct NormalizeTablesOptions {
+    root: PathBuf,
+    out: Option<PathBuf>,
+}
+
+fn parse_normalize_tables_options(args: &[OsString]) -> Result<NormalizeTablesOptions, String> {
+    let mut root = None;
+    let mut out = None;
+    let mut index = 0usize;
+
+    while index < args.len() {
+        let argument = args[index]
+            .to_str()
+            .ok_or_else(|| "Options must be valid UTF-8.".to_string())?;
+
+        match argument {
+            "--root" => {
+                index += 1;
+                let value = args
+                    .get(index)
+                    .ok_or_else(|| "--root requires a directory path.".to_string())?;
+                root = Some(PathBuf::from(value));
+            }
+            "--out" => {
+                index += 1;
+                let value = args
+                    .get(index)
+                    .ok_or_else(|| "--out requires a directory path.".to_string())?;
+                out = Some(PathBuf::from(value));
+            }
+            _ => return Err(format!("Unknown option `{argument}`.")),
+        }
+
+        index += 1;
+    }
+
+    let root = match root {
+        Some(root) => root,
+        None => env::current_dir()
+            .map_err(|error| format!("Could not determine the current directory: {error}"))?,
+    };
+
+    Ok(NormalizeTablesOptions { root, out })
+}
+
+fn run_normalize_tables(
+    options: NormalizeTablesOptions,
+    operation_id: &str,
+    started_at: &str,
+) -> i32 {
+    let outcome = normalize::normalize_tables(&options.root, options.out.as_deref());
+    let mut envelope = Envelope::new("normalize.tables", operation_id, started_at);
     envelope.inputs = outcome.inputs;
     envelope.outputs = outcome.outputs;
     envelope.summary = outcome.summary;

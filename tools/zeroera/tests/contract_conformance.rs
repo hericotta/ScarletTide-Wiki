@@ -9,11 +9,17 @@ const ENVELOPE_SCHEMA: &str = include_str!("../../../contracts/v1/operation-enve
 const SOURCE_VERIFY_SCHEMA: &str = include_str!("../../../contracts/v1/source-verify.schema.json");
 const INVENTORY_SCHEMA: &str = include_str!("../../../contracts/v1/inventory.schema.json");
 const SCHEMA_DETECT_SCHEMA: &str = include_str!("../../../contracts/v1/schema-detect.schema.json");
+const SOURCE_VALIDATE_SCHEMA: &str =
+    include_str!("../../../contracts/v1/source-validate.schema.json");
+const NORMALIZE_TABLES_SCHEMA: &str =
+    include_str!("../../../contracts/v1/normalize-tables.schema.json");
 
 const ENVELOPE_URN: &str = "urn:zeroera:contract:v1:operation-envelope";
 const SOURCE_VERIFY_URN: &str = "urn:zeroera:contract:v1:source-verify";
 const INVENTORY_URN: &str = "urn:zeroera:contract:v1:inventory";
 const SCHEMA_DETECT_URN: &str = "urn:zeroera:contract:v1:schema-detect";
+const SOURCE_VALIDATE_URN: &str = "urn:zeroera:contract:v1:source-validate";
+const NORMALIZE_TABLES_URN: &str = "urn:zeroera:contract:v1:normalize-tables";
 
 #[test]
 fn published_schemas_are_valid_json_schema_documents() {
@@ -22,6 +28,8 @@ fn published_schemas_are_valid_json_schema_documents() {
         SOURCE_VERIFY_SCHEMA,
         INVENTORY_SCHEMA,
         SCHEMA_DETECT_SCHEMA,
+        SOURCE_VALIDATE_SCHEMA,
+        NORMALIZE_TABLES_SCHEMA,
     ] {
         let value: Value = serde_json::from_str(schema).expect("schema must be valid JSON");
         jsonschema::meta::validate(&value).expect("schema must pass JSON Schema meta-validation");
@@ -178,6 +186,113 @@ fn repository_schema_detect_envelope_conforms_to_the_published_contract() {
 }
 
 #[test]
+fn source_validate_envelopes_conform_to_the_published_contract() {
+    let root = fixture_root("source-validate");
+    let tables = root.join("data/source/game-tables/ScarletTide-ZeroEra-GameTables");
+    fs::create_dir_all(&tables).unwrap();
+    fs::write(tables.join("Alpha.json"), br#"[{"ID":1}]"#).unwrap();
+    fs::write(tables.join("Empty.json"), b"[]").unwrap();
+
+    let envelope = run_cli(&root, &["source", "validate"]);
+    validate_operation(SOURCE_VALIDATE_URN, &envelope);
+    assert_eq!(envelope["operation"], "source.validate");
+    assert_eq!(envelope["summary"]["tables"], 2);
+    assert_eq!(envelope["summary"]["records"], 1);
+    assert_eq!(
+        envelope["summary"]["emptyTables"],
+        serde_json::json!(["Empty"])
+    );
+    assert_eq!(envelope["summary"]["relationsSkipped"], 17);
+    assert_eq!(envelope["summary"]["relationsChecked"], 0);
+    assert_eq!(envelope["summary"]["relationsUnresolved"], 0);
+
+    fs::remove_dir_all(root).unwrap();
+}
+
+#[test]
+fn repository_source_validate_envelope_conforms_to_the_published_contract() {
+    let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("../..");
+    let envelope = run_cli(&root, &["source", "validate"]);
+    validate_operation(SOURCE_VALIDATE_URN, &envelope);
+    assert_eq!(envelope["operation"], "source.validate");
+    assert_eq!(envelope["errors"], serde_json::json!([]));
+    assert!(
+        envelope["summary"]["relationsChecked"]
+            .as_u64()
+            .is_some_and(|checked| checked > 0),
+        "the repository fixture must exercise referential checks"
+    );
+    assert!(
+        envelope["summary"]["relationsUnresolved"]
+            .as_u64()
+            .is_some_and(|unresolved| unresolved >= 9),
+        "the repository fixture must report the known unresolved source references"
+    );
+}
+
+#[test]
+fn normalize_tables_envelopes_conform_to_the_published_contract() {
+    let root = fixture_root("normalize");
+    let tables = root.join("data/source/game-tables/ScarletTide-ZeroEra-GameTables");
+    fs::create_dir_all(&tables).unwrap();
+    fs::write(
+        tables.join("Alpha.json"),
+        br#"[{"ID":1,"Unknown":{"Nested":true}},{"ID":2}]"#,
+    )
+    .unwrap();
+    fs::write(tables.join("Empty.json"), b"[]").unwrap();
+    let out = root.join("staged-output");
+
+    let envelope = run_cli(
+        &root,
+        &[
+            "normalize",
+            "tables",
+            "--out",
+            out.to_str().expect("fixture path must be UTF-8"),
+        ],
+    );
+    validate_operation(NORMALIZE_TABLES_URN, &envelope);
+    assert_eq!(envelope["operation"], "normalize.tables");
+    assert_eq!(envelope["summary"]["mode"], "write");
+    assert_eq!(envelope["summary"]["written"], true);
+    assert_eq!(envelope["summary"]["tables"], 2);
+    assert_eq!(envelope["summary"]["records"], 2);
+    assert_eq!(envelope["summary"]["files"].as_array().unwrap().len(), 2);
+    assert_eq!(envelope["outputs"].as_array().unwrap().len(), 3);
+    assert!(out.join("Alpha.json").is_file());
+    assert!(out.join("Empty.json").is_file());
+    assert!(out.join("normalization-manifest.json").is_file());
+
+    let dry_run = run_cli(&root, &["normalize", "tables"]);
+    validate_operation(NORMALIZE_TABLES_URN, &dry_run);
+    assert_eq!(dry_run["summary"]["mode"], "dry-run");
+    assert_eq!(dry_run["summary"]["written"], false);
+    assert_eq!(dry_run["summary"]["out"], Value::Null);
+    assert_eq!(dry_run["outputs"], serde_json::json!([]));
+
+    fs::remove_dir_all(root).unwrap();
+}
+
+#[test]
+fn repository_normalize_tables_dry_run_conforms_to_the_published_contract() {
+    let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("../..");
+    let envelope = run_cli(&root, &["normalize", "tables"]);
+    validate_operation(NORMALIZE_TABLES_URN, &envelope);
+    assert_eq!(envelope["operation"], "normalize.tables");
+    assert_eq!(envelope["summary"]["mode"], "dry-run");
+    assert_eq!(envelope["summary"]["written"], false);
+    assert_eq!(envelope["summary"]["tables"], 156);
+    assert_eq!(envelope["summary"]["records"], 14_286);
+    assert!(
+        envelope["summary"]["normalizedBytes"]
+            .as_u64()
+            .is_some_and(|bytes| bytes > 0)
+    );
+    assert_eq!(envelope["outputs"], serde_json::json!([]));
+}
+
+#[test]
 fn contract_validator_rejects_nonconforming_envelopes() {
     let root = fixture_root("negative");
     fs::create_dir_all(root.join("data/source")).unwrap();
@@ -241,11 +356,15 @@ fn operation_error(schema_urn: &str, envelope: &Value) -> Option<String> {
     let source_schema: Value = serde_json::from_str(SOURCE_VERIFY_SCHEMA).unwrap();
     let inventory_schema: Value = serde_json::from_str(INVENTORY_SCHEMA).unwrap();
     let schema_detect_schema: Value = serde_json::from_str(SCHEMA_DETECT_SCHEMA).unwrap();
+    let source_validate_schema: Value = serde_json::from_str(SOURCE_VALIDATE_SCHEMA).unwrap();
+    let normalize_tables_schema: Value = serde_json::from_str(NORMALIZE_TABLES_SCHEMA).unwrap();
 
     jsonschema::meta::validate(&envelope_schema).unwrap();
     jsonschema::meta::validate(&source_schema).unwrap();
     jsonschema::meta::validate(&inventory_schema).unwrap();
     jsonschema::meta::validate(&schema_detect_schema).unwrap();
+    jsonschema::meta::validate(&source_validate_schema).unwrap();
+    jsonschema::meta::validate(&normalize_tables_schema).unwrap();
 
     let registry = Registry::new()
         .add(ENVELOPE_URN, envelope_schema)
@@ -256,6 +375,10 @@ fn operation_error(schema_urn: &str, envelope: &Value) -> Option<String> {
         .unwrap()
         .add(SCHEMA_DETECT_URN, schema_detect_schema)
         .unwrap()
+        .add(SOURCE_VALIDATE_URN, source_validate_schema)
+        .unwrap()
+        .add(NORMALIZE_TABLES_URN, normalize_tables_schema)
+        .unwrap()
         .prepare()
         .unwrap();
 
@@ -263,6 +386,8 @@ fn operation_error(schema_urn: &str, envelope: &Value) -> Option<String> {
         SOURCE_VERIFY_URN => serde_json::from_str::<Value>(SOURCE_VERIFY_SCHEMA).unwrap(),
         INVENTORY_URN => serde_json::from_str::<Value>(INVENTORY_SCHEMA).unwrap(),
         SCHEMA_DETECT_URN => serde_json::from_str::<Value>(SCHEMA_DETECT_SCHEMA).unwrap(),
+        SOURCE_VALIDATE_URN => serde_json::from_str::<Value>(SOURCE_VALIDATE_SCHEMA).unwrap(),
+        NORMALIZE_TABLES_URN => serde_json::from_str::<Value>(NORMALIZE_TABLES_SCHEMA).unwrap(),
         _ => return Some(format!("unsupported schema URN {schema_urn}")),
     };
 

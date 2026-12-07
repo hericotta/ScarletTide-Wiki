@@ -23,6 +23,8 @@ existing SvelteKit/TypeScript application.
 | `v1/source-verify.schema.json` | Additional result constraints for `source.verify`. |
 | `v1/inventory.schema.json` | Additional result constraints for the read-only `inventory` operation. |
 | `v1/schema-detect.schema.json` | Additional result constraints for the read-only `schema.detect` operation. |
+| `v1/source-validate.schema.json` | Additional result constraints for the read-only `source.validate` operation. |
+| `v1/normalize-tables.schema.json` | Additional result constraints for the `normalize.tables` dry-run or explicitly staged write. |
 
 ## Envelope rules
 
@@ -48,6 +50,9 @@ cargo run --manifest-path tools/zeroera/Cargo.toml -- source verify
 cargo run --manifest-path tools/zeroera/Cargo.toml -- source verify --root . --report /data/data/com.termux/files/usr/tmp/opencode/source-verify.json
 cargo run --manifest-path tools/zeroera/Cargo.toml -- inventory --root .
 cargo run --manifest-path tools/zeroera/Cargo.toml -- schema detect --root .
+cargo run --manifest-path tools/zeroera/Cargo.toml -- source validate --root .
+cargo run --manifest-path tools/zeroera/Cargo.toml -- normalize tables --root .
+cargo run --manifest-path tools/zeroera/Cargo.toml -- normalize tables --root . --out /data/data/com.termux/files/usr/tmp/opencode/zeroera-normalized
 ```
 
 The verifier reads `data/source/SHA256SUMS` and
@@ -64,6 +69,17 @@ field presence, nullability, JSON type counts, array item types, object keys,
 nesting depth, exact ID-field selection, duplicate-ID counts, and ID
 uniqueness. It is read-only and has no report option. See
 `docs/RUST_PHASE_3.md`.
+
+The source validation command adds explicit referential checks to the
+structural schema checks. Unresolved references are warnings, not silently
+corrected data. It is read-only. See `docs/RUST_PHASE_4.md`.
+
+The table normalization command is a dry-run unless `--out PATH` is supplied.
+It preserves complete row objects, row order, and unknown fields while
+canonicalizing JSON formatting. A write requires a new output directory and
+refuses the repository root, `data/source`, `data/normalized`, and `.git`. It
+does not produce the TypeScript domain entity files. See
+`docs/RUST_PHASE_4.md`.
 
 ## Validation
 

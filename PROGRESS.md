@@ -294,6 +294,55 @@ npm run rust:parity                schema counts, field names, ID fields,
 Documentation: `docs/RUST_PHASE_3.md`, `contracts/README.md`, and
 `tools/zeroera/README.md`.
 
+## Rust migration Phase 4 — Source validation and non-destructive normalization ✅
+
+Completed and committed separately. The default paths are read-only; writes
+require an explicit new `--out` directory.
+
+- added a shared source-table importer that preserves complete rows and unknown
+  fields
+- added `zeroera source validate --root PATH` with the Phase 3 structural checks
+  plus 17 explicit referential checks; unresolved references are warnings
+- added `zeroera normalize tables [--root PATH] [--out PATH]`: dry-run by
+  default, canonical lossless staging copy only when `--out` is supplied
+- the staging writer refuses the repository root, `data/source`,
+  `data/normalized`, and `.git`, requires a new output path, and finalizes by
+  rename only after every file and the manifest are written
+- added `contracts/v1/source-validate.schema.json` and
+  `contracts/v1/normalize-tables.schema.json` without changing the v1 envelope
+  or existing operation contracts
+- added `npm run rust:source-validate` and `npm run rust:normalize-tables`
+
+Verification:
+
+```text
+cargo fmt --check                  passed
+cargo clippy --all-targets -D warnings
+                                   passed
+cargo test                         20 unit + 12 contract tests passed, 0 failed
+source validate                    156 tables / 14,286 records
+                                   7,581 references checked / 12 unresolved
+                                   0 structural errors; 5 known empty tables
+                                   7 warnings; errors: 0; exitCode: 0
+normalize tables (dry-run)         156 tables / 14,286 records
+                                   156 planned files
+                                   source 5,928,775 bytes
+                                   normalized 6,573,572 bytes
+                                   0 errors / 0 warnings; outputs: 0
+npm run rust:parity                existing parity checks still exact
+```
+
+Unresolved references are 9 `Stage.MonsterPreview` values and 3
+`Drop.DropPoolIds` values. The former is the known source gap; the latter is
+reported rather than silently repaired and is not checked by the current
+TypeScript validator.
+
+Rust still does not produce the TypeScript domain entity files. The Phase 2
+producer-parity gate remains in force.
+
+Documentation: `docs/RUST_PHASE_4.md`, `contracts/README.md`, and
+`tools/zeroera/README.md`.
+
 ## Verification log
 
 Commands run from the project root:
@@ -377,4 +426,4 @@ Recommended next phase:
 3. Add screenshot/media mapping only after an authoritative manifest exists.
 4. Expand Vietnamese coverage only from human-reviewed sources, never by silent machine translation.
 5. Add browser-level end-to-end tests for locale switching, filters, pagination, and search.
-6. Rust Phase 4: add read-only source validation and a non-destructive normalization staging design, then compare every normalized entity artifact with the TypeScript pipeline before any data integration.
+6. Rust Phase 5: add a read-only version diff that treats incomplete snapshots as incomplete, never as deletions, and preserves Beta and historical source versions separately.

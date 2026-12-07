@@ -1,0 +1,193 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:zeroera:contract:v1:source-validate",
+  "title": "ZeroERA source validation operation",
+  "description": "Additional constraints for the read-only source.validate operation. The base envelope remains required and unmodified.",
+  "allOf": [
+    {
+      "$ref": "urn:zeroera:contract:v1:operation-envelope"
+    },
+    {
+      "type": "object",
+      "required": [
+        "operation",
+        "summary"
+      ],
+      "properties": {
+        "operation": {
+          "const": "source.validate"
+        },
+        "status": {
+          "enum": [
+            "ok",
+            "warning",
+            "failed"
+          ]
+        },
+        "summary": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "directory",
+            "tables",
+            "records",
+            "totalBytes",
+            "emptyTables",
+            "structuralErrors",
+            "structuralWarnings",
+            "relationsChecked",
+            "relationsUnresolved",
+            "relationsSkipped",
+            "relations",
+            "errors",
+            "warnings"
+          ],
+          "properties": {
+            "directory": {
+              "const": "data/source/game-tables/ScarletTide-ZeroEra-GameTables"
+            },
+            "tables": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "records": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "totalBytes": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "emptyTables": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "structuralErrors": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "structuralWarnings": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "relationsChecked": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "relationsUnresolved": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "relationsSkipped": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "relations": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/relationResult"
+              }
+            },
+            "errors": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "warnings": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "relationExample": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sourceId",
+        "row",
+        "field",
+        "value"
+      ],
+      "properties": {
+        "sourceId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "row": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "field": {
+          "type": "string",
+          "minLength": 1
+        },
+        "value": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "relationResult": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "sourceTable",
+        "sourceFields",
+        "targetTable",
+        "targetField",
+        "checked",
+        "unresolved",
+        "examples"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceTable": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceFields": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "targetTable": {
+          "type": "string",
+          "minLength": 1
+        },
+        "targetField": {
+          "type": "string",
+          "minLength": 1
+        },
+        "checked": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unresolved": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "examples": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/relationExample"
+          }
+        }
+      }
+    }
+  }
+}

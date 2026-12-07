@@ -17,6 +17,13 @@ currently provides read-only operations only:
   nullability, JSON types, array item types, object keys, nesting depth, exact
   ID fields, duplicate IDs, and ID uniqueness. It is read-only and has no report
   option.
+- `source validate`: adds explicit source-table referential checks to the
+  structural checks. Unresolved references are reported as warnings; malformed
+  source files are errors. It is read-only.
+- `normalize tables`: plans a lossless canonical copy of every source table.
+  Without `--out` it is a dry-run. With `--out PATH` it writes to a new staging
+  directory plus a manifest, and refuses the repository root, `data/source`,
+  `data/normalized`, and `.git`.
 - Emits the versioned `contracts/v1` operation envelope as JSON on stdout.
 - Never rewrites source data, normalized JSON, static assets, or the TypeScript
   application.
@@ -43,12 +50,18 @@ Rust 1.100.1 with Cargo 1.100.1.
 cargo run --manifest-path tools/zeroera/Cargo.toml -- source verify
 cargo run --manifest-path tools/zeroera/Cargo.toml -- inventory
 cargo run --manifest-path tools/zeroera/Cargo.toml -- schema detect
+cargo run --manifest-path tools/zeroera/Cargo.toml -- source validate
+cargo run --manifest-path tools/zeroera/Cargo.toml -- normalize tables
+cargo run --manifest-path tools/zeroera/Cargo.toml -- normalize tables --out /data/data/com.termux/files/usr/tmp/opencode/zeroera-normalized
 ```
 
 Use `--root PATH` when running from another directory. The default root is the
 current working directory. `source verify --report PATH` writes the same
-envelope to a report file in addition to stdout. `inventory` has no report
-option because it is strictly read-only.
+envelope to a report file in addition to stdout. `inventory`, `schema detect`,
+and `source validate` have no report option because they are strictly
+read-only. `normalize tables` writes only when `--out PATH` is supplied; the
+path is resolved from the current working directory and must not already
+exist.
 
 Exit codes:
 
@@ -93,6 +106,15 @@ future data integration.
   it does not guess a primary key from arbitrary field names or values.
 - Mixed-type detection treats integers and non-integral numbers as the same
   numeric family.
+- Referential validation uses explicit table/field pairs only. Missing source or
+  target tables cause the relation to be skipped and counted in
+  `relationsSkipped`; it is not treated as a resolved relation.
+- The normalization staging copy preserves row order and complete row objects,
+  including unknown fields. Object key order and whitespace are canonicalized,
+  so its SHA-256 differs from the source file hash. The manifest records both
+  hashes.
+- Normalization never targets `data/source`, `data/normalized`, `.git`, or the
+  repository root, and it never overwrites an existing output directory.
 - The CLI does not download or upload data.
 - The CLI does not require network access after Cargo dependencies have been
   fetched and the binary has been built.
