@@ -1,9 +1,9 @@
 use crate::contract::{ArtifactRecord, InputRecord, Issue, Severity};
+use crate::hashing::{hash_bytes, hash_file};
 use crate::sums;
 use serde_json::json;
-use sha2::{Digest, Sha256};
 use std::fs;
-use std::io::{ErrorKind, Read};
+use std::io::ErrorKind;
 use std::path::{Component, Path, PathBuf};
 
 struct ManifestSpec {
@@ -64,7 +64,7 @@ pub fn verify(root: &Path) -> VerifyOutcome {
         let manifest_display = spec.manifest.to_string();
         let bytes = match fs::read(&manifest_path) {
             Ok(bytes) => {
-                let sha256 = sha256_bytes(&bytes);
+                let sha256 = hash_bytes(&bytes);
                 let mut record = InputRecord::new("manifest", manifest_display.clone());
                 record.sha256 = Some(sha256);
                 record.bytes = Some(bytes.len() as u64);
@@ -276,43 +276,10 @@ fn safe_relative(path: &Path) -> Result<PathBuf, &'static str> {
     Ok(path.to_path_buf())
 }
 
-fn hash_file(path: &Path) -> std::io::Result<(String, u64)> {
-    let mut file = fs::File::open(path)?;
-    let mut hasher = Sha256::new();
-    let mut buffer = [0u8; 64 * 1024];
-    let mut bytes = 0u64;
-
-    loop {
-        let read = file.read(&mut buffer)?;
-        if read == 0 {
-            break;
-        }
-        hasher.update(&buffer[..read]);
-        bytes += read as u64;
-    }
-
-    Ok((to_hex(&hasher.finalize()), bytes))
-}
-
-fn sha256_bytes(bytes: &[u8]) -> String {
-    let mut hasher = Sha256::new();
-    hasher.update(bytes);
-    to_hex(&hasher.finalize())
-}
-
-fn to_hex(bytes: &[u8]) -> String {
-    use std::fmt::Write as _;
-
-    let mut output = String::with_capacity(bytes.len() * 2);
-    for byte in bytes {
-        write!(&mut output, "{byte:02x}").expect("writing to a String cannot fail");
-    }
-    output
-}
-
 #[cfg(test)]
 mod tests {
-    use super::{safe_relative, sha256_bytes, verify};
+    use super::{safe_relative, verify};
+    use crate::hashing::hash_bytes;
     use std::fs;
     use std::path::Path;
     use std::time::{SystemTime, UNIX_EPOCH};
@@ -339,7 +306,7 @@ mod tests {
         fs::create_dir_all(root.join("data/secondary")).unwrap();
 
         fs::write(root.join("data/source/hello.txt"), b"hello\n").unwrap();
-        let source_hash = sha256_bytes(b"hello\n");
+        let source_hash = hash_bytes(b"hello\n");
         fs::write(
             root.join("data/source/SHA256SUMS"),
             format!("{source_hash}  data/source/hello.txt\n"),
@@ -347,7 +314,7 @@ mod tests {
         .unwrap();
 
         fs::write(root.join("data/secondary/world.txt"), b"world\n").unwrap();
-        let secondary_hash = sha256_bytes(b"world\n");
+        let secondary_hash = hash_bytes(b"world\n");
         fs::write(
             root.join("data/secondary/SHA256SUMS"),
             format!("{secondary_hash}  world.txt\n"),

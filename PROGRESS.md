@@ -221,6 +221,43 @@ Rust is not in the SvelteKit, Netlify, or runtime path yet.
 
 Documentation: `docs/RUST_PHASE_1.md` and `contracts/README.md`.
 
+## Rust migration Phase 2 — Contract validation, inventory, artifact parity ✅
+
+Scope approved separately from the application phases and from deployment.
+
+Completed:
+
+- added full draft 2020-12 JSON Schema validation through the `jsonschema` Rust crate as a test-only dependency
+- meta-validated the published envelope, `source.verify`, and `inventory` schemas
+- validated successful, failed, warning-only, fixture, and real-repository operation envelopes against the published schemas using an offline schema registry
+- added `contracts/v1/inventory.schema.json` without changing the v1 envelope or `source.verify` contract
+- added the read-only `zeroera inventory` command for 156 source tables and 16 existing normalized files
+- added `scripts/check-rust-parity.mjs` and `npm run rust:parity`
+- added `npm run rust:inventory`
+
+Verification:
+
+```text
+cargo fmt --check                  passed
+cargo clippy --all-targets -D warnings
+                                   passed
+cargo test                         12 unit + 6 contract tests passed, 0 failed
+npm run rust:inventory             156 tables / 14,286 records; 16 normalized files;
+                                   status warning; 0 errors; 5 known empty-table warnings
+npm run rust:parity                source table index exact match;
+                                   normalized hashes/counts and meta counts exact match;
+                                   no files written
+npm run rust:source-verify         8/8 listed files verified, 0 errors
+```
+
+Rust now reproduces the TypeScript source table index exactly and fingerprints
+the existing normalized artifacts. Rust does not yet generate the normalized
+entity files, so full producer parity remains unproven and no data integration
+is authorized. The TypeScript pipeline remains authoritative.
+
+Documentation: `docs/RUST_PHASE_2.md`, `contracts/README.md`, and
+`tools/zeroera/README.md`.
+
 ## Verification log
 
 Commands run from the project root:
@@ -304,4 +341,4 @@ Recommended next phase:
 3. Add screenshot/media mapping only after an authoritative manifest exists.
 4. Expand Vietnamese coverage only from human-reviewed sources, never by silent machine translation.
 5. Add browser-level end-to-end tests for locale switching, filters, pagination, and search.
-6. Rust Phase 2, after separate approval: validate emitted envelopes with a full JSON Schema engine, add a read-only inventory command, and prove semantic parity with the existing TypeScript data pipeline before any cutover.
+6. Rust Phase 3: implement producer-parity schema detection, validation, and normalization dry-runs, then compare every normalized artifact with the TypeScript pipeline before any data integration.

@@ -152,3 +152,12 @@ consuming Rust output.
 Phase 2 requires separate approval and should begin with contract validation,
 a read-only Rust inventory command, and semantic parity tests against the
 existing TypeScript implementation.
+
+## Phase 2 update
+
+Phase 2 was approved and completed separately in the working tree on
+2026-12-07. It added a full draft 2020-12 schema validator to the test suite, the
+read-only `inventory` operation, and the TypeScript parity harness. See
+`docs/RUST_PHASE_2.md`. The Phase 1 statements above remain the historical
+record of what Phase 1 itself verified; the Phase 2 results do not retroactively
+change the Phase 1 commit.

@@ -21,6 +21,7 @@ existing SvelteKit/TypeScript application.
 | --- | --- |
 | `v1/operation-envelope.schema.json` | Common envelope for every cross-language operation. |
 | `v1/source-verify.schema.json` | Additional result constraints for `source.verify`. |
+| `v1/inventory.schema.json` | Additional result constraints for the read-only `inventory` operation. |
 
 ## Envelope rules
 
@@ -44,8 +45,22 @@ From the repository root:
 ```sh
 cargo run --manifest-path tools/zeroera/Cargo.toml -- source verify
 cargo run --manifest-path tools/zeroera/Cargo.toml -- source verify --root . --report /data/data/com.termux/files/usr/tmp/opencode/source-verify.json
+cargo run --manifest-path tools/zeroera/Cargo.toml -- inventory --root .
 ```
 
 The verifier reads `data/source/SHA256SUMS` and
 `data/secondary/SHA256SUMS`. It does not modify either manifest or any source
 data file. A report is written only when `--report` is supplied.
+
+The inventory command reads the 156 source tables and the existing
+`data/normalized/*.json` artifacts. It emits SHA-256 fingerprints, source table
+metadata, and normalized-file counts without writing a report or modifying
+project data. See `docs/RUST_PHASE_2.md`.
+
+## Validation
+
+`cargo test --manifest-path tools/zeroera/Cargo.toml` runs the contract
+conformance suite. The suite uses the `jsonschema` crate as a draft 2020-12
+validator, meta-validates every published schema, and validates real CLI
+envelopes against the base and operation-specific schemas with an offline
+schema registry. No network access is performed during validation.
