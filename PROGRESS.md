@@ -561,6 +561,30 @@ deployment was performed.
 
 Documentation: `docs/RUST_PHASE_10.md`.
 
+## Rust migration Phase 11 — Nanoka UI/UX reference analysis ✅
+
+Completed and committed separately. This is analysis only; no redesign was
+implemented.
+
+- reviewed the public HTML shell, CSS bundles, navigation layout, home route,
+  character catalog, and version-diff route of `https://hsr.nanoka.cc/`
+- documented a 14-point analysis covering IA, home hierarchy, catalogs,
+  filtering, cards/media, detail density, typography, color/status, spacing,
+  responsive behavior, loading/error states, motion/accessibility,
+  localization, and performance/SEO/monetization
+- recorded what to adopt, adapt, and avoid for Scarlet Tide
+- explicitly limited conclusions to code and design tokens because no browser
+  automation or screenshot capture was available
+
+Key reference patterns: URL-backed filter state, active filter chips,
+`aria-live` result counts, combined-mobile/split-desktop version diffs,
+grouped field-level changes, semantic status colors, 44px controls, and
+reduced-motion support. Key anti-patterns: a ten-item top-level navigation,
+client-only rendering with a megabyte-scale inline payload, generic route
+metadata, five unsubsetted Google font families, and color-only diff status.
+
+Documentation: `docs/NANOKA_UI_UX_ANALYSIS.md`.
+
 ## Verification log
 
 Commands run from the project root:
@@ -644,4 +668,4 @@ Recommended next phase:
 3. Add screenshot/media mapping only after an authoritative manifest exists.
 4. Expand Vietnamese coverage only from human-reviewed sources, never by silent machine translation.
 5. Add browser-level end-to-end tests for locale switching, filters, pagination, and search.
-6. Rust Phase 11: complete the Nanoka 14-point UI/UX reference analysis before any large-scale redesign.
+6. Complete manual browser QA (animation playback, reduced motion, navigation/refresh, console errors, mobile performance) and, after deployment approval, verify production headers, MIME types, ETag behavior, and splash caching.
