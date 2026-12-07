@@ -1,0 +1,296 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:zeroera:contract:v1:schema-detect",
+  "title": "ZeroERA source schema detection operation",
+  "description": "Additional constraints for the read-only schema.detect operation. The base envelope remains required and unmodified.",
+  "allOf": [
+    {
+      "$ref": "urn:zeroera:contract:v1:operation-envelope"
+    },
+    {
+      "type": "object",
+      "required": [
+        "operation",
+        "summary"
+      ],
+      "properties": {
+        "operation": {
+          "const": "schema.detect"
+        },
+        "status": {
+          "enum": [
+            "ok",
+            "warning",
+            "failed"
+          ]
+        },
+        "summary": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "directory",
+            "tables",
+            "records",
+            "objectRecords",
+            "nonObjectRecords",
+            "fieldEntries",
+            "uniqueFieldNames",
+            "emptyTables",
+            "tablesWithoutId",
+            "duplicateIdTables",
+            "mixedTypeFields",
+            "tablesWithMixedTypes",
+            "totalBytes",
+            "tableIndex",
+            "errors",
+            "warnings"
+          ],
+          "properties": {
+            "directory": {
+              "const": "data/source/game-tables/ScarletTide-ZeroEra-GameTables"
+            },
+            "tables": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "records": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "objectRecords": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "nonObjectRecords": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "fieldEntries": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "uniqueFieldNames": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "emptyTables": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "tablesWithoutId": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "duplicateIdTables": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "mixedTypeFields": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "tablesWithMixedTypes": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "totalBytes": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "tableIndex": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/tableSchema"
+              }
+            },
+            "errors": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "warnings": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "typeName": {
+      "enum": [
+        "null",
+        "boolean",
+        "integer",
+        "number",
+        "string",
+        "array",
+        "object"
+      ]
+    },
+    "typeCounts": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "$ref": "#/$defs/typeName"
+      },
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "fieldSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "present",
+        "missing",
+        "nulls",
+        "types",
+        "mixedTypes",
+        "arrayItemTypes",
+        "objectKeys",
+        "maxDepth"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "present": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "missing": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "nulls": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "types": {
+          "$ref": "#/$defs/typeCounts"
+        },
+        "mixedTypes": {
+          "type": "boolean"
+        },
+        "arrayItemTypes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/typeName"
+          },
+          "uniqueItems": true
+        },
+        "objectKeys": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "maxDepth": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "tableSchema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "file",
+        "records",
+        "objectRecords",
+        "nonObjectRecords",
+        "fields",
+        "empty",
+        "duplicateIds",
+        "idField",
+        "idType",
+        "idUnique",
+        "fieldIndex",
+        "sha256",
+        "bytes"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "file": {
+          "type": "string",
+          "pattern": "^[^/]+\\.json$"
+        },
+        "records": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "objectRecords": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "nonObjectRecords": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "fields": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "empty": {
+          "type": "boolean"
+        },
+        "duplicateIds": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "idField": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "idType": {
+          "enum": [
+            "null",
+            "boolean",
+            "integer",
+            "number",
+            "string",
+            "array",
+            "object",
+            "mixed",
+            "unknown"
+          ]
+        },
+        "idUnique": {
+          "type": "boolean"
+        },
+        "fieldIndex": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/fieldSchema"
+          }
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    }
+  }
+}

@@ -65,7 +65,7 @@ function listJsonFiles(directory) {
     .sort();
 }
 
-function runInventory() {
+function runZeroera(args) {
   if (!fs.existsSync(CARGO_MANIFEST)) {
     throw new Error(`Missing Rust manifest: ${CARGO_MANIFEST}`);
   }
@@ -78,7 +78,7 @@ function runInventory() {
       '--manifest-path',
       CARGO_MANIFEST,
       '--',
-      'inventory'
+      ...args
     ],
     {
       cwd: ROOT,
@@ -89,6 +89,14 @@ function runInventory() {
   );
 
   return JSON.parse(stdout);
+}
+
+function runInventory() {
+  return runZeroera(['inventory']);
+}
+
+function runSchemaDetect() {
+  return runZeroera(['schema', 'detect']);
 }
 
 function main() {
@@ -214,6 +222,45 @@ function main() {
     [...meta.emptyTables].sort()
   );
 
+  const schema = runSchemaDetect();
+  compare('schema operation', schema.operation, 'schema.detect');
+  compare('schema contractVersion', schema.contractVersion, '1.0.0');
+  compare('schema errors', schema.errors, []);
+  compare('schema exitCode', schema.exitCode, 0);
+  assert.ok(
+    schema.status === 'ok' || schema.status === 'warning',
+    `schema detection status must be ok or warning, found ${schema.status}`
+  );
+  const schemaTables = schema.summary.tableIndex;
+  const schemaByName = new Map(schemaTables.map((table) => [table.name, table]));
+  compare('schema table names vs tables-index.json', schemaTables.map((table) => table.name), tableIndex.map((table) => table.name));
+  compare('schema table count vs tables-index.json', schema.summary.tables, tableIndex.length);
+  compare('schema record count vs tables-index.json', schema.summary.records, tableIndex.reduce((sum, table) => sum + table.records, 0));
+  compare('schema source bytes vs tables-index.json', schema.summary.totalBytes, tableIndex.reduce((sum, table) => sum + table.bytes, 0));
+  compare('schema empty tables vs tables-index.json', schema.summary.emptyTables, tableIndex.filter((table) => table.empty).map((table) => table.name));
+  compare('schema duplicate-ID tables vs tables-index.json', schema.summary.duplicateIdTables, tableIndex.filter((table) => table.duplicateIds > 0).length);
+  compare('schema field entries vs tables-index.json', schema.summary.fieldEntries, tableIndex.reduce((sum, table) => sum + table.fieldNames.length, 0));
+  compare(
+    'schema unique field names vs tables-index.json',
+    schema.summary.uniqueFieldNames,
+    new Set(tableIndex.flatMap((table) => table.fieldNames)).size
+  );
+  for (const table of tableIndex) {
+    const schemaTable = schemaByName.get(table.name);
+    compare(`schema table present ${table.name}`, Boolean(schemaTable), true);
+    if (!schemaTable) continue;
+    compare(`schema records ${table.name}`, schemaTable.records, table.records);
+    compare(`schema fields ${table.name}`, schemaTable.fields, table.fieldNames.length);
+    compare(
+      `schema field names ${table.name}`,
+      schemaTable.fieldIndex.map((field) => field.name).sort(),
+      [...table.fieldNames].sort()
+    );
+    compare(`schema id field ${table.name}`, schemaTable.idField, table.idField);
+    compare(`schema empty flag ${table.name}`, schemaTable.empty, table.empty);
+    compare(`schema duplicate IDs ${table.name}`, schemaTable.duplicateIds, table.duplicateIds);
+  }
+
   if (failures.length > 0) {
     console.error(`\nRust/TypeScript parity: FAIL (${failures.length} discrepancy group(s))`);
     console.error('No files were written. Fix or report the discrepancies; do not silently normalize them away.');
@@ -230,6 +277,10 @@ function main() {
   console.log(
     `Fingerprints: ${sourceFiles.length} source files (${sourceBytes} bytes), ` +
       `${normalizedFiles.length} normalized files (${normalizedBytes} bytes)`
+  );
+  console.log(
+    `Schema detection: ${schema.summary.tables} tables / ${schema.summary.fieldEntries} field entries / ` +
+      `${schema.summary.uniqueFieldNames} unique field names; ${schema.summary.warnings} warning(s)`
   );
   console.log(`Status: ${envelope.status}; warnings: ${envelope.warnings.length}; errors: ${envelope.errors.length}`);
   console.log('Rust/TypeScript read-model parity: PASS');

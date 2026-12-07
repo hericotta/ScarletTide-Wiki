@@ -16,6 +16,7 @@
     "rust:test": "cargo test --manifest-path tools/zeroera/Cargo.toml",
     "rust:source-verify": "cargo run --quiet --manifest-path tools/zeroera/Cargo.toml -- source verify",
     "rust:inventory": "cargo run --quiet --manifest-path tools/zeroera/Cargo.toml -- inventory",
+    "rust:schema-detect": "cargo run --quiet --manifest-path tools/zeroera/Cargo.toml -- schema detect",
     "rust:parity": "node scripts/check-rust-parity.mjs",
     "admin:hash": "node scripts/hash-admin-password.mjs",
     "test": "node --test tests/*.test.mjs",

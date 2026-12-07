@@ -1,5 +1,6 @@
 use crate::contract::{ArtifactRecord, InputRecord, Issue};
 use crate::hashing::hash_bytes;
+use crate::js::js_string;
 use serde::Serialize;
 use serde_json::{Value, json};
 use std::collections::HashSet;
@@ -398,38 +399,6 @@ fn id_string(row: &Value) -> String {
             .map(js_string)
             .unwrap_or_else(|| "undefined".to_string()),
         _ => "undefined".to_string(),
-    }
-}
-
-fn js_string(value: &Value) -> String {
-    match value {
-        Value::Null => "null".to_string(),
-        Value::Bool(value) => value.to_string(),
-        Value::Number(value) => {
-            if let Some(integer) = value.as_i64() {
-                integer.to_string()
-            } else if let Some(integer) = value.as_u64() {
-                integer.to_string()
-            } else if let Some(float) = value.as_f64() {
-                if float.is_finite() && float.fract() == 0.0 {
-                    format!("{float:.0}")
-                } else {
-                    float.to_string()
-                }
-            } else {
-                value.to_string()
-            }
-        }
-        Value::String(value) => value.clone(),
-        Value::Array(values) => values
-            .iter()
-            .map(|value| match value {
-                Value::Null => String::new(),
-                value => js_string(value),
-            })
-            .collect::<Vec<_>>()
-            .join(","),
-        Value::Object(_) => "[object Object]".to_string(),
     }
 }
 

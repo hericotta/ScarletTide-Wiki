@@ -3,6 +3,8 @@
 mod contract;
 mod hashing;
 mod inventory;
+mod js;
+mod schema_detect;
 mod source_verify;
 mod sums;
 mod time;
@@ -19,6 +21,7 @@ zeroera - local-first read-only operations for the Scarlet Tide wiki
 Usage:
   zeroera source verify [--root PATH] [--report PATH]
   zeroera inventory [--root PATH]
+  zeroera schema detect [--root PATH]
   zeroera --help
   zeroera --version
 
@@ -27,6 +30,8 @@ Commands:
                   data/secondary/SHA256SUMS without modifying data.
   inventory       Fingerprint source tables and existing normalized artifacts
                   without modifying data.
+  schema detect   Infer source-table fields, types, ID candidates, and nested
+                  shapes without modifying data.
 
 Options:
   --root PATH     Repository root. Defaults to the current directory.
@@ -52,6 +57,15 @@ Usage: zeroera inventory [--root PATH]
 Reads the source tables and existing data/normalized artifacts, computes
 SHA-256 fingerprints, and emits a versioned JSON operation envelope. The
 command does not write to the repository.
+";
+
+const SCHEMA_DETECT_HELP: &str = "\
+Usage: zeroera schema detect [--root PATH]
+
+Reads every extracted source table, infers field presence, nullability, JSON
+types, array item types, object keys, nesting depth, and exact ID fields, and
+emits a versioned JSON operation envelope. The command does not write to the
+repository.
 ";
 
 fn main() -> ExitCode {
@@ -134,6 +148,45 @@ fn run(args: &[OsString], operation_id: &str, started_at: &str) -> i32 {
             };
 
             run_inventory(options, operation_id, started_at)
+        }
+        "schema" => {
+            if args.len() < 2 {
+                return emit_usage_error(
+                    "schema",
+                    operation_id,
+                    started_at,
+                    "The schema command requires a subcommand. Use `zeroera schema detect`.",
+                );
+            }
+
+            let subcommand = args[1].to_string_lossy();
+            if subcommand != "detect" {
+                return emit_usage_error(
+                    "schema",
+                    operation_id,
+                    started_at,
+                    &format!(
+                        "Unknown schema subcommand `{subcommand}`. Use `zeroera schema detect`."
+                    ),
+                );
+            }
+
+            if args[2..]
+                .iter()
+                .any(|argument| matches!(argument.to_str(), Some("-h" | "--help")))
+            {
+                print!("{SCHEMA_DETECT_HELP}");
+                return 0;
+            }
+
+            let options = match parse_schema_detect_options(&args[2..]) {
+                Ok(options) => options,
+                Err(message) => {
+                    return emit_usage_error("schema.detect", operation_id, started_at, &message);
+                }
+            };
+
+            run_schema_detect(options, operation_id, started_at)
         }
         _ => emit_usage_error(
             "cli",
@@ -297,6 +350,54 @@ fn parse_inventory_options(args: &[OsString]) -> Result<InventoryOptions, String
 fn run_inventory(options: InventoryOptions, operation_id: &str, started_at: &str) -> i32 {
     let outcome = inventory::inventory(&options.root);
     let mut envelope = Envelope::new("inventory", operation_id, started_at);
+    envelope.inputs = outcome.inputs;
+    envelope.outputs = outcome.outputs;
+    envelope.summary = outcome.summary;
+    envelope.errors = outcome.errors;
+    envelope.warnings = outcome.warnings;
+
+    print_envelope(&envelope.finalize())
+}
+
+struct SchemaDetectOptions {
+    root: PathBuf,
+}
+
+fn parse_schema_detect_options(args: &[OsString]) -> Result<SchemaDetectOptions, String> {
+    let mut root = None;
+    let mut index = 0usize;
+
+    while index < args.len() {
+        let argument = args[index]
+            .to_str()
+            .ok_or_else(|| "Options must be valid UTF-8.".to_string())?;
+
+        match argument {
+            "--root" => {
+                index += 1;
+                let value = args
+                    .get(index)
+                    .ok_or_else(|| "--root requires a directory path.".to_string())?;
+                root = Some(PathBuf::from(value));
+            }
+            _ => return Err(format!("Unknown option `{argument}`.")),
+        }
+
+        index += 1;
+    }
+
+    let root = match root {
+        Some(root) => root,
+        None => env::current_dir()
+            .map_err(|error| format!("Could not determine the current directory: {error}"))?,
+    };
+
+    Ok(SchemaDetectOptions { root })
+}
+
+fn run_schema_detect(options: SchemaDetectOptions, operation_id: &str, started_at: &str) -> i32 {
+    let outcome = schema_detect::detect(&options.root);
+    let mut envelope = Envelope::new("schema.detect", operation_id, started_at);
     envelope.inputs = outcome.inputs;
     envelope.outputs = outcome.outputs;
     envelope.summary = outcome.summary;

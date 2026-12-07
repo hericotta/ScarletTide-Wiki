@@ -1,8 +1,8 @@
 # Rust migration Phase 2 — contract validation, inventory, and parity
 
-Status: implementation complete for the approved Phase 2 work items
-(2026-12-07). Full normalized producer parity is not claimed, and no data
-integration or TypeScript cutover was performed.
+Status: complete and committed separately as `c477b38` (2026-12-07). Full
+normalized producer parity is not claimed, and no data integration or
+TypeScript cutover was performed.
 
 ## Scope completed
 
@@ -145,7 +145,8 @@ TypeScript pipeline were not modified by Phase 2.
 - No production data was migrated or overwritten.
 - No database operation was performed.
 - No asset or UI implementation was started.
-- No commit, deployment, or production verification was performed for Phase 2.
+- Phase 2 was committed separately as `c477b38`; no deployment or production
+  verification was performed.
 - The Rust CLI remains outside the SvelteKit, Netlify, and runtime paths.
 - No Rust HTTP service, WASM module, FFI bridge, native Node addon, or SQLite
   store was added.
@@ -154,9 +155,12 @@ TypeScript pipeline were not modified by Phase 2.
 
 Before any data integration:
 
-1. Implement a separate, explicitly approved Rust normalization dry-run for the
-   TypeScript outputs, or an equivalent producer-parity design.
+1. Implement a separate Rust normalization dry-run for the TypeScript outputs,
+   or an equivalent producer-parity design.
 2. Prove semantic equivalence for every normalized entity file, including
    localization layering, item identity, story records, and the search index.
 3. Keep the TypeScript output authoritative until the parity result is reviewed
    and explicitly approved.
+
+Phase 3 added the read-only importer/schema detector in
+`docs/RUST_PHASE_3.md`; it does not change this gate.

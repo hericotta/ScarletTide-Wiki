@@ -8,14 +8,21 @@ use std::time::{SystemTime, UNIX_EPOCH};
 const ENVELOPE_SCHEMA: &str = include_str!("../../../contracts/v1/operation-envelope.schema.json");
 const SOURCE_VERIFY_SCHEMA: &str = include_str!("../../../contracts/v1/source-verify.schema.json");
 const INVENTORY_SCHEMA: &str = include_str!("../../../contracts/v1/inventory.schema.json");
+const SCHEMA_DETECT_SCHEMA: &str = include_str!("../../../contracts/v1/schema-detect.schema.json");
 
 const ENVELOPE_URN: &str = "urn:zeroera:contract:v1:operation-envelope";
 const SOURCE_VERIFY_URN: &str = "urn:zeroera:contract:v1:source-verify";
 const INVENTORY_URN: &str = "urn:zeroera:contract:v1:inventory";
+const SCHEMA_DETECT_URN: &str = "urn:zeroera:contract:v1:schema-detect";
 
 #[test]
 fn published_schemas_are_valid_json_schema_documents() {
-    for schema in [ENVELOPE_SCHEMA, SOURCE_VERIFY_SCHEMA, INVENTORY_SCHEMA] {
+    for schema in [
+        ENVELOPE_SCHEMA,
+        SOURCE_VERIFY_SCHEMA,
+        INVENTORY_SCHEMA,
+        SCHEMA_DETECT_SCHEMA,
+    ] {
         let value: Value = serde_json::from_str(schema).expect("schema must be valid JSON");
         jsonschema::meta::validate(&value).expect("schema must pass JSON Schema meta-validation");
     }
@@ -116,6 +123,61 @@ fn repository_inventory_envelope_conforms_to_the_published_contract() {
 }
 
 #[test]
+fn schema_detect_envelopes_conform_to_the_published_contract() {
+    let root = fixture_root("schema-detect");
+    let tables = root.join("data/source/game-tables/ScarletTide-ZeroEra-GameTables");
+    fs::create_dir_all(&tables).unwrap();
+    fs::write(
+        tables.join("Alpha.json"),
+        br#"[{"ID":1,"Name":"one","Meta":{"Rank":1}},{"ID":2,"Name":null}]"#,
+    )
+    .unwrap();
+    fs::write(tables.join("Empty.json"), b"[]").unwrap();
+
+    let envelope = run_cli(&root, &["schema", "detect"]);
+    validate_operation(SCHEMA_DETECT_URN, &envelope);
+    assert_eq!(envelope["operation"], "schema.detect");
+    assert_eq!(envelope["exitCode"], 0);
+    assert_eq!(envelope["summary"]["tables"], 2);
+    assert_eq!(envelope["summary"]["fieldEntries"], 3);
+    assert_eq!(
+        envelope["summary"]["emptyTables"],
+        serde_json::json!(["Empty"])
+    );
+    assert_eq!(envelope["summary"]["tableIndex"][0]["idUnique"], true);
+    let meta = envelope["summary"]["tableIndex"][0]["fieldIndex"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .find(|field| field["name"] == "Meta")
+        .unwrap();
+    assert_eq!(meta["objectKeys"], serde_json::json!(["Rank"]));
+    assert_eq!(envelope["warnings"][0]["code"], "EMPTY_SOURCE_TABLE");
+
+    fs::remove_dir_all(root).unwrap();
+}
+
+#[test]
+fn repository_schema_detect_envelope_conforms_to_the_published_contract() {
+    let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("../..");
+    let envelope = run_cli(&root, &["schema", "detect"]);
+    validate_operation(SCHEMA_DETECT_URN, &envelope);
+    assert_eq!(envelope["operation"], "schema.detect");
+    assert!(
+        envelope["summary"]["tables"]
+            .as_u64()
+            .is_some_and(|tables| tables > 0),
+        "the repository fixture must contain source tables"
+    );
+    assert!(
+        envelope["summary"]["uniqueFieldNames"]
+            .as_u64()
+            .is_some_and(|fields| fields > 0),
+        "the repository fixture must contain source fields"
+    );
+}
+
+#[test]
 fn contract_validator_rejects_nonconforming_envelopes() {
     let root = fixture_root("negative");
     fs::create_dir_all(root.join("data/source")).unwrap();
@@ -178,10 +240,12 @@ fn operation_error(schema_urn: &str, envelope: &Value) -> Option<String> {
     let envelope_schema: Value = serde_json::from_str(ENVELOPE_SCHEMA).unwrap();
     let source_schema: Value = serde_json::from_str(SOURCE_VERIFY_SCHEMA).unwrap();
     let inventory_schema: Value = serde_json::from_str(INVENTORY_SCHEMA).unwrap();
+    let schema_detect_schema: Value = serde_json::from_str(SCHEMA_DETECT_SCHEMA).unwrap();
 
     jsonschema::meta::validate(&envelope_schema).unwrap();
     jsonschema::meta::validate(&source_schema).unwrap();
     jsonschema::meta::validate(&inventory_schema).unwrap();
+    jsonschema::meta::validate(&schema_detect_schema).unwrap();
 
     let registry = Registry::new()
         .add(ENVELOPE_URN, envelope_schema)
@@ -190,12 +254,15 @@ fn operation_error(schema_urn: &str, envelope: &Value) -> Option<String> {
         .unwrap()
         .add(INVENTORY_URN, inventory_schema)
         .unwrap()
+        .add(SCHEMA_DETECT_URN, schema_detect_schema)
+        .unwrap()
         .prepare()
         .unwrap();
 
     let schema = match schema_urn {
         SOURCE_VERIFY_URN => serde_json::from_str::<Value>(SOURCE_VERIFY_SCHEMA).unwrap(),
         INVENTORY_URN => serde_json::from_str::<Value>(INVENTORY_SCHEMA).unwrap(),
+        SCHEMA_DETECT_URN => serde_json::from_str::<Value>(SCHEMA_DETECT_SCHEMA).unwrap(),
         _ => return Some(format!("unsupported schema URN {schema_urn}")),
     };
 

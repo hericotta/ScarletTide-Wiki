@@ -258,6 +258,42 @@ is authorized. The TypeScript pipeline remains authoritative.
 Documentation: `docs/RUST_PHASE_2.md`, `contracts/README.md`, and
 `tools/zeroera/README.md`.
 
+## Rust migration Phase 3 — Source importer and schema detection ✅
+
+Completed and committed separately. The operation is read-only and does not
+produce normalized domain entities.
+
+- added `zeroera schema detect --root PATH`, reading all 156 extracted source
+  tables and inferring field presence, nullability, JSON type counts, array item
+  types, object keys, nesting depth, exact ID fields, duplicate IDs, and ID
+  uniqueness
+- added `contracts/v1/schema-detect.schema.json` without changing the v1
+  envelope, `source.verify`, or `inventory` contracts
+- added fixture and real-repository contract-conformance tests, including nested
+  shapes, nulls, duplicates, non-object rows, and empty tables
+- extended `npm run rust:parity` with schema-level comparisons against
+  `tables-index.json`
+- added `npm run rust:schema-detect`
+
+Verification:
+
+```text
+cargo fmt --check                  passed
+cargo clippy --all-targets -D warnings
+                                   passed
+cargo test                         15 unit + 8 contract tests passed, 0 failed
+schema detect                      156 tables / 14,286 records
+                                   1,413 field entries / 664 unique field names
+                                   0 duplicate-ID tables / 0 mixed-type fields
+                                   5 known empty-table warnings
+                                   errors: 0; exitCode: 0
+npm run rust:parity                schema counts, field names, ID fields,
+                                   records, bytes, and empty-table flags exact
+```
+
+Documentation: `docs/RUST_PHASE_3.md`, `contracts/README.md`, and
+`tools/zeroera/README.md`.
+
 ## Verification log
 
 Commands run from the project root:
@@ -341,4 +377,4 @@ Recommended next phase:
 3. Add screenshot/media mapping only after an authoritative manifest exists.
 4. Expand Vietnamese coverage only from human-reviewed sources, never by silent machine translation.
 5. Add browser-level end-to-end tests for locale switching, filters, pagination, and search.
-6. Rust Phase 3: implement producer-parity schema detection, validation, and normalization dry-runs, then compare every normalized artifact with the TypeScript pipeline before any data integration.
+6. Rust Phase 4: add read-only source validation and a non-destructive normalization staging design, then compare every normalized entity artifact with the TypeScript pipeline before any data integration.

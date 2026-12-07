@@ -13,6 +13,10 @@ currently provides read-only operations only:
 - `inventory`: reads the 156 source tables and existing `data/normalized/*.json`
   artifacts, emits SHA-256 fingerprints and table metadata, and never writes a
   report or project data.
+- `schema detect`: reads every extracted source table and infers field presence,
+  nullability, JSON types, array item types, object keys, nesting depth, exact
+  ID fields, duplicate IDs, and ID uniqueness. It is read-only and has no report
+  option.
 - Emits the versioned `contracts/v1` operation envelope as JSON on stdout.
 - Never rewrites source data, normalized JSON, static assets, or the TypeScript
   application.
@@ -38,6 +42,7 @@ Rust 1.100.1 with Cargo 1.100.1.
 ```sh
 cargo run --manifest-path tools/zeroera/Cargo.toml -- source verify
 cargo run --manifest-path tools/zeroera/Cargo.toml -- inventory
+cargo run --manifest-path tools/zeroera/Cargo.toml -- schema detect
 ```
 
 Use `--root PATH` when running from another directory. The default root is the
@@ -84,6 +89,10 @@ future data integration.
 - Manifest paths are rejected if they are absolute or contain `..`.
 - The source table inventory mirrors the TypeScript `tables-index.json` fields,
   including first-seen field order and JavaScript-style ID stringification.
+- Schema detection uses exact identifier names only (`ID`, `id`, `Key`, `key`);
+  it does not guess a primary key from arbitrary field names or values.
+- Mixed-type detection treats integers and non-integral numbers as the same
+  numeric family.
 - The CLI does not download or upload data.
 - The CLI does not require network access after Cargo dependencies have been
   fetched and the binary has been built.

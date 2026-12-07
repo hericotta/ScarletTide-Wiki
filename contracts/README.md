@@ -22,6 +22,7 @@ existing SvelteKit/TypeScript application.
 | `v1/operation-envelope.schema.json` | Common envelope for every cross-language operation. |
 | `v1/source-verify.schema.json` | Additional result constraints for `source.verify`. |
 | `v1/inventory.schema.json` | Additional result constraints for the read-only `inventory` operation. |
+| `v1/schema-detect.schema.json` | Additional result constraints for the read-only `schema.detect` operation. |
 
 ## Envelope rules
 
@@ -46,6 +47,7 @@ From the repository root:
 cargo run --manifest-path tools/zeroera/Cargo.toml -- source verify
 cargo run --manifest-path tools/zeroera/Cargo.toml -- source verify --root . --report /data/data/com.termux/files/usr/tmp/opencode/source-verify.json
 cargo run --manifest-path tools/zeroera/Cargo.toml -- inventory --root .
+cargo run --manifest-path tools/zeroera/Cargo.toml -- schema detect --root .
 ```
 
 The verifier reads `data/source/SHA256SUMS` and
@@ -56,6 +58,12 @@ The inventory command reads the 156 source tables and the existing
 `data/normalized/*.json` artifacts. It emits SHA-256 fingerprints, source table
 metadata, and normalized-file counts without writing a report or modifying
 project data. See `docs/RUST_PHASE_2.md`.
+
+The schema detection command reads every extracted source table and emits
+field presence, nullability, JSON type counts, array item types, object keys,
+nesting depth, exact ID-field selection, duplicate-ID counts, and ID
+uniqueness. It is read-only and has no report option. See
+`docs/RUST_PHASE_3.md`.
 
 ## Validation
 
