@@ -14,7 +14,7 @@
 </script>
 
 <header class="sticky top-0 z-20 border-b border-ink-700/60 bg-ink-950/80 backdrop-blur-xl">
-  <div class="flex h-16 items-center gap-3 px-4 sm:px-6 lg:px-8">
+  <div class="flex h-14 items-center gap-2 px-3 sm:h-16 sm:gap-3 sm:px-6 lg:px-8">
     <button
       class="rounded-md p-2 text-ink-300 hover:bg-ink-800 hover:text-ink-100 lg:hidden"
       onclick={onmenu}

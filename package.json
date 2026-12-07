@@ -12,6 +12,7 @@
     "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
     "data:build": "node scripts/build-data.mjs",
     "data:validate": "node scripts/validate-data.mjs",
+    "skills:validate": "node scripts/validate-skill-descriptions.mjs",
     "rust:build": "cargo build --release --manifest-path tools/zeroera/Cargo.toml",
     "rust:test": "cargo test --manifest-path tools/zeroera/Cargo.toml",
     "rust:source-verify": "cargo run --quiet --manifest-path tools/zeroera/Cargo.toml -- source verify",

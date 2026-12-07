@@ -1,8 +1,6 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
   import { display, formatNumber, rarityLabel } from '#lib/format';
-  import Provenance from '#lib/components/Provenance.svelte';
-  import JsonBlock from '#lib/components/JsonBlock.svelte';
   import EmptyState from '#lib/components/EmptyState.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import SplashArt from '#lib/components/SplashArt.svelte';
@@ -34,49 +32,51 @@
   let tierValue = $derived(display(selectedTier?.value, locale));
 </script>
 
-<svelte:head><title>{name.text ?? `Tidemark #${card.id}`} · {t(locale, 'tideScars.title')}</title></svelte:head>
+<svelte:head><title>{name.text ?? t(locale, 'tideScars.title')} · {t(locale, 'tideScars.title')}</title></svelte:head>
 
 <nav class="mb-3 flex flex-wrap items-center gap-1.5 text-[11px] text-ink-500">
   <a href="/tide-scars" class="hover:text-ink-200">{t(locale, 'tideScars.title')}</a>
   <Icon name="chevron-right" size={11} />
-  <span class="text-ink-300">{name.text ?? card.id}</span>
-  <span class="ml-auto flex items-center gap-2">
-    <a href="/database/SubCard" class="btn btn-ghost h-7 px-2 text-[10px]"><Icon name="table" size={12} /> SubCard</a>
-    <span class="font-mono text-[10px] text-ink-600">ID {card.id}</span>
-  </span>
+  <span class="min-w-0 truncate text-ink-300">{name.text ?? t(locale, 'tideScars.title')}</span>
 </nav>
 
 <section class="panel overflow-hidden">
-  <div class="border-b border-ink-700/60 bg-gradient-to-r from-gold-500/10 via-ink-900 to-ink-900 p-5">
-    <div class="flex flex-col gap-4 sm:flex-row sm:items-start">
-      <SplashArt assets={card.assets} kind="tidemark" title={name.text ?? ''} {locale} className="h-36 w-36 shrink-0 sm:h-44 sm:w-44" />
-      <div class="min-w-0 flex-1">
-        <div class="flex flex-wrap items-center gap-2">
-          <h1 class="text-2xl font-semibold text-ink-100">{name.text ?? `Tidemark #${card.id}`}</h1>
-          {#if name.fallback}<span class="chip chip-missing">ZH</span>{/if}
-          <span class="chip chip-gold">{rarityLabel(card.rareLevel)}</span>
-          <span class="chip">ID {card.id}</span>
-          {#if card.dataName}<span class="chip font-mono">{card.dataName}</span>{/if}
-        </div>
-        <p class="mt-2 max-w-3xl text-[13px] leading-5 text-ink-300">
-          {#if description.text}{description.text}{#if description.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}{:else}<span class="text-ink-500">{t(locale, 'common.noData')}</span>{/if}
-        </p>
-        <div class="mt-3 flex flex-wrap items-center gap-2 text-[11px]">
-          <span class="text-ink-500">{t(locale, 'tideScars.linkedCharacter')}:</span>
-          {#if card.hero}
-            <a href={card.hero.path} class="chip chip-ember hover:border-ember-400">{heroName.text ?? `Hero #${card.hero.id}`} · #{card.hero.id}</a>
-          {:else}
-            <span class="chip chip-missing">{t(locale, 'tideScars.noHero')}</span>
-          {/if}
-          <span class="chip">{formatNumber(card.counts.levels)} {t(locale, 'common.levels')}</span>
-          <span class="chip">{card.counts.talents} {t(locale, 'tideScars.talents')}</span>
-        </div>
+  <div class="border-b border-ink-700/60 bg-gradient-to-br from-gold-500/10 via-ink-900 to-ink-900 p-3 sm:p-5">
+    <SplashArt
+      assets={card.assets}
+      kind="tidemark"
+      title={name.text ?? ''}
+      {locale}
+      className="aspect-[4/3] w-full sm:aspect-[16/10]"
+      fit="contain"
+      showBadge={false}
+      loading="eager"
+    />
+
+    <div class="mt-4 min-w-0">
+      <div class="flex flex-wrap items-center gap-2">
+        <h1 class="min-w-0 text-2xl font-semibold text-ink-100 sm:text-3xl">{name.text ?? t(locale, 'tideScars.title')}</h1>
+        {#if name.fallback}<span class="chip chip-missing">ZH</span>{/if}
+        <span class="chip chip-gold">{rarityLabel(card.rareLevel)}</span>
+      </div>
+      <p class="mt-2 max-w-3xl text-[13px] leading-5 text-ink-300">
+        {#if description.text}{description.text}{#if description.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}{:else}<span class="text-ink-500">{t(locale, 'common.noData')}</span>{/if}
+      </p>
+      <div class="mt-3 flex flex-wrap items-center gap-2 text-[11px]">
+        <span class="text-ink-500">{t(locale, 'tideScars.linkedCharacter')}:</span>
+        {#if card.hero}
+          <a href={card.hero.path} class="chip chip-ember hover:border-ember-400">{heroName.text ?? t(locale, 'characters.title')}</a>
+        {:else}
+          <span class="chip chip-missing">{t(locale, 'tideScars.noHero')}</span>
+        {/if}
+        <span class="chip">{formatNumber(card.counts.levels)} {t(locale, 'common.levels')}</span>
+        <span class="chip">{card.counts.talents} {t(locale, 'tideScars.talents')}</span>
       </div>
     </div>
   </div>
 
   <div class="grid gap-4 p-4 lg:grid-cols-[minmax(0,1fr)_300px]">
-    <div class="space-y-4">
+    <div class="space-y-5">
       <section>
         <h2 class="section-title mb-2">{t(locale, 'tideScars.equipEffect')}</h2>
         <p class="mb-2 text-[11px] text-ink-500">{t(locale, 'tideScars.equipEffectDesc')}</p>
@@ -96,7 +96,7 @@
         <h2 class="section-title mb-2">{t(locale, 'tideScars.levels')}</h2>
         {#if card.levels.length}
           <div class="grid gap-2 sm:grid-cols-[240px_minmax(0,1fr)]">
-            <RangeControl id="tide-level" label={t(locale, 'common.level')} min={1} max={maxLevel} bind:value={level} hint={`ID ${selectedLevel?.ID ?? '—'}`} />
+            <RangeControl id="tide-level" label={t(locale, 'common.level')} min={1} max={maxLevel} bind:value={level} />
             <div class="rounded-lg border border-ink-700/70 bg-ink-900/50 p-2.5">
               <StatChips value={selectedLevel} columns={3} />
             </div>
@@ -105,12 +105,11 @@
             <summary class="px-3 py-2 text-[11px] text-ink-300">{t(locale, 'characters.levelTableToggle')} · {card.levels.length}</summary>
             <div class="max-h-[24rem] overflow-auto border-t border-ink-800/80">
               <table class="data-table">
-                <thead><tr><th>Lv</th><th>ID</th><th>HP</th><th>ATK</th><th>DEF</th><th>HP‰</th></tr></thead>
+                <thead><tr><th>Lv</th><th>HP</th><th>ATK</th><th>DEF</th><th>HP‰</th></tr></thead>
                 <tbody>
                   {#each card.levels as row}
                     <tr>
                       <td>{row.Level}</td>
-                      <td class="font-mono text-[10px] text-ink-500">{row.ID}</td>
                       <td>{formatNumber(row.AttrTypeHp)}</td>
                       <td>{formatNumber(row.AttrTypeAtt)}</td>
                       <td>{formatNumber(row.AttrTypeDef)}</td>
@@ -154,16 +153,9 @@
           <EmptyState icon="sparkles" title={t(locale, 'tideScars.noTalents')} />
         {/if}
       </section>
-
-      <section>
-        <h2 class="section-title mb-2">{t(locale, 'common.rawData')}</h2>
-        <JsonBlock value={card.raw} {locale} label={`${t(locale, 'tideScars.sourceCard')} #${card.id}`} />
-      </section>
     </div>
 
     <aside class="space-y-3">
-      <Provenance entity={card} {locale} />
-
       {#if story.text}
         <details class="panel-flat p-3" open>
           <summary class="text-[11px] font-medium text-ink-300">{t(locale, 'tideScars.story')}</summary>

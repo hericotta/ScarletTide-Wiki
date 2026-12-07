@@ -803,7 +803,8 @@ function main() {
           skillId: skill.ID,
           skillPath: entityPath('skills', skill.ID),
           dataName,
-          name: localized(skill.Name, zhMap, viMap, enMap)
+          name: localized(skill.Name, zhMap, viMap, enMap),
+          description: localized(skill.Description, zhMap, viMap, enMap)
         });
     }
     }

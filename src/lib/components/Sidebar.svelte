@@ -26,7 +26,6 @@
     { key: 'nav.home', href: '/', icon: 'home' },
     { key: 'nav.characters', href: '/characters', icon: 'users' },
     { key: 'nav.tideScars', href: '/tide-scars', icon: 'layers' },
-    { key: 'nav.skills', href: '/skills', icon: 'sparkles' },
     { key: 'nav.equipment', href: '/equipment', icon: 'sword' },
     { key: 'nav.items', href: '/items', icon: 'package' },
     { key: 'nav.enemies', href: '/enemies', icon: 'skull' },
@@ -59,7 +58,7 @@
 <aside
   id="app-sidebar"
   aria-label={t(locale, 'site.title')}
-  class="fixed inset-y-0 left-0 z-40 flex w-[260px] flex-col border-r border-ink-700/70 bg-ink-900/95 backdrop-blur transition-[width,transform,visibility] duration-200 lg:sticky lg:top-0 lg:h-dvh lg:translate-x-0 lg:visible {mobileOpen
+  class="fixed inset-y-0 left-0 z-40 flex w-[min(88vw,320px)] flex-col border-r border-ink-700/70 bg-ink-900/95 backdrop-blur transition-[width,transform,visibility] duration-200 lg:sticky lg:top-0 lg:h-dvh lg:translate-x-0 lg:visible {mobileOpen
     ? 'visible translate-x-0'
     : 'invisible -translate-x-full'} {collapsed ? 'lg:w-[74px]' : 'lg:w-[260px]'}"
 >

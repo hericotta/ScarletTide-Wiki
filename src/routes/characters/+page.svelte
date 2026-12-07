@@ -5,6 +5,7 @@
   import Pagination from '#lib/components/Pagination.svelte';
   import EmptyState from '#lib/components/EmptyState.svelte';
   import Icon from '#lib/components/Icon.svelte';
+  import EntityCard from '#lib/components/EntityCard.svelte';
 
   let { data }: { data: any } = $props();
   let locale: Locale = $derived(data.locale);
@@ -19,11 +20,10 @@
   count={data.totalAll}
   countLabel={t(locale, 'common.records')}
 >
-  <a href="/database/Hero" class="btn btn-ghost text-[11px]"><Icon name="table" size={13} /> Hero</a>
   <a href="/search?type=character" class="btn btn-ghost text-[11px]"><Icon name="search" size={13} /> {t(locale, 'common.search')}</a>
 </PageHeader>
 
-<form method="GET" class="mb-3 flex flex-wrap items-end gap-2 rounded-lg border border-ink-700/70 bg-ink-900/50 p-2.5">
+<form method="GET" class="mb-4 flex flex-wrap items-end gap-2 rounded-lg border border-ink-700/70 bg-ink-900/50 p-2.5">
   <label class="min-w-[200px] flex-1">
     <span class="mb-1 block text-[10px] uppercase tracking-wider text-ink-500">{t(locale, 'common.search')}</span>
     <input class="input" name="q" value={data.filters.q} placeholder={t(locale, 'characters.search')} />
@@ -50,43 +50,26 @@
 </form>
 
 {#if data.items.length}
-  <div class="table-wrap">
-    <table class="data-table">
-      <thead>
-        <tr>
-          <th>ID</th>
-          <th>{t(locale, 'common.name')}</th>
-          <th>DataName</th>
-          <th>{t(locale, 'characters.rarity')}</th>
-          <th>{t(locale, 'characters.skills')}</th>
-          <th>{t(locale, 'characters.subcards')}</th>
-          <th>{t(locale, 'characters.talents')}</th>
-          <th>{t(locale, 'characters.levels')}</th>
-          <th>{t(locale, 'characters.voices')}</th>
-        </tr>
-      </thead>
-      <tbody>
-        {#each data.items as character}
-          {@const name = displayName(character, locale)}
-          {@const description = display(character.description, locale)}
-          <tr>
-            <td class="font-mono text-[11px] text-ink-500">{character.id}</td>
-            <td>
-              <a href={character.path} class="link font-medium">{name.text ?? `Hero #${character.id}`}</a>
-              {#if name.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}
-              <div class="mt-0.5 max-w-[360px] truncate text-[10px] text-ink-500">{description.text ?? '—'}{#if description.fallback}<span class="ml-1 text-[9px] text-ink-600">ZH</span>{/if}</div>
-            </td>
-            <td class="font-mono text-[11px] text-ink-400">{character.dataName ?? '—'}</td>
-            <td><span class="chip chip-ember">{character.rareLevel ?? '—'}★</span></td>
-            <td class="tabular-nums">{character.counts.skills}</td>
-            <td class="tabular-nums">{character.counts.subcards}</td>
-            <td class="tabular-nums">{character.counts.talents}</td>
-            <td class="tabular-nums">{character.counts.levels}</td>
-            <td class="tabular-nums">{character.counts.voices}</td>
-          </tr>
-        {/each}
-      </tbody>
-    </table>
+  <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
+    {#each data.items as character}
+      {@const name = displayName(character, locale)}
+      {@const description = display(character.description, locale)}
+      <EntityCard
+        href={character.path}
+        title={name.text ?? t(locale, 'characters.title')}
+        subtitle={`${character.rareLevel ?? '—'}★ · ${t(locale, 'characters.skills')} ${character.counts.skills}`}
+        summary={description.text ?? t(locale, 'common.noData')}
+        imageSrc={character.assets?.staticSrc ?? character.assets?.animatedSrc ?? null}
+        imageAlt={name.text ?? ''}
+        category="character"
+        badge={`${character.rareLevel ?? '—'}★`}
+        meta={[
+          { label: `${character.counts.skills} ${t(locale, 'characters.skills')}` },
+          { label: `${character.counts.subcards} ${t(locale, 'characters.subcards')}`, tone: 'gold' },
+          { label: `${character.counts.levels} ${t(locale, 'characters.levels')}` }
+        ]}
+      />
+    {/each}
   </div>
   <Pagination page={data.page} totalPages={data.totalPages} from={data.from} to={data.to} total={data.total} baseUrl={data.baseUrl} {locale} />
 {:else}

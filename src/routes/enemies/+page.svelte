@@ -4,7 +4,7 @@
   import PageHeader from '#lib/components/PageHeader.svelte';
   import Pagination from '#lib/components/Pagination.svelte';
   import EmptyState from '#lib/components/EmptyState.svelte';
-  import Icon from '#lib/components/Icon.svelte';
+  import EntityCard from '#lib/components/EntityCard.svelte';
 
   let { data }: { data: any } = $props();
   let locale: Locale = $derived(data.locale);
@@ -12,11 +12,9 @@
 
 <svelte:head><title>{t(locale, 'enemies.title')} · {t(locale, 'site.subtitle')}</title></svelte:head>
 
-<PageHeader eyebrow={t(locale, 'module.enemies')} title={t(locale, 'enemies.title')} description={t(locale, 'enemies.desc')} count={data.totalAll} countLabel={t(locale, 'common.records')}>
-  <a href="/database/Monster" class="btn btn-ghost text-[11px]"><Icon name="table" size={13} /> Monster</a>
-</PageHeader>
+<PageHeader eyebrow={t(locale, 'module.enemies')} title={t(locale, 'enemies.title')} description={t(locale, 'enemies.desc')} count={data.totalAll} countLabel={t(locale, 'common.records')} />
 
-<form method="GET" class="mb-3 flex flex-wrap items-end gap-2 rounded-lg border border-ink-700/70 bg-ink-900/50 p-2.5">
+<form method="GET" class="mb-4 flex flex-wrap items-end gap-2 rounded-lg border border-ink-700/70 bg-ink-900/50 p-2.5">
   <label class="min-w-[200px] flex-1">
     <span class="mb-1 block text-[10px] uppercase tracking-wider text-ink-500">{t(locale, 'common.search')}</span>
     <input class="input" name="q" value={data.filters.q} placeholder={t(locale, 'enemies.search')} />
@@ -48,26 +46,23 @@
 </form>
 
 {#if data.items.length}
-  <div class="table-wrap">
-    <table class="data-table">
-      <thead><tr><th>ID</th><th>{t(locale, 'common.name')}</th><th>DataName</th><th>{t(locale, 'enemies.rating')}</th><th>{t(locale, 'enemies.career')}</th><th>{t(locale, 'enemies.skills')}</th><th>{t(locale, 'enemies.levels')}</th><th>{t(locale, 'enemies.stages')}</th><th>{t(locale, 'enemies.drops')}</th></tr></thead>
-      <tbody>
-        {#each data.items as enemy}
-          {@const name = displayName(enemy, locale)}
-          <tr>
-            <td class="font-mono text-[11px] text-ink-500">{enemy.id}</td>
-            <td><a href={enemy.path} class="link font-medium">{name.text ?? `Monster #${enemy.id}`}</a>{#if name.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}</td>
-            <td class="font-mono text-[10px] text-ink-400">{enemy.dataName ?? '—'}</td>
-            <td><span class="chip chip-ember">{enemy.rating ?? '—'}</span></td>
-            <td>{enemy.career ?? '—'}</td>
-            <td class="tabular-nums">{enemy.counts.skills}</td>
-            <td class="tabular-nums">{enemy.counts.levels}</td>
-            <td class="tabular-nums">{enemy.counts.stages}</td>
-            <td class="tabular-nums">{enemy.counts.drops}</td>
-          </tr>
-        {/each}
-      </tbody>
-    </table>
+  <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
+    {#each data.items as enemy}
+      {@const name = displayName(enemy, locale)}
+      <EntityCard
+        href={enemy.path}
+        title={name.text ?? t(locale, 'enemies.title')}
+        subtitle={[enemy.rating, enemy.career].filter(Boolean).join(' · ') || t(locale, 'common.noData')}
+        imageAlt={name.text ?? ''}
+        category="enemy"
+        badge={enemy.rating ? String(enemy.rating) : ''}
+        meta={[
+          { label: `${enemy.counts.skills} ${t(locale, 'enemies.skills')}`, tone: 'ember' },
+          { label: `${enemy.counts.levels} ${t(locale, 'enemies.levels')}` },
+          { label: `${enemy.counts.stages} ${t(locale, 'enemies.stages')}`, tone: 'gold' }
+        ]}
+      />
+    {/each}
   </div>
   <Pagination page={data.page} totalPages={data.totalPages} from={data.from} to={data.to} total={data.total} baseUrl={data.baseUrl} {locale} />
 {:else}

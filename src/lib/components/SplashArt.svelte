@@ -1,13 +1,17 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
   import Icon from './Icon.svelte';
+  import EntityPlaceholder from './EntityPlaceholder.svelte';
 
   let {
     assets,
     kind = 'hero',
     title = '',
     locale,
-    className = ''
+    className = '',
+    fit = 'cover',
+    showBadge = true,
+    loading = 'lazy'
   }: {
     assets?: {
       animatedSrc?: string | null;
@@ -19,6 +23,9 @@
     title?: string;
     locale: Locale;
     className?: string;
+    fit?: 'contain' | 'cover';
+    showBadge?: boolean;
+    loading?: 'lazy' | 'eager';
   } = $props();
 
   let animatedSrc = $derived(kind === 'tidemark' ? assets?.subAnimatedSrc : assets?.animatedSrc);
@@ -52,25 +59,30 @@
     <img
       src={liveSrc}
       alt={title}
-      loading="lazy"
-      class="h-full w-full object-cover object-top"
+      {loading}
+      decoding="async"
+      class="h-full w-full {fit === 'contain' ? 'object-contain object-center' : 'object-cover object-top'}"
       onerror={() => markBroken(liveSrc)}
     />
   {:else}
-    <div class="flex h-full w-full flex-col items-center justify-center gap-1 bg-gradient-to-br from-ember-500/25 via-ink-900 to-ink-950 p-3 text-center">
-      <span class="font-display text-3xl text-ember-200/80">{(title || '?').slice(0, 1)}</span>
-      <Icon name="image" size={16} className="text-ink-500" />
-      <span class="text-[9px] leading-3 text-ink-500">{t(locale, 'assets.placeholder')}</span>
+    <div class="flex h-full w-full items-center justify-center bg-gradient-to-br from-ember-500/15 via-ink-900 to-ink-950 p-3">
+      <EntityPlaceholder
+        category={kind === 'tidemark' ? 'tide-scar' : 'character'}
+        label={title}
+        className="max-h-full max-w-full border-0"
+      />
     </div>
   {/if}
-  <span
-    class="absolute bottom-1.5 left-1.5 inline-flex items-center gap-1 rounded border px-1.5 py-0.5 text-[9px] leading-3 {liveSrc
-      ? isAnimated
-        ? 'border-ember-500/50 bg-ink-950/80 text-ember-300'
-        : 'border-jade-500/40 bg-ink-950/80 text-jade-400'
-      : 'border-dashed border-ink-500 bg-ink-950/80 text-ink-400'}"
-  >
-    <Icon name={liveSrc ? (isAnimated ? 'sparkles' : 'image') : 'image'} size={10} />
-    {modeLabel}
-  </span>
+  {#if showBadge}
+    <span
+      class="absolute bottom-1.5 left-1.5 inline-flex items-center gap-1 rounded border px-1.5 py-0.5 text-[9px] leading-3 {liveSrc
+        ? isAnimated
+          ? 'border-ember-500/50 bg-ink-950/80 text-ember-300'
+          : 'border-jade-500/40 bg-ink-950/80 text-jade-400'
+        : 'border-dashed border-ink-500 bg-ink-950/80 text-ink-400'}"
+    >
+      <Icon name={liveSrc ? (isAnimated ? 'sparkles' : 'image') : 'image'} size={10} />
+      {modeLabel}
+    </span>
+  {/if}
 </figure>
