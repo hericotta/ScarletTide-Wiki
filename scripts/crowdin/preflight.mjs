@@ -21,6 +21,18 @@ const map = JSON.parse(fs.readFileSync(FILE_MAP, 'utf8'));
 const config = fs.readFileSync(CROWDIN_CONFIG, 'utf8');
 const projectId = process.env.CROWDIN_PROJECT_ID || String(map.projectId);
 if (!/^\d+$/.test(projectId)) fail('CROWDIN_PROJECT_ID must be numeric');
+const expectedTargets = Array.isArray(map.targetLanguages) ? map.targetLanguages.map(String) : [];
+if (expectedTargets.length === 0) fail('file-map.json must list targetLanguages');
+if (new Set(expectedTargets).size !== expectedTargets.length) {
+  fail('file-map.json targetLanguages contains duplicates');
+}
+const exportBlock = config.match(/export_languages:\s*\n((?:\s*-\s*\w+\s*\n?)+)/)?.[1] ?? '';
+const configuredExports = [...exportBlock.matchAll(/-\s*(\w+)/g)].map((match) => match[1]);
+for (const expected of expectedTargets) {
+  if (!configuredExports.includes(expected)) {
+    fail(`crowdin.yml export_languages does not include ${expected}`);
+  }
+}
 if (!config.includes('project_id_env: CROWDIN_PROJECT_ID')) {
   fail('crowdin.yml must read the project ID from CROWDIN_PROJECT_ID');
 }
@@ -74,8 +86,10 @@ if (verifyApi) {
   if (sourceLanguage && sourceLanguage !== map.sourceLanguage) {
     fail(`project source language is ${sourceLanguage}, expected ${map.sourceLanguage}`);
   }
-  if (targetLanguages.length > 0 && !targetLanguages.includes(map.targetLanguage)) {
-    fail(`project does not list target language ${map.targetLanguage}`);
+  for (const expected of expectedTargets) {
+    if (targetLanguages.length > 0 && !targetLanguages.includes(expected)) {
+      fail(`project does not list target language ${expected}`);
+    }
   }
   apiVerified = true;
 }
@@ -86,7 +100,7 @@ console.log(
       projectSlug: map.projectSlug,
       projectId,
       sourceLanguage: map.sourceLanguage,
-      targetLanguage: map.targetLanguage,
+      targetLanguages: expectedTargets,
       mappedFiles: map.files?.length ?? 0,
       tokenPresent: Boolean(token),
       apiVerified

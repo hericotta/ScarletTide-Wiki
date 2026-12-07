@@ -1,8 +1,8 @@
 # Crowdin auto-sync for Sisyphus-Deck
 
-Date: 2026-12-07  
-Crowdin project slug: `sca-tid-zeroera`  
-Language direction: Simplified Chinese (`zh-CN`) → Vietnamese (`vi`)
+Date: 2026-12-07
+Crowdin project slug: `sca-tid-zeroera`
+Language direction: Simplified Chinese (`zh-CN`) → English (`en`) and Vietnamese (`vi`)
 
 ## Status
 
@@ -11,11 +11,15 @@ not verified by a live GitHub Actions run.** No Crowdin source upload or
 translation download was performed because the Crowdin token exists only as a
 GitHub Actions secret and cannot be read from Termux.
 
+English and Vietnamese are both configured in `crowdin.yml`, but bilingual
+support is **not claimed as verified** until the authenticated API check and
+both export paths succeed in GitHub Actions.
+
 ## Phase 0 audit findings
 
 | Item | Finding |
 | --- | --- |
-| Git root | `/data/data/com.termux/files/home/ScarletTide-Wiki` |
+| Git root | Current Termux project checkout (use `git rev-parse --show-toplevel`) |
 | Remote | `https://github.com/hericotta/Sisyphus-Deck.git` |
 | Current branch in the main worktree | `main` (with a pre-existing unfinished rebase; not modified) |
 | Development branch | `dev/zeroera-hosting`, checked out in a linked worktree |
@@ -24,7 +28,7 @@ GitHub Actions secret and cannot be read from Termux.
 | Existing Crowdin config | none |
 | Localization source | JSON TextMap, XLIFF, secondary JSON maps, legacy VI JSON |
 | Source language | `zh-CN` (from the XLIFF metadata) |
-| Target language | `vi` (from the XLIFF metadata) |
+| Target languages | `en` and `vi` (configured; exact API codes must be verified in Actions) |
 | Normalization | build-time via `scripts/build-data.mjs` into `data/normalized/*.json` |
 | Runtime loading | `src/lib/server/data.ts` reads normalized JSON; UI strings are in `src/lib/i18n.ts` |
 | Validation | `npm run data:validate`, Rust localization audit, Node tests |
@@ -33,9 +37,11 @@ GitHub Actions secret and cannot be read from Termux.
 
 The existing `data/source/Thủy Triều Đỏ_ ZeroERA_vi.xliff` records
 `source-language="zh-CN"`, `target-language="vi"`, and `project-id="950551"`.
-The public Crowdin project page for `sca-tid-zeroera` also exposes
-`GLOBAL_CURRENT_PROJECT_ID = 950551`. The GitHub workflow rechecks the numeric ID,
-project identifier, and languages through the Crowdin API before any upload.
+That file is evidence for the Vietnamese path only. The Crowdin editor exposes
+both `zhcn-en` and `zhcn-vi`. The public Crowdin project page for
+`sca-tid-zeroera` also exposes `GLOBAL_CURRENT_PROJECT_ID = 950551`. The GitHub
+workflow rechecks the numeric ID, project identifier, source language, and both
+target language codes through the Crowdin API before any upload.
 
 ## Crowdin file mapping
 
@@ -55,9 +61,10 @@ The existing XLIFF export references these Crowdin project paths:
 the evidenced subset, not proof of the complete Crowdin file tree. A dry-run
 must be reviewed before the first upload.
 
-Approved Vietnamese downloads are written under:
+Approved English and Vietnamese downloads are written under:
 
 ```text
+data/crowdin/en/<Crowdin project path>
 data/crowdin/vi/<Crowdin project path>
 ```
 
@@ -76,12 +83,13 @@ File: `.github/workflows/crowdin-sync.yml`
   - `crowdin/github-action` `v3.6.1`
 - Real sync is gated by repository variable `CROWDIN_SYNC_ENABLED=true`.
 - Source upload is separately gated by `CROWDIN_UPLOAD_SOURCES=true`.
-- Downloads use `vi`, `export_only_approved`, and
-  `skip_untranslated_strings`.
+- Downloads use both configured locales (`en`, `vi`), `export_only_approved`,
+  and `skip_untranslated_strings`.
 - The workflow validates files before committing.
 - A single `automation/crowdin-sync` branch and PR are reused.
 - Auto-merge uses the built-in `GITHUB_TOKEN` with `--auto --squash`; no PAT is
   used for GitHub operations.
+- The PR validation checkout sets `persist-credentials: false`.
 - No commit or PR is created when there are no changes.
 
 **Important:** GitHub only runs scheduled workflows from the default branch.
@@ -90,9 +98,10 @@ even though it creates PRs against `dev/zeroera-hosting`.
 
 ## Validation
 
-`scripts/crowdin/validate-translations.mjs` checks downloaded JSON against the
-mapped source:
+`scripts/crowdin/validate-translations.mjs` checks each downloaded locale
+independently against the mapped source:
 
+- Per-locale summaries and a combined failure result.
 - UTF-8 with fatal decoding and JSON syntax.
 - Unknown keys and IDs not present in the source.
 - Duplicate array IDs.
@@ -167,14 +176,16 @@ Repository settings that need manual action:
 
 ```text
 node --test tests/crowdin-validation.test.mjs
-  6 passed, 0 failed
+  7 passed, 0 failed
 
 node scripts/crowdin/preflight.mjs
-  projectId=950551, source=zh-CN, target=vi, mappedFiles=6,
+  projectId=950551, source=zh-CN, targetLanguages=[en,vi], mappedFiles=6,
   tokenPresent=false, apiVerified=false
 
 node scripts/crowdin/validate-translations.mjs
-  6 files untranslated, 0 errors
+  locales=2, 12 files untranslated, 0 invalid, 0 errors
+  en: 6 untranslated, 0 errors
+  vi: 6 untranslated, 0 errors
 
 workflow YAML parsed successfully with js-yaml
 crowdin.yml parsed successfully with js-yaml

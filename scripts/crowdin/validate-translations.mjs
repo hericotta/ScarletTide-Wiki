@@ -226,65 +226,109 @@ export function runCli(argv = process.argv.slice(2)) {
   const fileMap = JSON.parse(fs.readFileSync(fileMapPath, 'utf8'));
   const translationsRoot = path.resolve(
     ROOT,
-    argValue(argv, '--translations-root', path.join(fileMap.translationRoot ?? 'data/crowdin', 'vi'))
+    argValue(argv, '--translations-root', fileMap.translationRoot ?? 'data/crowdin')
   );
   const reportPath = argValue(argv, '--report', '');
+  const requestedLocale = argValue(argv, '--locale', '');
+  const allLocales = Array.isArray(fileMap.targetLanguages) ? fileMap.targetLanguages.map(String) : [];
+  const locales = requestedLocale ? allLocales.filter((locale) => locale === requestedLocale) : allLocales;
+  if (requestedLocale && locales.length === 0) {
+    console.error(`Unknown locale ${requestedLocale}; configured: ${allLocales.join(', ')}`);
+    return 2;
+  }
+  if (locales.length === 0) {
+    console.error('No target locales are configured in file-map.json');
+    return 2;
+  }
 
   const files = [];
-  for (const entry of fileMap.files ?? []) {
-    const sourcePath = path.resolve(ROOT, entry.source);
-    const translationPath = path.resolve(
-      translationsRoot,
-      entry.crowdinPath.replace(/^\/+/, '')
-    );
-    if (!fs.existsSync(translationPath)) {
-      files.push({
-        crowdinPath: entry.crowdinPath,
-        source: entry.source,
-        translation: path.relative(ROOT, translationPath),
-        status: 'untranslated',
-        stats: {},
-        issues: []
-      });
-      continue;
-    }
-    try {
-      const result = validateFilePair({ sourcePath, translationPath, crowdinPath: entry.crowdinPath });
-      files.push({ ...result, status: result.issues.some((item) => item.severity === 'error') ? 'invalid' : 'valid' });
-    } catch (error) {
-      files.push({
-        crowdinPath: entry.crowdinPath,
-        source: entry.source,
-        translation: path.relative(ROOT, translationPath),
-        status: 'invalid',
-        stats: {},
-        issues: [
-          {
-            severity: 'error',
-            code: 'FILE_PARSE_ERROR',
-            pointer: '',
-            message: error instanceof Error ? error.message : String(error)
-          }
-        ]
-      });
+  for (const locale of locales) {
+    for (const entry of fileMap.files ?? []) {
+      const sourcePath = path.resolve(ROOT, entry.source);
+      const translationPath = path.resolve(
+        translationsRoot,
+        locale,
+        entry.crowdinPath.replace(/^\/+/, '')
+      );
+      if (!fs.existsSync(translationPath)) {
+        files.push({
+          locale,
+          crowdinPath: entry.crowdinPath,
+          source: entry.source,
+          translation: path.relative(ROOT, translationPath),
+          status: 'untranslated',
+          stats: {},
+          issues: []
+        });
+        continue;
+      }
+      try {
+        const result = validateFilePair({
+          sourcePath,
+          translationPath,
+          crowdinPath: entry.crowdinPath
+        });
+        files.push({
+          ...result,
+          locale,
+          source: path.relative(ROOT, sourcePath),
+          translation: path.relative(ROOT, translationPath),
+          status: result.issues.some((item) => item.severity === 'error') ? 'invalid' : 'valid'
+        });
+      } catch (error) {
+        files.push({
+          locale,
+          crowdinPath: entry.crowdinPath,
+          source: entry.source,
+          translation: path.relative(ROOT, translationPath),
+          status: 'invalid',
+          stats: {},
+          issues: [
+            {
+              severity: 'error',
+              code: 'FILE_PARSE_ERROR',
+              pointer: '',
+              message: error instanceof Error ? error.message : String(error)
+            }
+          ]
+        });
+      }
     }
   }
 
+  const localeSummaries = {};
+  for (const locale of locales) {
+    const localeFiles = files.filter((file) => file.locale === locale);
+    localeSummaries[locale] = {
+      files: localeFiles.length,
+      valid: localeFiles.filter((file) => file.status === 'valid').length,
+      untranslated: localeFiles.filter((file) => file.status === 'untranslated').length,
+      invalid: localeFiles.filter((file) => file.status === 'invalid').length,
+      errors: localeFiles
+        .flatMap((file) => file.issues)
+        .filter((item) => item.severity === 'error').length,
+      warnings: localeFiles
+        .flatMap((file) => file.issues)
+        .filter((item) => item.severity === 'warning').length
+    };
+  }
   const summary = {
+    locales: locales.length,
     files: files.length,
     valid: files.filter((file) => file.status === 'valid').length,
     untranslated: files.filter((file) => file.status === 'untranslated').length,
     invalid: files.filter((file) => file.status === 'invalid').length,
-    errors: files.flatMap((file) => file.issues).filter((item) => item.severity === 'error').length,
-    warnings: files.flatMap((file) => file.issues).filter((item) => item.severity === 'warning').length
+    errors: Object.values(localeSummaries).reduce((sum, item) => sum + item.errors, 0),
+    warnings: Object.values(localeSummaries).reduce((sum, item) => sum + item.warnings, 0)
   };
   const report = {
     generatedAt: new Date().toISOString(),
     projectSlug: fileMap.projectSlug,
     sourceLanguage: fileMap.sourceLanguage,
-    targetLanguage: fileMap.targetLanguage,
+    targetLanguages: locales,
     translationsRoot: path.relative(ROOT, translationsRoot),
     summary,
+    locales: localeSummaries,
     valid: summary.errors === 0,
     files
   };
@@ -295,12 +339,12 @@ export function runCli(argv = process.argv.slice(2)) {
   }
 
   for (const file of files) {
-    console.log(`${file.status.padEnd(12)} ${file.crowdinPath}`);
+    console.log(`${file.locale} ${file.status.padEnd(12)} ${file.crowdinPath}`);
     for (const item of file.issues) {
       console.log(`  ${item.severity} ${item.code} ${item.pointer}: ${item.message}`);
     }
   }
-  console.log(JSON.stringify(summary));
+  console.log(JSON.stringify({ summary, locales: localeSummaries }));
   return summary.errors === 0 ? 0 : 1;
 }
 

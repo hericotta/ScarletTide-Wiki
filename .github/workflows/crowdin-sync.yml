@@ -101,7 +101,6 @@ jobs:
           upload_sources: ${{ vars.CROWDIN_UPLOAD_SOURCES == 'true' }}
           upload_translations: false
           download_translations: true
-          download_language: vi
           export_only_approved: true
           skip_untranslated_strings: true
           push_translations: false
@@ -115,7 +114,7 @@ jobs:
         id: changes
         if: steps.gate.outputs.enabled == 'true' && steps.gate.outputs.mode == 'sync'
         run: |
-          if [ -n "$(git status --porcelain -- data/crowdin/vi)" ]; then
+          if [ -n "$(git status --porcelain -- data/crowdin)" ]; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
           else
             echo "changed=false" >> "$GITHUB_OUTPUT"
@@ -144,7 +143,7 @@ jobs:
             workflowRun: process.env.WORKFLOW_RUN,
             projectSlug: 'sca-tid-zeroera',
             sourceLanguage: 'zh-CN',
-            targetLanguages: ['vi'],
+            targetLanguages: ['en', 'vi'],
             validation: 'passed'
           };
           fs.writeFileSync('data/crowdin/sync-status.json', `${JSON.stringify(status, null, 2)}\n`);
@@ -153,7 +152,7 @@ jobs:
       - name: Commit and push translation branch
         if: steps.changes.outputs.changed == 'true'
         run: |
-          git add -- data/crowdin/vi data/crowdin/sync-status.json
+          git add -- data/crowdin
           if git diff --cached --quiet; then
             echo "No staged translation changes."
             exit 0
@@ -174,13 +173,14 @@ jobs:
           ## Crowdin translation sync
 
           - Project: \`sca-tid-zeroera\`
-          - Direction: \`zh-CN\` → \`vi\`
+          - Source: \`zh-CN\`
+          - Targets: \`en\`, \`vi\`
           - Sync time: $(date -u +%Y-%m-%dT%H:%M:%SZ)
           - Workflow run: $RUN_URL
           - Validation: passed (keys, placeholders, markup, UTF-8, secrets)
-          - Changed files: $(git diff --name-only "origin/$DEPLOYMENT_BRANCH"...HEAD -- data/crowdin/vi | wc -l)
+          - Changed files: $(git diff --name-only "origin/$DEPLOYMENT_BRANCH"...HEAD -- data/crowdin | wc -l)
 
-          This PR is generated from Crowdin-approved Vietnamese translations only.
+          This PR is generated from Crowdin-approved English and Vietnamese translations only.
           EOF
           if [ -z "$PR_NUMBER" ]; then
             gh pr create \
@@ -213,6 +213,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
+          persist-credentials: false
 
       - name: Validate Crowdin files
         run: node scripts/crowdin/validate-translations.mjs

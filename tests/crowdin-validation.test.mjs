@@ -1,8 +1,10 @@
 import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
+import { fileURLToPath } from 'node:url';
 
 import {
   extractHtmlTags,
@@ -99,5 +101,44 @@ test('validates a file pair without modifying the source', () => {
   assert.throws(() =>
     validateFilePair({ sourcePath: source, translationPath: translation, crowdinPath: '/source.json' })
   );
+  fs.rmSync(root, { recursive: true, force: true });
+});
+
+test('validates English and Vietnamese independently and fails on either locale', () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'zeroera-crowdin-locales-'));
+  fs.mkdirSync(path.join(root, 'data/crowdin/en'), { recursive: true });
+  fs.mkdirSync(path.join(root, 'data/crowdin/vi'), { recursive: true });
+  fs.writeFileSync(
+    path.join(root, 'data/crowdin/file-map.json'),
+    JSON.stringify({
+      projectSlug: 'sca-tid-zeroera',
+      sourceLanguage: 'zh-CN',
+      targetLanguages: ['en', 'vi'],
+      translationRoot: 'data/crowdin',
+      files: [{ source: 'source.json', crowdinPath: '/source.json' }]
+    })
+  );
+  fs.writeFileSync(path.join(root, 'source.json'), JSON.stringify({ hello: 'Hello {name}', other: 'Other' }));
+  fs.writeFileSync(path.join(root, 'data/crowdin/en/source.json'), JSON.stringify({ hello: 'Hi {name}' }));
+  fs.writeFileSync(path.join(root, 'data/crowdin/vi/source.json'), JSON.stringify({ hello: 'Xin chào {wrong}' }));
+  const sourceBefore = fs.readFileSync(path.join(root, 'source.json'));
+
+  const script = path.join(
+    path.dirname(fileURLToPath(import.meta.url)),
+    '..',
+    'scripts/crowdin/validate-translations.mjs'
+  );
+  const result = spawnSync(process.execPath, [script, '--report', 'report.json'], {
+    cwd: root,
+    encoding: 'utf8'
+  });
+  assert.equal(result.status, 1, result.stdout + result.stderr);
+  const report = JSON.parse(fs.readFileSync(path.join(root, 'report.json'), 'utf8'));
+  assert.equal(report.valid, false);
+  assert.equal(report.locales.en.errors, 0);
+  assert.ok(report.locales.vi.errors > 0);
+  assert.equal(report.locales.en.untranslated, 0);
+  assert.equal(report.locales.vi.untranslated, 0);
+  assert.deepEqual(fs.readFileSync(path.join(root, 'source.json')), sourceBefore);
   fs.rmSync(root, { recursive: true, force: true });
 });

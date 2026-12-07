@@ -3,8 +3,8 @@
   "projectId": 950551,
   "projectIdVerification": "Crowdin public project page exposes GLOBAL_CURRENT_PROJECT_ID=950551 for sca-tid-zeroera; the existing XLIFF export also records project-id=950551. The GitHub workflow rechecks the project identifier and languages through the Crowdin API before any upload.",
   "sourceLanguage": "zh-CN",
-  "targetLanguage": "vi",
   "targetLanguages": [
+    "en",
     "vi"
   ],
   "translationRoot": "data/crowdin",

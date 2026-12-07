@@ -1,7 +1,7 @@
 # zrok Reserved Share hosting
 
-Date: 2026-12-07  
-Public hostname: `https://sisyphus.share.zrok.io`  
+Date: 2026-12-07
+Public hostname: `https://sisyphus.share.zrok.io`
 Local origin: `http://127.0.0.1:3000`
 
 ## Installed binary
