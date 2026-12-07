@@ -1,0 +1,227 @@
+#![forbid(unsafe_code)]
+
+mod contract;
+mod source_verify;
+mod sums;
+mod time;
+
+use contract::{ArtifactRecord, Envelope, Issue};
+use std::env;
+use std::ffi::OsString;
+use std::path::PathBuf;
+use std::process::ExitCode;
+
+const HELP: &str = "\
+zeroera - local-first read-only operations for the Scarlet Tide wiki
+
+Usage:
+  zeroera source verify [--root PATH] [--report PATH]
+  zeroera --help
+  zeroera --version
+
+Commands:
+  source verify   Verify data/source/SHA256SUMS and
+                  data/secondary/SHA256SUMS without modifying data.
+
+Options:
+  --root PATH     Repository root. Defaults to the current directory.
+  --report PATH   Also write the versioned JSON operation envelope to PATH.
+
+Every source-verification result is emitted as JSON on stdout using the
+contracts/v1 operation envelope. A failed verification exits with code 1;
+usage errors exit with code 2. --help and --version are local CLI output
+and do not emit an operation envelope.
+";
+
+const SOURCE_VERIFY_HELP: &str = "\
+Usage: zeroera source verify [--root PATH] [--report PATH]
+
+Reads both source manifests, computes SHA-256 for every listed file, and
+emits a versioned JSON operation envelope. No project data is modified.
+";
+
+fn main() -> ExitCode {
+    let started_at = time::now_rfc3339();
+    let operation_id = contract::new_operation_id();
+    let args: Vec<OsString> = env::args_os().skip(1).collect();
+    let exit_code = run(&args, &operation_id, &started_at);
+    ExitCode::from(exit_code as u8)
+}
+
+fn run(args: &[OsString], operation_id: &str, started_at: &str) -> i32 {
+    if args.is_empty() {
+        print!("{HELP}");
+        return 2;
+    }
+
+    let command = args[0].to_string_lossy();
+    match command.as_ref() {
+        "-h" | "--help" | "help" => {
+            print!("{HELP}");
+            0
+        }
+        "-V" | "--version" | "version" => {
+            println!("zeroera {}", env!("CARGO_PKG_VERSION"));
+            0
+        }
+        "source" => {
+            if args.len() < 2 {
+                return emit_usage_error(
+                    "source",
+                    operation_id,
+                    started_at,
+                    "The source command requires a subcommand. Use `zeroera source verify`.",
+                );
+            }
+
+            let subcommand = args[1].to_string_lossy();
+            if subcommand != "verify" {
+                return emit_usage_error(
+                    "source",
+                    operation_id,
+                    started_at,
+                    &format!(
+                        "Unknown source subcommand `{subcommand}`. Use `zeroera source verify`."
+                    ),
+                );
+            }
+
+            if args[2..]
+                .iter()
+                .any(|argument| matches!(argument.to_str(), Some("-h" | "--help")))
+            {
+                print!("{SOURCE_VERIFY_HELP}");
+                return 0;
+            }
+
+            let options = match parse_verify_options(&args[2..]) {
+                Ok(options) => options,
+                Err(message) => {
+                    return emit_usage_error("source.verify", operation_id, started_at, &message);
+                }
+            };
+
+            run_verify(options, operation_id, started_at)
+        }
+        _ => emit_usage_error(
+            "cli",
+            operation_id,
+            started_at,
+            &format!("Unknown command `{command}`. Use `zeroera --help`."),
+        ),
+    }
+}
+
+struct VerifyOptions {
+    root: PathBuf,
+    report: Option<PathBuf>,
+}
+
+fn parse_verify_options(args: &[OsString]) -> Result<VerifyOptions, String> {
+    let mut root = None;
+    let mut report = None;
+    let mut index = 0usize;
+
+    while index < args.len() {
+        let argument = args[index]
+            .to_str()
+            .ok_or_else(|| "Options must be valid UTF-8.".to_string())?;
+
+        match argument {
+            "--root" => {
+                index += 1;
+                let value = args
+                    .get(index)
+                    .ok_or_else(|| "--root requires a directory path.".to_string())?;
+                root = Some(PathBuf::from(value));
+            }
+            "--report" => {
+                index += 1;
+                let value = args
+                    .get(index)
+                    .ok_or_else(|| "--report requires a file path.".to_string())?;
+                report = Some(PathBuf::from(value));
+            }
+            _ => return Err(format!("Unknown option `{argument}`.")),
+        }
+
+        index += 1;
+    }
+
+    let root = match root {
+        Some(root) => root,
+        None => env::current_dir()
+            .map_err(|error| format!("Could not determine the current directory: {error}"))?,
+    };
+
+    Ok(VerifyOptions { root, report })
+}
+
+fn run_verify(options: VerifyOptions, operation_id: &str, started_at: &str) -> i32 {
+    let outcome = source_verify::verify(&options.root);
+    let mut envelope = Envelope::new("source.verify", operation_id, started_at);
+    envelope.inputs = outcome.inputs;
+    envelope.outputs = outcome.outputs;
+    envelope.summary = outcome.summary;
+    envelope.errors = outcome.errors;
+    envelope.warnings = outcome.warnings;
+
+    if let Some(report_path) = &options.report {
+        envelope.reports.push(ArtifactRecord::new(
+            "operation-envelope",
+            report_path.display().to_string(),
+        ));
+    }
+
+    let mut envelope = envelope.finalize();
+
+    if let Some(report_path) = &options.report {
+        match envelope.to_json_pretty() {
+            Ok(json) => {
+                if let Err(error) = contract::write_report(report_path, &json) {
+                    envelope.errors.push(
+                        Issue::error(
+                            "REPORT_WRITE_FAILED",
+                            format!(
+                                "Could not write the operation report to {}: {error}",
+                                report_path.display()
+                            ),
+                        )
+                        .with_path(report_path.display().to_string()),
+                    );
+                    envelope = envelope.finalize();
+                }
+            }
+            Err(error) => {
+                envelope.errors.push(Issue::error(
+                    "REPORT_SERIALIZE_FAILED",
+                    format!("Could not serialize the operation report: {error}"),
+                ));
+                envelope = envelope.finalize();
+            }
+        }
+    }
+
+    print_envelope(&envelope)
+}
+
+fn emit_usage_error(operation: &str, operation_id: &str, started_at: &str, message: &str) -> i32 {
+    let mut envelope = Envelope::new(operation, operation_id, started_at);
+    envelope
+        .errors
+        .push(Issue::error("CLI_USAGE", message.to_string()));
+    print_envelope(&envelope.finalize())
+}
+
+fn print_envelope(envelope: &Envelope) -> i32 {
+    match envelope.to_json_pretty() {
+        Ok(json) => {
+            println!("{json}");
+            envelope.exit_code
+        }
+        Err(error) => {
+            eprintln!("zeroera: could not serialize operation envelope: {error}");
+            1
+        }
+    }
+}

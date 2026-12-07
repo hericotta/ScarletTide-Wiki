@@ -1,0 +1,51 @@
+# Rust/TypeScript operation contracts
+
+These schemas define the JSON boundary between local Rust operations and the
+existing SvelteKit/TypeScript application.
+
+## Versioning
+
+- `v1` is the initial contract family.
+- `contractVersion` is currently `1.0.0`.
+- A schema change that removes or redefines a field requires a new contract
+  version. Additive fields must be introduced through a new schema version
+  before TypeScript begins depending on them.
+- Operation IDs are generated per invocation by the Rust CLI. They are not
+  deterministic content identifiers.
+- Source files are referenced by repository-relative paths. Absolute paths
+  are not part of the v1 contract.
+
+## Files
+
+| File | Purpose |
+| --- | --- |
+| `v1/operation-envelope.schema.json` | Common envelope for every cross-language operation. |
+| `v1/source-verify.schema.json` | Additional result constraints for `source.verify`. |
+
+## Envelope rules
+
+Every operation returns:
+
+- `contractVersion`, `operation`, and a unique `operationId`.
+- `status` and an `exitCode` that agree with the generated issues.
+- UTC `startedAt` and `finishedAt` timestamps.
+- `inputs`, `outputs`, and `reports` with relative paths and optional hashes.
+- A machine-readable `summary`.
+- Structured `errors` and `warnings` with stable uppercase codes.
+
+The operation must not silently drop unknown source fields. Unknown fields are
+outside this envelope contract and remain the responsibility of the operation's
+own versioned input/output schema.
+
+## Local commands
+
+From the repository root:
+
+```sh
+cargo run --manifest-path tools/zeroera/Cargo.toml -- source verify
+cargo run --manifest-path tools/zeroera/Cargo.toml -- source verify --root . --report /data/data/com.termux/files/usr/tmp/opencode/source-verify.json
+```
+
+The verifier reads `data/source/SHA256SUMS` and
+`data/secondary/SHA256SUMS`. It does not modify either manifest or any source
+data file. A report is written only when `--report` is supplied.

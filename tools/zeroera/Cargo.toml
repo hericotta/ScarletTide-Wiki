@@ -1,0 +1,17 @@
+[package]
+name = "zeroera"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Read-only local-first data and asset operations for the Scarlet Tide wiki"
+license = "UNLICENSED"
+publish = false
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1

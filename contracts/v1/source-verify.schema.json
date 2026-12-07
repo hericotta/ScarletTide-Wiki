@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:zeroera:contract:v1:source-verify",
+  "title": "ZeroERA source verification operation",
+  "description": "Additional constraints for the source.verify operation. The base envelope remains required and unmodified.",
+  "allOf": [
+    {
+      "$ref": "urn:zeroera:contract:v1:operation-envelope"
+    },
+    {
+      "type": "object",
+      "required": [
+        "operation",
+        "summary"
+      ],
+      "properties": {
+        "operation": {
+          "const": "source.verify"
+        },
+        "status": {
+          "enum": [
+            "ok",
+            "warning",
+            "failed"
+          ]
+        },
+        "summary": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "manifests",
+            "entries",
+            "verified",
+            "missing",
+            "mismatched",
+            "errors",
+            "warnings"
+          ],
+          "properties": {
+            "manifests": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "entries": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "verified": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "missing": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "mismatched": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "errors": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "warnings": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        }
+      }
+    }
+  ]
+}

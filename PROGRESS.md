@@ -187,6 +187,40 @@ Completed:
 - added `SplashArt` component: animated WebP → still PNG → placeholder panel, with a mode badge and broken-image fallback
 - added splash art to character and Tidemark detail headers plus Tidemark thumbnails on character pages
 
+## Rust migration Phase 1 — Toolchain, contracts, source verification ✅
+
+Approved separately from the application phases. This phase did not replace or
+modify any TypeScript workflow.
+
+Completed:
+
+- installed Rust 1.100.1, Cargo 1.100.1, rustfmt 1.11.0, and clippy 0.1.100 in Termux
+- added the isolated `tools/zeroera/` workspace and `contracts/v1/` JSON Schemas
+- added the read-only `zeroera source verify` operation for both source manifests
+- verifies primary paths relative to the repository root and secondary paths relative to `data/secondary`
+- rejects absolute paths and parent-directory traversal in manifest entries
+- emits a versioned envelope with operation IDs, timestamps, inputs, summary, reports, structured errors, and warnings
+- added `npm run rust:build`, `npm run rust:test`, and `npm run rust:source-verify`
+- added `tools/zeroera/.gitignore` for the Rust build directory
+- tested the mismatch path with a temporary fixture: `status: failed`, `exitCode: 1`, `SOURCE_HASH_MISMATCH`
+
+Verification:
+
+```text
+cargo fmt --check                  passed
+cargo clippy --all-targets -D warnings
+                                   passed
+cargo test                         10 passed, 0 failed
+npm run rust:source-verify         8/8 listed files verified, 0 errors
+temporary mismatch fixture         exit 1, SOURCE_HASH_MISMATCH
+```
+
+The contract schemas parse as JSON, but a full JSON Schema validator is not
+installed; schema validation and TypeScript consumption remain Phase 2 work.
+Rust is not in the SvelteKit, Netlify, or runtime path yet.
+
+Documentation: `docs/RUST_PHASE_1.md` and `contracts/README.md`.
+
 ## Verification log
 
 Commands run from the project root:
@@ -270,3 +304,4 @@ Recommended next phase:
 3. Add screenshot/media mapping only after an authoritative manifest exists.
 4. Expand Vietnamese coverage only from human-reviewed sources, never by silent machine translation.
 5. Add browser-level end-to-end tests for locale switching, filters, pagination, and search.
+6. Rust Phase 2, after separate approval: validate emitted envelopes with a full JSON Schema engine, add a read-only inventory command, and prove semantic parity with the existing TypeScript data pipeline before any cutover.
