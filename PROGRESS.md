@@ -469,6 +469,36 @@ remains authoritative.
 Documentation: `docs/RUST_PHASE_7.md`, `contracts/README.md`, and
 `tools/zeroera/README.md`.
 
+## Rust migration Phase 8 — TypeScript-facing operation runner ✅
+
+Completed and committed separately. The runner is not wired into any request
+path.
+
+- added `src/lib/server/rust-operations.js` with an explicit Rust operation
+  whitelist and `execFile` argument arrays (no shell)
+- enforced positive timeouts and bounded output buffers
+- added a lightweight v1 envelope guard; full JSON Schema validation remains
+  in Rust contract tests
+- returned structured errors for missing binaries, timeouts, oversized output,
+  invalid JSON, invalid contracts, and failed Rust operations
+- added explicit caller-provided TypeScript fallback that retains the Rust
+  error; no implicit fallback
+- added six runner tests
+
+Verification:
+
+```text
+npm run check                     0 errors, 0 warnings
+node --test tests/rust-operations.test.mjs
+                                  6 passed, 0 failed
+npm test                          41 tests: 40 passed, 0 failed, 1 skipped
+```
+
+No route, loader, form action, admin endpoint, or UI imports the runner, and no
+Rust operation is in an HTTP request path.
+
+Documentation: `docs/RUST_PHASE_8.md`.
+
 ## Verification log
 
 Commands run from the project root:
@@ -552,4 +582,4 @@ Recommended next phase:
 3. Add screenshot/media mapping only after an authoritative manifest exists.
 4. Expand Vietnamese coverage only from human-reviewed sources, never by silent machine translation.
 5. Add browser-level end-to-end tests for locale switching, filters, pagination, and search.
-6. Rust Phase 8: add a TypeScript-facing operation runner for verified Rust outputs with explicit timeouts, structured errors, and TypeScript fallback, keeping Rust outside the request path until parity is proven.
+6. Rust Phase 9: reconcile stale documentation and non-destructive UI claims with the verified current counts, without starting a large-scale redesign before the Nanoka reference analysis is complete.
