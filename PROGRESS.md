@@ -527,6 +527,40 @@ asset evidence is 36 delivered files (35 mapped splash assets plus favicon).
 
 Documentation: `docs/DOCUMENTATION_RECONCILIATION.md`.
 
+## Rust migration Phase 10 — Full local verification ✅
+
+Completed and committed separately. No deployment was performed.
+
+- rebuilt adapter-node and Netlify production outputs
+- ran the complete JavaScript, Rust, data, HTTP smoke, auth smoke, parity, and
+  source-manifest checks
+- recorded the remaining browser-only QA items
+
+Verification:
+
+```text
+npm run check                     0 errors, 0 warnings
+npm test (ZEROERA_ASSET_DIR set)   41 passed, 0 failed, 0 skipped
+npm run data:validate             passed; 2 known warnings
+npm run build                     passed
+npm run test:e2e                  39 HTTP checks passed
+npm run test:auth                 9 auth checks passed
+npm run build:netlify             passed
+cargo fmt --check                 passed
+cargo clippy --all-targets -D warnings
+                                  passed
+cargo test                        26 unit + 16 contract tests passed, 0 failed
+npm run rust:parity               PASS; no repository files written
+npm run rust:source-verify        8/8 verified; 0 errors
+```
+
+Not verified: real browser animation playback, reduced-motion behavior,
+navigation/refresh, console errors, mobile performance, and production
+headers/ETag/MIME/cache behavior. No browser automation is available, and no
+deployment was performed.
+
+Documentation: `docs/RUST_PHASE_10.md`.
+
 ## Verification log
 
 Commands run from the project root:
@@ -610,4 +644,4 @@ Recommended next phase:
 3. Add screenshot/media mapping only after an authoritative manifest exists.
 4. Expand Vietnamese coverage only from human-reviewed sources, never by silent machine translation.
 5. Add browser-level end-to-end tests for locale switching, filters, pagination, and search.
-6. Rust Phase 10: rebuild and run the full local verification suite, then perform browser QA without deploying; production deployment remains approval-gated.
+6. Rust Phase 11: complete the Nanoka 14-point UI/UX reference analysis before any large-scale redesign.
