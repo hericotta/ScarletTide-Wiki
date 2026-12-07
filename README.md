@@ -154,13 +154,13 @@ The translation pipeline is deterministic and does not invent machine translatio
 
 Latest coverage:
 
-- 2,036 of 10,391 matched TextMap keys have a Vietnamese value
+- 10,237 of 10,396 TextMap keys have a Vietnamese value
 - 1,164 direct Crowdin keys
 - 669 secondary-source keys
 - 203 exact-text reuse keys
 - 382 item names and 356 item descriptions have secondary VI translations
-- 12 VI name occurrences corrected (`Lưu Phong → Liufeng`, `Yongzhou → Oday`) without modifying source files
-- 1,154 story records still have no Vietnamese text in any supplied source and remain Chinese with a fallback marker
+- 60 VI name occurrences corrected (`Lưu Phong → Liufeng`, `Yongzhou → Oday`) without modifying source files
+- 528 story records still have no Vietnamese text in any supplied source and remain Chinese with a fallback marker
 
 Translation provenance is exposed in `LocalizedText` tooltips, detail-page provenance panels, `localization.json`, and `/admin`.
 

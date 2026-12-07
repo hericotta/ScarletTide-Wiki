@@ -499,6 +499,34 @@ Rust operation is in an HTTP request path.
 
 Documentation: `docs/RUST_PHASE_8.md`.
 
+## Rust migration Phase 9 — Documentation reconciliation and Node runtime decision ✅
+
+Completed and committed separately. No data, normalized output, or asset was
+modified.
+
+- reconciled `README.md` VI coverage from 2,036 to 10,237 usable keys of 10,396
+- reconciled VI canonical-name corrections from 12 to 60 occurrences
+- reconciled the story gap from 1,154 to 528 records
+- set `netlify.toml` `NODE_VERSION` to `24`, matching the local runtime,
+  `@types/node` 24, the Dockerfiles, and `docs/DEPLOYMENT.md`
+- documented the remaining stale UI media claims and why they are deferred:
+  the Svelte/i18n files contain uncommitted work, the `428` denominator is
+  unverified, and the UI direction awaits the Nanoka reference analysis
+- marked `docs/PHASE_0_AUDIT.md` as historical and `docs/UI_ENGINEERING_AUDIT.md`
+  as pending Nanoka reconciliation
+
+Verification:
+
+```text
+npm run build:netlify              passed; Netlify function generated
+```
+
+The home/admin `0` verified-media display, the `428 slots registered` hint, and
+the placeholder-only admin media text remain intentionally deferred. Verified
+asset evidence is 36 delivered files (35 mapped splash assets plus favicon).
+
+Documentation: `docs/DOCUMENTATION_RECONCILIATION.md`.
+
 ## Verification log
 
 Commands run from the project root:
@@ -582,4 +610,4 @@ Recommended next phase:
 3. Add screenshot/media mapping only after an authoritative manifest exists.
 4. Expand Vietnamese coverage only from human-reviewed sources, never by silent machine translation.
 5. Add browser-level end-to-end tests for locale switching, filters, pagination, and search.
-6. Rust Phase 9: reconcile stale documentation and non-destructive UI claims with the verified current counts, without starting a large-scale redesign before the Nanoka reference analysis is complete.
+6. Rust Phase 10: rebuild and run the full local verification suite, then perform browser QA without deploying; production deployment remains approval-gated.
