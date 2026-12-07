@@ -261,6 +261,10 @@ sessions.
 
 - The app binds loopback only; direct access from the device's mobile/LAN IP was
   verified to fail.
+- Responses set `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`,
+  `Referrer-Policy: strict-origin-when-cross-origin`, a restrictive
+  `Permissions-Policy`, a minimal `Content-Security-Policy`
+  (`frame-ancestors`, `base-uri`, `object-src`), and HSTS.
 - The Rust CLI is never exposed through HTTP.
 - No source data, game assets, database, tokens, or secrets are uploaded.
 - Quick Tunnel URLs are public to anyone who knows them. Treat them as public

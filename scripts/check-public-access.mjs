@@ -47,6 +47,26 @@ for (const route of routes) {
     const type = response.headers.get('content-type') || '';
     if (response.status === 200 && type.includes('text/html')) pass(route, `${response.status} ${type}`);
     else fail(route, `${response.status} ${type}`);
+    if (route === '/') {
+      const expectedHeaders = {
+        'x-content-type-options': 'nosniff',
+        'x-frame-options': 'DENY',
+        'referrer-policy': 'strict-origin-when-cross-origin',
+        'permissions-policy': 'camera=(), microphone=(), geolocation=()',
+        'strict-transport-security': 'max-age=31536000'
+      };
+      for (const [name, expected] of Object.entries(expectedHeaders)) {
+        const actual = response.headers.get(name);
+        if (actual === expected) pass(`header ${name}`, actual);
+        else fail(`header ${name}`, `${actual} != ${expected}`);
+      }
+      const csp = response.headers.get('content-security-policy') || '';
+      if (csp.includes("frame-ancestors 'none'") && csp.includes("object-src 'none'")) {
+        pass('header content-security-policy', csp);
+      } else {
+        fail('header content-security-policy', csp);
+      }
+    }
     await response.arrayBuffer();
   } catch (error) {
     fail(route, error instanceof Error ? error.message : String(error));

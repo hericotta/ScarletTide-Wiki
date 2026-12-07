@@ -17,8 +17,20 @@ export const handle: Handle = async ({ event, resolve }) => {
   event.locals.adminConfigured = authConfigured;
   event.locals.admin = Boolean(session);
 
-  return resolve(event, {
+  const response = await resolve(event, {
     transformPageChunk: ({ html }) =>
       html.replace('%lang%', event.locals.locale === 'zh' ? 'zh-Hans' : event.locals.locale)
   });
+
+  response.headers.set('x-content-type-options', 'nosniff');
+  response.headers.set('x-frame-options', 'DENY');
+  response.headers.set('referrer-policy', 'strict-origin-when-cross-origin');
+  response.headers.set('permissions-policy', 'camera=(), microphone=(), geolocation=()');
+  response.headers.set(
+    'content-security-policy',
+    "frame-ancestors 'none'; base-uri 'self'; object-src 'none'"
+  );
+  response.headers.set('strict-transport-security', 'max-age=31536000');
+
+  return response;
 };
