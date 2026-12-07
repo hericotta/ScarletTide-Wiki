@@ -111,7 +111,11 @@ const summary = {
   levelDescriptionsUnavailable: levelRows > 0 && levelDescriptionRows === 0,
   missingMultipliers,
   errors,
-  warnings
+  warnings,
+  byCode: issues.reduce((counts, item) => {
+    counts[item.code] = (counts[item.code] ?? 0) + 1;
+    return counts;
+  }, {})
 };
 console.log(JSON.stringify(summary));
 for (const item of issues.slice(0, 60)) {

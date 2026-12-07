@@ -1,10 +1,10 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
-  import { display, displayName } from '#lib/format';
+  import { displayName } from '#lib/format';
   import PageHeader from '#lib/components/PageHeader.svelte';
   import Pagination from '#lib/components/Pagination.svelte';
   import EmptyState from '#lib/components/EmptyState.svelte';
-  import Icon from '#lib/components/Icon.svelte';
+  import EntityCard from '#lib/components/EntityCard.svelte';
 
   let { data }: { data: any } = $props();
   let locale: Locale = $derived(data.locale);
@@ -12,11 +12,9 @@
 
 <svelte:head><title>{t(locale, 'skills.title')} · {t(locale, 'site.subtitle')}</title></svelte:head>
 
-<PageHeader eyebrow={t(locale, 'module.skills')} title={t(locale, 'skills.title')} description={t(locale, 'skills.desc')} count={data.totalAll} countLabel={t(locale, 'common.records')}>
-  <a href="/database/Skill" class="btn btn-ghost text-[11px]"><Icon name="table" size={13} /> Skill</a>
-</PageHeader>
+<PageHeader eyebrow={t(locale, 'module.skills')} title={t(locale, 'skills.title')} description={t(locale, 'skills.desc')} count={data.totalAll} countLabel={t(locale, 'common.records')} />
 
-<form method="GET" class="mb-3 flex flex-wrap items-end gap-2 rounded-lg border border-ink-700/70 bg-ink-900/50 p-2.5">
+<form method="GET" class="mb-4 flex flex-wrap items-end gap-2 rounded-lg border border-ink-700/70 bg-ink-900/50 p-2.5">
   <label class="min-w-[200px] flex-1">
     <span class="mb-1 block text-[10px] uppercase tracking-wider text-ink-500">{t(locale, 'common.search')}</span>
     <input class="input" name="q" value={data.filters.q} placeholder={t(locale, 'skills.search')} />
@@ -34,8 +32,8 @@
     <span class="mb-1 block text-[10px] uppercase tracking-wider text-ink-500">{t(locale, 'skills.ultimate')}</span>
     <select class="select" name="ultimate">
       <option value="">{t(locale, 'common.all')}</option>
-      <option value="1" selected={data.filters.ultimate === '1'}>Yes</option>
-      <option value="0" selected={data.filters.ultimate === '0'}>No</option>
+      <option value="1" selected={data.filters.ultimate === '1'}>{t(locale, 'common.yes')}</option>
+      <option value="0" selected={data.filters.ultimate === '0'}>{t(locale, 'common.no')}</option>
     </select>
   </label>
   <label>
@@ -51,38 +49,23 @@
 </form>
 
 {#if data.items.length}
-  <div class="table-wrap">
-    <table class="data-table">
-      <thead><tr><th>ID</th><th>{t(locale, 'common.name')}</th><th>{t(locale, 'skills.type')}</th><th>{t(locale, 'skills.cd')}</th><th>Ultimate</th><th>{t(locale, 'skills.owners')}</th><th>DataName</th></tr></thead>
-      <tbody>
-        {#each data.items as skill}
-          {@const name = displayName(skill, locale)}
-          {@const description = display(skill.description, locale)}
-          <tr>
-            <td class="font-mono text-[11px] text-ink-500">{skill.id}</td>
-            <td>
-              <a href={skill.path} class="link font-medium">{name.text ?? `Skill #${skill.id}`}</a>
-              {#if name.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}
-              <div class="mt-0.5 max-w-[420px] truncate text-[10px] text-ink-500">{description.text ?? '—'}{#if description.fallback}<span class="ml-1 text-[9px] text-ink-600">ZH</span>{/if}</div>
-            </td>
-            <td><span class="chip">{skill.type ?? '—'}</span></td>
-            <td class="tabular-nums">{skill.cd ?? '—'}</td>
-            <td>{#if skill.isUltimate}<span class="chip chip-gold">ultimate</span>{:else}<span class="text-ink-600">—</span>{/if}</td>
-            <td>
-              <div class="flex flex-wrap gap-1">
-                {#each skill.heroes as hero}
-                  {@const heroName = displayName(hero, locale)}
-                  <a href={hero.path} class="chip hover:border-gold-500/40">{heroName.text ?? `#${hero.id}`}</a>
-                {:else}
-                  <span class="text-[11px] text-ink-600">—</span>
-                {/each}
-              </div>
-            </td>
-            <td class="font-mono text-[10px] text-ink-400">{skill.dataName ?? '—'}</td>
-          </tr>
-        {/each}
-      </tbody>
-    </table>
+  <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
+    {#each data.items as skill}
+      {@const name = displayName(skill, locale)}
+      {@const heroNames = skill.heroes.map((hero: any) => displayName(hero, locale).text).filter(Boolean)}
+      <EntityCard
+        href={skill.path}
+        title={name.text ?? t(locale, 'skills.title')}
+        subtitle={[skill.type, skill.cd ? `CD ${skill.cd}` : null].filter(Boolean).join(' · ') || t(locale, 'skills.title')}
+        summary={skill.description ?? t(locale, 'common.noData')}
+        category="skill"
+        badge={skill.isUltimate ? t(locale, 'skills.ultimate') : ''}
+        meta={[
+          ...heroNames.slice(0, 2).map((hero: string) => ({ label: hero, tone: 'gold' as const })),
+          ...(heroNames.length > 2 ? [{ label: `+${heroNames.length - 2}` }] : [])
+        ]}
+      />
+    {/each}
   </div>
   <Pagination page={data.page} totalPages={data.totalPages} from={data.from} to={data.to} total={data.total} baseUrl={data.baseUrl} {locale} />
 {:else}
