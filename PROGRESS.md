@@ -615,6 +615,41 @@ npm run check                         0 errors, 0 warnings
 Documentation: `docs/LOCAL_HOSTING_INFRASTRUCTURE_AUDIT.md` and
 `docs/LOCAL_HOSTING_AND_TUNNEL.md`.
 
+## Cloudflare 1033 diagnosis and tunnel auto-recovery ✅
+
+Completed on 2026-12-07. The SvelteKit server was healthy; the failure was
+intermittent loss of the Cloudflare Tunnel connector.
+
+- diagnosed server and tunnel separately before restarting anything
+- found repeated cloudflared QUIC `no recent network activity` timeouts followed by successful reconnects
+- added an independent tunnel supervisor with 5–60 second bounded restart backoff
+- added connector-loss detection: three consecutive 30-second checks with zero HA connections replaces cloudflared
+- added server HTTP-health detection: three failures 90 seconds apart restarts a hung Node process
+- added URL tracking in `.runtime/public-url` plus `.runtime/url-changes.log`
+- added restart counters and timestamps to the structured `status` JSON
+- added last health success/failure and recent error lines to `status`
+- changed logs to append and rotate at 5 MiB instead of truncating on restart
+- added `recover` and kept `down`/`up` as full lifecycle commands
+
+Verification:
+
+```text
+kill cloudflared                  supervisor restarted it; URL updated
+kill node                          server supervisor restarted it
+recover on healthy processes       no duplicates, no URL churn
+full down -> up                   both supervisors restarted cleanly
+host:status                        valid JSON, no issues
+public access check               passed (routes, headers, admin auth)
+external fetch of current URL     succeeded
+old URL after hostname change      HTTP 530 / 1033-class failure
+```
+
+Current URL is runtime state, not documentation: `scripts/zeroera-local-hosting.sh url`.
+Quick Tunnel hostnames still change after a tunnel restart. Android may still terminate Termux; no 24/7 guarantee is claimed.
+
+Documentation: `docs/TUNNEL_1033_DIAGNOSIS_AND_RECOVERY.md` and
+`docs/LOCAL_HOSTING_AND_TUNNEL.md`.
+
 ## Verification log
 
 Commands run from the project root:

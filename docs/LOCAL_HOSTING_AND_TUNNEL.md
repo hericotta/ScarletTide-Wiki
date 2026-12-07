@@ -112,7 +112,8 @@ The site works locally without a tunnel.
 ```sh
 # App only
 scripts/zeroera-local-hosting.sh start
-scripts/zeroera-local-hosting.sh status
+scripts/zeroera-local-hosting.sh status          # structured JSON
+scripts/zeroera-local-hosting.sh status --human  # concise text
 scripts/zeroera-local-hosting.sh health
 scripts/zeroera-local-hosting.sh stop
 scripts/zeroera-local-hosting.sh restart
@@ -120,7 +121,15 @@ scripts/zeroera-local-hosting.sh restart
 # Tunnel only (requires a healthy local app)
 scripts/zeroera-local-hosting.sh tunnel-start
 scripts/zeroera-local-hosting.sh tunnel-stop
+
+# Recover only unhealthy components; does not duplicate healthy processes
+scripts/zeroera-local-hosting.sh recover
 ```
+
+`status` reports the server process, local HTTP health, tunnel process,
+tunnel supervisor, active connector count when the cloudflared metrics endpoint
+is available, current public hostname, last health success/failure, restart
+counters, and recent error lines. `host:status` emits the same JSON.
 
 Logs:
 
@@ -128,6 +137,7 @@ Logs:
 scripts/zeroera-local-hosting.sh logs app
 scripts/zeroera-local-hosting.sh logs tunnel
 scripts/zeroera-local-hosting.sh logs supervisor
+scripts/zeroera-local-hosting.sh logs tunnel-supervisor
 ```
 
 Log files live under `.runtime/`:
@@ -135,19 +145,50 @@ Log files live under `.runtime/`:
 - `app.log`
 - `cloudflared.log`
 - `supervisor.log`
+- `tunnel-supervisor.log`
+- `url-changes.log`
 
-Runtime files are gitignored by `.runtime/.gitignore`.
+Runtime files are gitignored by `.runtime/.gitignore`. Logs are appended, not
+truncated on restart; a log larger than 5 MiB is rotated to a timestamped file.
+
+## Structured status
+
+`status` emits JSON with these top-level objects:
+
+- `server`: app PID, supervisor PID, running/supervisor flags, HTTP health, host,
+  port.
+- `tunnel`: cloudflared PID, supervisor PID, running/supervisor flags, active
+  connector count when metrics are available, connected flag, public URL.
+- `recovery`: server and tunnel restart counters plus last restart timestamps.
+- `health`: last check, last success, last failure, and the current public HTTP
+  status code.
+- `recentErrors`: the last five matching error lines from app, tunnel, and
+  server-supervisor logs.
+- `issues`: machine-readable problem codes such as `server-process-down`,
+  `tunnel-no-active-connector`, or `public-http-502`.
+
+Use `status --human` for a concise terminal view.
 
 ## Process behavior
 
 - The app runs in production mode with `NODE_ENV=production`.
-- The supervisor restarts the app after an unexpected exit with a short
-  backoff.
-- `SIGTERM` stops the app; the script escalates to `SIGKILL` only after a
+- The server supervisor restarts the app after an unexpected exit with bounded
+  backoff (2–10 seconds). It also terminates the app after three consecutive
+  local HTTP health failures 30 seconds apart (90 seconds unhealthy).
+- The tunnel supervisor restarts `cloudflared` after an unexpected exit with
+  bounded backoff (5–60 seconds). It also terminates cloudflared after three
+  consecutive checks with zero active tunnel connectors (90 seconds).
+- The tunnel supervisor writes the new Quick Tunnel URL to
+  `.runtime/public-url` whenever the hostname changes and appends the old/new
+  values to `.runtime/url-changes.log`.
+- Health checks run every 30 seconds while a supervisor is active. This is a
+  low-power interval, not a busy poll.
+- `SIGTERM` stops the processes; the script escalates to `SIGKILL` only after a
   grace period.
 - The Termux wake lock is acquired while hosting runs and released on `down`.
 - The tunnel is independent of the app process. If the tunnel stops, local
-  access continues.
+  access continues. If the app stops, the tunnel supervisor stays alive but the
+  public site returns an origin error until the server supervisor restarts it.
 
 ## Server environment
 
@@ -234,28 +275,36 @@ sessions.
 - Keep Termux installed in internal storage, not on removable storage.
 - Use `termux-wake-lock` while hosting; the script does this automatically.
 - Android battery optimization can still stop Termux. If the user wants longer
-  uptime, they must manually disable battery optimization for Termux in Android
-  settings. The script does not change system settings.
+  uptime, they must manually set Termux to **Unrestricted** battery usage in
+  Android settings (App info → Battery → Unrestricted) and avoid "force stop".
+  The script does not change system settings.
+- Keep the Termux notification visible; Android is more likely to keep a
+  foreground service alive.
 - Network transitions (Wi-Fi to mobile data, airplane mode, Android doze) can
-  interrupt the tunnel. `cloudflared` reconnects, but a process restart can
-  change the Quick Tunnel URL.
+  interrupt the tunnel. `cloudflared` reconnects, and the tunnel supervisor
+  replaces a connector that stays dead for 90 seconds. A cloudflared restart
+  changes the Quick Tunnel URL.
+- A Cloudflare 1033 page means the tunnel connector was unavailable; it does
+  not prove that SvelteKit is down. Check `status` before restarting anything.
 - The tunnel is outbound-only, so no router port forwarding is required.
 - Do not expect 24/7 availability from a phone. If the device sleeps, loses
   network, or Termux is killed, remote access stops.
-- Use `ip -brief address`/`ifconfig` only for diagnostics; never expose the
-  internal port on a LAN interface.
+- Use `ifconfig` only for diagnostics; never expose the internal port on a LAN
+  interface.
 
 ## Recovery
 
 | Symptom | Safe action |
 | --- | --- |
-| Local page fails | `scripts/zeroera-local-hosting.sh status`; inspect `.runtime/app.log`; `restart` |
-| Tunnel process died | `scripts/zeroera-local-hosting.sh tunnel-start`; read the new URL |
-| Quick URL stopped resolving | Wait for DNS propagation, then `tunnel-start` again if needed |
-| Stale PIDs after a Termux restart | `scripts/zeroera-local-hosting.sh down` then `up` |
+| Cloudflare 1033 | Run `status`. The tunnel supervisor should restore a dead connector. If the URL changed, use `.runtime/public-url`. |
+| Local page fails | Run `status`; inspect `.runtime/app.log`; the server supervisor restarts a dead or hung process. If it does not, run `restart`. |
+| Tunnel process or connector dead | The tunnel supervisor restarts it within bounded backoff. Run `tunnel-start` if the supervisor itself is gone. |
+| Quick URL stopped resolving | Read the current URL from `.runtime/public-url`; DNS can lag after a hostname change. Do not reuse the old URL. |
+| Stale PIDs after a Termux restart | `down` then `up` |
 | Port 3000 occupied | Find the listener; do not kill unrelated processes; change `ZEROERA_APP_PORT` if appropriate |
 | Admin login unavailable | Verify `.env`, run `node scripts/setup-local-admin-auth.mjs`, restart |
 | Phone rebooted | Open Termux, run `up`, then optionally re-check the URL |
+| Repeated tunnel restarts | Check mobile-network stability and `.runtime/tunnel-supervisor.log`; a named tunnel with a domain is more stable than a Quick Tunnel. |
 
 ## Security notes
 
