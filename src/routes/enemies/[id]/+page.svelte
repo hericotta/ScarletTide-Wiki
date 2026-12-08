@@ -1,8 +1,6 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
   import { display, displayName, formatNumber } from '#lib/format';
-  import Provenance from '#lib/components/Provenance.svelte';
-  import JsonBlock from '#lib/components/JsonBlock.svelte';
   import EmptyState from '#lib/components/EmptyState.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import RangeControl from '#lib/components/RangeControl.svelte';
@@ -226,12 +224,12 @@
     </div>
 
     <div class="mt-5">
-      <JsonBlock value={enemy.raw} {locale} label={`Monster #${enemy.id} · raw JSON`} />
+
     </div>
   </section>
 
   <aside class="space-y-3">
-    <Provenance entity={enemy} {locale} />
+
     {#if enemy.icon}
       <section class="panel-flat p-3">
         <h3 class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-ink-500">Icon reference</h3>

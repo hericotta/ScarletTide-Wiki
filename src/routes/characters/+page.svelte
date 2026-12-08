@@ -86,6 +86,7 @@
         imageSrc={character.assets?.staticSrc ?? character.assets?.animatedSrc ?? null}
         imageAlt={name.text ?? ''}
         imagePosition="top"
+        mediaAspect="portrait"
         category="character"
         compact
       />

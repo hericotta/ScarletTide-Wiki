@@ -1,8 +1,6 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
   import { display, formatNumber } from '#lib/format';
-  import Provenance from '#lib/components/Provenance.svelte';
-  import JsonBlock from '#lib/components/JsonBlock.svelte';
   import EmptyState from '#lib/components/EmptyState.svelte';
   import Icon from '#lib/components/Icon.svelte';
 
@@ -132,15 +130,10 @@
         <p class="text-[12px] text-ink-500">{t(locale, 'common.noData')}</p>
       {/if}
     </section>
-
-    <section>
-      <h2 class="section-title mb-2">{t(locale, 'common.rawData')}</h2>
-      <JsonBlock value={stage.raw} {locale} label={`Stage #${stage.id} · raw JSON`} />
-    </section>
   </section>
 
   <aside class="space-y-3">
-    <Provenance entity={stage} {locale} />
+
     <section class="panel-flat p-3">
       <h3 class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-ink-500">{t(locale, 'stage.chapter')}</h3>
       <p class="text-[12px] text-ink-200">{stage.chapter ? `#${stage.chapter.id} · ${stage.chapter.label ?? '—'}` : '—'}</p>

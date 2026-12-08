@@ -17,7 +17,8 @@
     meta = [],
     compact = false,
     imageFit = 'cover',
-    imagePosition = 'center'
+    imagePosition = 'center',
+    mediaAspect = 'square'
   }: {
     href: string;
     title: string;
@@ -31,7 +32,18 @@
     compact?: boolean;
     imageFit?: 'cover' | 'contain';
     imagePosition?: 'center' | 'top' | 'bottom';
+    mediaAspect?: 'square' | 'portrait' | 'landscape' | 'wide';
   } = $props();
+
+  let aspectClass = $derived(
+    mediaAspect === 'portrait'
+      ? 'aspect-[3/4]'
+      : mediaAspect === 'landscape'
+        ? 'aspect-[4/3]'
+        : mediaAspect === 'wide'
+          ? 'aspect-video'
+          : 'aspect-square'
+  );
 
   let broken = $state(false);
   let resolvedImage = $derived(
@@ -58,7 +70,7 @@
   {href}
   class="zr-card group flex min-w-0 flex-col focus-visible:border-ember-400"
 >
-  <div class="zr-card-media relative aspect-square overflow-hidden border-b border-ink-800/80 bg-ink-950/75">
+  <div class="zr-card-media relative {aspectClass} overflow-hidden border-b border-ink-800/80 bg-ink-950/75">
     {#if showImage}
       <img
         src={resolvedImage ?? ''}

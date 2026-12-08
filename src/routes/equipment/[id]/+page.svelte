@@ -1,8 +1,6 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
   import { display, displayName, formatNumber, rarityLabel } from '#lib/format';
-  import Provenance from '#lib/components/Provenance.svelte';
-  import JsonBlock from '#lib/components/JsonBlock.svelte';
   import Icon from '#lib/components/Icon.svelte';
 
   let { data }: { data: any } = $props();
@@ -78,12 +76,12 @@
     </div>
 
     <div class="mt-4">
-      <JsonBlock value={equip.raw} {locale} label={`Equip #${equip.id} · raw JSON`} />
+
     </div>
   </section>
 
   <aside class="space-y-3">
-    <Provenance entity={equip} {locale} />
+
     <section class="panel-flat p-3">
       <h3 class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-ink-500">Localization</h3>
       <p class="text-[11px] text-ink-400">{t(locale, 'common.sourceKey')}: <span class="font-mono text-ink-300">{equip.name.key ?? '—'}</span></p>
