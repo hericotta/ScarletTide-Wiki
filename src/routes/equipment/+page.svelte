@@ -50,22 +50,17 @@
 </form>
 
 {#if data.items.length}
-  <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
+  <div class="grid grid-cols-3 gap-2 sm:grid-cols-4 md:grid-cols-5 xl:grid-cols-7 2xl:grid-cols-9">
     {#each data.items as equip}
       {@const name = displayName(equip, locale)}
       {@const suitName = equip.suit ? display(equip.suit.name, locale) : null}
       <EntityCard
         href={equip.path}
         title={name.text ?? t(locale, 'equipment.title')}
-        subtitle={`${rarityLabel(equip.rare)} · ${t(locale, 'equipment.position')} ${equip.position ?? '—'}`}
-        summary={suitName?.text ?? t(locale, 'common.noData')}
+        summary={suitName?.text ?? ''}
         imageAlt={name.text ?? ''}
         category="equipment"
-        badge={rarityLabel(equip.rare)}
-        meta={[
-          { label: `${t(locale, 'equipment.maxLevel')} ${equip.maxLevel ?? '—'}`, tone: 'jade' },
-          ...(suitName?.text ? [{ label: suitName.text, tone: 'gold' as const }] : [])
-        ]}
+        compact
       />
     {/each}
   </div>

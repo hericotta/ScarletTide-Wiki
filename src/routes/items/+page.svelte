@@ -1,6 +1,6 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
-  import { display, displayName } from '#lib/format';
+  import { displayName } from '#lib/format';
   import PageHeader from '#lib/components/PageHeader.svelte';
   import Pagination from '#lib/components/Pagination.svelte';
   import EmptyState from '#lib/components/EmptyState.svelte';
@@ -68,34 +68,24 @@
 </form>
 
 {#if data.items.length}
-  <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
+  <div class="grid grid-cols-3 gap-2 sm:grid-cols-4 md:grid-cols-5 xl:grid-cols-7 2xl:grid-cols-9">
     {#each data.items as item}
       {#if sourceTab}
         <EntityCard
           href={item.path}
           title={item.name}
           subtitle={item.itemType ?? t(locale, 'items.tab.source')}
-          summary={item.comment ?? t(locale, 'common.noData')}
           category="item"
-          badge={item.rareLevel ? `${item.rareLevel}★` : ''}
-          meta={[
-            { label: t(locale, 'items.tab.source'), tone: 'gold' },
-            ...(item.hasLocalizedName ? [{ label: t(locale, 'common.name'), tone: 'jade' as const }] : [])
-          ]}
+          compact
         />
       {:else}
         {@const name = displayName(item, locale)}
-        {@const description = display(item.description, locale)}
         <EntityCard
           href={item.path}
           title={name.text ?? t(locale, 'items.title')}
           subtitle={item.type ?? t(locale, 'items.title')}
-          summary={description.text ?? t(locale, 'common.noData')}
           category="item"
-          meta={[
-            { label: item.type ?? t(locale, 'items.title') },
-            { label: `${item.sourceMatches.length} ${t(locale, 'items.sourceMatches')}`, tone: 'jade' }
-          ]}
+          compact
         />
       {/if}
     {/each}

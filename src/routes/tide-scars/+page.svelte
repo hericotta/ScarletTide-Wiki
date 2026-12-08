@@ -1,6 +1,6 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
-  import { display, formatNumber, rarityLabel } from '#lib/format';
+  import { display, rarityLabel } from '#lib/format';
   import PageHeader from '#lib/components/PageHeader.svelte';
   import Pagination from '#lib/components/Pagination.svelte';
   import EmptyState from '#lib/components/EmptyState.svelte';
@@ -57,25 +57,19 @@
 </form>
 
 {#if data.items.length}
-  <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
+  <div class="grid grid-cols-3 gap-2 sm:grid-cols-4 md:grid-cols-5 xl:grid-cols-7 2xl:grid-cols-9">
     {#each data.items as card}
       {@const name = display(card.name, locale)}
-      {@const heroName = display(card.hero?.name, locale)}
       {@const description = display(card.description, locale)}
       <EntityCard
         href={card.path}
         title={name.text ?? t(locale, 'tidemarks.title')}
-        subtitle={card.hero ? heroName.text ?? t(locale, 'characters.title') : t(locale, 'tidemarks.noHero')}
         summary={description.text ?? t(locale, 'common.noData')}
         imageSrc={card.assets?.subStaticSrc ?? card.assets?.subAnimatedSrc ?? null}
         imageAlt={name.text ?? ''}
+        imagePosition="top"
         category="tidemark"
-        badge={rarityLabel(card.rareLevel)}
-        meta={[
-          { label: `${formatNumber(card.counts.levels)} ${t(locale, 'common.levels')}` },
-          { label: `${card.counts.breaks} ${t(locale, 'tidemarks.breaks')}`, tone: 'gold' },
-          { label: `${card.counts.talents} ${t(locale, 'tidemarks.talents')}` }
-        ]}
+        compact
       />
     {/each}
   </div>

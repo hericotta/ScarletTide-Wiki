@@ -14,7 +14,10 @@
     imageAlt = '',
     category = 'item',
     badge = '',
-    meta = []
+    meta = [],
+    compact = false,
+    imageFit = 'cover',
+    imagePosition = 'center'
   }: {
     href: string;
     title: string;
@@ -25,6 +28,9 @@
     category?: EntityCategory;
     badge?: string;
     meta?: MetaItem[];
+    compact?: boolean;
+    imageFit?: 'cover' | 'contain';
+    imagePosition?: 'center' | 'top' | 'bottom';
   } = $props();
 
   let broken = $state(false);
@@ -59,7 +65,11 @@
         alt={imageAlt || title}
         loading="lazy"
         decoding="async"
-        class="h-full w-full object-contain object-center p-2"
+        class="h-full w-full {imageFit === 'contain' ? 'object-contain p-2' : 'object-cover'} {imagePosition === 'top'
+          ? 'object-top'
+          : imagePosition === 'bottom'
+            ? 'object-bottom'
+            : 'object-center'}"
         onerror={() => (broken = true)}
       />
     {:else}
@@ -72,16 +82,16 @@
     {/if}
   </div>
 
-  <div class="flex min-h-0 flex-1 flex-col p-3">
-    <h3 class="zr-card-title truncate text-[13px] font-semibold">{title}</h3>
+  <div class="flex min-h-0 flex-1 flex-col {compact ? 'p-1.5' : 'p-3'}">
+    <h3 class="zr-card-title truncate font-semibold {compact ? 'text-[11px] leading-tight' : 'text-[13px]'}">{title}</h3>
     {#if subtitle}
-      <p class="mt-0.5 truncate text-[10px] text-ink-500">{subtitle}</p>
+      <p class="mt-0.5 truncate text-ink-500 {compact ? 'text-[9px]' : 'text-[10px]'}">{subtitle}</p>
     {/if}
     {#if summary}
-      <p class="mt-1.5 line-clamp-2 text-[11px] leading-4 text-ink-400">{summary}</p>
+      <p class="text-ink-400 {compact ? 'mt-0.5 line-clamp-1 text-[9px] leading-3' : 'mt-1.5 line-clamp-2 text-[11px] leading-4'}">{summary}</p>
     {/if}
     {#if meta.length}
-      <div class="mt-auto flex flex-wrap gap-1 pt-2.5">
+      <div class="mt-auto flex flex-wrap gap-1 {compact ? 'pt-1' : 'pt-2.5'}">
         {#each meta as item}
           <span class="chip {toneClass(item.tone)} px-1.5 py-0 text-[9px]">{item.label}</span>
         {/each}
