@@ -1,8 +1,6 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
   import { display, displayName } from '#lib/format';
-  import Provenance from '#lib/components/Provenance.svelte';
-  import JsonBlock from '#lib/components/JsonBlock.svelte';
   import Icon from '#lib/components/Icon.svelte';
 
   let { data }: { data: any } = $props();
@@ -44,11 +42,11 @@
       </div>
     </div>
     <div class="mt-4">
-      <JsonBlock value={buff.raw} {locale} label={`Buff #${buff.id} · raw JSON`} />
+      
     </div>
   </section>
   <aside class="space-y-3">
-    <Provenance entity={buff} {locale} />
+    
     <section class="panel-flat p-3">
       <h3 class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-ink-500">Icon</h3>
       <p class="break-all font-mono text-[10px] text-ink-300">{buff.icon ?? '—'}</p>

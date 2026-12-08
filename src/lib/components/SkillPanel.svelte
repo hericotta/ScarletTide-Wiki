@@ -2,6 +2,7 @@
   import { t, type Locale } from '#lib/i18n';
   import { display, formatNumber } from '#lib/format';
   import Icon from './Icon.svelte';
+  import EntityPlaceholder from './EntityPlaceholder.svelte';
   import RangeControl from './RangeControl.svelte';
 
   let {
@@ -40,6 +41,9 @@
 
 <div class="rounded-lg border border-ink-700/70 bg-ink-900/40 p-3">
   <div class="flex flex-wrap items-center gap-2">
+    <span class="h-11 w-11 shrink-0 overflow-hidden rounded-md border border-ink-700/80 bg-ink-950/60">
+      <EntityPlaceholder category="skill" compact className="h-full w-full rounded-none border-0" />
+    </span>
     <span class="chip {tone}">{title}</span>
     <a href={skill?.skillPath} class="link min-w-0 truncate text-[12px] font-medium">{name.text ?? t(locale, 'common.noData')}</a>
     {#if name.fallback}<span class="chip chip-missing">ZH</span>{/if}

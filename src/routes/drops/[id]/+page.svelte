@@ -1,8 +1,6 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
   import { display, formatNumber } from '#lib/format';
-  import Provenance from '#lib/components/Provenance.svelte';
-  import JsonBlock from '#lib/components/JsonBlock.svelte';
   import CandidateLinks from '#lib/components/CandidateLinks.svelte';
   import EmptyState from '#lib/components/EmptyState.svelte';
   import Icon from '#lib/components/Icon.svelte';
@@ -106,20 +104,10 @@
         <p class="rounded-lg border border-dashed border-ink-600 bg-ink-900/40 p-3 text-[12px] text-ink-500">{t(locale, 'drops.noStageRefs')}</p>
       {/if}
     </section>
-
-    <section>
-      <h2 class="section-title mb-2">{t(locale, 'common.rawData')}</h2>
-      <JsonBlock value={drop.raw} {locale} label={`Drop #${drop.id} · raw JSON`} />
-      {#each drop.pools as pool}
-        {#if pool.raw}
-          <div class="mt-2"><JsonBlock value={pool.raw} {locale} label={`DropPool #${pool.id} · raw JSON`} /></div>
-        {/if}
-      {/each}
-    </section>
   </section>
 
   <aside class="space-y-3">
-    <Provenance entity={drop} {locale} />
+    
     <section class="panel-flat p-3">
       <h3 class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-ink-500">{t(locale, 'common.notes')}</h3>
       <ul class="space-y-2 text-[11px] leading-5 text-ink-400">

@@ -6,7 +6,8 @@
   import Icon from '#lib/components/Icon.svelte';
   import SplashArt from '#lib/components/SplashArt.svelte';
   import RangeControl from '#lib/components/RangeControl.svelte';
-  import StatChips from '#lib/components/StatChips.svelte';
+  import StatList from '#lib/components/StatList.svelte';
+  import AnchorTabs from '#lib/components/AnchorTabs.svelte';
   import SkillPanel from '#lib/components/SkillPanel.svelte';
   import TalentPanel from '#lib/components/TalentPanel.svelte';
 
@@ -22,6 +23,13 @@
   let maxLevel = $derived(Math.max(1, character.levels.length));
   let level = $state(1);
   let selectedLevel = $derived(character.levels.find((row: any) => row.Level === level) ?? character.levels[0] ?? null);
+  let levelStats = $derived([
+    { label: 'HP', value: formatNumber(selectedLevel?.AttrTypeHp) },
+    { label: 'ATK', value: formatNumber(selectedLevel?.AttrTypeAtt) },
+    { label: 'DEF', value: formatNumber(selectedLevel?.AttrTypeDef) },
+    { label: 'EXP', value: formatNumber(selectedLevel?.RequireExp) },
+    { label: 'Gold', value: formatNumber(selectedLevel?.RequireGold), tone: 'accent' as const }
+  ]);
 
   let resonanceLevel = $state(1);
   let selectedResonance = $derived(
@@ -39,7 +47,19 @@
   ]}
 />
 
-<section class="panel overflow-hidden">
+<AnchorTabs
+  label={t(locale, 'characters.title')}
+  items={[
+    { id: 'overview', label: t(locale, 'characters.overview') },
+    { id: 'skills', label: t(locale, 'characters.skills') },
+    { id: 'talents', label: t(locale, 'characters.talents') },
+    { id: 'levels', label: t(locale, 'characters.levelTable') },
+    { id: 'tidemarks', label: t(locale, 'characters.tidemarkSection') },
+    { id: 'story', label: t(locale, 'characters.storySection') }
+  ]}
+/>
+
+<section id="overview" class="panel overflow-hidden">
   <div class="border-b border-ink-700/60 bg-gradient-to-br from-ember-500/10 via-ink-900 to-ink-900 p-3 sm:p-5">
     <SplashArt
       assets={character.assets}
@@ -72,7 +92,7 @@
 
   <div class="grid gap-4 p-4 lg:grid-cols-[minmax(0,1fr)_320px]">
     <div class="space-y-5">
-      <section>
+      <section id="skills">
         <div class="mb-2 flex items-center justify-between gap-2">
           <h2 class="section-title">{t(locale, 'characters.skills')}</h2>
           <span class="chip">{character.skills.length}</span>
@@ -124,7 +144,7 @@
         {/if}
       </section>
 
-      <section>
+      <section id="talents">
         <div class="mb-2 flex items-center justify-between gap-2">
           <h2 class="section-title">{t(locale, 'characters.talents')}</h2>
           <span class="chip">{character.talents.length}</span>
@@ -153,7 +173,7 @@
         {/if}
       </section>
 
-      <section>
+      <section id="levels">
         <div class="mb-2 flex items-center gap-2">
           <h2 class="section-title">{t(locale, 'characters.levelTable')}</h2>
           {#if character.levels.length}
@@ -185,12 +205,7 @@
         {#if character.levels.length}
           <div class="grid gap-2 sm:grid-cols-[240px_minmax(0,1fr)]">
             <RangeControl id="hero-level" label={t(locale, 'characters.levelPicker')} min={1} max={maxLevel} bind:value={level} />
-            <div class="rounded-lg border border-ink-700/70 bg-ink-900/50 p-2.5">
-              <StatChips value={selectedLevel} columns={3} skip={['RequireExp', 'RequireGold', 'MaxSan', 'Maxhungury', 'Basehungury']} />
-              <p class="mt-1.5 text-[10px] text-ink-500">
-                EXP {formatNumber(selectedLevel?.RequireExp)} · Gold {formatNumber(selectedLevel?.RequireGold)}
-              </p>
-            </div>
+            <StatList items={levelStats} />
           </div>
         {:else}
           <EmptyState icon="activity" title={t(locale, 'characters.noLevels')} />
@@ -225,7 +240,7 @@
         {/if}
       </section>
 
-      <section>
+      <section id="tidemarks">
         <h2 class="section-title mb-2">{t(locale, 'characters.tidemarkSection')}</h2>
         {#if character.subcards.length}
           <div class="grid gap-2 sm:grid-cols-2">
@@ -251,19 +266,25 @@
       </section>
     </div>
 
-    <aside class="space-y-3">
+    <aside id="story" class="space-y-3">
       {#if story.text}
-        <details class="panel-flat p-3" open>
-          <summary class="text-[11px] font-medium text-ink-300">{t(locale, 'characters.storySection')}</summary>
+        <details class="group panel-flat p-3" open>
+          <summary class="flex list-none items-center justify-between gap-2 text-[11px] font-medium uppercase tracking-wider text-ink-300 [&::-webkit-details-marker]:hidden">
+            <span>{t(locale, 'characters.storySection')}</span>
+            <Icon name="chevron-down" size={14} className="shrink-0 transition group-open:rotate-180" />
+          </summary>
           <div class="prose-data mt-2 max-h-[30rem] overflow-auto whitespace-pre-wrap text-[12px] leading-5 text-ink-300">{story.text}</div>
         </details>
       {/if}
 
       {#if baseinfo.text}
-        <section class="panel-flat p-3">
-          <h3 class="mb-1 text-[11px] font-medium uppercase tracking-wider text-ink-400">{t(locale, 'characters.profile')}</h3>
-          <p class="whitespace-pre-wrap text-[11px] leading-5 text-ink-400">{baseinfo.text}</p>
-        </section>
+        <details class="group panel-flat p-3">
+          <summary class="flex list-none items-center justify-between gap-2 text-[11px] font-medium uppercase tracking-wider text-ink-300 [&::-webkit-details-marker]:hidden">
+            <span>{t(locale, 'characters.profile')}</span>
+            <Icon name="chevron-down" size={14} className="shrink-0 transition group-open:rotate-180" />
+          </summary>
+          <p class="mt-2 whitespace-pre-wrap text-[11px] leading-5 text-ink-400">{baseinfo.text}</p>
+        </details>
       {/if}
 
       {#if character.topics.length}
@@ -279,9 +300,12 @@
       {/if}
 
       {#if character.voices.length}
-        <section class="panel-flat p-3">
-          <h3 class="mb-1 text-[11px] font-medium uppercase tracking-wider text-ink-400">{t(locale, 'characters.voicesProfile')} · {character.voices.length}</h3>
-          <p class="mb-2 text-[10px] leading-4 text-ink-600">{t(locale, 'characters.skillVoiceNote')}</p>
+        <details class="group panel-flat p-3">
+          <summary class="flex list-none items-center justify-between gap-2 text-[11px] font-medium uppercase tracking-wider text-ink-300 [&::-webkit-details-marker]:hidden">
+            <span>{t(locale, 'characters.voicesProfile')} · {character.voices.length}</span>
+            <Icon name="chevron-down" size={14} className="shrink-0 transition group-open:rotate-180" />
+          </summary>
+          <p class="mb-2 mt-2 text-[10px] leading-4 text-ink-600">{t(locale, 'characters.skillVoiceNote')}</p>
           <div class="max-h-80 space-y-1 overflow-auto">
             {#each character.voices as voice}
               {@const voiceName = display(voice.name, locale)}
@@ -292,7 +316,7 @@
               </div>
             {/each}
           </div>
-        </section>
+        </details>
       {/if}
     </aside>
   </div>
