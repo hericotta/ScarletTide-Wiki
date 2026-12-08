@@ -217,7 +217,7 @@
   }
 
   .table-wrap {
-    @apply overflow-x-auto overscroll-x-contain rounded-lg border border-ink-700/70;
+    @apply w-full max-w-full overflow-x-auto overscroll-x-contain rounded-lg border border-ink-700/70;
   }
 
   .data-table {

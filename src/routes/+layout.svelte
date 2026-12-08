@@ -72,7 +72,7 @@
 
   <div class="flex min-w-0 flex-col">
     <Topbar locale={data.locale} {mobileOpen} onmenu={() => (mobileOpen = true)} />
-    <main id="main-content" tabindex="-1" class="mx-auto w-full max-w-[1600px] flex-1 px-4 py-5 outline-none sm:px-6 lg:px-8">
+    <main id="main-content" tabindex="-1" class="mx-auto w-full min-w-0 max-w-[1600px] flex-1 px-4 py-5 outline-none sm:px-6 lg:px-8">
       {@render children()}
     </main>
     <footer class="mt-8 border-t border-ink-800/80 px-4 py-6 text-[11px] text-ink-500 sm:px-6 lg:px-8">

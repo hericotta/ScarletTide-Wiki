@@ -32,5 +32,11 @@ export const handle: Handle = async ({ event, resolve }) => {
   );
   response.headers.set('strict-transport-security', 'max-age=31536000');
 
+  const contentType = response.headers.get('content-type') ?? '';
+  if (contentType.includes('text/html') && !response.headers.has('cache-control')) {
+    response.headers.set('cache-control', 'private, no-cache, must-revalidate');
+    response.headers.set('vary', 'cookie');
+  }
+
   return response;
 };
