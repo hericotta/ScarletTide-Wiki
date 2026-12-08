@@ -1,0 +1,23 @@
+{
+  "name": "sisyphus-deck-qa",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Evidence-based Playwright QA harness for the Scarlet Tide / Sisyphus-Deck SvelteKit app",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node scripts/patch-playwright-termux.mjs",
+    "qa": "node run-qa.mjs",
+    "qa:all": "node run-qa.mjs --suite=all",
+    "qa:all:local": "node run-qa.mjs --suite=all --no-production",
+    "qa:discovery": "node run-qa.mjs --suite=discovery",
+    "qa:functional": "node run-qa.mjs --suite=functional",
+    "qa:api": "node run-qa.mjs --suite=api",
+    "qa:production": "node run-qa.mjs --suite=production --target=production",
+    "qa:regression": "node run-qa.mjs --suite=regression",
+    "qa:export-cases": "node scripts/export-test-cases.mjs",
+    "qa:smoke-browser": "node scripts/browser-smoke.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.65.2"
+  }
+}

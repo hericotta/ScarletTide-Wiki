@@ -3,6 +3,7 @@
   import { display, formatNumber } from '#lib/format';
   import EmptyState from '#lib/components/EmptyState.svelte';
   import Icon from '#lib/components/Icon.svelte';
+  import JsonBlock from '#lib/components/JsonBlock.svelte';
 
   let { data }: { data: any } = $props();
   let locale: Locale = $derived(data.locale);
@@ -158,5 +159,8 @@
         {#each stage.notes as note}<p class="text-[11px] leading-5 text-ink-400">{note}</p>{/each}
       </section>
     {/if}
+    <section class="panel-flat p-3">
+      <JsonBlock value={stage.raw} {locale} />
+    </section>
   </aside>
 </div>

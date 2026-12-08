@@ -3,6 +3,7 @@
   import { display, storyKindLabel, translationSourceLabel } from '#lib/format';
   import Breadcrumbs from '#lib/components/Breadcrumbs.svelte';
   import Icon from '#lib/components/Icon.svelte';
+  import JsonBlock from '#lib/components/JsonBlock.svelte';
 
   let { data }: { data: any } = $props();
   let locale: Locale = $derived(data.locale);
@@ -106,6 +107,9 @@
     <section class="panel-flat p-3">
       <h3 class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-ink-500">{t(locale, 'story.sourceComment')}</h3>
       <p class="whitespace-pre-wrap text-[11px] leading-5 text-ink-400">{entry.comment ?? '—'}</p>
+    </section>
+    <section class="panel-flat p-3">
+      <JsonBlock value={entry.raw} {locale} />
     </section>
     <section class="panel-flat p-3">
       <h3 class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-ink-500">{t(locale, 'common.notes')}</h3>

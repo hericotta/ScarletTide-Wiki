@@ -133,7 +133,7 @@ test('every splash animation preserves frames, timing and infinite looping', () 
 
 test('splash assets map to the expected characters without duplicate identities', () => {
   const characters = readJson('characters.json');
-  const tideScars = readJson('tide-scars.json');
+  const tidemarks = readJson('tidemarks.json');
   const ids = [];
   for (const character of characters) {
     for (const key of ['animatedSrc', 'staticSrc', 'subAnimatedSrc', 'subStaticSrc']) {
@@ -143,7 +143,7 @@ test('splash assets map to the expected characters without duplicate identities'
       ids.push(src);
     }
   }
-  for (const card of tideScars) {
+  for (const card of tidemarks) {
     for (const key of ['subAnimatedSrc', 'subStaticSrc']) {
       const src = card.assets?.[key];
       if (!src) continue;
