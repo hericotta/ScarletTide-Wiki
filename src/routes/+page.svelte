@@ -3,6 +3,7 @@
   import { display, displayName, formatNumber, typeLabel, typeTone } from '#lib/format';
   import StatCard from '#lib/components/StatCard.svelte';
   import EntityCard from '#lib/components/EntityCard.svelte';
+  import EntityGrid from '#lib/components/EntityGrid.svelte';
   import Icon from '#lib/components/Icon.svelte';
 
   let { data }: { data: any } = $props();
@@ -10,7 +11,7 @@
   let meta = $derived(data.meta);
   let modules = $derived(meta.modules.filter((module: any) => module.key !== 'search'));
   let vi = $derived(meta.localization.vi);
-  let coverage = $derived(((vi.usableKeys / vi.matchedKeys) * 100).toFixed(1));
+  let coverage = $derived(((vi.usableKeys / Math.max(vi.usableKeys + vi.missingKeys, 1)) * 100).toFixed(1));
   let moduleIcons: Record<string, string> = {
     characters: 'users',
     'tidemarks': 'layers',
@@ -51,7 +52,7 @@
       <StatCard label={t(locale, 'home.records')} value={formatNumber(meta.counts.tableRecords)} hint={tf(locale, 'home.tablesHint', { count: meta.counts.tables })} icon="database" />
       <StatCard label={t(locale, 'home.tables')} value={meta.counts.tables} hint={t(locale, 'home.jsonArrays')} icon="table" tone="gold" />
       <StatCard label={t(locale, 'home.languages')} value="3" hint="VI · ZH · EN" icon="translate" tone="jade" />
-      <StatCard label={t(locale, 'home.viCoverage')} value={`${coverage}%`} hint={`${formatNumber(vi.usableKeys)} / ${formatNumber(vi.matchedKeys)} ${t(locale, 'home.keys')}`} icon="translate" />
+      <StatCard label={t(locale, 'home.viCoverage')} value={`${coverage}%`} hint={`${formatNumber(vi.usableKeys)} / ${formatNumber(vi.usableKeys + vi.missingKeys)} ${t(locale, 'home.keys')}`} icon="translate" />
       <div class="col-span-2 sm:col-span-1 [&>div]:h-full">
         <StatCard label={t(locale, 'home.verifiedMedia')} value="0" hint={t(locale, 'home.slotsRegistered')} icon="image" tone="ember" />
       </div>
@@ -89,7 +90,7 @@
         <h2 class="section-title">{t(locale, 'home.featuredCharacters')}</h2>
         <a href="/characters" class="text-[11px] text-gold-400 hover:text-gold-300">{t(locale, 'common.viewAll')} →</a>
       </div>
-      <div class="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+      <EntityGrid columns="sm:grid-cols-2 2xl:grid-cols-3">
         {#each data.characters as character}
           {@const name = displayName(character, locale)}
           <EntityCard
@@ -108,7 +109,7 @@
             ]}
           />
         {/each}
-      </div>
+      </EntityGrid>
     </section>
 
     <section>

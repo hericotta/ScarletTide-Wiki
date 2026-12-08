@@ -360,6 +360,7 @@ function main() {
   const xliffFile = path.join(SOURCE_DIR, 'Thủy Triều Đỏ_ ZeroERA_vi.xliff');
   const secondaryViFile = path.join(SECONDARY_DIR, 'game_items_vi.json');
   const secondaryEnFile = path.join(SECONDARY_DIR, 'game_items.json');
+  const legacyViFile = path.join(SECONDARY_DIR, 'legacy-dist-v30', 'StringVi_Master.json');
 
   const zhObject = readJson(zhFile);
   const zhMap = new Map(Object.entries(zhObject));
@@ -385,6 +386,12 @@ function main() {
     ['description', 'description_en']
   ]);
   const crowdinViText = collectCrowdinByText(crowdinVi, zhMap);
+  const legacyViRows = readJson(legacyViFile);
+  const legacyVi = new Map(Object.entries(legacyViRows));
+  const legacyViText = collectCrowdinByText(legacyVi, zhMap);
+  for (const [source, target] of legacyViText.byText) {
+    if (source === collapse(target)) legacyViText.byText.delete(source);
+  }
 
   const viMap = new Map();
   viSourceByKey = new Map();
@@ -404,6 +411,18 @@ function main() {
     if (reusedCrowdin) {
       viMap.set(key, reusedCrowdin);
       viSourceByKey.set(key, 'reuse-crowdin');
+      continue;
+    }
+    const legacy = legacyVi.get(key);
+    if (legacy !== undefined && String(legacy).trim() && collapse(legacy) !== collapse(zh)) {
+      viMap.set(key, legacy);
+      viSourceByKey.set(key, 'legacy-dist-v30');
+      continue;
+    }
+    const reusedLegacy = pickTextTranslation(zh, legacyViText.byText);
+    if (reusedLegacy) {
+      viMap.set(key, reusedLegacy);
+      viSourceByKey.set(key, 'reuse-legacy');
     }
   }
   for (const [key, value] of viMap) viMap.set(key, correctVi(value));
@@ -1779,7 +1798,7 @@ function main() {
         ...xliff.stats,
         usableKeys: viMap.size,
         translatedKeys: viMap.size,
-        missingKeys: Math.max(0, xliff.stats.matchedKeys - viMap.size),
+        missingKeys: Math.max(0, zhMap.size - viMap.size),
         unmatchedKeys: Math.max(0, zhMap.size - xliff.stats.matchedKeys),
         crowdinUsableKeys: crowdinVi.size,
         secondaryTextKeys: secondaryViText.byText.size,
@@ -1803,7 +1822,7 @@ function main() {
     },
     emptyTables,
     warnings: [
-      `${viMap.size} of ${xliff.stats.matchedKeys} matched TextMap keys have a Vietnamese value (Crowdin: ${viSourceCounts.crowdin ?? 0}, secondary: ${viSourceCounts.secondary ?? 0}, reused exact text: ${(viSourceCounts['reuse-crowdin'] ?? 0) + (viSourceCounts['reuse-secondary'] ?? 0)}). Missing VI text falls back to Chinese and is marked.`,
+      `${viMap.size} of ${zhMap.size} TextMap keys have a Vietnamese value (Crowdin: ${viSourceCounts.crowdin ?? 0}, secondary: ${viSourceCounts.secondary ?? 0}, reused exact text: ${(viSourceCounts['reuse-crowdin'] ?? 0) + (viSourceCounts['reuse-secondary'] ?? 0) + (viSourceCounts['reuse-legacy'] ?? 0)}, legacy VI TextMap: ${viSourceCounts['legacy-dist-v30'] ?? 0}). Missing VI text falls back to Chinese and is marked.`,
       `${xliff.stats.contextKeys} XLIFF context keys not present in TextMap were quarantined.`,
       `${xliff.stats.conflicts} conflicting TextMap keys were excluded from VI import.`,
       `${zhMap.size - new Set([...zhMap.keys()].map((key) => key.trim())).size} TextMap keys collide after whitespace trimming.`,
@@ -1846,6 +1865,8 @@ function main() {
     stats: meta.localization,
     vi: Object.fromEntries(viMap),
     viSources: Object.fromEntries(viSourceByKey),
+    en: Object.fromEntries(enMap),
+    enSources: Object.fromEntries(enSourceByKey),
     corrections: {
       total: [...viCorrectionCounts.values()].reduce((sum, count) => sum + count, 0),
       byPair: Object.fromEntries(viCorrectionCounts),
@@ -1865,7 +1886,7 @@ function main() {
   console.log(`Characters: ${characters.length} | skills: ${skills.length} | equipment: ${equipment.length}`);
   console.log(`Item DB: ${items.length} | source items: ${sourceItems.length} | enemies: ${enemies.length}`);
   console.log(`Drops: ${drops.length} | recipes: ${recipes.length} | stages: ${stages.length} | story: ${storyEntries.length} | search: ${searchDocs.length}`);
-  console.log(`VI usable keys: ${viMap.size}/${xliff.stats.matchedKeys} (Crowdin: ${viSourceCounts.crowdin ?? 0}; secondary: ${viSourceCounts.secondary ?? 0}; reused: ${viSourceCounts['reuse-crowdin'] ?? 0})`);
+  console.log(`VI usable keys: ${viMap.size}/${zhMap.size} (Crowdin: ${viSourceCounts.crowdin ?? 0}; secondary: ${viSourceCounts.secondary ?? 0}; reused: ${(viSourceCounts['reuse-crowdin'] ?? 0) + (viSourceCounts['reuse-legacy'] ?? 0)}; legacy: ${viSourceCounts['legacy-dist-v30'] ?? 0})`);
   console.log(`Wrote ${Object.keys(sizes).length} files to data/normalized (${(Object.values(sizes).reduce((a, b) => a + b, 0) / 1024 / 1024).toFixed(2)} MB).`);
 }
 

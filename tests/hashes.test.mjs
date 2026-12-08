@@ -34,7 +34,7 @@ test('immutable primary inputs match recorded hashes', () => {
 
 test('secondary translation inputs match recorded hashes', () => {
   const sums = readSums('data/secondary');
-  assert.equal(sums.length, 2);
+  assert.ok(sums.length >= 2, 'expected the published secondary translation inputs');
   for (const entry of sums) {
     const file = path.join(ROOT, 'data', 'secondary', entry.relative);
     assert.ok(fs.existsSync(file), `missing ${entry.relative}`);

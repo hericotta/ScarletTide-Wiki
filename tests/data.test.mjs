@@ -50,7 +50,10 @@ test('module counts match metadata', () => {
 });
 
 test('splash assets are mapped by naming convention with placeholder fallback data', () => {
-  assert.equal(meta.counts.splashFiles, 30);
+  assert.equal(meta.counts.splashFiles, 35);
+  const axe = characters.find((row) => row.id === 5006);
+  assert.equal(axe.assets.animatedSrc, '/assets/splash/AXE_idle.webp');
+  assert.equal(axe.assets.subAnimatedSrc, '/assets/splash/AXESub1_idle.webp');
   const serval = characters.find((row) => row.id === 4001);
   assert.equal(serval.assets.animatedSrc, '/assets/splash/Serval_idle.webp');
   assert.equal(serval.assets.staticSrc, '/assets/splash/Serval_FullArt-T.png');

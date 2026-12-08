@@ -2,6 +2,7 @@
   import { page } from '$app/state';
   import { t, type Locale } from '#lib/i18n';
   import { formatNumber } from '#lib/format';
+  import { exploreNav as explore, referenceNav as reference, isActiveRoute } from '#lib/navigation';
   import Icon from './Icon.svelte';
 
   let {
@@ -22,29 +23,7 @@
     onclose?: () => void;
   } = $props();
 
-  const explore = [
-    { key: 'nav.home', href: '/', icon: 'home' },
-    { key: 'nav.characters', href: '/characters', icon: 'users' },
-    { key: 'nav.tidemarks', href: '/tide-scars', icon: 'layers' },
-    { key: 'nav.equipment', href: '/equipment', icon: 'sword' },
-    { key: 'nav.items', href: '/items', icon: 'package' },
-    { key: 'nav.enemies', href: '/enemies', icon: 'skull' },
-    { key: 'nav.buffs', href: '/buffs', icon: 'shield' },
-    { key: 'nav.drops', href: '/drops', icon: 'gift' },
-    { key: 'nav.recipes', href: '/recipes', icon: 'flask' },
-    { key: 'nav.story', href: '/story', icon: 'book' }
-  ] as const;
-
-  const reference = [
-    { key: 'nav.search', href: '/search', icon: 'search' },
-    { key: 'nav.database', href: '/database', icon: 'database' },
-    { key: 'nav.admin', href: '/admin', icon: 'activity' }
-  ] as const;
-
-  function active(href: string): boolean {
-    if (href === '/') return page.url.pathname === '/';
-    return page.url.pathname === href || page.url.pathname.startsWith(`${href}/`);
-  }
+  const active = (href: string) => isActiveRoute(page.url.pathname, href);
 </script>
 
 {#if mobileOpen}
