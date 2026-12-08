@@ -224,12 +224,12 @@
     </div>
 
     <div class="mt-5">
-      
+
     </div>
   </section>
 
   <aside class="space-y-3">
-    
+
     {#if enemy.icon}
       <section class="panel-flat p-3">
         <h3 class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-ink-500">Icon reference</h3>

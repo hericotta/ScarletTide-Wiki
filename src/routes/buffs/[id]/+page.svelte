@@ -42,11 +42,11 @@
       </div>
     </div>
     <div class="mt-4">
-      
+
     </div>
   </section>
   <aside class="space-y-3">
-    
+
     <section class="panel-flat p-3">
       <h3 class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-ink-500">Icon</h3>
       <p class="break-all font-mono text-[10px] text-ink-300">{buff.icon ?? '—'}</p>

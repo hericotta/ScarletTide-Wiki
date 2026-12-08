@@ -54,12 +54,12 @@
     </div>
 
     <div class="mt-5">
-      
+
     </div>
   </section>
 
   <aside class="space-y-3">
-    
+
     <section class="panel-flat p-3 text-[11px] text-ink-400">
       <h3 class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-ink-500">{t(locale, 'skills.icon')}</h3>
       <p class="font-mono text-[11px] text-ink-300">{skill.icon ?? '—'}</p>

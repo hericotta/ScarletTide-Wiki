@@ -76,12 +76,12 @@
     </div>
 
     <div class="mt-4">
-      
+
     </div>
   </section>
 
   <aside class="space-y-3">
-    
+
     <section class="panel-flat p-3">
       <h3 class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-ink-500">Localization</h3>
       <p class="text-[11px] text-ink-400">{t(locale, 'common.sourceKey')}: <span class="font-mono text-ink-300">{equip.name.key ?? '—'}</span></p>

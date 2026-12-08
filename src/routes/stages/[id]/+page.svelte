@@ -133,7 +133,7 @@
   </section>
 
   <aside class="space-y-3">
-    
+
     <section class="panel-flat p-3">
       <h3 class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-ink-500">{t(locale, 'stage.chapter')}</h3>
       <p class="text-[12px] text-ink-200">{stage.chapter ? `#${stage.chapter.id} · ${stage.chapter.label ?? '—'}` : '—'}</p>
