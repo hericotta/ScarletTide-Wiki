@@ -9,30 +9,31 @@
   --font-cjk-jp: 'Noto Sans JP', var(--font-sans);
 
   --color-ink-950: #0d0f14;
-  --color-ink-900: #12151b;
-  --color-ink-850: #171a21;
-  --color-ink-800: #1d212a;
-  --color-ink-700: #292e39;
-  --color-ink-600: #3a404d;
-  --color-ink-500: #565d6b;
-  --color-ink-400: #7f8795;
-  --color-ink-300: #a8afbb;
-  --color-ink-200: #d0d4db;
-  --color-ink-100: #f3f4f6;
+  --color-ink-900: #1b1b1d;
+  --color-ink-850: #202126;
+  --color-ink-800: #26262a;
+  --color-ink-700: #34343a;
+  --color-ink-600: #4a4a50;
+  --color-ink-500: #6c6965;
+  --color-ink-400: #8c8985;
+  --color-ink-300: #a9a6a2;
+  --color-ink-200: #d4d4d4;
+  --color-ink-100: #f6ece3;
 
   --color-ember-500: #c41d3b;
   --color-ember-400: #e2334f;
-  --color-ember-300: #ff5a74;
-  --color-ember-600: #9c1730;
+  --color-ember-300: #f05a73;
+  --color-ember-600: #8f142b;
 
-  --color-gold-500: #d8c3a5;
-  --color-gold-400: #e8d7bd;
-  --color-gold-300: #f4e8d6;
+  /* Wiki-derived neutrals and semantic accents, aligned to the official palette. */
+  --color-gold-500: #d4d4d4;
+  --color-gold-400: #f6ece3;
+  --color-gold-300: #ffffff;
 
-  --color-jade-500: #4f9f8a;
-  --color-jade-400: #6fbfa8;
-  --color-sky-500: #5b8fb9;
-  --color-violet-500: #9b8ac4;
+  --color-jade-500: #6f8f83;
+  --color-jade-400: #8fb3a5;
+  --color-sky-500: #6f8496;
+  --color-violet-500: #8b819a;
 
   /* Source-confirmed official ZeroERA palette. */
   --color-zr-bg-dark: #0d0f14;
@@ -71,7 +72,7 @@
     background:
       radial-gradient(1200px 700px at 85% -10%, rgb(196 29 59 / 0.18), transparent 62%),
       radial-gradient(900px 520px at -10% 18%, rgb(226 51 79 / 0.08), transparent 60%),
-      linear-gradient(180deg, var(--color-ink-950) 0%, #0a0c10 72%, #08090c 100%);
+      linear-gradient(180deg, var(--color-ink-950) 0%, #151517 72%, var(--color-ink-900) 100%);
     background-attachment: fixed;
     color: var(--color-ink-100);
   }

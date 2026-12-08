@@ -75,24 +75,19 @@
 <ActiveFilterChips filters={activeFilters} clearHref="/characters" clearLabel={t(locale, 'common.reset')} />
 
 {#if data.items.length}
-  <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
+  <div class="grid grid-cols-3 gap-2 sm:grid-cols-4 md:grid-cols-5 xl:grid-cols-7 2xl:grid-cols-9">
     {#each data.items as character}
       {@const name = displayName(character, locale)}
       {@const description = display(character.description, locale)}
       <EntityCard
         href={character.path}
         title={name.text ?? t(locale, 'characters.title')}
-        subtitle={`${character.rareLevel ?? '—'}★ · ${t(locale, 'characters.skills')} ${character.counts.skills}`}
         summary={description.text ?? t(locale, 'common.noData')}
         imageSrc={character.assets?.staticSrc ?? character.assets?.animatedSrc ?? null}
         imageAlt={name.text ?? ''}
+        imagePosition="top"
         category="character"
-        badge={`${character.rareLevel ?? '—'}★`}
-        meta={[
-          { label: `${character.counts.skills} ${t(locale, 'characters.skills')}` },
-          { label: `${character.counts.subcards} ${t(locale, 'characters.subcards')}`, tone: 'gold' },
-          { label: `${character.counts.levels} ${t(locale, 'characters.levels')}` }
-        ]}
+        compact
       />
     {/each}
   </div>
