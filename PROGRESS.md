@@ -177,7 +177,7 @@ Completed:
 - kept semantic jade/gold accents for verified/warning status but retuned them to the new palette
 - re-ran data validation, type checks, unit tests, production build, HTTP smoke test, and auth smoke test
 
-## Phase 8 — Splash art integration ✅
+## Phase 8 — Splash art integration ✅ (asset handling superseded by Phase 9)
 
 Completed:
 
@@ -186,6 +186,44 @@ Completed:
 - embedded an asset manifest into normalized character/Tidemark records during `npm run data:build` (hero base from `DataName`, Tidemark assets keyed by linked hero)
 - added `SplashArt` component: animated WebP → still PNG → placeholder panel, with a mode badge and broken-image fallback
 - added splash art to character and Tidemark detail headers plus Tidemark thumbnails on character pages
+
+## Phase 9 — Asset audit, animation loop repair, deployment-safe derivatives ✅
+
+Supersedes the Phase 8 asset handling, which had left truncated animations and
+zero-filled PNG tails.
+
+Completed:
+
+- located the authoritative source at `/storage/emulated/0/ MyDocuments/Zeroera Asset` and audited all 42 files (24 PNG, 18 animated WebP)
+- confirmed every source animation declares loop count 0 (infinite), preserves alpha, and preserves frame timing; the playback failures were malformed/truncated files, not loop metadata
+- restored the original bytes for the damaged WebP/PNG files; no source file was modified
+- repaired 19 invalid files: 13 animations (7 truncated, 6 undecodable) and 6 PNGs with zero-filled `IEND` tails; 11 additional recompressed PNGs were restored to source bytes
+- added `scripts/optimize-splash-assets.mjs`: reproducible 480 px derivatives that preserve frame count, duration, alpha, and loop metadata, verified against the source before installation
+- reduced the 14 derivative animations from 207.9 MB to 61.1 MB; largest delivered file is 9.5 MB (`OdaySub1_idle.webp`, from 45.7 MB), below Netlify's 10 MB guidance and Cloudflare's 25 MiB limit
+- removed six `.gitignore` exclusions that would have omitted animations from Git-based production builds
+- added `scripts/validate-assets.mjs` with JSON report and centralized manifest generation, including source comparison, entity mapping, duplicate detection, and broken-reference checks
+- added `tests/assets.test.mjs` covering PNG completeness, WebP frame counts, infinite loops, alpha, deployment size, entity paths, and source/derivative parity
+- added `SplashArt` eager loading / `fetchpriority="high"`, `decoding="async"`, reduced-motion still fallback, broken-animation fallback, and placeholder state
+- extended the production smoke test with animation bytes/MIME/frame/loop checks and page-reference checks
+- mapped 35 splash assets to 10 playable characters; documented 12 characters without supplied art and five reserve characters that have no playable `Hero` row
+- inspected 12 representative frames from the 61-minute external reference video; it is not integrated because no video element or deployment-ready clip exists, and a full-pass ffmpeg decode logged H.264 stream errors
+
+Results:
+
+- 42 source files, 35 used splash assets, 36 delivered static assets including the favicon
+- 16/16 animations verified, 16/16 decoded frame-by-frame with ffmpeg, 19/19 still PNGs verified
+- source comparison: 21 identical, 14 derived, 0 different, 7 not in project (5 reserve renders + 2 Severin duplicates)
+- asset validator: 0 errors, 0 warnings, 0 missing references
+- production smoke test: 39 checks passed
+- adapter-node and Netlify production builds passed; no build file exceeds 25 MB
+- reference video: 12 representative frames inspected from 00:05 to 01:00; not integrated, and full-pass decode logged H.264 errors
+
+Documentation:
+
+- `docs/ASSET_AUDIT_AND_REPAIR.md`
+- `docs/asset-manifest.json`
+- `docs/asset-validation-report.json`
+- `docs/asset-derivatives.json`
 
 ## Rust migration Phase 1 — Toolchain, contracts, source verification ✅
 
@@ -224,6 +262,7 @@ Documentation: `docs/RUST_PHASE_1.md` and `contracts/README.md`.
 ## Rust migration Phase 2 — Contract validation, inventory, artifact parity ✅
 
 Scope approved separately from the application phases and from deployment.
+Phase 2 remains uncommitted in the working tree.
 
 Completed:
 
@@ -657,27 +696,33 @@ Commands run from the project root:
 ```text
 npm run data:build
   passed — 156 tables / 14,286 records
-  16 normalized files / 13.48 MB
+  16 normalized files / 15.90 MB
 
 npm run data:validate
   passed
-  5 primary + 2 secondary source files verified
+  5 primary + 3 secondary source files verified
   2 warnings:
-    - 1,154 story records have no VI text in supplied sources
+    - 528 story records have no VI text in supplied sources
     - 9 Stage.MonsterPreview references are unresolved
 
 npm run check
   0 errors, 0 warnings
 
 npm test
-  30 passed, 0 failed
+  34 passed, 0 failed, 1 skipped by default (optional source-folder parity test)
+  35/35 passed with ZEROERA_ASSET_DIR set
+
+npm run assets:validate -- --source "/storage/emulated/0/ MyDocuments/Zeroera Asset"
+  passed — 36 assets, 16 animations, 0 errors, 0 warnings
+  source: 21 identical, 14 derived, 0 different, 7 not in project
 
 npm run build
   passed — adapter-node production build
 
 npm run test:e2e
-  33 checks passed — 29 routes, 1 unknown-route 404, raw API ETag/304,
-  JSON dry-run, ZIP dry-run
+  39 checks passed — routes, unknown-route 404, raw API ETag/304,
+  JSON/ZIP dry-run, served animation bytes/loop/MIME, PNG completeness,
+  favicon MIME, character/Tidemark animation references
 
 npm run test:auth
   9 checks passed — login redirect, login page, wrong password, session cookie,
@@ -704,13 +749,29 @@ admin dry-run smoke test
   ZIP traversal entry flagged; duplicate IDs reported; no writes
 ```
 
+## Deployment status (2026-12-07)
+
+Not committed or deployed from this working tree.
+
+- `static/assets/splash`: 35 files on disk, 24 tracked, 11 untracked, 0 ignored.
+- The 11 untracked files must be committed before a Git-based deployment. See
+  `docs/ASSET_AUDIT_AND_REPAIR.md` §13 for the exact paths and checklist.
+- Stable splash paths use ETag revalidation; no long-lived immutable
+  `Cache-Control` is set. Do not add an immutable CDN rule for `/assets/splash/*`
+  unless the filenames become content-hashed.
+- Manual desktop/mobile browser QA for continuous looping, reduced-motion
+  fallback, navigation/refresh, and console errors remains outstanding.
+- The external reference video is not a deployment asset. It is a 61-minute
+  640×298 H.264/AAC file with decode errors in some segments.
+
 ## Current limitations / next work
 
 Blocked by source data:
 
 - no complete canonical Vietnamese master
 - no official English localization
-- no verified media/entity/slot/hash mapping
+- verified splash mapping for 10 playable characters; no supplied skill/equipment/item/enemy/UI/story art to map
+- five reserve-character renders have no playable `Hero` row and remain outside the website
 - 5 empty source tables
 - 9 unresolved `Stage.MonsterPreview` references
 - no formal JSON Schemas for all 156 tables
@@ -730,7 +791,7 @@ Recommended next phase:
 
 1. Add a persistent import staging store (and decide whether admin sessions should move to it).
 2. Add table-specific JSON Schemas for the most important source tables.
-3. Add screenshot/media mapping only after an authoritative manifest exists.
+3. Extend the verified splash manifest to skill/equipment/item/enemy/UI/story art when those source assets are supplied.
 4. Expand Vietnamese coverage only from human-reviewed sources, never by silent machine translation.
 5. Add browser-level end-to-end tests for locale switching, filters, pagination, and search.
 6. Complete manual browser QA (animation playback, reduced motion, navigation/refresh, console errors, mobile performance) and, after deployment approval, verify production headers, MIME types, ETag behavior, and splash caching.

@@ -16,6 +16,8 @@ export function translationSourceLabel(locale: Locale, source: string | null | u
     secondary: { vi: 'Nguồn thứ cấp', en: 'Secondary source', zh: '次要来源' },
     'reuse-crowdin': { vi: 'Dùng lại bản dịch Crowdin khớp chính xác', en: 'Reused exact Crowdin translation', zh: '复用完全一致的 Crowdin 译文' },
     'reuse-secondary': { vi: 'Dùng lại bản dịch thứ cấp khớp chính xác', en: 'Reused exact secondary translation', zh: '复用完全一致的次要译文' },
+    'legacy-dist-v30': { vi: 'TextMap VI cũ (DIST v30)', en: 'Legacy VI TextMap (DIST v30)', zh: '旧版 VI TextMap（DIST v30）' },
+    'reuse-legacy': { vi: 'Dùng lại bản dịch cũ khớp chính xác', en: 'Reused exact legacy translation', zh: '复用完全一致的旧版译文' },
     'hero-name': { vi: 'Tên EN từ Hero.NameEng', en: 'Hero.NameEng source', zh: 'Hero.NameEng 来源' }
   };
   return labels[source]?.[locale] ?? source;

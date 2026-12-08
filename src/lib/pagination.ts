@@ -32,8 +32,11 @@ export function pageHref(url: URL, page: number): string {
   return `${next.pathname}?${next.searchParams.toString()}`;
 }
 
-export function buildQuery(url: URL, updates: Record<string, string | number | null | undefined>): string {
-  const params = new URLSearchParams(url.searchParams);
+export function buildQuery(
+  url: { searchParams: { toString(): string } },
+  updates: Record<string, string | number | null | undefined>
+): string {
+  const params = new URLSearchParams(url.searchParams.toString());
   for (const [key, value] of Object.entries(updates)) {
     if (value === null || value === undefined || value === '') params.delete(key);
     else params.set(key, String(value));

@@ -283,7 +283,7 @@ const vi = {
   'story.heroes': 'Nhân vật liên quan',
   'story.sourceComment': 'Ghi chú nguồn',
   'story.localeNote': 'Bản dịch được hiển thị khi có nguồn; nếu thiếu, văn bản gốc tiếng Trung được giữ nguyên và đánh dấu ZH.',
-  'story.translationPriority': 'Thứ tự nguồn: Crowdin → nguồn thứ cấp → dùng lại bản dịch khớp chính xác → giữ nguyên ZH khi thiếu ngữ cảnh.',
+  'story.translationPriority': 'Thứ tự nguồn: Crowdin → nguồn thứ cấp → dùng lại bản dịch khớp chính xác → TextMap VI cũ (DIST v30) → giữ nguyên ZH khi thiếu ngữ cảnh.',
   'database.title': 'Dữ liệu gốc',
   'database.desc': 'Trình duyệt 156 bảng JSON bất biến. Dữ liệu hiển thị nguyên bản, không chuẩn hóa.',
   'database.search': 'Tìm bảng theo tên',
@@ -382,7 +382,7 @@ const vi = {
   'admin.secondaryKeys': 'Key từ nguồn thứ cấp',
   'admin.reuseKeys': 'Key dùng lại bản dịch',
   'admin.itemDirect': 'Bản dịch item trực tiếp',
-  'admin.translationPriorityText': 'Ưu tiên bản dịch: Crowdin → nguồn thứ cấp (game_items_vi / game_items) → dùng lại bản dịch khớp chính xác cùng văn bản nguồn → giữ nguyên ZH nếu thiếu ngữ cảnh. Không có bản dịch máy tự sinh.',
+  'admin.translationPriorityText': 'Ưu tiên bản dịch: Crowdin → nguồn thứ cấp (game_items_vi / game_items) → dùng lại bản dịch khớp chính xác cùng văn bản nguồn → TextMap VI cũ (DIST v30) → giữ nguyên ZH nếu thiếu ngữ cảnh. Không có bản dịch máy tự sinh.',
   'admin.jsonDryRun': 'Kiểm tra JSON dry-run',
   'admin.pasteJson': 'Dán JSON để phân tích',
   'admin.uploadJson': 'Hoặc tải tệp JSON',
@@ -552,6 +552,8 @@ const vi = {
   'error.notFoundDesc': 'ID này không tồn tại trong dữ liệu đã chuẩn hóa.',
   'error.back': 'Về trang chủ'
 };
+
+export type TranslationKey = keyof typeof vi;
 
 const en: typeof vi = {
   'site.title': 'Scarlet Tide',
@@ -830,7 +832,7 @@ const en: typeof vi = {
   'story.heroes': 'Related characters',
   'story.sourceComment': 'Source comment',
   'story.localeNote': 'Translations are shown when a source exists; otherwise the original Chinese text is kept and marked ZH.',
-  'story.translationPriority': 'Source order: Crowdin → secondary sources → exact existing-translation reuse → original ZH when context is insufficient.',
+  'story.translationPriority': 'Source order: Crowdin → secondary sources → exact existing-translation reuse → legacy VI TextMap (DIST v30) → original ZH when context is insufficient.',
   'database.title': 'Raw data',
   'database.desc': 'Browse 156 immutable JSON tables. Rows are shown verbatim, not normalized.',
   'database.search': 'Search tables by name',
@@ -929,7 +931,7 @@ const en: typeof vi = {
   'admin.secondaryKeys': 'Secondary-source keys',
   'admin.reuseKeys': 'Reused translation keys',
   'admin.itemDirect': 'Direct item translations',
-  'admin.translationPriorityText': 'Translation priority: Crowdin → secondary sources (game_items_vi / game_items) → exact reuse of a translation for the same source text → original ZH when context is insufficient. No machine translations are fabricated.',
+  'admin.translationPriorityText': 'Translation priority: Crowdin → secondary sources (game_items_vi / game_items) → exact reuse of a translation for the same source text → legacy VI TextMap (DIST v30) → original ZH when context is insufficient. No machine translations are fabricated.',
   'admin.jsonDryRun': 'JSON dry-run inspector',
   'admin.pasteJson': 'Paste JSON to analyze',
   'admin.uploadJson': 'Or upload a JSON file',
@@ -1377,7 +1379,7 @@ const zh: typeof vi = {
   'story.heroes': '相关角色',
   'story.sourceComment': '源注释',
   'story.localeNote': '有译文来源时显示翻译；来源不足时保留原始简体中文并标记 ZH。',
-  'story.translationPriority': '来源优先级：Crowdin → 次要来源 → 复用完全一致的现有译文 → 上下文不足时保留原文。',
+  'story.translationPriority': '来源优先级：Crowdin → 次要来源 → 复用完全一致的现有译文 → 旧版 VI TextMap（DIST v30） → 上下文不足时保留原文。',
   'database.title': '原始数据',
   'database.desc': '浏览 156 张不可变 JSON 表。行内容原样显示，不做标准化。',
   'database.search': '按名称搜索表',
@@ -1476,7 +1478,7 @@ const zh: typeof vi = {
   'admin.secondaryKeys': '次要来源键',
   'admin.reuseKeys': '复用译文键',
   'admin.itemDirect': '物品直接译文',
-  'admin.translationPriorityText': '译文优先级：Crowdin → 次要来源（game_items_vi / game_items）→ 复用相同源文本的完全一致译文 → 上下文不足时保留原文 ZH。不会自动伪造机器翻译。',
+  'admin.translationPriorityText': '译文优先级：Crowdin → 次要来源（game_items_vi / game_items）→ 复用相同源文本的完全一致译文 → 旧版 VI TextMap（DIST v30）→ 上下文不足时保留原文 ZH。不会自动伪造机器翻译。',
   'admin.jsonDryRun': 'JSON dry-run 检查',
   'admin.pasteJson': '粘贴 JSON 进行分析',
   'admin.uploadJson': '或上传 JSON 文件',
@@ -1649,7 +1651,7 @@ const zh: typeof vi = {
 
 export const messages: Record<Locale, typeof vi> = { vi, en, zh };
 
-export function t(locale: Locale, key: keyof typeof vi): string {
+export function t(locale: Locale, key: TranslationKey): string {
   return messages[locale]?.[key] ?? messages.vi[key] ?? key;
 }
 

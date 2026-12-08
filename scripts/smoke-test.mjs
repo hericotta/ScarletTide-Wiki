@@ -1,7 +1,10 @@
 import assert from 'node:assert/strict';
+import crypto from 'node:crypto';
+import fs from 'node:fs';
 import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import net from 'node:net';
+import path from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
 import { zipSync } from 'fflate';
 
@@ -48,6 +51,64 @@ async function expectStatus(origin, path, status) {
   return response;
 }
 
+const u16le = (buf, offset) => buf[offset] | (buf[offset + 1] << 8);
+const u24le = (buf, offset) => buf[offset] | (buf[offset + 1] << 8) | (buf[offset + 2] << 16);
+const u32le = (buf, offset) =>
+  buf[offset] + (buf[offset + 1] << 8) + (buf[offset + 2] << 16) + (buf[offset + 3] << 24);
+
+function parseWebp(buf) {
+  assert.equal(buf.toString('ascii', 0, 4), 'RIFF', 'served WebP has no RIFF header');
+  assert.equal(buf.toString('ascii', 8, 12), 'WEBP', 'served WebP has no WEBP signature');
+  const declared = u32le(buf, 4) + 8;
+  assert.ok(buf.length >= declared, `served WebP is truncated (${buf.length} < ${declared})`);
+  let offset = 12;
+  let animated = false;
+  let alpha = false;
+  let frames = 0;
+  let loop = null;
+  let durationMs = 0;
+  let width = 0;
+  let height = 0;
+  while (offset + 8 <= buf.length) {
+    const fourcc = buf.toString('ascii', offset, offset + 4);
+    const length = u32le(buf, offset + 4);
+    const data = offset + 8;
+    if (data + length > buf.length) throw new Error(`served WebP has a truncated ${fourcc} chunk`);
+    if (fourcc === 'VP8X' && length >= 10) {
+      animated = Boolean(buf[data] & 0x02);
+      alpha = Boolean(buf[data] & 0x10);
+      width = u24le(buf, data + 4) + 1;
+      height = u24le(buf, data + 7) + 1;
+    } else if (fourcc === 'ANIM' && length >= 6) {
+      loop = u16le(buf, data + 4);
+    } else if (fourcc === 'ANMF') {
+      frames += 1;
+      if (length >= 15) durationMs += u24le(buf, data + 12);
+    }
+    offset = data + length + (length % 2);
+  }
+  return { animated, alpha, frames, loop, durationMs, width, height, bytes: buf.length };
+}
+
+const checks = [];
+
+const splashDir = path.join(root, 'static', 'assets', 'splash');
+const buildSplashDir = [
+  path.join(root, 'build', 'client', 'assets', 'splash'),
+  path.join(root, 'build', 'assets', 'splash')
+].find((candidate) => fs.existsSync(candidate));
+assert.ok(buildSplashDir, 'production build is missing the splash asset directory; run npm run build first');
+const splashFiles = fs.readdirSync(splashDir).sort();
+assert.equal(splashFiles.length, 35, 'expected 35 splash files in static');
+for (const file of splashFiles) {
+  const built = path.join(buildSplashDir, file);
+  assert.ok(fs.existsSync(built), `production build is missing ${file}`);
+  const sourceHash = crypto.createHash('sha256').update(fs.readFileSync(path.join(splashDir, file))).digest('hex');
+  const builtHash = crypto.createHash('sha256').update(fs.readFileSync(built)).digest('hex');
+  assert.equal(builtHash, sourceHash, `production build changed ${file}`);
+}
+checks.push(`production build contains all ${splashFiles.length} splash assets byte-for-byte`);
+
 const port = await freePort();
 const origin = `http://127.0.0.1:${port}`;
 const child = spawn(process.execPath, ['build'], {
@@ -70,8 +131,6 @@ child.stdout.on('data', (chunk) => {
 child.stderr.on('data', (chunk) => {
   stderr += chunk;
 });
-
-const checks = [];
 
 try {
   await waitForServer(origin, child);
@@ -112,6 +171,58 @@ try {
     await expectStatus(origin, route, 200);
     checks.push(`${route} 200`);
   }
+
+  const animationPath = '/assets/splash/AXESub1_idle.webp';
+  const animationResponse = await fetch(`${origin}${animationPath}`, {
+    headers: { 'accept-encoding': 'identity' },
+    signal: AbortSignal.timeout(15000)
+  });
+  assert.equal(animationResponse.status, 200, `${animationPath} returned ${animationResponse.status}`);
+  assert.match(animationResponse.headers.get('content-type') || '', /^image\/webp\b/, 'animated WebP has the wrong MIME type');
+  const animationBytes = Buffer.from(await animationResponse.arrayBuffer());
+  const animation = parseWebp(animationBytes);
+  assert.equal(animation.animated, true, 'served WebP is not animated');
+  assert.equal(animation.frames, 85, `served WebP has ${animation.frames} frames, expected 85`);
+  assert.equal(animation.loop, 0, `served WebP loop is ${animation.loop}, expected 0`);
+  assert.equal(animation.durationMs, 6630, `served WebP duration is ${animation.durationMs}ms`);
+  assert.equal(animation.alpha, true, 'served WebP lost alpha');
+  assert.ok(animation.width <= 480, `served WebP is ${animation.width}px wide`);
+  const expectedAnimation = fs.readFileSync(path.join(root, 'static', animationPath));
+  assert.equal(animationBytes.length, expectedAnimation.length, 'served WebP length differs from the build asset');
+  assert.equal(
+    crypto.createHash('sha256').update(animationBytes).digest('hex'),
+    crypto.createHash('sha256').update(expectedAnimation).digest('hex'),
+    'served WebP bytes differ from the build asset'
+  );
+  const contentLength = animationResponse.headers.get('content-length');
+  if (contentLength) assert.equal(Number(contentLength), animationBytes.length, 'WebP Content-Length is incorrect');
+  checks.push(`${animationPath} 200 animated/image/webp (${animation.frames}f, loop ${animation.loop})`);
+
+  const stillPath = '/assets/splash/AXE_FullArt-T.png';
+  const stillResponse = await fetch(`${origin}${stillPath}`, {
+    headers: { 'accept-encoding': 'identity' },
+    signal: AbortSignal.timeout(15000)
+  });
+  assert.equal(stillResponse.status, 200, `${stillPath} returned ${stillResponse.status}`);
+  assert.match(stillResponse.headers.get('content-type') || '', /^image\/png\b/, 'still PNG has the wrong MIME type');
+  const stillBytes = Buffer.from(await stillResponse.arrayBuffer());
+  assert.equal(stillBytes.toString('ascii', stillBytes.length - 8, stillBytes.length - 4), 'IEND', 'served PNG is truncated');
+  checks.push(`${stillPath} 200 complete/image/png`);
+
+  const iconResponse = await expectStatus(origin, '/favicon.svg', 200);
+  assert.match(iconResponse.headers.get('content-type') || '', /^image\/svg\+xml\b/, 'favicon has the wrong MIME type');
+  checks.push('/favicon.svg 200 image/svg+xml');
+
+  const characterPage = await expectStatus(origin, '/characters/5006', 200);
+  const characterHtml = await characterPage.text();
+  assert.match(characterHtml, /\/assets\/splash\/AXE_idle\.webp/, 'character page does not reference the animated splash');
+  assert.match(characterHtml, /fetchpriority="high"/, 'character splash is not marked high priority');
+  checks.push('/characters/5006 references animated splash');
+
+  const tideScarPage = await expectStatus(origin, '/tide-scars/500601', 200);
+  const tideScarHtml = await tideScarPage.text();
+  assert.match(tideScarHtml, /\/assets\/splash\/AXESub1_idle\.webp/, 'Tidemark page does not reference the animated splash');
+  checks.push('/tide-scars/500601 references animated splash');
 
   await expectStatus(origin, '/not-a-route', 404);
   checks.push('/not-a-route 404');

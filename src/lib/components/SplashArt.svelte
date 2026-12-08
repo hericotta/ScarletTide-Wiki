@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { onMount } from 'svelte';
   import { t, type Locale } from '#lib/i18n';
   import { resolveAssetUrl } from '#lib/assets';
   import Icon from './Icon.svelte';
@@ -32,22 +33,42 @@
   let animatedSrc = $derived(kind === 'tidemark' ? assets?.subAnimatedSrc : assets?.animatedSrc);
   let stillSrc = $derived(kind === 'tidemark' ? assets?.subStaticSrc : assets?.staticSrc);
   let broken = $state<Record<string, boolean>>({});
+  let remoteFailed = $state<Record<string, boolean>>({});
+  let reduceMotion = $state(false);
+
+  onMount(() => {
+    if (typeof matchMedia !== 'function') return;
+    const query = matchMedia('(prefers-reduced-motion: reduce)');
+    reduceMotion = query.matches;
+    const onChange = () => (reduceMotion = query.matches);
+    query.addEventListener('change', onChange);
+    return () => query.removeEventListener('change', onChange);
+  });
 
   let liveSrc = $derived(
-    animatedSrc && !broken[animatedSrc]
+    animatedSrc && !reduceMotion && !broken[animatedSrc]
       ? animatedSrc
       : stillSrc && !broken[stillSrc]
         ? stillSrc
-        : null
+        : animatedSrc && !broken[animatedSrc]
+          ? animatedSrc
+          : null
   );
   let isAnimated = $derived(Boolean(liveSrc && liveSrc === animatedSrc));
-  let imageSrc = $derived(
+  let resolution = $derived(
     liveSrc
       ? resolveAssetUrl({
           category: kind === 'tidemark' ? 'tidemark/splash' : 'characters/splash',
           filename: liveSrc.split('/').at(-1) ?? null,
           localUrl: liveSrc
-        }).url
+        })
+      : null
+  );
+  let imageSrc = $derived(
+    liveSrc && resolution
+      ? resolution.source === 'r2' && remoteFailed[liveSrc]
+        ? liveSrc
+        : resolution.url
       : null
   );
   let modeLabel = $derived(
@@ -62,6 +83,15 @@
     if (!src) return;
     broken = { ...broken, [src]: true };
   }
+
+  function handleImageError() {
+    if (!liveSrc) return;
+    if (resolution?.source === 'r2' && !remoteFailed[liveSrc]) {
+      remoteFailed = { ...remoteFailed, [liveSrc]: true };
+      return;
+    }
+    markBroken(liveSrc);
+  }
 </script>
 
 <figure class="relative overflow-hidden rounded-xl border border-ink-700/70 bg-ink-950/60 shadow-inner {className}">
@@ -70,9 +100,11 @@
       src={imageSrc}
       alt={title}
       {loading}
+      fetchpriority={loading === 'eager' ? 'high' : undefined}
       decoding="async"
+      draggable="false"
       class="h-full w-full {fit === 'contain' ? 'object-contain object-center' : 'object-cover object-top'}"
-      onerror={() => markBroken(liveSrc)}
+      onerror={handleImageError}
     />
   {:else}
     <div class="flex h-full w-full items-center justify-center bg-gradient-to-br from-ember-500/15 via-ink-900 to-ink-950 p-3">

@@ -84,7 +84,7 @@
 
 <div class="mb-4 grid gap-2 sm:grid-cols-2 xl:grid-cols-4">
   <div class="stat"><p class="stat-label">{t(locale, 'admin.sourceCounts')}</p><p class="stat-value">{formatNumber(data.meta.counts.tableRecords)}</p><p class="mt-1 text-[10px] text-ink-500">{data.meta.counts.tables} {t(locale, 'database.tables')}</p></div>
-  <div class="stat"><p class="stat-label">{t(locale, 'admin.viUsable')}</p><p class="stat-value">{formatNumber(vi.usableKeys)}</p><p class="mt-1 text-[10px] text-ink-500">/ {formatNumber(vi.matchedKeys)}</p></div>
+  <div class="stat"><p class="stat-label">{t(locale, 'admin.viUsable')}</p><p class="stat-value">{formatNumber(vi.usableKeys)}</p><p class="mt-1 text-[10px] text-ink-500">/ {formatNumber(vi.usableKeys + vi.missingKeys)}</p></div>
   <div class="stat"><p class="stat-label">{t(locale, 'admin.viMissing')}</p><p class="stat-value">{formatNumber(vi.missingKeys)}</p><p class="mt-1 text-[10px] text-ink-500">{vi.conflicts} {t(locale, 'admin.viConflicts')}</p></div>
   <div class="stat"><p class="stat-label">{t(locale, 'home.verifiedMedia')}</p><p class="stat-value">0</p><p class="mt-1 text-[10px] text-ink-500">{t(locale, 'admin.mediaPlaceholder')}</p></div>
 </div>
@@ -114,7 +114,7 @@
     <section class="panel p-4">
       <h2 class="section-title mb-3">{t(locale, 'admin.translation')}</h2>
       <div class="grid grid-cols-2 gap-2 sm:grid-cols-4">
-        <div class="stat"><p class="stat-label">{t(locale, 'admin.rawKeys')}</p><p class="stat-value">{formatNumber(vi.matchedKeys)}</p></div>
+        <div class="stat"><p class="stat-label">{t(locale, 'admin.rawKeys')}</p><p class="stat-value">{formatNumber(data.meta.localization.zhRawKeys)}</p></div>
         <div class="stat"><p class="stat-label">{t(locale, 'admin.viUsable')}</p><p class="stat-value">{formatNumber(vi.usableKeys)}</p></div>
         <div class="stat"><p class="stat-label">{t(locale, 'admin.crowdinKeys')}</p><p class="stat-value">{formatNumber(sources.crowdin ?? 0)}</p></div>
         <div class="stat"><p class="stat-label">{t(locale, 'admin.secondaryKeys')}</p><p class="stat-value">{formatNumber(sources.secondary ?? 0)}</p></div>
@@ -128,8 +128,8 @@
         <div class="stat"><p class="stat-label">{t(locale, 'admin.itemDirect')}</p><p class="stat-value">{formatNumber(vi.directItemTranslations ?? 0)}</p></div>
       </div>
       <div class="mt-3">
-        <div class="mb-1 flex items-center justify-between text-[10px] text-ink-500"><span>{t(locale, 'home.viCoverage')}</span><span>{((vi.usableKeys / Math.max(vi.matchedKeys, 1)) * 100).toFixed(1)}%</span></div>
-        <div class="h-2 overflow-hidden rounded-full bg-ink-800"><div class="h-full rounded-full bg-jade-500" style={`width:${Math.min(100, (vi.usableKeys / Math.max(vi.matchedKeys, 1)) * 100)}%`}></div></div>
+        <div class="mb-1 flex items-center justify-between text-[10px] text-ink-500"><span>{t(locale, 'home.viCoverage')}</span><span>{((vi.usableKeys / Math.max(vi.usableKeys + vi.missingKeys, 1)) * 100).toFixed(1)}%</span></div>
+        <div class="h-2 overflow-hidden rounded-full bg-ink-800"><div class="h-full rounded-full bg-jade-500" style={`width:${Math.min(100, (vi.usableKeys / Math.max(vi.usableKeys + vi.missingKeys, 1)) * 100)}%`}></div></div>
       </div>
       <p class="mt-2 text-[10px] text-ink-500">{t(locale, 'admin.localeStatus')}: VI {formatNumber(vi.usableKeys)} · ZH {formatNumber(data.meta.localization.zhRawKeys)} · EN {formatNumber(enKeys)}</p>
       <p class="mt-2 rounded border border-ink-700 bg-ink-850/60 p-2 text-[10px] leading-5 text-ink-400">{t(locale, 'admin.translationPriorityText')}</p>

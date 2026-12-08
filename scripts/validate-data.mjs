@@ -147,7 +147,7 @@ console.log('Verifying source and secondary-source hashes...');
 const primaryVerified = verifyChecksums(path.join(ROOT, 'data', 'source'), 'primary');
 const secondaryVerified = verifyChecksums(path.join(ROOT, 'data', 'secondary'), 'secondary');
 assert(primaryVerified === 5, `Expected 5 primary source files, verified ${primaryVerified}`);
-assert(secondaryVerified === 2, `Expected 2 secondary translation files, verified ${secondaryVerified}`);
+assert(secondaryVerified === 3, `Expected 3 secondary translation files, verified ${secondaryVerified}`);
 assert(
   meta.sourceVerification.length === primaryVerified + secondaryVerified,
   `meta.sourceVerification has ${meta.sourceVerification.length} entries; expected ${primaryVerified + secondaryVerified}`

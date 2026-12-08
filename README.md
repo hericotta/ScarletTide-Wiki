@@ -93,6 +93,7 @@ Locales: Vietnamese (`vi`, default), Simplified Chinese (`zh`), English (`en`). 
 - Tidemark pages expose level, breakthrough, talent, and tiered-effect sliders from `SubCard*` tables.
 - Enemy pages show Unit combat stats, resolved combat skills, and a MonsterGrowth stat slider.
 - Vietnamese name corrections (`Lưu Phong → Liufeng`, `Yongzhou → Oday`) are applied deterministically during normalization and recorded in `localization.json`; source files are not modified.
+- Splash art is resolved through one manifest-backed naming convention and verified against the original `Zeroera Asset` folder. Sixteen animated WebPs preserve every frame, timing, alpha channel, and infinite-loop metadata; fourteen are display-sized derivatives capped below static-host file limits while the originals remain untouched. Character/Tidemark heroes load eagerly with reduced-motion and broken-image fallbacks.
 
 ## Data model
 
@@ -202,7 +203,9 @@ The UI states these limitations explicitly. Do not deploy the admin route public
 - No official English game localization exists. English is limited to `Hero.NameEng` plus clearly-labelled secondary item fields.
 - No complete canonical Vietnamese master exists. Crowdin alone covers a small fraction of TextMap keys.
 - Hero and Tidemark pages show splash art from `static/assets/splash/` by naming convention (`{Base}_idle.webp`, `{Base}_FullArt-T.png`, `{Base}Sub1_idle.webp`, `{Base}Sub1_FullArt-T.png`, where `{Base}` is the linked hero DataName without `_Data`). Missing files automatically fall back to a placeholder panel.
-- No verified image/entity/slot/hash manifest exists beyond this naming convention. Characters and Tidemarks without a matching file remain placeholder-only.
+- Splash art is verified and mapped for 10 playable characters; 12 playable characters have no supplied art and remain placeholder-only. See `docs/ASSET_AUDIT_AND_REPAIR.md` and `docs/asset-manifest.json`.
+- Five reserve-character renders in `Zeroera Asset` (Chonglan, LuWuyuan, Cangqi, Trophy, Tyr) have no playable `Hero` row and are intentionally not integrated. Two Severin idle files are byte-identical duplicates.
+- No verified skill/equipment/item/enemy/UI/story/video asset manifest exists because those source assets were not supplied.
 - Five source tables are empty: `Activity`, `Blueprint`, `EquipLevelUP`, `SkinVoice`, `VoiceFestival`.
 - Nine `Stage.MonsterPreview` references do not resolve to `Monster` records and are marked unresolved.
 - Item IDs are not globally unique; item identity is `(id, type)`, and source-item identity is `(table, id)`.
@@ -217,16 +220,17 @@ Latest local checks:
 
 | Command | Result |
 |---|---|
-| `npm run data:build` | passed; 16 files, 13.48 MB |
+| `npm run data:build` | passed; 16 files, 15.90 MB |
 | `npm run data:validate` | passed; 2 warnings |
+| `npm run assets:validate` | passed; 36 assets, 16 animations, 0 errors, 0 missing references |
 | `npm run check` | 0 errors, 0 warnings |
-| `npm test` | 30 tests passed |
-| `npm run build` | passed |
-| `npm run test:e2e` | 33 HTTP checks passed against the built adapter-node server |
+| `npm test` | 34 passed, 0 failed, 1 skipped by default; 35/35 with `ZEROERA_ASSET_DIR` set |
+| `npm run build` | passed; no asset exceeds 25 MB |
+| `npm run test:e2e` | 39 HTTP checks passed against the built adapter-node server, including served animation bytes/loop/MIME |
 | `npm run test:auth` | 9 auth checks passed: redirect, login, wrong password, session, dry-run access, denial, logout |
-| `npm run build:netlify` | passed; Netlify function generated |
+| `npm run build:netlify` | passed; Netlify function generated; no asset exceeds 25 MB |
 | Netlify function direct test | home, admin, login, character, story, raw API, 404, and JSON dry-run POST behaved correctly |
 | production smoke test | all major routes returned 200; unknown route returned 404 |
 | admin dry-run smoke test | JSON inspect and ZIP inspect returned 200; ZIP traversal path flagged, no writes |
 
-See `PROGRESS.md` for the phase log and `docs/` for the source audit.
+See `PROGRESS.md` for the phase log, `docs/ASSET_AUDIT_AND_REPAIR.md` for the asset inventory and repair report, and `docs/` for the source audit.

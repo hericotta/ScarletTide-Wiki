@@ -297,6 +297,55 @@ node build
 Put Nginx/Caddy in front for HTTPS. If the proxy is on the same host, binding
 Node to `127.0.0.1` is safer.
 
+## Asset delivery and static-host limits
+
+Splash art is the only large media category currently shipped. The production
+build is about 125 MB and every individual asset is below 10 MB, so it fits
+Netlify's recommended per-file guidance and Cloudflare Pages' 25 MiB hard limit.
+
+Do not rely on files being present only on the build machine:
+
+- all used splash files must be committed under `static/assets/splash/`;
+- `.gitignore` must not exclude any file in that directory;
+- run `npm run assets:validate -- --source "/path/to/Zeroera Asset"` before a
+  release;
+- run `npm run build` and `npm run test:e2e` to verify the served bytes, MIME
+  types, animation frame counts and loop metadata.
+
+Before a Git-based deployment, confirm the deployed tree really contains every
+used asset:
+
+```bash
+git ls-files static/assets/splash | wc -l   # must be 35
+git check-ignore -v static/assets/splash/*  # must print nothing
+```
+
+At the time of the asset audit, 24 splash files were tracked and 11 were
+untracked; those 11 must be committed before Netlify/Cloudflare can serve them.
+
+Stable splash paths use ETag revalidation. Do not add a long-lived immutable
+cache rule for `/assets/splash/*` unless the filenames become content-hashed;
+otherwise replaced artwork can remain stale in browsers or a CDN. After
+deployment, verify one animation and one PNG return the correct `content-type`,
+exact `content-length`, `accept-ranges: bytes`, and a strong `ETag`.
+
+No video asset is shipped. Do not add a `<video>` element or a generic player
+without a verified, deployment-ready clip; the external 61-minute reference
+video has decode errors and is not a build input. Manual desktop/mobile playback
+QA for animation looping, reduced-motion fallback, and console errors remains
+required after deployment.
+
+The original source files remain outside the deployed project. If the source
+art changes, regenerate the verified display derivatives:
+
+```bash
+npm run assets:optimize -- --source "/path/to/Zeroera Asset"
+npm run assets:optimize -- --source "/path/to/Zeroera Asset" --apply
+```
+
+The `.asset-cache/` temporary output is not a deployment input.
+See `docs/ASSET_AUDIT_AND_REPAIR.md` for the complete inventory and mapping.
+
 ## Updating content
 
 ```bash
