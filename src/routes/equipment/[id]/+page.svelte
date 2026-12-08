@@ -2,6 +2,7 @@
   import { t, type Locale } from '#lib/i18n';
   import { display, displayName, formatNumber, rarityLabel } from '#lib/format';
   import Icon from '#lib/components/Icon.svelte';
+  import JsonBlock from '#lib/components/JsonBlock.svelte';
 
   let { data }: { data: any } = $props();
   let locale: Locale = $derived(data.locale);
@@ -76,7 +77,7 @@
     </div>
 
     <div class="mt-4">
-
+      <JsonBlock value={equip.raw} {locale} />
     </div>
   </section>
 

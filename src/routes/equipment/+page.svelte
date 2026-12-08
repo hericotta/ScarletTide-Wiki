@@ -60,6 +60,7 @@
         summary={suitName?.text ?? ''}
         imageAlt={name.text ?? ''}
         category="equipment"
+        badge={equip.rare ? `${equip.rare}★` : ''}
         compact
       />
     {/each}

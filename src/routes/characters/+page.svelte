@@ -88,6 +88,7 @@
         imagePosition="top"
         mediaAspect="portrait"
         category="character"
+        badge={character.rareLevel ? `${character.rareLevel}★` : ''}
         compact
       />
     {/each}

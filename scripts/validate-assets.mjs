@@ -411,12 +411,12 @@ function displayName(entity) {
   return name.vi || name.en || name.zh || null;
 }
 const charactersFile = path.join(NORMALIZED_DIR, 'characters.json');
-const tideScarsFile = path.join(NORMALIZED_DIR, 'tide-scars.json');
+const tidemarksFile = path.join(NORMALIZED_DIR, 'tidemarks.json');
 if (fs.existsSync(charactersFile)) {
   const characters = readJson(charactersFile);
-  const tideScars = fs.existsSync(tideScarsFile) ? readJson(tideScarsFile) : [];
+  const tidemarks = fs.existsSync(tidemarksFile) ? readJson(tidemarksFile) : [];
   const tideUsage = new Map();
-  for (const card of tideScars) {
+  for (const card of tidemarks) {
     for (const key of ['subAnimatedSrc', 'subStaticSrc']) {
       const src = card.assets?.[key];
       if (!src) continue;

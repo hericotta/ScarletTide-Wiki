@@ -1,0 +1,171 @@
+name: QA
+
+on:
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      run_failure_drill:
+        description: Run a controlled failing QA case, then rerun it to demonstrate recovery
+        type: boolean
+        default: false
+  schedule:
+    - cron: '0 3 * * *'
+
+permissions:
+  contents: read
+
+# A newer commit cancels an older QA run for the same ref. The workflow never
+# deploys, so cancellation cannot interrupt a production update.
+concurrency:
+  group: qa-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  local-qa:
+    name: Local staging QA
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          cache: npm
+
+      - name: Install app dependencies
+        run: npm ci
+
+      - name: Type and Svelte checks
+        run: npm run check
+
+      - name: Generate normalized data
+        run: npm run data:build
+
+      - name: Validate normalized data
+        run: npm run data:validate
+
+      - name: Unit and integration tests
+        run: npm test
+
+      - name: Build app
+        run: npm run build
+
+      - name: Install QA dependencies
+        working-directory: qa
+        env:
+          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
+        run: npm ci
+
+      - name: Install Playwright Chromium
+        working-directory: qa
+        run: npx playwright install --with-deps chromium
+
+      - name: Start preview server
+        run: |
+          set -euo pipefail
+          nohup npm run preview -- --host 127.0.0.1 --port 3000 > /tmp/qa-app.log 2>&1 &
+          echo $! > /tmp/qa-app.pid
+          for attempt in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:3000/ >/dev/null 2>&1; then
+              exit 0
+            fi
+            sleep 2
+          done
+          echo 'Preview server did not become ready' >&2
+          tail -100 /tmp/qa-app.log >&2 || true
+          exit 1
+
+      - name: Run local QA suite
+        working-directory: qa
+        env:
+          QA_BASE_URL: http://127.0.0.1:3000
+          QA_CDP_URL: '0'
+          QA_MAX_PAGES: '34'
+          QA_HTTP_TIMEOUT_MS: '30000'
+        run: node run-qa.mjs --suite=all --no-production
+
+      - name: Controlled failure drill
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.run_failure_drill }}
+        continue-on-error: true
+        working-directory: qa
+        env:
+          QA_BASE_URL: http://127.0.0.1:3000
+          QA_CDP_URL: '0'
+          QA_FORCE_FAIL: NAV-001
+        run: |
+          set +e
+          node run-qa.mjs --suite=functional --ids=NAV-001
+          code=$?
+          mkdir -p reports/drill-failure
+          cp -a reports/latest/. reports/drill-failure/
+          exit "$code"
+
+      - name: Recovery run after controlled failure
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.run_failure_drill }}
+        working-directory: qa
+        env:
+          QA_BASE_URL: http://127.0.0.1:3000
+          QA_CDP_URL: '0'
+        run: node run-qa.mjs --suite=functional --ids=NAV-001
+
+      - name: Upload local QA artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-local-${{ github.run_id }}
+          path: |
+            qa/reports/latest
+            qa/reports/drill-failure
+          retention-days: 14
+          if-no-files-found: warn
+
+      - name: Stop preview server
+        if: always()
+        run: |
+          if [ -f /tmp/qa-app.pid ]; then
+            kill "$(cat /tmp/qa-app.pid)" 2>/dev/null || true
+          fi
+
+  production-probe:
+    name: Read-only production probe
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+
+      - name: Install QA dependencies
+        working-directory: qa
+        env:
+          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
+        run: npm ci
+
+      - name: Probe public production (read-only)
+        working-directory: qa
+        env:
+          QA_PRODUCTION_URL: ${{ vars.QA_PRODUCTION_URL || 'https://sisyphus.share.zrok.io' }}
+          QA_HTTP_TIMEOUT_MS: '30000'
+        run: node run-qa.mjs --suite=production --target=production
+
+      - name: Upload production probe artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-production-${{ github.run_id }}
+          path: qa/reports/latest
+          retention-days: 14
+          if-no-files-found: warn
