@@ -232,6 +232,7 @@ case "$*" in
   "run data:validate") exit "\${FAKE_DATA_VALIDATE_RC:-0}" ;;
   "run build")
     [ "\${FAKE_APP_BUILD_RC:-0}" = "0" ] || exit "$FAKE_APP_BUILD_RC"
+    if [ "\${FAKE_BUILD_SLEEP:-0}" = "1" ]; then sleep 10; fi
     mkdir -p build/client
     printf 'new-app' > build/index.js
     ;;
@@ -341,6 +342,54 @@ test('deploy_once: restart failure rolls back build and its paired data', (t) =>
   assert.notEqual(status, 0);
   assertProductionUntouched(sandbox);
   assert.equal(stateJson.lastResult, 'restart-failed');
+});
+
+test('child processes must not inherit the deployment flock (lock survives watcher death)', (t) => {
+  const sandbox = makeDeploySandbox(t);
+  // Simulate the watcher being killed mid-build: the harness is hard-killed
+  // by the spawn timeout while the fake build (and its sleep child) still
+  // hold inherited file descriptors. If the build spawn inherits fd 9, the
+  // flock stays held by the orphaned sleeper and no future watcher can ever
+  // deploy again ("another deployment holds the lock" forever).
+  const harness = [
+    `source "${sandbox.sandboxScript}"`,
+    'remote_sha() { printf \'%s\\n\' "$FAKE_REMOTE_SHA"; }',
+    'ensure_worktree() { :; }',
+    'install_deps() { :; }',
+    'check_build() { return 0; }',
+    'restart_production() { return 0; }',
+    'deploy_once'
+  ].join('; ');
+  spawnSync('bash', ['-c', harness], {
+    encoding: 'utf8',
+    timeout: 2500,
+    env: {
+      ...process.env,
+      PATH: `${sandbox.bin}:${process.env.PATH}`,
+      ZEROERA_DEPLOY_WORKTREE: sandbox.deployWt,
+      ZEROERA_ENV_FILE: sandbox.envFile,
+      FAKE_NPM_LOG: sandbox.npmLog,
+      FAKE_REMOTE_SHA: 'newsha',
+      FAKE_BUILD_SLEEP: '1'
+    }
+  });
+  const lockPath = path.join(sandbox.state, 'auto-deploy.lock');
+  const probe = spawnSync('flock', ['-n', lockPath, 'true'], { encoding: 'utf8', timeout: 10000 });
+  assert.equal(probe.status, 0, 'deployment lock must be free after the watcher process died mid-build');
+});
+
+test('status reports the selected watcher root and head SHA', (t) => {
+  const sandbox = makeSandbox(t);
+  const result = spawnSync('bash', ['-c', `source "${sandbox.sandboxScript}"; status`], {
+    encoding: 'utf8',
+    timeout: 60000,
+    env: { ...process.env, ZEROERA_DEPLOY_WORKTREE: sandbox.deployWt }
+  });
+  assert.equal(result.status, 0, result.stderr);
+  const parsed = JSON.parse(result.stdout);
+  assert.equal(parsed.watcherRoot, sandbox.root);
+  assert.equal(typeof parsed.watcherHeadSha, 'string');
+  assert.ok(parsed.watcherHeadSha.length > 0);
 });
 
 test('deploy_once: no-op cycle runs no builds at all', (t) => {
