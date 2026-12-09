@@ -37,7 +37,7 @@
 
 **Impact:** the workflow never appeared in the Actions UI and could never be dispatched.
 
-**Correction:** the workflow now lives at `.github/workflows/crowdin-autonomous.yml` on the repair branch and is verified by YAML parse and (after merge) by the Actions API.
+**Correction:** the workflow now lives at `.github/workflows/crowdin-autonomous.yml` on `main` (merge `8d29c3e`). The GitHub Actions API reports workflow id `447548762`, state `active`, and read run `48411091519` succeeded.
 
 **Prevention:** verify deployment against the GitHub Actions API, not against a local file path.
 
@@ -70,7 +70,7 @@
 
 **Impact:** test evidence in earlier reports was unusable and contradicted by both the file contents and the latest executions.
 
-**Correction:** new `tests/crowdin-autonomous-pipeline.test.mjs` with 17 tests, all passing; agent tests added to CI. Commands and counts are recorded in `crowdin-operational-status.md`.
+**Correction:** new `tests/crowdin-autonomous-pipeline.test.mjs` with 18 tests, all passing; agent tests added to CI. Commands and counts are recorded in `crowdin-operational-status.md`.
 
 **Prevention:** a test count must be accompanied by the command, the commit SHA and the runner; mock and real API results must be labelled separately.
 
@@ -134,14 +134,16 @@
 
 **Classification: PARTIALLY VERIFIED**
 
-- The rewritten orchestrator calls `POST /projects/{projectId}/approvals` with `{translationId}` and then re-reads both the translation and the approvals list. Mock tests cover success, LQA blocking and refusal to overwrite another approval.
-- No real approval has ever been executed.
+- The rewritten orchestrator calls `POST /projects/{projectId}/approvals` with `{translationId}` and then re-reads the approval resource. Mock tests cover success, LQA blocking and refusal to overwrite another approval.
+- Real API schema verified read-only: approval `1125` exists for translation `105`, string `101`, language `vi`, created 2026-12-07. The response has no `approvalStatus` field; the approval resource's existence is the approval state.
+- The single-translation endpoint was also observed to omit `stringId` and `languageId`.
+- No real approval write has ever been executed.
 
-**Impact:** endpoint usage is now consistent with the Crowdin API v2 contract but remains unproven against the live service.
+**Impact:** endpoint usage matches the verified read schema, but the write path remains unproven against the live service.
 
-**Correction:** retain `NOT TESTED` for real API; require production evidence before approval claims.
+**Correction:** approval detection now uses the approval resource rather than a status field. `NOT TESTED` is retained for the real approval write.
 
-**Prevention:** real-service test must be a separate, explicitly labelled stage.
+**Prevention:** real-service write tests must be a separate, explicitly labelled stage; read-only schema verification must precede any approval write.
 
 ---
 
@@ -154,7 +156,7 @@
 
 **Impact:** nothing was delivered to `main`.
 
-**Correction:** this repair is delivered through a PR from a branch based on `origin/main`. Evidence is appended in `crowdin-operational-status.md` once created.
+**Correction:** this repair was delivered through PR [#47](https://github.com/hericotta/Sisyphus-Deck/pull/47), merged as `8d29c3e74c20e06b72692808f5eec955254fd158`. Workflow discovery was verified through the Actions API (id `447548762`, state `active`).
 
 **Prevention:** accept delivery only when the PR URL and merge SHA exist in the evidence table.
 
@@ -181,7 +183,8 @@
 **Classification: VERIFIED**
 
 - GitHub run evidence shows only read/verify successes and two rejected write attempts that failed validation before writing.
-- No autonomous workflow exists in the run history.
+- The autonomous read run `48411091519` performed no write.
+- No upload, edit, approval or full-pipeline run exists.
 - This repair performed no Crowdin write calls.
 
 **Impact:** none; existing translations remain intact.
@@ -189,6 +192,24 @@
 **Correction:** none needed.
 
 **Prevention:** keep every production write behind the documented gates and record API responses.
+
+---
+
+### 12. Self-correction: the approval-status field assumption
+
+**Classification: FALSE (discovered during real-API verification and fixed)**
+
+- The first repair assumed `GET /projects/{id}/translations/{id}` returns `stringId`, `languageId` and `approvalStatus`, and that an approval record carries `approvalStatus: "approved"`.
+- A real read (run `48411091519`) and the connected Crowdin API showed:
+  - the translation payload omits `stringId`, `languageId` and `approvalStatus`;
+  - approval `1125` exists for translation `105` but the approval payload has no status field.
+- Under the old logic, an existing human-approved translation could have been misclassified as unapproved, and approve/final-read verification would have failed even after a successful approval.
+
+**Impact:** potential safety and correctness defect in the write path.
+
+**Correction:** approval detection now treats an active approval resource as approved; translation associations resolve from the payload, the workflow's `string_id`/`language_id` inputs, or the approval record. Mock fixtures now reproduce the real payload shape. 18/18 tests pass.
+
+**Prevention:** read-only schema verification against the live API is mandatory before enabling writes; fixtures must mirror observed payloads, not assumed ones.
 
 ---
 
@@ -202,8 +223,9 @@
 
 ## Preventive controls now in place
 
-- The new test suite spawns the orchestrator end-to-end against a mock HTTP server for every operation, including failure paths.
+- The new test suite spawns the orchestrator end-to-end against a mock HTTP server for every operation, including failure paths, with fixtures matching the real Crowdin payload shape.
 - CI runs the agent and autonomous suites on every pull request.
-- The workflow is YAML-parsed before commit and its discovery will be verified through the Actions API after merge.
+- The workflow is YAML-parsed before commit; its discovery was verified through the Actions API after merge (id `447548762`, state `active`).
+- A read-only production run (`48411091519`) verified authentication, project/language discovery and the real approval schema without modifying data.
 - Operational status is a single document that separates local tests, mock tests, real API tests, deployment and production verification.
 - No production write is performed by this audit or repair.

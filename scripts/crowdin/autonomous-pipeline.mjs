@@ -264,6 +264,18 @@ async function listApprovals(stringId, languageId) {
   }));
 }
 
+/**
+ * Crowdin's approval resource represents an active approval by its existence;
+ * the list payload does not include an approvalStatus field. This lookup is
+ * used only to detect approval without needing string/language context.
+ */
+async function listApprovalsByTranslation(translationId) {
+  const payload = await api(
+    query(`/projects/${PROJECT_ID}/approvals`, { translationId })
+  );
+  return listItems(payload);
+}
+
 // ---------------------------------------------------------------------------
 // Views
 // ---------------------------------------------------------------------------
@@ -317,8 +329,58 @@ function approvalView(approval) {
     stringId: approval?.stringId ?? null,
     languageId: approval?.languageId ?? null,
     approvalStatus: approval?.approvalStatus ?? null,
+    approved: isActiveApproval(approval),
     createdAt: approval?.createdAt ?? null
   };
+}
+
+/**
+ * An approval resource with no explicit status is an active approval; the
+ * Crowdin list/get approval payloads omit approvalStatus. Only explicit
+ * disapproval/rejection statuses are treated as inactive.
+ */
+function isActiveApproval(approval) {
+  const status = String(approval?.approvalStatus ?? '').toLowerCase();
+  return status !== 'disapproved' && status !== 'rejected';
+}
+
+function approvalForTranslation(approvals, translationId) {
+  return (
+    approvals.find(
+      (approval) =>
+        String(approval.translationId) === String(translationId) && isActiveApproval(approval)
+    ) ?? null
+  );
+}
+
+/**
+ * Resolve the string/language of a translation. Crowdin's single-translation
+ * payload omits both fields, so callers may supply string_id/language_id, or
+ * the association may be present in the payload or its approval record.
+ */
+async function resolveTranslationContext(translation) {
+  const translationId = String(translation?.id ?? '');
+  let stringId = translation?.stringId
+    ? String(translation.stringId)
+    : STRING_ID || state.stringId || '';
+  let languageId = translation?.languageId
+    ? String(translation.languageId)
+    : LANGUAGE_ID || state.languageId || '';
+
+  if (!stringId || !languageId) {
+    const approvals = await listApprovalsByTranslation(translationId);
+    const approval = approvalForTranslation(approvals, translationId);
+    if (!stringId && approval?.stringId) stringId = String(approval.stringId);
+    if (!languageId && approval?.languageId) languageId = String(approval.languageId);
+  }
+
+  if (!stringId) {
+    fail(`translation ${translationId} does not expose its source string; supply string_id`);
+  }
+  if (!languageId) {
+    fail(`translation ${translationId} does not expose its target language; supply language_id`);
+  }
+  return { stringId, languageId };
 }
 
 // ---------------------------------------------------------------------------
@@ -400,16 +462,17 @@ async function seedStateFromEnvironment() {
   if (TRANSLATION_ID) {
     requireNumeric(TRANSLATION_ID, 'translation id');
     const translation = await getTranslation(TRANSLATION_ID);
-    const stringId = translation?.stringId ?? STRING_ID;
-    const languageId = translation?.languageId ?? LANGUAGE_ID;
-    if (!stringId) fail(`translation ${TRANSLATION_ID} has no resolvable string id`);
-    if (!languageId) fail(`translation ${TRANSLATION_ID} has no resolvable language id`);
-    const source = await getString(stringId);
+    const context = await resolveTranslationContext(translation);
+    const source = await getString(context.stringId);
+    const approvals = await listApprovalsByTranslation(TRANSLATION_ID);
     state.translationId = String(translation.id ?? TRANSLATION_ID);
-    state.stringId = String(stringId);
-    state.languageId = String(languageId);
-    state.sourceText = sourceTextFor(source, translation?.pluralCategoryName ?? PLURAL_CATEGORY);
-    return { translation, source };
+    state.stringId = context.stringId;
+    state.languageId = context.languageId;
+    state.sourceText = sourceTextFor(
+      source,
+      translation?.pluralCategoryName ?? PLURAL_CATEGORY
+    );
+    return { translation, source, approvals };
   }
 
   if (STRING_ID) {
@@ -433,14 +496,10 @@ async function seedStateFromEnvironment() {
 // ---------------------------------------------------------------------------
 
 async function readOperation() {
-  const [project, languages, progress, allTranslations, allApprovals] = await Promise.all([
+  const [project, languages, progress] = await Promise.all([
     getProject(),
     listAll('/languages'),
-    listAll(`/projects/${PROJECT_ID}/languages/progress`),
-    STRING_ID ? listTranslations(LANGUAGE_ID || null, STRING_ID) : Promise.resolve([]),
-    STRING_ID && LANGUAGE_ID
-      ? listApprovals(STRING_ID, LANGUAGE_ID)
-      : Promise.resolve([])
+    listAll(`/projects/${PROJECT_ID}/languages/progress`)
   ]);
 
   const targets = targetLanguages(project);
@@ -474,8 +533,8 @@ async function readOperation() {
 
     if (LANGUAGE_ID) {
       ensureTargetLanguage(project, LANGUAGE_ID);
-      result.translations = allTranslations.map(translationView);
-      result.approvals = allApprovals.map(approvalView);
+      result.translations = (await listTranslations(LANGUAGE_ID, STRING_ID)).map(translationView);
+      result.approvals = (await listApprovals(STRING_ID, LANGUAGE_ID)).map(approvalView);
     } else {
       result.translationsByLanguage = {};
       result.approvalsByLanguage = {};
@@ -526,16 +585,12 @@ async function uploadOperation() {
 
   const existingTranslations = await listTranslations(LANGUAGE_ID, STRING_ID);
   const existingApprovals = await listApprovals(STRING_ID, LANGUAGE_ID);
+  const activeApprovals = existingApprovals.filter(isActiveApproval);
 
   const approvedTranslation =
     existingTranslations.find((item) => item.approvalStatus === 'approved') ??
-    existingTranslations.find(
-      (item) =>
-        existingApprovals.some(
-          (approval) =>
-            String(approval.translationId) === String(item.id) &&
-            approval.approvalStatus === 'approved'
-        )
+    existingTranslations.find((item) =>
+      activeApprovals.some((approval) => String(approval.translationId) === String(item.id))
     );
   if (approvedTranslation) {
     fail(
@@ -543,9 +598,10 @@ async function uploadOperation() {
         `(${LANGUAGE_ID}) is already approved and must not be replaced`
     );
   }
-  if (
-    existingApprovals.some((approval) => approval.approvalStatus === 'approved')
-  ) {
+  // The approval resource is the source of truth. Its existence means an
+  // approved translation exists even when no approvalStatus field is returned
+  // and even if the approved translation is absent from the translations list.
+  if (activeApprovals.length > 0) {
     fail(
       `upload blocked: an approved translation already exists for string ${STRING_ID} (${LANGUAGE_ID})`
     );
@@ -633,11 +689,9 @@ async function verifyOperation() {
   }
 
   const translation = seeded.translation ?? (await getTranslation(state.translationId));
-  const stringId = translation?.stringId ?? state.stringId;
-  const languageId = translation?.languageId ?? state.languageId;
-  if (!stringId || !languageId) {
-    fail('verify failed: translation is missing string or language association');
-  }
+  const context = await resolveTranslationContext(translation);
+  const stringId = context.stringId;
+  const languageId = context.languageId;
 
   if (LANGUAGE_ID && languageId !== LANGUAGE_ID) {
     fail(`verify failed: translation ${translation.id} belongs to ${languageId}, not ${LANGUAGE_ID}`);
@@ -681,12 +735,14 @@ async function editOperation() {
   if (!state.translationId) fail('edit requires translation_id');
 
   const translation = await getTranslation(state.translationId);
-  const stringId = translation?.stringId ?? state.stringId;
-  const languageId = translation?.languageId ?? state.languageId;
-  if (!stringId || !languageId) {
-    fail(`edit failed: translation ${state.translationId} is missing string or language association`);
-  }
-  if (translation.approvalStatus === 'approved') {
+  const context = await resolveTranslationContext(translation);
+  const stringId = context.stringId;
+  const languageId = context.languageId;
+  const approvals = await listApprovalsByTranslation(state.translationId);
+  if (
+    translation.approvalStatus === 'approved' ||
+    approvalForTranslation(approvals, state.translationId)
+  ) {
     fail(
       `edit blocked: translation ${state.translationId} is already approved and must not be edited`
     );
@@ -763,9 +819,9 @@ async function verifyAfterEditOperation() {
     fail('verify-after-edit failed: translation id changed');
   }
 
-  const stringId = translation?.stringId ?? state.stringId;
-  const languageId = translation?.languageId ?? state.languageId;
-  if (!stringId || !languageId) fail('verify-after-edit failed: missing association');
+  const context = await resolveTranslationContext(translation);
+  const stringId = context.stringId;
+  const languageId = context.languageId;
   if (STRING_ID && String(stringId) !== STRING_ID) {
     fail(`verify-after-edit failed: string id ${stringId} does not match ${STRING_ID}`);
   }
@@ -802,9 +858,9 @@ async function lqaOperation() {
   if (!state.translationId) fail('lqa requires translation_id');
 
   const translation = await getTranslation(state.translationId);
-  const stringId = translation?.stringId ?? state.stringId;
-  const languageId = translation?.languageId ?? state.languageId;
-  if (!stringId || !languageId) fail('lqa failed: translation is missing association');
+  const context = await resolveTranslationContext(translation);
+  const stringId = context.stringId;
+  const languageId = context.languageId;
 
   const source = await getString(stringId);
   const sourceText = sourceTextFor(source, translation.pluralCategoryName ?? PLURAL_CATEGORY);
@@ -852,9 +908,9 @@ async function approveOperation() {
   if (!state.translationId) fail('approve requires translation_id');
 
   const translation = await getTranslation(state.translationId);
-  const stringId = translation?.stringId ?? state.stringId;
-  const languageId = translation?.languageId ?? state.languageId;
-  if (!stringId || !languageId) fail('approve failed: translation is missing association');
+  const context = await resolveTranslationContext(translation);
+  const stringId = context.stringId;
+  const languageId = context.languageId;
 
   const project = await getProject();
   ensureTargetLanguage(project, languageId);
@@ -872,9 +928,10 @@ async function approveOperation() {
   }
 
   const existingApprovals = await listApprovals(stringId, languageId);
+  const ownApproval = approvalForTranslation(existingApprovals, state.translationId);
   const otherApproval = existingApprovals.find(
     (approval) =>
-      approval.approvalStatus === 'approved' &&
+      isActiveApproval(approval) &&
       String(approval.translationId) !== String(state.translationId)
   );
   if (otherApproval) {
@@ -884,14 +941,8 @@ async function approveOperation() {
     );
   }
 
-  const already = existingApprovals.find(
-    (approval) =>
-      String(approval.translationId) === String(state.translationId) &&
-      approval.approvalStatus === 'approved'
-  );
-
-  let approvalId = already?.id ?? null;
-  if (!already) {
+  let approvalId = ownApproval?.id ?? null;
+  if (!ownApproval) {
     const created = unwrap(
       await api(`/projects/${PROJECT_ID}/approvals`, {
         method: 'POST',
@@ -902,7 +953,13 @@ async function approveOperation() {
   }
 
   const readBackTranslation = await getTranslation(state.translationId);
-  if (readBackTranslation.approvalStatus !== 'approved') {
+  if (readBackTranslation.text !== translation.text) {
+    fail('approval verification failed: translation text changed during approval');
+  }
+  if (
+    readBackTranslation.approvalStatus != null &&
+    readBackTranslation.approvalStatus !== 'approved'
+  ) {
     fail(
       `approval verification failed: translation ${state.translationId} approval status is ` +
         `${readBackTranslation.approvalStatus}, expected approved`
@@ -910,18 +967,11 @@ async function approveOperation() {
   }
 
   const approvals = await listApprovals(stringId, languageId);
-  const approvalRecord = approvals.find(
-    (approval) => String(approval.translationId) === String(state.translationId)
-  );
+  const approvalRecord = approvalForTranslation(approvals, state.translationId);
   if (!approvalRecord) {
     fail(`approval verification failed: no approval record for translation ${state.translationId}`);
   }
-  if (approvalRecord.approvalStatus !== 'approved') {
-    fail(
-      `approval verification failed: approval status is ${approvalRecord.approvalStatus}, expected approved`
-    );
-  }
-  if (String(approvalRecord.stringId) !== String(stringId)) {
+  if (approvalRecord.stringId && String(approvalRecord.stringId) !== String(stringId)) {
     fail('approval verification failed: approval string id mismatch');
   }
   if (approvalRecord.languageId && approvalRecord.languageId !== languageId) {
@@ -943,7 +993,8 @@ async function approveOperation() {
     translation: translationView(readBackTranslation),
     approval: approvalView(approvalRecord),
     approvalStatus: 'approved',
-    alreadyApproved: Boolean(already),
+    approvalStatusSource: 'approval-resource',
+    alreadyApproved: Boolean(ownApproval),
     verified: true
   };
 }
@@ -957,9 +1008,9 @@ async function finalReadOperation() {
   if (!state.translationId) fail('final-read requires translation_id');
 
   const translation = await getTranslation(state.translationId);
-  const stringId = translation?.stringId ?? state.stringId;
-  const languageId = translation?.languageId ?? state.languageId;
-  if (!stringId || !languageId) fail('final-read failed: translation is missing association');
+  const context = await resolveTranslationContext(translation);
+  const stringId = context.stringId;
+  const languageId = context.languageId;
 
   if (STRING_ID && String(stringId) !== STRING_ID) {
     fail(`final-read failed: string id ${stringId} does not match ${STRING_ID}`);
@@ -976,18 +1027,11 @@ async function finalReadOperation() {
   }
 
   const approvals = await listApprovals(stringId, languageId);
-  const approvalRecord = approvals.find(
-    (approval) => String(approval.translationId) === String(state.translationId)
-  );
+  const approvalRecord = approvalForTranslation(approvals, state.translationId);
   if (!approvalRecord) {
     fail(`final-read failed: no approval record found for translation ${state.translationId}`);
   }
-  if (approvalRecord.approvalStatus !== 'approved') {
-    fail(
-      `final-read failed: approval status is ${approvalRecord.approvalStatus}, expected approved`
-    );
-  }
-  if (String(approvalRecord.stringId) !== String(stringId)) {
+  if (approvalRecord.stringId && String(approvalRecord.stringId) !== String(stringId)) {
     fail('final-read failed: approval string id mismatch');
   }
   if (approvalRecord.languageId && approvalRecord.languageId !== languageId) {
@@ -1005,6 +1049,8 @@ async function finalReadOperation() {
     finalText: translation.text,
     translation: translationView(translation),
     approval: approvalView(approvalRecord),
+    approvalStatus: 'approved',
+    approvalStatusSource: 'approval-resource',
     approvalId: state.approvalId,
     startedAt: state.startedAt,
     finishedAt: new Date().toISOString(),
