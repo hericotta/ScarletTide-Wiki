@@ -10,9 +10,15 @@ const { formatBirthday, formatNumber, formatPermilleAsPercent, formatTypedValue 
 const { attributeForField, attributeForType, formatAttributeField, formatAttributeType } = await import(
   '../src/lib/attribute-registry.ts'
 );
-const { enemyElementLabel, equipmentPositionLabel, itemTypeLabel, skillTypeLabel } = await import(
-  '../src/lib/enum-display.ts'
-);
+const {
+  enemyElementLabel,
+  equipmentPositionLabel,
+  itemTypeLabel,
+  localizeEnumTokens,
+  localizeSearchSubtitle,
+  skillTypeLabel
+} = await import('../src/lib/enum-display.ts');
+const { t } = await import('../src/lib/i18n.ts');
 
 test('permille converts to percent by /10 with trimmed zeros', () => {
   assert.equal(formatPermilleAsPercent(25, 'en'), '2.5%');
@@ -46,9 +52,14 @@ test('birthdays format month/day per locale without inventing a year', () => {
 });
 
 test('attribute fields resolve names and permille units', () => {
-  assert.deepEqual(attributeForField('AttrTypeHp'), { key: 'attr.hp', unit: 'flat' });
-  assert.deepEqual(attributeForField('AttrTypeCriDmgMil'), { key: 'attr.criDmg', unit: 'permille' });
-  assert.deepEqual(attributeForField('criMil'), { key: 'attr.cri', unit: 'permille' });
+  assert.deepEqual(attributeForField('AttrTypeHp'), { key: 'attr.hp', unit: 'flat', category: 'core', verified: true });
+  assert.deepEqual(attributeForField('AttrTypeCriDmgMil'), {
+    key: 'attr.criDmg',
+    unit: 'permille',
+    category: 'rate',
+    verified: true
+  });
+  assert.deepEqual(attributeForField('criMil'), { key: 'attr.cri', unit: 'permille', category: 'rate', verified: true });
   assert.equal(attributeForField('AttrTypeSomethingElse'), null);
 
   const criDmg = formatAttributeField('AttrTypeCriDmgMil', 400, 'en');
@@ -62,9 +73,9 @@ test('attribute fields resolve names and permille units', () => {
 });
 
 test('numeric attribute types 1-13 resolve; unknown ids fall back without conversion', () => {
-  assert.deepEqual(attributeForType(1), { key: 'attr.atk', unit: 'flat' });
-  assert.deepEqual(attributeForType(10), { key: 'attr.criDmg', unit: 'permille' });
-  assert.deepEqual(attributeForType(13), { key: 'attr.pierceStr', unit: 'permille' });
+  assert.deepEqual(attributeForType(1), { key: 'attr.atk', unit: 'flat', category: 'core', verified: true });
+  assert.deepEqual(attributeForType(10), { key: 'attr.criDmg', unit: 'permille', category: 'rate', verified: true });
+  assert.deepEqual(attributeForType(13), { key: 'attr.pierceStr', unit: 'permille', category: 'rate', verified: true });
   assert.equal(attributeForType(16), null);
   assert.equal(attributeForType(5001), null);
 
@@ -95,6 +106,29 @@ test('skill and item type labels localize known tokens and fall back honestly', 
   assert.equal(itemTypeLabel('en', 'EquipName'), 'Equipment');
   assert.equal(itemTypeLabel('en', '2'), 'Unverified item type');
   assert.equal(itemTypeLabel('en', null), 'Unverified item type');
+});
+
+test('missing translation keys never render the raw key (UX-021 F-01)', () => {
+  assert.equal(t('en', 'attr.doesNotExist'), 'Unverified');
+  assert.equal(t('vi', 'attr.doesNotExist'), 'Chưa xác minh');
+  assert.equal(t('zh', 'attr.doesNotExist'), '未验证');
+  assert.equal(t('fr', 'attr.doesNotExist'), '—');
+  assert.equal(t('en', 'attr.hp'), 'HP');
+});
+
+test('search subtitles localize known type tokens only (UX-021 F-04)', () => {
+  assert.equal(localizeSearchSubtitle('en', 'SkillTypeAttack · Rydon_Attack_1'), 'Attack skill · Rydon_Attack_1');
+  assert.equal(localizeSearchSubtitle('vi', 'SkillTypeHeal · X'), 'Kỹ năng hồi phục · X');
+  assert.equal(localizeSearchSubtitle('en', 'Hero · Rydon_Data'), 'Hero · Rydon_Data');
+  assert.equal(localizeSearchSubtitle('en', null), '');
+  assert.equal(localizeSearchSubtitle('en', ''), '');
+});
+
+test('enum token replacement localizes prose excerpts without touching other text', () => {
+  assert.equal(localizeEnumTokens('en', 'Staff SkillTypeAttack deals damage'), 'Staff Attack skill deals damage');
+  assert.equal(localizeEnumTokens('vi', '木杖 SkillTypeHeal'), '木杖 Kỹ năng hồi phục');
+  assert.equal(localizeEnumTokens('en', 'plain text'), 'plain text');
+  assert.equal(localizeEnumTokens('en', null), '');
 });
 
 test('unverified enemy elements never invent a name', () => {
