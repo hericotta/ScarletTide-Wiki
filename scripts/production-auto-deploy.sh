@@ -356,6 +356,11 @@ deploy_once() {
     flock -u 9
     return 1
   fi
+  # From here on the candidate must use exactly the data just built and
+  # validated from the target commit, even if the surrounding supervisor
+  # exported ZEROERA_DATA_DIR pointing at some checkout's older data.
+  NORMALIZED_DATA="$DEPLOY_WT/data/normalized"
+  RAW_TABLES="$DEPLOY_WT/data/source/game-tables/ScarletTide-ZeroEra-GameTables"
   if ! (cd "$DEPLOY_WT" && timeout --kill-after=30 "$BUILD_TIMEOUT" npm run build) >>"$LOG" 2>&1; then
     log "build failed; production untouched"
     set_state lastBuildResult failure
