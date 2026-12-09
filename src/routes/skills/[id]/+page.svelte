@@ -3,6 +3,7 @@
   import { display, displayName } from '#lib/format';
   import EmptyState from '#lib/components/EmptyState.svelte';
   import DetailBreadcrumb from '#lib/components/DetailBreadcrumb.svelte';
+  import DetailHeader from '#lib/components/DetailHeader.svelte';
 
   let { data }: { data: any } = $props();
   let locale: Locale = $derived(data.locale);
@@ -17,15 +18,15 @@
 
 <div class="grid gap-4 lg:grid-cols-[minmax(0,1fr)_300px]">
   <section class="panel p-5">
-    <div class="flex flex-wrap items-center gap-2">
-      <h1 class="text-2xl font-semibold text-ink-100">{name.text ?? t(locale, 'skills.title')}</h1>
-      {#if name.fallback}<span class="chip chip-missing">ZH</span>{/if}
-      {#if skill.isUltimate}<span class="chip chip-ember">ultimate</span>{/if}
-    </div>
-    <div class="mt-2 flex flex-wrap gap-2 text-[11px] text-ink-400">
-      <span class="chip">{skill.type ?? '—'}</span>
-      <span class="chip">CD {skill.cd ?? '—'}</span>
-    </div>
+    <DetailHeader
+      title={name.text ?? t(locale, 'skills.title')}
+      fallback={name.fallback}
+      chips={[
+        ...(skill.isUltimate ? [{ label: 'ultimate', tone: 'ember' as const }] : []),
+        { label: skill.type ?? '—' },
+        { label: `CD ${skill.cd ?? '—'}` }
+      ]}
+    />
     <p class="mt-4 whitespace-pre-wrap text-[13px] leading-6 text-ink-300">
       {#if description.text}{description.text}{#if description.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}{:else}<span class="text-ink-500">{t(locale, 'common.noData')}</span>{/if}
     </p>

@@ -2,6 +2,7 @@
   import { t, type Locale } from '#lib/i18n';
   import { display, displayName, rarityLabel } from '#lib/format';
   import DetailBreadcrumb from '#lib/components/DetailBreadcrumb.svelte';
+  import DetailHeader from '#lib/components/DetailHeader.svelte';
 
   let { data }: { data: any } = $props();
   let locale: Locale = $derived(data.locale);
@@ -14,16 +15,16 @@
 <DetailBreadcrumb items={[{ label: t(locale, 'equipment.title'), href: '/equipment' }, { label: name.text ?? t(locale, 'equipment.title') }]} />
 
 <section class="panel p-5">
-  <div class="flex flex-wrap items-center gap-2">
-    <h1 class="text-2xl font-semibold text-ink-100">{name.text ?? t(locale, 'equipment.title')}</h1>
-    {#if name.fallback}<span class="chip chip-missing">ZH</span>{/if}
-    <span class="chip chip-jade">{rarityLabel(equip.rare)}</span>
-  </div>
-  <div class="mt-2 flex flex-wrap gap-2 text-[11px]">
-    <span class="chip">Position {equip.position ?? '—'}</span>
-    <span class="chip">Star {equip.star ?? '—'}</span>
-    <span class="chip">Max Lv {equip.maxLevel ?? '—'}</span>
-  </div>
+  <DetailHeader
+    title={name.text ?? t(locale, 'equipment.title')}
+    fallback={name.fallback}
+    chips={[
+      { label: rarityLabel(equip.rare), tone: 'jade' },
+      { label: `Position ${equip.position ?? '—'}` },
+      { label: `Star ${equip.star ?? '—'}` },
+      { label: `Max Lv ${equip.maxLevel ?? '—'}` }
+    ]}
+  />
 
   <div class="mt-5 panel-flat p-3">
     <h2 class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-ink-500">{t(locale, 'equipment.suit')}</h2>

@@ -406,6 +406,40 @@ export const detailTests = [
     }
   },
   {
+    id: 'DET-013',
+    name: 'Entity detail headers share one hierarchy and one H1',
+    suite: 'details',
+    tags: ['regression', 'accessibility'],
+    severity: 'P2',
+    preconditions: 'Equipment, skill and story detail fixtures exist.',
+    steps: [
+      'Open each representative entity detail page.',
+      'Assert exactly one shared detail header.',
+      'Assert the header owns the only H1 and at least one identity chip where applicable.'
+    ],
+    expected: 'Detail headers use the shared hierarchy without duplicate H1s or stray header markup.',
+    async run(ctx) {
+      const entities = [
+        ['equipment', ctx.fixtures.equipment, true],
+        ['skill', ctx.fixtures.skill, true],
+        ['story', ctx.fixtures.story, false]
+      ];
+      for (const [label, entity, expectChip] of entities) {
+        assert(entity, `No ${label} fixture available`);
+        await ctx.goto(entity.path);
+        const header = ctx.page.locator('[data-detail-header]');
+        assertEqual(await header.count(), 1, `${label} detail does not expose exactly one shared header`);
+        assertEqual(await ctx.page.locator('h1').count(), 1, `${label} detail has more than one H1`);
+        assertEqual(await header.locator('h1').count(), 1, `${label} header does not own the H1`);
+        assert(await header.locator('h1').first().isVisible(), `${label} header H1 is not visible`);
+        if (expectChip) {
+          assertAtLeast(await header.locator('.chip').count(), 1, `${label} header exposes no identity chip`);
+        }
+      }
+      ctx.setActual('Equipment, skill and story detail headers each expose one shared header and one H1.');
+    }
+  },
+  {
     id: 'DET-009',
     name: 'Invalid character detail ID returns a 404 page',
     suite: 'details',

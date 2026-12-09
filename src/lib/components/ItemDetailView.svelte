@@ -2,6 +2,7 @@
   import { t, type Locale } from '#lib/i18n';
   import { display, displayName } from '#lib/format';
   import EmptyState from '#lib/components/EmptyState.svelte';
+  import DetailHeader from '#lib/components/DetailHeader.svelte';
   import Icon from '#lib/components/Icon.svelte';
 
   let {
@@ -25,11 +26,11 @@
 </nav>
 
 <section class="panel p-5">
-  <div class="flex flex-wrap items-center gap-2">
-    <h1 class="text-2xl font-semibold text-ink-100">{name.text ?? t(locale, 'items.title')}</h1>
-    {#if name.fallback}<span class="chip chip-missing">ZH</span>{/if}
-    <span class="chip">{isSource ? (item.itemType ?? t(locale, 'items.tab.source')) : item.type}</span>
-  </div>
+  <DetailHeader
+    title={name.text ?? t(locale, 'items.title')}
+    fallback={name.fallback}
+    chips={[{ label: isSource ? (item.itemType ?? t(locale, 'items.tab.source')) : item.type }]}
+  />
 
   <p class="mt-4 whitespace-pre-wrap text-[13px] leading-6 text-ink-300">
     {#if description.text}{description.text}{#if description.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}{:else}<span class="text-ink-500">{t(locale, 'common.noData')}</span>{/if}
