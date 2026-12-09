@@ -6,6 +6,8 @@ Repository: `hericotta/Sisyphus-Deck`
 
 Worktree: `feat/crowdin-agent-workflow`
 
+Pull request: `#27` (draft, open, not merged)
+
 Crowdin project: `950551` (`sca-tid-zeroera`, “Thủy Triều Đỏ: ZeroERA”)
 
 ## Final answer
@@ -41,9 +43,9 @@ The missing item is an **approved test project/resource**. Project `950551` was 
 used for a write test. Production writes are disabled by a repository variable.
 No translation was uploaded, edited, approved, deleted, or otherwise changed.
 
-The protected workflow is prepared on branch `feat/crowdin-agent-workflow` (PR to
-be opened after review). It is not merged into `main` yet, so the local agent
-cannot dispatch it until that review/merge is done.
+The protected workflow is prepared on branch `feat/crowdin-agent-workflow` and
+is open as **PR #27 (draft)**. It is not merged into `main` yet, so the local agent
+cannot dispatch it until review/merge is done.
 
 ## 1. Repository secret check
 
@@ -487,6 +489,12 @@ Environment setup
 Repository variable
   CROWDIN_PRODUCTION_WRITES_ENABLED=false
 
+Pull request
+  #27 (draft, open, not merged)
+  Node checks: success
+  Rust checks: success
+  Crowdin sync validate-pr: success
+
 Protected workflow code
   .github/workflows/crowdin-agent.yml
   scripts/crowdin/agent-request.mjs
@@ -547,7 +555,7 @@ are absent in this worktree. The new Crowdin workflow tests pass independently.
 
 | Blocker | Impact | Resolution |
 | --- | --- | --- |
-| Protected workflow not merged | Local agent cannot dispatch it on `main` | Review/merge the PR; environment protections are already configured |
+| Protected workflow not merged | Local agent cannot dispatch it on `main` | Review and merge PR #27; environment protections are already configured |
 | No approved test project/resource | `UPLOAD PASS`, `EDIT PASS`, `WRITE PASS` impossible | Provide an approved test project id; add it to `CROWDIN_WRITE_TEST_PROJECT_IDS` |
 | Production writes disabled | No production upload/edit | Keep false until a real test passes; then explicitly enable |
 | Existing token write scope unknown | Write test may fail with 403 | Test against the approved test project; do not probe production |
