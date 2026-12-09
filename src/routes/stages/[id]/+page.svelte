@@ -3,7 +3,6 @@
   import { display, formatNumber } from '#lib/format';
   import EmptyState from '#lib/components/EmptyState.svelte';
   import Icon from '#lib/components/Icon.svelte';
-  import JsonBlock from '#lib/components/JsonBlock.svelte';
 
   let { data }: { data: any } = $props();
   let locale: Locale = $derived(data.locale);
@@ -23,15 +22,14 @@
   <span class="text-ink-300">{stage.stageIndex ?? stage.id}</span>
 </nav>
 
-<div class="grid gap-4 lg:grid-cols-[minmax(0,1fr)_300px]">
+<div class="space-y-4">
   <section class="space-y-4">
     <div class="panel p-5">
       <div class="flex flex-wrap items-center gap-2">
         <h1 class="text-2xl font-semibold text-ink-100">{name.text ?? `Stage #${stage.id}`}</h1>
         {#if name.fallback}<span class="chip chip-missing">ZH</span>{/if}
         <span class="chip chip-gold">{stage.stageIndex ?? '—'}</span>
-        <span class="chip">ID {stage.id}</span>
-        {#if stage.chapter}<span class="chip">{t(locale, 'stage.chapter')} {stage.chapter.id}</span>{/if}
+        {#if stage.chapter}<span class="chip">{t(locale, 'stage.chapter')} {stage.chapter.label ?? stage.chapter.id}</span>{/if}
       </div>
       <p class="mt-2 max-w-3xl text-[13px] leading-5 text-ink-300">
         {#if description.text}{description.text}{#if description.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}{:else}<span class="text-ink-500">{t(locale, 'common.noData')}</span>{/if}
@@ -67,14 +65,13 @@
                 <span class="grid h-9 w-9 place-items-center rounded-md border border-ink-600 bg-ink-800 text-ink-500"><Icon name="alert" size={15} /></span>
                 <div class="min-w-0">
                   <p class="text-[13px] text-ink-300">{t(locale, 'common.unresolved')}</p>
-                  <p class="font-mono text-[10px] text-ink-500">MonsterPreview: {preview.rawId}</p>
                 </div>
               </div>
             {/if}
           {/each}
         </div>
         {#if stage.counts.unresolvedMonsters}
-          <p class="mt-2 text-[11px] text-gold-400">{t(locale, 'stage.unresolved')}: {stage.monsters.filter((monster: any) => !monster.resolved).map((monster: any) => monster.rawId).join(', ')}</p>
+          <p class="mt-2 text-[11px] text-gold-400">{t(locale, 'stage.unresolved')}: {stage.counts.unresolvedMonsters}</p>
         {/if}
       {:else}
         <EmptyState icon="skull" title={t(locale, 'stage.noMonsters')} />
@@ -132,35 +129,4 @@
       {/if}
     </section>
   </section>
-
-  <aside class="space-y-3">
-
-    <section class="panel-flat p-3">
-      <h3 class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-ink-500">{t(locale, 'stage.chapter')}</h3>
-      <p class="text-[12px] text-ink-200">{stage.chapter ? `#${stage.chapter.id} · ${stage.chapter.label ?? '—'}` : '—'}</p>
-      {#if stage.chapter?.cg}<p class="mt-1 font-mono text-[10px] text-ink-500">ChapterCG {stage.chapter.cg}</p>{/if}
-    </section>
-    <section class="panel-flat p-3">
-      <h3 class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-ink-500">Prefab / Icon</h3>
-      <p class="break-all font-mono text-[10px] text-ink-400">{stage.prefab ?? '—'}</p>
-      <p class="mt-1 break-all font-mono text-[10px] text-ink-500">{stage.icon ?? '—'}</p>
-    </section>
-    {#if stage.avgIds.length}
-      <section class="panel-flat p-3">
-        <h3 class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-ink-500">{t(locale, 'stage.storyFiles')}</h3>
-        <div class="flex flex-wrap gap-1">
-          {#each stage.avgIds as avg}<span class="chip font-mono">{avg}</span>{/each}
-        </div>
-      </section>
-    {/if}
-    {#if stage.notes.length}
-      <section class="panel-flat border-gold-500/30 p-3">
-        <h3 class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-gold-300">{t(locale, 'common.notes')}</h3>
-        {#each stage.notes as note}<p class="text-[11px] leading-5 text-ink-400">{note}</p>{/each}
-      </section>
-    {/if}
-    <section class="panel-flat p-3">
-      <JsonBlock value={stage.raw} {locale} />
-    </section>
-  </aside>
 </div>

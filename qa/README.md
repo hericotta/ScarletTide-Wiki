@@ -117,10 +117,23 @@ QA_BASE_URL=http://127.0.0.1:3010 node run-qa.mjs --suite=regression
 # Read-only production availability probe (DNS, routes, API, CSS/JS)
 node run-qa.mjs --suite=production --target=production
 
+# Equipment performance budget
+node run-qa.mjs --ids=PERF-001
+
+# Visual baselines (platform-specific; explicit suite, not part of the default "all" run)
+QA_VISUAL_UPDATE=1 node run-qa.mjs --suite=visual   # approve/create baselines
+node run-qa.mjs --suite=visual                      # compare
+
 # Controlled failure drill: expect NAV-001 to FAIL, then rerun it to recover
 QA_BASE_URL=http://127.0.0.1:3010 QA_FORCE_FAIL=NAV-001 node run-qa.mjs --suite=functional --ids=NAV-001
 QA_BASE_URL=http://127.0.0.1:3010 node run-qa.mjs --suite=functional --ids=NAV-001
+
+# Generate a coding-agent handoff from the latest (or a specific) report
+npm run qa:handoff
+node scripts/agent-handoff.mjs reports/runs/<run-id>
 ```
+
+Visual baselines live under `qa/baselines/visual/<platform>/`; Termux baselines are not valid for a different renderer, so the visual suite is deliberately explicit. CI still runs layout/overflow/asset discovery and all functional checks.
 
 `QA_FORCE_FAIL` is an opt-in drill switch. It never affects a normal run and is not set in CI unless the manual `run_failure_drill` input is selected.
 

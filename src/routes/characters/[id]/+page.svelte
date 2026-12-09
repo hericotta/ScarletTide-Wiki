@@ -31,6 +31,29 @@
     { label: 'Gold', value: formatNumber(selectedLevel?.RequireGold), tone: 'accent' as const }
   ]);
 
+  let progressionRows = $derived([
+    ...character.levels.map((row: any) => ({
+      type: t(locale, 'characters.levelTable'),
+      key: row.Level,
+      hp: row.AttrTypeHp,
+      atk: row.AttrTypeAtt,
+      def: row.AttrTypeDef,
+      exp: row.RequireExp,
+      gold: row.RequireGold,
+      cap: null
+    })),
+    ...character.breaks.map((row: any) => ({
+      type: t(locale, 'characters.breakSection'),
+      key: row.BreakLevel,
+      hp: row.AttrTypeHp,
+      atk: row.AttrTypeAtt,
+      def: row.AttrTypeDef,
+      exp: null,
+      gold: null,
+      cap: row.HeroLevelUpLimit
+    }))
+  ]);
+
   let resonanceLevel = $state(1);
   let selectedResonance = $derived(
     character.skillGroups.resonance.find((row: any) => row.level === resonanceLevel) ?? character.skillGroups.resonance[0] ?? null
@@ -70,6 +93,7 @@
       fit="contain"
       showBadge={false}
       loading="eager"
+      allowModeToggle
     />
 
     <div class="mt-4 min-w-0">
@@ -174,26 +198,35 @@
       </section>
 
       <section id="levels">
-        <div class="mb-2 flex items-center gap-2">
-          <h2 class="section-title">{t(locale, 'characters.levelTable')}</h2>
-          {#if character.levels.length}
-            <details class="min-w-0 flex-1">
-              <summary class="ml-auto flex w-fit cursor-pointer list-none items-center justify-center rounded border border-ink-700 p-1 text-ink-400 hover:text-ink-100" aria-label={t(locale, 'characters.levelTableToggle')} title={t(locale, 'characters.levelTableToggle')}>
+        <div class="mb-2 flex items-center justify-between gap-2">
+          <h2 class="section-title">{t(locale, 'characters.levelTable')} / {t(locale, 'characters.breakSection')}</h2>
+          <span class="chip">{progressionRows.length}</span>
+        </div>
+        {#if character.levels.length}
+          <div class="grid gap-2 sm:grid-cols-[240px_minmax(0,1fr)]">
+            <RangeControl id="hero-level" label={t(locale, 'characters.levelPicker')} min={1} max={maxLevel} bind:value={level} />
+            <StatList items={levelStats} />
+          </div>
+          {#if progressionRows.length}
+            <details class="mt-2 rounded-lg border border-ink-700/70 bg-ink-950/40">
+              <summary class="flex cursor-pointer list-none items-center gap-2 px-3 py-2 text-[11px] text-ink-300" aria-label={t(locale, 'characters.levelTableToggle')} title={t(locale, 'characters.levelTableToggle')}>
                 <Icon name="table" size={13} />
+                <span>{t(locale, 'characters.levelTableToggle')}</span>
               </summary>
-              <div class="mt-2 max-h-[24rem] overflow-auto rounded border border-ink-700">
+              <div class="max-h-[28rem] overflow-auto border-t border-ink-800/80">
                 <table class="data-table">
-                  <thead><tr><th>Lv</th><th>BaseHp</th><th>HP</th><th>ATK</th><th>DEF</th><th>ReqExp</th><th>ReqGold</th></tr></thead>
+                  <thead><tr><th>{t(locale, 'common.type')}</th><th>{t(locale, 'common.level')}</th><th>HP</th><th>ATK</th><th>DEF</th><th>EXP</th><th>Gold</th><th>Cap</th></tr></thead>
                   <tbody>
-                    {#each character.levels as row}
-                      <tr class={row.Level === level ? 'bg-gold-500/10' : ''}>
-                        <td>{row.Level}</td>
-                        <td>{formatNumber(row.BaseHp)}</td>
-                        <td>{formatNumber(row.AttrTypeHp)}</td>
-                        <td>{formatNumber(row.AttrTypeAtt)}</td>
-                        <td>{formatNumber(row.AttrTypeDef)}</td>
-                        <td>{formatNumber(row.RequireExp)}</td>
-                        <td>{formatNumber(row.RequireGold)}</td>
+                    {#each progressionRows as row}
+                      <tr class={row.type === t(locale, 'characters.levelTable') && row.key === level ? 'bg-gold-500/10' : ''}>
+                        <td class="whitespace-nowrap text-[10px] text-ink-400">{row.type}</td>
+                        <td>{row.key}</td>
+                        <td>{formatNumber(row.hp)}</td>
+                        <td>{formatNumber(row.atk)}</td>
+                        <td>{formatNumber(row.def)}</td>
+                        <td>{formatNumber(row.exp)}</td>
+                        <td>{formatNumber(row.gold)}</td>
+                        <td>{row.cap ?? '—'}</td>
                       </tr>
                     {/each}
                   </tbody>
@@ -201,42 +234,8 @@
               </div>
             </details>
           {/if}
-        </div>
-        {#if character.levels.length}
-          <div class="grid gap-2 sm:grid-cols-[240px_minmax(0,1fr)]">
-            <RangeControl id="hero-level" label={t(locale, 'characters.levelPicker')} min={1} max={maxLevel} bind:value={level} />
-            <StatList items={levelStats} />
-          </div>
         {:else}
           <EmptyState icon="activity" title={t(locale, 'characters.noLevels')} />
-        {/if}
-      </section>
-
-      <section>
-        <h2 class="section-title mb-2">{t(locale, 'characters.breakSection')}</h2>
-        {#if character.breaks.length}
-          <details class="rounded-lg border border-ink-700/70 bg-ink-950/40">
-            <summary class="px-3 py-2 text-[11px] text-ink-300">{character.breaks.length} · Lv {character.breakRange?.min}–{character.breakRange?.max}</summary>
-            <div class="max-h-72 overflow-auto border-t border-ink-800/80">
-              <table class="data-table">
-                <thead><tr><th>Break</th><th>Lv limit</th><th>ATK</th><th>HP</th><th>DEF</th><th>Dialog</th></tr></thead>
-                <tbody>
-                  {#each character.breaks as row}
-                    <tr>
-                      <td>{row.BreakLevel}</td>
-                      <td>{row.HeroLevelUpLimit ?? '—'}</td>
-                      <td>{formatNumber(row.AttrTypeAtt)}</td>
-                      <td>{formatNumber(row.AttrTypeHp)}</td>
-                      <td>{formatNumber(row.AttrTypeDef)}</td>
-                      <td class="max-w-[220px] truncate text-[10px] text-ink-500">{display(row.dialog, locale).text ?? '—'}</td>
-                    </tr>
-                  {/each}
-                </tbody>
-              </table>
-            </div>
-          </details>
-        {:else}
-          <EmptyState icon="activity" />
         {/if}
       </section>
 

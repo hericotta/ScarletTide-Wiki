@@ -8,5 +8,5 @@
   let name = $derived(display(data.item.names, locale));
 </script>
 
-<svelte:head><title>{name.text ?? data.item.name} · {data.item.sourceTable}</title></svelte:head>
+<svelte:head><title>{name.text ?? data.item.name} · Items</title></svelte:head>
 <ItemDetailView item={data.item} {locale} kind="source" linkedItems={data.linkedItems} />

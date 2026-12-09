@@ -13,7 +13,8 @@
     className = '',
     fit = 'cover',
     showBadge = true,
-    loading = 'lazy'
+    loading = 'lazy',
+    allowModeToggle = false
   }: {
     assets?: {
       animatedSrc?: string | null;
@@ -28,6 +29,7 @@
     fit?: 'contain' | 'cover';
     showBadge?: boolean;
     loading?: 'lazy' | 'eager';
+    allowModeToggle?: boolean;
   } = $props();
 
   let animatedSrc = $derived(kind === 'tidemark' ? assets?.subAnimatedSrc : assets?.animatedSrc);
@@ -35,6 +37,7 @@
   let broken = $state<Record<string, boolean>>({});
   let remoteFailed = $state<Record<string, boolean>>({});
   let reduceMotion = $state(false);
+  let preferred = $state<'auto' | 'animated' | 'still'>('auto');
 
   onMount(() => {
     if (typeof matchMedia !== 'function') return;
@@ -45,8 +48,11 @@
     return () => query.removeEventListener('change', onChange);
   });
 
+  let showAnimated = $derived(
+    preferred === 'animated' ? true : preferred === 'still' ? false : !reduceMotion
+  );
   let liveSrc = $derived(
-    animatedSrc && !reduceMotion && !broken[animatedSrc]
+    animatedSrc && showAnimated && !broken[animatedSrc]
       ? animatedSrc
       : stillSrc && !broken[stillSrc]
         ? stillSrc
@@ -114,6 +120,20 @@
         className="max-h-full max-w-full border-0"
       />
     </div>
+  {/if}
+  {#if allowModeToggle && animatedSrc && stillSrc}
+    <button
+      type="button"
+      data-splash-toggle
+      aria-pressed={isAnimated}
+      aria-label={isAnimated ? t(locale, 'assets.still') : t(locale, 'assets.animated')}
+      title={isAnimated ? t(locale, 'assets.still') : t(locale, 'assets.animated')}
+      class="absolute right-1.5 top-1.5 z-10 inline-flex min-h-8 items-center gap-1 rounded border border-ink-600/80 bg-ink-950/85 px-2 py-1 text-[9px] text-ink-200 backdrop-blur transition hover:border-ember-400 hover:text-white"
+      onclick={() => (preferred = isAnimated ? 'still' : 'animated')}
+    >
+      <Icon name={isAnimated ? 'image' : 'sparkles'} size={10} />
+      {isAnimated ? t(locale, 'assets.still') : t(locale, 'assets.animated')}
+    </button>
   {/if}
   {#if showBadge}
     <span

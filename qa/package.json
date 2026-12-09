@@ -15,9 +15,14 @@
     "qa:production": "node run-qa.mjs --suite=production --target=production",
     "qa:regression": "node run-qa.mjs --suite=regression",
     "qa:export-cases": "node scripts/export-test-cases.mjs",
+    "qa:handoff": "node scripts/agent-handoff.mjs",
     "qa:smoke-browser": "node scripts/browser-smoke.mjs"
   },
   "dependencies": {
     "playwright": "^1.65.2"
+  },
+  "devDependencies": {
+    "pixelmatch": "^7.2.0",
+    "pngjs": "^7.0.0"
   }
 }
