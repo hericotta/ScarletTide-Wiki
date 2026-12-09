@@ -68,6 +68,14 @@ No verified id→name source exists in the repo for the following. The UI shows 
 
 Note: TextMap contains name vocabularies for these domains (e.g. `Enum.Element*`, `Enum.Career*`, `Enum.Position*`) but no repo source binds numeric ids to those names, so no binding was assumed.
 
+## Search subtitle/text presentation (UX-021)
+
+Search-index subtitles and excerpts embed raw tokens (e.g. `SkillTypeAttack · Rydon_Attack_1`). Displayed copies are localized at render time by `localizeSearchSubtitle` / `localizeEnumTokens` in `enum-display.ts` (used by the `/search` page and the GlobalSearch dialog). The index and `/api/search` payloads keep original values.
+
+## Localization resolver fallback (UX-021)
+
+`t()` in `src/lib/i18n.ts` never returns the internal key. Resolution order: requested locale → en → vi → localized generic ("Unverified" / "Chưa xác minh" / "未验证", else `—`). Missing keys are therefore invisible as keys; dictionaries are additionally kept complete (617 keys × vi/en/zh at UX-021 baseline, verified by script).
+
 ## Adding a verified mapping
 
 1. Cite the source (table/TextMap key) in this file.
