@@ -1,0 +1,82 @@
+[
+	{
+		"Comment": "",
+		"Cond": "AbyssBuffCond. Passive",
+		"DataName": "90001_AbyssAtk_Buff",
+		"Des": "AbyssBuffDes.9001",
+		"Effect": "AbyssBuffEffect.Output",
+		"ID": 90001,
+		"Icon": "AbyssBuff_9001",
+		"Name": "AbyssBuffName.9001",
+		"RereLevel": 1
+	},
+	{
+		"Comment": "Creeper Shield: Start your own with 10% of your maximum life, disappear",
+		"Cond": "AbyssBuffCond. Passive",
+		"DataName": "90002_AbysShield_Buff",
+		"Des": "AbyssBuffDes.90002",
+		"Effect": "AbyssBuffEffect.Survive",
+		"ID": 90002,
+		"Icon": "AbyssBuff_90002",
+		"Name": "AbyssBuffName.90002",
+		"RereLevel": 1
+	},
+	{
+		"Comment": "Creeper Reply: 100 HP per second in 10 seconds after battle starts",
+		"Cond": "AbyssBuffCond. Passive",
+		"DataName": "90003_AbysRegen_Buff",
+		"Des": "AbyssBuffDes.9003",
+		"Effect": "AbyssBuffEffect.Survive",
+		"ID": 90003,
+		"Icon": "AbyssBuff_9003",
+		"Name": "AbyssBuffName.9003",
+		"RereLevel": 1
+	},
+	{
+		"Comment": "Creeper Shift: enemy defenses -5% (whole scene, monsters are active)",
+		"Cond": "AbyssBuffCond. Passive",
+		"DataName": "90004_AbyssDefDown_Buff",
+		"Des": "AbyssBuffDes.90004",
+		"Effect": "AbyssBuffEffect.Output",
+		"ID": 90004,
+		"Icon": "AbyssBuff_90004",
+		"Name": "AbyssBuffName.90004",
+		"RereLevel": 1
+	},
+	{
+		"Comment": "",
+		"Cond": "AbyssBuffCond. Passive",
+		"DataName": "90005_AbyssBurn_Buff",
+		"Des": "AbyssBuffDes.9005",
+		"Effect": "AbyssBuffEffect.Output",
+		"ID": 90005,
+		"Icon": "AbyssBuff_9005",
+		"Name": "AbyssBuffName.9005",
+		"RereLevel": 1
+	},
+	{
+		"Comment": "",
+		"Cond": "AbyssBuffCond. Passive",
+		"DataName": "90006_AbysPoison_Buff",
+		"Des": "AbyssBuffDes.90006",
+		"Effect": "AbyssBuffEffect.Output",
+		"ID": 90006,
+		"Icon": "AbyssBuff_90006",
+		"Name": "AbyssBuffName.90006",
+		"RereLevel": 1
+	},
+	{
+		"Comment": "Example (UI2.0 boss buff pop)：Zero Abandon",
+		"DataName": "361_Zero_Buff_atk3_1",
+		"Des": "BuffDes.301",
+		"ID": 3001,
+		"Name": "BuffName.301"
+	},
+	{
+		"Comment": "Example (UI2.0 boss buff pop)：black sheeting",
+		"DataName": "6012_BossRochett_DeBuff",
+		"Des": "BuffDes.6012",
+		"ID": 6012,
+		"Name": "BuffName.6012"
+	}
+]
