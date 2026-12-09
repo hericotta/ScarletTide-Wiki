@@ -3,6 +3,7 @@
   import { goto } from '$app/navigation';
   import { t, type Locale } from '#lib/i18n';
   import { typeLabel, typeTone } from '#lib/format';
+  import { localizeEnumTokens, localizeSearchSubtitle } from '#lib/enum-display';
   import Icon from './Icon.svelte';
 
   type SearchItem = {
@@ -323,10 +324,10 @@
                         <span class="chip {typeTone(group.type)} px-1.5 py-0 text-[9px]">{typeLabel(locale, group.type)}</span>
                       </span>
                       {#if item.subtitle}
-                        <span class="mt-0.5 block truncate text-[10px] text-ink-500">{item.subtitle}</span>
+                        <span class="mt-0.5 block truncate text-[10px] text-ink-500">{localizeSearchSubtitle(locale, item.subtitle)}</span>
                       {/if}
                       {#if item.text}
-                        <span class="mt-0.5 line-clamp-1 block text-[10px] leading-4 text-ink-500">{item.text}</span>
+                        <span class="mt-0.5 line-clamp-1 block text-[10px] leading-4 text-ink-500">{localizeEnumTokens(locale, item.text)}</span>
                       {/if}
                     </span>
                     <Icon name="arrow-right" size={12} className="shrink-0 text-ink-600" />
