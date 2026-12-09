@@ -192,6 +192,49 @@ The public tunnel failure is infrastructure/network-side, not a build or applica
 | Visual regression on physical mobile devices | NOT TESTED | Viewport-level Chromium checks (390 px) passed; no physical device was available. |
 | UI strings for a brand-new language | PARTIAL | New languages fall back to the English UI catalogue until a message catalogue is added; content translations still work. |
 
+## Final hardening addendum (2026-12-09)
+
+- **Scheduled-run evidence (precise).** Scheduled run `48228898706`
+  (`2026-12-09T04:29:47Z`, `schedule`, `success`) executed a real download sync
+  (`SYNC_ENABLED=true` in its log) in the 2-language era, before the v2 changes;
+  no scheduled run has fired since, so the post-v2 scheduled trigger remains
+  NOT OBSERVED (see the v2 update at the end of this file). Manual syncs
+  (run `48274500784`, PR #24 → `1938dea`, PR #26 → `71a2224`) kept the registry
+  current: 11 configured
+  target languages, 2 translation-ready/selectable (`en`, `vi`), source `zh`.
+  The dropdown now renders all 11 configured languages, with the 9 not-ready
+  ones disabled (`aria-disabled`, "Not synced"/"Chưa đồng bộ").
+- **Production watcher running.** PID `8028`, 300 s interval; deployments
+  observed `192028d → f6290f5` (06:32:39Z → 06:50:45Z), `b368226` (10:32:55Z),
+  `e315c5b` (12:43:20Z). Candidate verification was hardened again (bind
+  pre-check, PID re-verification, `EADDRINUSE` detection, asset identity;
+  7 regression tests) — see `production-translation-delivery-report.md` §3.
+  The public URL returned HTTP 200 during this acceptance (local `<h1>` and
+  public `<h1>` both verified for EN/VI on `/characters/3001`).
+- **Browser QA (final).** `qa/scripts/language-selector-qa.mjs` drove real
+  Chromium (Termux `headless_shell`) against production: **36 PASS, 0 FAIL,
+  2 GAP**. Passing includes open/outside-close/Escape-close, EN+VI selection
+  preserving route and query, current-locale highlight following selection,
+  native names/codes, disabled not-ready options, scrollable capped list
+  (643px content vs 414px viewport), all five required viewports with no
+  horizontal overflow, HTTP 400 for the non-selectable `de` locale with
+  default-locale fallback for a `de` cookie, and a clean console.
+  GAPs: no ArrowDown/ArrowUp focus movement between options, and focus is not
+  returned to the trigger after Escape (lands on `<body>`). Screenshots and
+  `results.json` are in `qa/reports/latest/language-selector/` (git-ignored).
+- **Translation trace.** Key `Heroname.3001`: Crowdin string 4703
+  (EN `Ridon`, VI `Rydon`) → `data/crowdin/{en-US,vi-VN}/…textmap.json` on
+  `main` → `build-data.mjs` → `data/normalized` → DOM `<h1>` on
+  `/characters/3001` (local and public). Full chain in
+  `production-translation-delivery-report.md` §4.
+
+The “BLOCKED / NOT TESTED” table in §11 is updated accordingly: the
+production-watcher row moves to PASS (running, auto-deploying); the
+scheduled-run row stays NOT OBSERVED post-v2 (run `48228898706` predates v2, see
+above); real Crowdin remove/duplicate-language and physical-device rows remain
+BLOCKED/NOT TESTED; the public-URL row is intermittent-infrastructure rather
+than hard-blocked.
+
 ## Final acceptance question
 
 **Can the website now discover the real Crowdin language count, update the dropdown, and sync the corresponding translations without manual code edits?**
