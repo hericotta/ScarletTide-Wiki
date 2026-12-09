@@ -3,6 +3,8 @@ node_modules
 build
 data/normalized/*.json
 data/normalized/*.db
+data/operations/health-state.json
+data/operations/initial-state.json
 data/imports
 .env
 .env.*
