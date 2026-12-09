@@ -171,7 +171,7 @@ install_deps() {
   local lock_hash
   lock_hash=$(sha256sum "$DEPLOY_WT/package-lock.json" | awk '{print $1}')
   if [ ! -d "$DEPLOY_WT/node_modules" ] || [ "$(cat "$DEPS_HASH" 2>/dev/null || true)" != "$lock_hash" ]; then
-    (cd "$DEPLOY_WT" && npm ci) >>"$LOG" 2>&1
+    (cd "$DEPLOY_WT" && npm ci) >>"$LOG" 2>&1 9>&-
     printf '%s\n' "$lock_hash" >"$DEPS_HASH"
   fi
 }
@@ -210,7 +210,7 @@ check_build() {
   : >"$candidate_log"
   log "event=candidate-start port=$port"
   (cd "$DEPLOY_WT" && exec env PORT="$port" HOST=127.0.0.1 ORIGIN="$PUBLIC_URL" DATA_DIR="$NORMALIZED_DATA" TABLE_DIR="$RAW_TABLES" \
-    node --env-file="$ENV_FILE" build) >>"$candidate_log" 2>&1 &
+    node --env-file="$ENV_FILE" build) >>"$candidate_log" 2>&1 9>&- &
   tmp_pid=$!
   for _ in $(seq 1 30); do
     if ! kill -0 "$tmp_pid" 2>/dev/null; then
@@ -294,11 +294,11 @@ restart_production() {
   fi
 
   if [ -d "$STATE/build/data" ] && [ -d "$STATE/build/raw-tables" ]; then
-    DATA_DIR="$STATE/build/data" TABLE_DIR="$STATE/build/raw-tables" nohup setsid bash "$STATE/supervisor.sh" >/dev/null 2>&1 &
+    DATA_DIR="$STATE/build/data" TABLE_DIR="$STATE/build/raw-tables" nohup setsid bash "$STATE/supervisor.sh" >/dev/null 2>&1 9>&- &
   elif [ -d "$STATE/build/data" ]; then
-    DATA_DIR="$STATE/build/data" nohup setsid bash "$STATE/supervisor.sh" >/dev/null 2>&1 &
+    DATA_DIR="$STATE/build/data" nohup setsid bash "$STATE/supervisor.sh" >/dev/null 2>&1 9>&- &
   else
-    nohup setsid bash "$STATE/supervisor.sh" >/dev/null 2>&1 &
+    nohup setsid bash "$STATE/supervisor.sh" >/dev/null 2>&1 9>&- &
   fi
   for _ in $(seq 1 40); do
     curl -fsS --max-time 2 "http://127.0.0.1:$PRODUCTION_PORT/" >/dev/null 2>&1 && return 0
@@ -340,7 +340,7 @@ deploy_once() {
   # Data is built and validated from the target commit in the deploy worktree
   # before any application build or promotion. A failure here leaves the
   # running production build, its data, and the deployed SHA untouched.
-  if ! (cd "$DEPLOY_WT" && timeout --kill-after=30 "$BUILD_TIMEOUT" npm run data:build) >>"$LOG" 2>&1; then
+  if ! (cd "$DEPLOY_WT" && timeout --kill-after=30 "$BUILD_TIMEOUT" npm run data:build) >>"$LOG" 2>&1 9>&-; then
     log "data build failed; production untouched"
     set_state lastBuildResult failure
     set_state lastError "data build failed for $remote"
@@ -348,7 +348,7 @@ deploy_once() {
     flock -u 9
     return 1
   fi
-  if ! (cd "$DEPLOY_WT" && timeout --kill-after=30 "$BUILD_TIMEOUT" npm run data:validate) >>"$LOG" 2>&1; then
+  if ! (cd "$DEPLOY_WT" && timeout --kill-after=30 "$BUILD_TIMEOUT" npm run data:validate) >>"$LOG" 2>&1 9>&-; then
     log "data validation failed; production untouched"
     set_state lastBuildResult failure
     set_state lastError "data validation failed for $remote"
@@ -361,7 +361,7 @@ deploy_once() {
   # exported ZEROERA_DATA_DIR pointing at some checkout's older data.
   NORMALIZED_DATA="$DEPLOY_WT/data/normalized"
   RAW_TABLES="$DEPLOY_WT/data/source/game-tables/ScarletTide-ZeroEra-GameTables"
-  if ! (cd "$DEPLOY_WT" && timeout --kill-after=30 "$BUILD_TIMEOUT" npm run build) >>"$LOG" 2>&1; then
+  if ! (cd "$DEPLOY_WT" && timeout --kill-after=30 "$BUILD_TIMEOUT" npm run build) >>"$LOG" 2>&1 9>&-; then
     log "build failed; production untouched"
     set_state lastBuildResult failure
     set_state lastError "build failed for $remote"
