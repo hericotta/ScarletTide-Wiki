@@ -1,0 +1,2226 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-09T22:17:23.840Z",
+  "corpusSegments": 1370,
+  "corpusStates": {
+    "translated": 1353,
+    "final": 17
+  },
+  "sourceLength": {
+    "count": 1370,
+    "total": 40851,
+    "mean": 29.82,
+    "median": 8,
+    "p90": 60,
+    "min": 1,
+    "max": 5448
+  },
+  "targetLength": {
+    "count": 1370,
+    "total": 146898,
+    "mean": 107.22,
+    "median": 22,
+    "p90": 222,
+    "min": 1,
+    "max": 18855
+  },
+  "lengthRatio": 3.596,
+  "prose": {
+    "segments": 1172,
+    "sourceLength": {
+      "count": 1172,
+      "total": 34480,
+      "mean": 29.42,
+      "median": 7,
+      "p90": 63,
+      "min": 1,
+      "max": 5448
+    },
+    "targetLength": {
+      "count": 1172,
+      "total": 130416,
+      "mean": 111.28,
+      "median": 28,
+      "p90": 250,
+      "min": 1,
+      "max": 18855
+    },
+    "lengthRatio": 3.782,
+    "note": "Excludes segments where target equals source and internal fields (Comment, ID, Icon, DataName, Effect, Cond, RereLevel)."
+  },
+  "technical": {
+    "placeholderMismatches": 4,
+    "placeholderMismatchExamples": [
+      {
+        "kind": "brace",
+        "key": "CookLevelUpgrade_Des",
+        "source": "解锁{0}级<sprite name=icon_personalskills_3_2>烹饪配方",
+        "target": "Mở khóa công thức nấu ăn <sprite name=icon_personalskills_3_2> cấp 0"
+      },
+      {
+        "kind": "brace",
+        "key": "CraftLevelUpgrade_Des",
+        "source": "解锁{0}级<sprite name=icon_personalskills_4_2>制造配方",
+        "target": "Mở khóa công thức nấu ăn <sprite name=icon_personalskills_4_2> cấp 0"
+      },
+      {
+        "kind": "brace",
+        "key": "CropLevelUpgrade_Des",
+        "source": "解锁{0}级<sprite name=icon_personalskills_2_2>作物种",
+        "target": "Mở khóa giống cây trônf <sprite name=icon_personalskills_2_2> cấp 0"
+      },
+      {
+        "kind": "brace",
+        "key": "\"UI.SDeck.Desc.Serval7\"",
+        "source": "放下 {0} 秒后潜伏（半透明、不挡路、选不中、范围打不到）。第一个走进他这一格的敌人触发闪身背刺：周围 {1} 格内所有敌人各 {2}，然后现身变成普通近战。",
+        "target": "Sau khi được triển khai 0 giây, Serval sẽ tiến vào trạng thái ẩn nấp (bán trong suốt, không cản đường, không thể bị chọn làm mục tiêu, không thể bị tấn công bằ…"
+      }
+    ],
+    "digitMismatches": 35,
+    "digitMismatchExamples": [
+      {
+        "key": "3.Comment",
+        "source": "弹痕：近战。每 AtkMs 对前方 Range 内一名敌人造成 Atk。v0.7 追加被动「破反弹」：砍骇影喵（会反弹飞行道具的怪）造成 P1% 伤害（克制骇影喵）。11-26 用户定：攻击间隔 0.45→0.3 秒、生命 250→300（2 格群攻照旧）。平衡定（sdeck-ricochet，困难 AI 矩阵每格 …",
+        "target": "Ricochet: Cận chiến. Cứ mỗi `AtkMs`, gây `Atk` sát thương lên một kẻ địch trong phạm vi `Range` phía trước. Nội tại «Phá Phản Đạn» (bổ sung ở v0.7): Khi chém H…",
+        "missing": [],
+        "extra": [
+          {
+            "value": "1",
+            "count": 1
+          }
+        ],
+        "explained": [
+          {
+            "kind": "extra",
+            "value": "1",
+            "count": 1,
+            "reason": "Chinese numeral in source"
+          }
+        ],
+        "unexplainedMissing": [],
+        "unexplainedExtra": []
+      },
+      {
+        "key": "4.Comment",
+        "source": "奥普雷：近身音波（11-19 第四批用户新定位）。她面前的 3×3（本行和上下各 1 行 × 她所在格往敌方方向的第 1–3 格 = Range 千分之一格；不含本格和身后）里有敌人才出手，每 SkillCdMs 一次：区域内所有敌人 P2 伤害 + 减速 P4%（持续 P3 毫秒；不再感电 +2）。出伤对齐主线普攻…",
+        "target": "Opray: Sóng Âm Cận Chiến (định hướng mới do người dùng xác nhận trong Đợt 4 ngày 11-19). Chỉ tấn công khi có kẻ địch trong vùng 3×3 phía trước cô ấy (gồm hàng …",
+        "missing": [
+          {
+            "value": "1",
+            "count": 2
+          }
+        ],
+        "extra": [
+          {
+            "value": "4",
+            "count": 1
+          }
+        ],
+        "explained": [
+          {
+            "kind": "extra",
+            "value": "4",
+            "count": 1,
+            "reason": "Chinese numeral in source"
+          }
+        ],
+        "unexplainedMissing": [
+          {
+            "value": "1",
+            "count": 2
+          }
+        ],
+        "unexplainedExtra": []
+      },
+      {
+        "key": "19.Comment",
+        "source": "瑟瓦尔：伏击。放下 P1 毫秒后潜伏（不挡路、选不中、范围打不到；赤潮风波里 SdModeRule.ServalCloak=1 时灾祸完全看不见）；第一个走进他这一格的地面敌人触发闪身背刺：以他为中心半径 P3 千分之一格内所有敌人各 P2，然后现身当普通近战（Atk / AtkMs / 前方 Range）。11-1…",
+        "target": "Serval: Phục Kích. Sau khi được đặt xuống, Serval sẽ tiến vào trạng thái ẩn nấp sau P1 mili giây (không cản đường, không thể bị chọn làm mục tiêu, không thể bị…",
+        "missing": [],
+        "extra": [
+          {
+            "value": "4",
+            "count": 1
+          }
+        ],
+        "explained": [
+          {
+            "kind": "extra",
+            "value": "4",
+            "count": 1,
+            "reason": "Chinese numeral in source"
+          }
+        ],
+        "unexplainedMissing": [],
+        "unexplainedExtra": []
+      },
+      {
+        "key": "23.Comment",
+        "source": "AXE：开场重拍（v0.7 追加：骇影喵的第二个克星，和弹痕二选一）。近战，每 AtkMs 对前方 Range 内一名敌人 Atk；重拍每 SkillCdMs 充好一次（放下时就是充好的），充好后的下一刀造成 P1（骇影喵 150 血一刀倒下）。第八批：骇影喵生命 150→200，重拍 150→200 保持一刀秒杀（…",
+        "target": "AXE: Đòn Nện Mạnh Khởi Đầu (v0.7 bổ sung: Khắc tinh thứ hai của Hài Ảnh Miêu, chọn một trong hai đơn vị này hoặc Đạn Ngân). Cận chiến, cứ mỗi AtkMs tấn công At…",
+        "missing": [],
+        "extra": [
+          {
+            "value": "8",
+            "count": 1
+          }
+        ],
+        "explained": [
+          {
+            "kind": "extra",
+            "value": "8",
+            "count": 1,
+            "reason": "Chinese numeral in source"
+          }
+        ],
+        "unexplainedMissing": [],
+        "unexplainedExtra": []
+      },
+      {
+        "key": "30.Comment",
+        "source": "魔盾骑士（第八批，形象 = 主线幽灵骑士）：魔法屏障。船员的近战（弹痕、AXE 平刀 / 重拍、流烽火拳、利齿咬、瑟瓦尔背刺那一下和现身后的刀）照常吃；其余所有伤害（零的子弹、蝎的毒瓶、西维林血爆、奥普雷音波、伊格那魔法弹、瑟瓦尔伏击范围里的其他敌人、赤潮风波指挥官技能 / 事件、中毒）只吃 (100-P1)%。生命…",
+        "target": "Kỵ Sĩ Khiên Ma Pháp (Đợt 8, ngoại hình = Kỵ Sĩ Ma Quái trong cốt truyện chính): Sở hữu Màng Chắn Ma Pháp. Các đòn cận chiến của thủy thủ đoàn (Ricochet, đòn ch…",
+        "missing": [],
+        "extra": [
+          {
+            "value": "8",
+            "count": 2
+          }
+        ],
+        "explained": [
+          {
+            "kind": "extra",
+            "value": "8",
+            "count": 2,
+            "reason": "Chinese numeral in source"
+          }
+        ],
+        "unexplainedMissing": [],
+        "unexplainedExtra": []
+      },
+      {
+        "key": "32.Comment",
+        "source": "掘地黑刀（第八批 用户要的矿工，类似植物大战僵尸的矿工僵尸；用黑刀的模型）：出场原地刨土 P1 毫秒后钻进甲板下，每 P2 毫秒挖 1 格往扶梯那边挖，途中谁也打不到、挡不住（远程 / 近战 / 爆炸都无效，也不触发瑟瓦尔）；挖到 X=P3（千分之一格，-300 = 扶梯口、紧贴第 1 列船员身后）冒出来（P4 毫秒…",
+        "target": "Thợ Mỏ Hắc Đao (Đợt 8, đơn vị Thợ Mỏ theo yêu cầu của người dùng, tương tự Thây Ma Thợ Mỏ trong Plants vs. Zombies; sử dụng mô hình Hắc Đao): Khi xuất hiện, đà…",
+        "missing": [
+          {
+            "value": "1",
+            "count": 1
+          }
+        ],
+        "extra": [
+          {
+            "value": "8",
+            "count": 2
+          }
+        ],
+        "explained": [
+          {
+            "kind": "extra",
+            "value": "8",
+            "count": 2,
+            "reason": "Chinese numeral in source"
+          }
+        ],
+        "unexplainedMissing": [
+          {
+            "value": "1",
+            "count": 1
+          }
+        ],
+        "unexplainedExtra": []
+      },
+      {
+        "key": "\"AvgSummary.1003ps\"",
+        "source": "蝎讲述了「0能量」的来历与危险，委派西西弗斯号以后卫身份参加「特别临时行动」，前往巨神海。第一次亲眼见到西西弗斯号，领航者才对自己的身份有了实感——可刚一出海，警报就响了。",
+        "target": "Paracel kể lại nguồn gốc và những mối nguy hiểm của Năng lượng Zero, đồng thời giao nhiệm vụ cho tàu Sisyphus tham gia Chiến Dịch Tạm Thời Đặc Biệt với vai trò…",
+        "missing": [
+          {
+            "value": "0",
+            "count": 1
+          }
+        ],
+        "extra": [],
+        "explained": [
+          {
+            "kind": "missing",
+            "value": "0",
+            "count": 1,
+            "reason": "number word in target"
+          }
+        ],
+        "unexplainedMissing": [],
+        "unexplainedExtra": []
+      },
+      {
+        "key": "\"AvgSummary.2009bb\"",
+        "source": "齐零科技的研究员发来通报：巨神海的0能量已经消失，特别临时行动就此结束，酬金也可以换成其他谢礼。躲着憋气的零刚松了口气，新序军团又一次找上门来。",
+        "target": "Các nhà nghiên cứu của Tập đoàn Zero-Alignment gửi thông báo: Năng Lượng Số Không tại Biển Titans đã biến mất, Chiến Dịch Tạm Thời Đặc Biệt chính thức kết thúc…",
+        "missing": [
+          {
+            "value": "0",
+            "count": 1
+          }
+        ],
+        "extra": [],
+        "explained": [
+          {
+            "kind": "missing",
+            "value": "0",
+            "count": 1,
+            "reason": "number word in target"
+          }
+        ],
+        "unexplainedMissing": [],
+        "unexplainedExtra": []
+      },
+      {
+        "key": "\"AvgSummary.2014ps\"",
+        "source": "领航者连线蝎质问入侵者采样一事，蝎却称这是一场「信任考验」，并委托西西弗斯号前往维多利亚收集分散的0能量。海鸥与笑声中，伙伴们满怀期待；而齐零科技的某间办公室里，有人终于拿到了「钥匙」。",
+        "target": "Người Dẫn Lối liên lạc trực tiếp với Paracel để chất vấn về vụ việc những kẻ xâm nhập thu thập mẫu vật. Tuy nhiên, Paracel lại gọi đây là một \"bài kiểm tra lòn…",
+        "missing": [
+          {
+            "value": "0",
+            "count": 1
+          }
+        ],
+        "extra": [],
+        "explained": [
+          {
+            "kind": "missing",
+            "value": "0",
+            "count": 1,
+            "reason": "number word in target"
+          }
+        ],
+        "unexplainedMissing": [],
+        "unexplainedExtra": []
+      },
+      {
+        "key": "\"AvgSummary.3002bb\"",
+        "source": "靠港前，奥普雷和医疗5号向大家介绍维多利亚：这是诺瓦帝国的盟友，也是历任领航者上任后的第一站。防卫3号刚讲完四个城区和宫宴的安排，雷达就发出了灾祸预警。",
+        "target": "：",
+        "missing": [
+          {
+            "value": "5",
+            "count": 1
+          },
+          {
+            "value": "3",
+            "count": 1
+          }
+        ],
+        "extra": [],
+        "explained": [],
+        "unexplainedMissing": [
+          {
+            "value": "5",
+            "count": 1
+          },
+          {
+            "value": "3",
+            "count": 1
+          }
+        ],
+        "unexplainedExtra": []
+      }
+    ],
+    "segmentsWithBracePlaceholders": 27,
+    "segmentsWithPercentPlaceholders": 0,
+    "segmentsWithHtmlTags": 3
+  },
+  "punctuation": {
+    "brackets": {
+      "(": 174,
+      ")": 174,
+      "（": 0,
+      "）": 0,
+      "[": 0,
+      "]": 0,
+      "【": 2,
+      "】": 2,
+      "“": 144,
+      "”": 144,
+      "\"": 40
+    },
+    "endings": {
+      ")": 24,
+      "none": 891,
+      ".": 392,
+      "…": 11,
+      "!": 29,
+      "?": 20,
+      "\"": 1,
+      "”": 2
+    }
+  },
+  "qualitySignals": {
+    "placeholderMismatches": {
+      "count": 4,
+      "examples": [
+        {
+          "kind": "brace",
+          "key": "CookLevelUpgrade_Des",
+          "source": "解锁{0}级<sprite name=icon_personalskills_3_2>烹饪配方",
+          "target": "Mở khóa công thức nấu ăn <sprite name=icon_personalskills_3_2> cấp 0"
+        },
+        {
+          "kind": "brace",
+          "key": "CraftLevelUpgrade_Des",
+          "source": "解锁{0}级<sprite name=icon_personalskills_4_2>制造配方",
+          "target": "Mở khóa công thức nấu ăn <sprite name=icon_personalskills_4_2> cấp 0"
+        },
+        {
+          "kind": "brace",
+          "key": "CropLevelUpgrade_Des",
+          "source": "解锁{0}级<sprite name=icon_personalskills_2_2>作物种",
+          "target": "Mở khóa giống cây trônf <sprite name=icon_personalskills_2_2> cấp 0"
+        },
+        {
+          "kind": "brace",
+          "key": "\"UI.SDeck.Desc.Serval7\"",
+          "source": "放下 {0} 秒后潜伏（半透明、不挡路、选不中、范围打不到）。第一个走进他这一格的敌人触发闪身背刺：周围 {1} 格内所有敌人各 {2}，然后现身变成普通近战。",
+          "target": "Sau khi được triển khai 0 giây, Serval sẽ tiến vào trạng thái ẩn nấp (bán trong suốt, không cản đường, không thể bị chọn làm mục tiêu, không thể bị tấn công bằ…"
+        }
+      ]
+    },
+    "digitMultisetMismatches": {
+      "count": 35,
+      "examples": [
+        {
+          "key": "3.Comment",
+          "source": "弹痕：近战。每 AtkMs 对前方 Range 内一名敌人造成 Atk。v0.7 追加被动「破反弹」：砍骇影喵（会反弹飞行道具的怪）造成 P1% 伤害（克制骇影喵）。11-26 用户定：攻击间隔 0.45→0.3 秒、生命 250→300（2 格群攻照旧）。平衡定（sdeck-ricochet，困难 AI 矩阵每格 …",
+          "target": "Ricochet: Cận chiến. Cứ mỗi `AtkMs`, gây `Atk` sát thương lên một kẻ địch trong phạm vi `Range` phía trước. Nội tại «Phá Phản Đạn» (bổ sung ở v0.7): Khi chém H…",
+          "missing": [],
+          "extra": [
+            {
+              "value": "1",
+              "count": 1
+            }
+          ],
+          "explained": [
+            {
+              "kind": "extra",
+              "value": "1",
+              "count": 1,
+              "reason": "Chinese numeral in source"
+            }
+          ],
+          "unexplainedMissing": [],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "4.Comment",
+          "source": "奥普雷：近身音波（11-19 第四批用户新定位）。她面前的 3×3（本行和上下各 1 行 × 她所在格往敌方方向的第 1–3 格 = Range 千分之一格；不含本格和身后）里有敌人才出手，每 SkillCdMs 一次：区域内所有敌人 P2 伤害 + 减速 P4%（持续 P3 毫秒；不再感电 +2）。出伤对齐主线普攻…",
+          "target": "Opray: Sóng Âm Cận Chiến (định hướng mới do người dùng xác nhận trong Đợt 4 ngày 11-19). Chỉ tấn công khi có kẻ địch trong vùng 3×3 phía trước cô ấy (gồm hàng …",
+          "missing": [
+            {
+              "value": "1",
+              "count": 2
+            }
+          ],
+          "extra": [
+            {
+              "value": "4",
+              "count": 1
+            }
+          ],
+          "explained": [
+            {
+              "kind": "extra",
+              "value": "4",
+              "count": 1,
+              "reason": "Chinese numeral in source"
+            }
+          ],
+          "unexplainedMissing": [
+            {
+              "value": "1",
+              "count": 2
+            }
+          ],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "19.Comment",
+          "source": "瑟瓦尔：伏击。放下 P1 毫秒后潜伏（不挡路、选不中、范围打不到；赤潮风波里 SdModeRule.ServalCloak=1 时灾祸完全看不见）；第一个走进他这一格的地面敌人触发闪身背刺：以他为中心半径 P3 千分之一格内所有敌人各 P2，然后现身当普通近战（Atk / AtkMs / 前方 Range）。11-1…",
+          "target": "Serval: Phục Kích. Sau khi được đặt xuống, Serval sẽ tiến vào trạng thái ẩn nấp sau P1 mili giây (không cản đường, không thể bị chọn làm mục tiêu, không thể bị…",
+          "missing": [],
+          "extra": [
+            {
+              "value": "4",
+              "count": 1
+            }
+          ],
+          "explained": [
+            {
+              "kind": "extra",
+              "value": "4",
+              "count": 1,
+              "reason": "Chinese numeral in source"
+            }
+          ],
+          "unexplainedMissing": [],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "23.Comment",
+          "source": "AXE：开场重拍（v0.7 追加：骇影喵的第二个克星，和弹痕二选一）。近战，每 AtkMs 对前方 Range 内一名敌人 Atk；重拍每 SkillCdMs 充好一次（放下时就是充好的），充好后的下一刀造成 P1（骇影喵 150 血一刀倒下）。第八批：骇影喵生命 150→200，重拍 150→200 保持一刀秒杀（…",
+          "target": "AXE: Đòn Nện Mạnh Khởi Đầu (v0.7 bổ sung: Khắc tinh thứ hai của Hài Ảnh Miêu, chọn một trong hai đơn vị này hoặc Đạn Ngân). Cận chiến, cứ mỗi AtkMs tấn công At…",
+          "missing": [],
+          "extra": [
+            {
+              "value": "8",
+              "count": 1
+            }
+          ],
+          "explained": [
+            {
+              "kind": "extra",
+              "value": "8",
+              "count": 1,
+              "reason": "Chinese numeral in source"
+            }
+          ],
+          "unexplainedMissing": [],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "30.Comment",
+          "source": "魔盾骑士（第八批，形象 = 主线幽灵骑士）：魔法屏障。船员的近战（弹痕、AXE 平刀 / 重拍、流烽火拳、利齿咬、瑟瓦尔背刺那一下和现身后的刀）照常吃；其余所有伤害（零的子弹、蝎的毒瓶、西维林血爆、奥普雷音波、伊格那魔法弹、瑟瓦尔伏击范围里的其他敌人、赤潮风波指挥官技能 / 事件、中毒）只吃 (100-P1)%。生命…",
+          "target": "Kỵ Sĩ Khiên Ma Pháp (Đợt 8, ngoại hình = Kỵ Sĩ Ma Quái trong cốt truyện chính): Sở hữu Màng Chắn Ma Pháp. Các đòn cận chiến của thủy thủ đoàn (Ricochet, đòn ch…",
+          "missing": [],
+          "extra": [
+            {
+              "value": "8",
+              "count": 2
+            }
+          ],
+          "explained": [
+            {
+              "kind": "extra",
+              "value": "8",
+              "count": 2,
+              "reason": "Chinese numeral in source"
+            }
+          ],
+          "unexplainedMissing": [],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "32.Comment",
+          "source": "掘地黑刀（第八批 用户要的矿工，类似植物大战僵尸的矿工僵尸；用黑刀的模型）：出场原地刨土 P1 毫秒后钻进甲板下，每 P2 毫秒挖 1 格往扶梯那边挖，途中谁也打不到、挡不住（远程 / 近战 / 爆炸都无效，也不触发瑟瓦尔）；挖到 X=P3（千分之一格，-300 = 扶梯口、紧贴第 1 列船员身后）冒出来（P4 毫秒…",
+          "target": "Thợ Mỏ Hắc Đao (Đợt 8, đơn vị Thợ Mỏ theo yêu cầu của người dùng, tương tự Thây Ma Thợ Mỏ trong Plants vs. Zombies; sử dụng mô hình Hắc Đao): Khi xuất hiện, đà…",
+          "missing": [
+            {
+              "value": "1",
+              "count": 1
+            }
+          ],
+          "extra": [
+            {
+              "value": "8",
+              "count": 2
+            }
+          ],
+          "explained": [
+            {
+              "kind": "extra",
+              "value": "8",
+              "count": 2,
+              "reason": "Chinese numeral in source"
+            }
+          ],
+          "unexplainedMissing": [
+            {
+              "value": "1",
+              "count": 1
+            }
+          ],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "\"AvgSummary.1003ps\"",
+          "source": "蝎讲述了「0能量」的来历与危险，委派西西弗斯号以后卫身份参加「特别临时行动」，前往巨神海。第一次亲眼见到西西弗斯号，领航者才对自己的身份有了实感——可刚一出海，警报就响了。",
+          "target": "Paracel kể lại nguồn gốc và những mối nguy hiểm của Năng lượng Zero, đồng thời giao nhiệm vụ cho tàu Sisyphus tham gia Chiến Dịch Tạm Thời Đặc Biệt với vai trò…",
+          "missing": [
+            {
+              "value": "0",
+              "count": 1
+            }
+          ],
+          "extra": [],
+          "explained": [
+            {
+              "kind": "missing",
+              "value": "0",
+              "count": 1,
+              "reason": "number word in target"
+            }
+          ],
+          "unexplainedMissing": [],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "\"AvgSummary.2009bb\"",
+          "source": "齐零科技的研究员发来通报：巨神海的0能量已经消失，特别临时行动就此结束，酬金也可以换成其他谢礼。躲着憋气的零刚松了口气，新序军团又一次找上门来。",
+          "target": "Các nhà nghiên cứu của Tập đoàn Zero-Alignment gửi thông báo: Năng Lượng Số Không tại Biển Titans đã biến mất, Chiến Dịch Tạm Thời Đặc Biệt chính thức kết thúc…",
+          "missing": [
+            {
+              "value": "0",
+              "count": 1
+            }
+          ],
+          "extra": [],
+          "explained": [
+            {
+              "kind": "missing",
+              "value": "0",
+              "count": 1,
+              "reason": "number word in target"
+            }
+          ],
+          "unexplainedMissing": [],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "\"AvgSummary.2014ps\"",
+          "source": "领航者连线蝎质问入侵者采样一事，蝎却称这是一场「信任考验」，并委托西西弗斯号前往维多利亚收集分散的0能量。海鸥与笑声中，伙伴们满怀期待；而齐零科技的某间办公室里，有人终于拿到了「钥匙」。",
+          "target": "Người Dẫn Lối liên lạc trực tiếp với Paracel để chất vấn về vụ việc những kẻ xâm nhập thu thập mẫu vật. Tuy nhiên, Paracel lại gọi đây là một \"bài kiểm tra lòn…",
+          "missing": [
+            {
+              "value": "0",
+              "count": 1
+            }
+          ],
+          "extra": [],
+          "explained": [
+            {
+              "kind": "missing",
+              "value": "0",
+              "count": 1,
+              "reason": "number word in target"
+            }
+          ],
+          "unexplainedMissing": [],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "\"AvgSummary.3002bb\"",
+          "source": "靠港前，奥普雷和医疗5号向大家介绍维多利亚：这是诺瓦帝国的盟友，也是历任领航者上任后的第一站。防卫3号刚讲完四个城区和宫宴的安排，雷达就发出了灾祸预警。",
+          "target": "：",
+          "missing": [
+            {
+              "value": "5",
+              "count": 1
+            },
+            {
+              "value": "3",
+              "count": 1
+            }
+          ],
+          "extra": [],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "5",
+              "count": 1
+            },
+            {
+              "value": "3",
+              "count": 1
+            }
+          ],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "\"CabinLine.Text.3004007\"",
+          "source": "充电中……电量百分之六十三……领航者，晚安。",
+          "target": "Đang sạc... Dung lượng pin còn 62%... Người Dẫn Lối, chúc ngủ ngon.",
+          "missing": [],
+          "extra": [
+            {
+              "value": "62",
+              "count": 1
+            }
+          ],
+          "explained": [],
+          "unexplainedMissing": [],
+          "unexplainedExtra": [
+            {
+              "value": "62",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "key": "CookLevelUpgrade_Des",
+          "source": "解锁{0}级<sprite name=icon_personalskills_3_2>烹饪配方",
+          "target": "Mở khóa công thức nấu ăn <sprite name=icon_personalskills_3_2> cấp 0",
+          "missing": [],
+          "extra": [
+            {
+              "value": "0",
+              "count": 1
+            }
+          ],
+          "explained": [
+            {
+              "kind": "extra",
+              "value": "0",
+              "count": 1,
+              "reason": "lost placeholder value"
+            }
+          ],
+          "unexplainedMissing": [],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "CraftLevelUpgrade_Des",
+          "source": "解锁{0}级<sprite name=icon_personalskills_4_2>制造配方",
+          "target": "Mở khóa công thức nấu ăn <sprite name=icon_personalskills_4_2> cấp 0",
+          "missing": [],
+          "extra": [
+            {
+              "value": "0",
+              "count": 1
+            }
+          ],
+          "explained": [
+            {
+              "kind": "extra",
+              "value": "0",
+              "count": 1,
+              "reason": "lost placeholder value"
+            }
+          ],
+          "unexplainedMissing": [],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "CropLevelUpgrade_Des",
+          "source": "解锁{0}级<sprite name=icon_personalskills_2_2>作物种",
+          "target": "Mở khóa giống cây trônf <sprite name=icon_personalskills_2_2> cấp 0",
+          "missing": [],
+          "extra": [
+            {
+              "value": "0",
+              "count": 1
+            }
+          ],
+          "explained": [
+            {
+              "kind": "extra",
+              "value": "0",
+              "count": 1,
+              "reason": "lost placeholder value"
+            }
+          ],
+          "unexplainedMissing": [],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "DesFang_Attack_2",
+          "source": "连续攻击四次，每次造成自身防御45%的物理伤害并嘲讽目标4秒。冷却5秒",
+          "target": "Liên tục tấn công 4 lần, mỗi lần gây Sát Thương Vật Lý bằng 45% Phòng Ngự của bản thân và khiêu khích mục tiêu trong 4s. CD: 5s.",
+          "missing": [],
+          "extra": [
+            {
+              "value": "4",
+              "count": 1
+            }
+          ],
+          "explained": [
+            {
+              "kind": "extra",
+              "value": "4",
+              "count": 1,
+              "reason": "Chinese numeral in source"
+            }
+          ],
+          "unexplainedMissing": [],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "DesLaimont_Ultimate",
+          "source": "手动指定一个区域：半径7码内每个敌人被驱散最多2个增益，每驱散1个，对该敌人造成攻击力60%的法术伤害",
+          "target": "Chủ động chỉ định một khu vực: xóa bỏ tối đa 2 hiệu ứng có lợi trên mỗi kẻ địch trong phạm vi bán kính 7m. Với mỗi hiệu ứng có lợi bị xóa bỏ, gây Sát Thương Ph…",
+          "missing": [
+            {
+              "value": "1",
+              "count": 1
+            }
+          ],
+          "extra": [],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "1",
+              "count": 1
+            }
+          ],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "DesLaimont_Ultimate_1",
+          "source": "手动指定一个区域：半径7码内每个敌人被驱散最多2个增益，每驱散1个，对该敌人造成攻击力80%的法术伤害",
+          "target": "Chủ động chỉ định một khu vực: xóa bỏ tối đa 2 hiệu ứng có lợi trên mỗi kẻ địch trong phạm vi bán kính 7m. Với mỗi hiệu ứng có lợi bị xóa bỏ, gây Sát Thương Ph…",
+          "missing": [
+            {
+              "value": "1",
+              "count": 1
+            }
+          ],
+          "extra": [],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "1",
+              "count": 1
+            }
+          ],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "DesLaimont_Ultimate_2",
+          "source": "手动指定一个区域：半径7码内每个敌人被驱散最多2个增益，每驱散1个，对该敌人造成攻击力80%的法术伤害；每个敌人被驱散的第1个增益不丢弃，转给我方生命百分比最低的单位，持续时间减半",
+          "target": "Chủ động chỉ định một khu vực: Xóa bỏ tối đa 2 hiệu ứng có lợi trên mỗi kẻ địch trong phạm vi bán kính 7m. Với mỗi hiệu ứng có lợi bị xóa bỏ, gây Sát Thương Ph…",
+          "missing": [
+            {
+              "value": "1",
+              "count": 2
+            }
+          ],
+          "extra": [],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "1",
+              "count": 2
+            }
+          ],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "DesLaimont_Ultimate_3",
+          "source": "手动指定一个区域：半径7码内每个敌人被驱散最多2个增益，每驱散1个，对该敌人造成攻击力100%的法术伤害；每个敌人被驱散的第1个增益不丢弃，转给我方生命百分比最低的单位，持续时间减半",
+          "target": "Chủ động chỉ định một khu vực: Xóa bỏ tối đa 2 hiệu ứng có lợi trên mỗi kẻ địch trong phạm vi bán kính 7m. Với mỗi hiệu ứng có lợi bị xóa bỏ, gây Sát Thương Ph…",
+          "missing": [
+            {
+              "value": "1",
+              "count": 2
+            }
+          ],
+          "extra": [],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "1",
+              "count": 2
+            }
+          ],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "DesLaimont_Ultimate_4",
+          "source": "手动指定一个区域：半径7码内每个敌人被驱散最多2个增益，每驱散1个，对该敌人造成攻击力100%的法术伤害；每个敌人被驱散的第1个增益不丢弃，转给我方生命百分比最低的单位，持续时间减半；范围内的友方各随机驱散1个负面效果",
+          "target": "Chủ động chỉ định một khu vực: Xóa bỏ tối đa 2 hiệu ứng có lợi trên mỗi kẻ địch trong phạm vi bán kính 7m. Với mỗi hiệu ứng có lợi bị xóa bỏ, gây Sát Thương Ph…",
+          "missing": [
+            {
+              "value": "1",
+              "count": 2
+            }
+          ],
+          "extra": [],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "1",
+              "count": 2
+            }
+          ],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "DesLaimont_Ultimate_5",
+          "source": "手动指定一个区域：半径7码内每个敌人被驱散最多2个增益，每驱散1个，对该敌人造成攻击力120%的法术伤害；每个敌人被驱散的第1个增益不丢弃，转给我方生命百分比最低的单位，持续时间减半；范围内的友方各随机驱散1个负面效果",
+          "target": "Chủ động chỉ định một khu vực: Xóa bỏ tối đa 2 hiệu ứng có lợi trên mỗi kẻ địch trong phạm vi bán kính 7m. Với mỗi hiệu ứng có lợi bị xóa bỏ, gây Sát Thương Ph…",
+          "missing": [
+            {
+              "value": "1",
+              "count": 2
+            }
+          ],
+          "extra": [],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "1",
+              "count": 2
+            }
+          ],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "DesRTW-5_Attack_1",
+          "source": "射出一枚扫描针，攻击11码内最近的敌人，造成攻击力50%的物理伤害，冷却2秒",
+          "target": "Bắn ra một mũi kim quét về phía kẻ địch gần nhất trong phạm vi 1s, gây Sát Thương Vật Lý bằng 50% Tấn Công. CD: 2s.",
+          "missing": [
+            {
+              "value": "11",
+              "count": 1
+            }
+          ],
+          "extra": [
+            {
+              "value": "1",
+              "count": 1
+            }
+          ],
+          "explained": [
+            {
+              "kind": "extra",
+              "value": "1",
+              "count": 1,
+              "reason": "Chinese numeral in source"
+            }
+          ],
+          "unexplainedMissing": [
+            {
+              "value": "11",
+              "count": 1
+            }
+          ],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "DesRydon_Ultimate_2",
+          "source": "回想全体友方过去5秒受到的伤害，每人立即恢复其中的25%（至少恢复攻击力110%），之后5秒内每秒再恢复攻击力25%的生命",
+          "target": "Ghi lại sát thương mà toàn bộ đồng minh phải chịu trong 3 giây vừa qua, lập tức hồi cho mỗi người lượng HP bằng 25% sát thương đã nhận (tối thiểu bằng 110% Tấn…",
+          "missing": [
+            {
+              "value": "5",
+              "count": 1
+            }
+          ],
+          "extra": [
+            {
+              "value": "3",
+              "count": 1
+            }
+          ],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "5",
+              "count": 1
+            }
+          ],
+          "unexplainedExtra": [
+            {
+              "value": "3",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "key": "DesRydon_Ultimate_3",
+          "source": "回想全体友方过去5秒受到的伤害，每人立即恢复其中的30%（至少恢复攻击力120%），之后5秒内每秒再恢复攻击力30%的生命",
+          "target": "Ghi lại sát thương mà toàn bộ đồng minh phải chịu trong 3 giây vừa qua, lập tức hồi cho mỗi người lượng HP bằng 30% sát thương đã nhận (tối thiểu bằng 120% Tấn…",
+          "missing": [
+            {
+              "value": "5",
+              "count": 1
+            }
+          ],
+          "extra": [
+            {
+              "value": "3",
+              "count": 1
+            }
+          ],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "5",
+              "count": 1
+            }
+          ],
+          "unexplainedExtra": [
+            {
+              "value": "3",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "key": "DesSeverin_Ultimate_4",
+          "source": "倒流之沙发动，全场敌人定格2.5秒，定格期间敌人受到西维林的伤害提高20%；然后对每个敌人各炸一次血爆，造成攻击力150%的法术伤害；花掉全部血焰，每层再造成攻击力20%的法术伤害；血爆后点燃每个敌人，每秒造成攻击力20%的法术伤害，持续4秒",
+          "target": "Kích hoạt Dòng Cát Hồi Chuyển, khiến toàn bộ kẻ địch trên chiến trường bị đóng băng trong 2,5s. Trong thời gian bị đóng băng, sát thương do Severin gây ra lên …",
+          "missing": [
+            {
+              "value": "150",
+              "count": 1
+            }
+          ],
+          "extra": [
+            {
+              "value": "125",
+              "count": 1
+            }
+          ],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "150",
+              "count": 1
+            }
+          ],
+          "unexplainedExtra": [
+            {
+              "value": "125",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "key": "\"EquipName.500004\"",
+          "source": "伍叁式治疗枪",
+          "target": "Súng Trị Liệu - No.53",
+          "missing": [],
+          "extra": [
+            {
+              "value": "53",
+              "count": 1
+            }
+          ],
+          "explained": [
+            {
+              "kind": "extra",
+              "value": "53",
+              "count": 1,
+              "reason": "Chinese numeral in source"
+            }
+          ],
+          "unexplainedMissing": [],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "\"EquipName.500005\"",
+          "source": "肆柒式防盾",
+          "target": "Khiên Phòng Hộ - No.47",
+          "missing": [],
+          "extra": [
+            {
+              "value": "47",
+              "count": 1
+            }
+          ],
+          "explained": [
+            {
+              "kind": "extra",
+              "value": "47",
+              "count": 1,
+              "reason": "Chinese numeral in source"
+            }
+          ],
+          "unexplainedMissing": [],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "\"Gacha.GachaDescription12\"",
+          "source": "该频段为限定频段，可获得伙伴与汐痕。可从AXE、米可洛洛中任选一位作为UP伙伴，未选择时默认为AXE。 获得5星时，有50%概率为所选的UP伙伴；若该次5星不是UP伙伴，则下一次获得的5星必定为所选的UP伙伴。获得UP伙伴后，下一次5星重新按50%计算。没有被选择的另一位伙伴，仍可能作为非UP的5星出现。 UP伙伴可…",
+          "target": "Đây là Băng Tần Giới Hạn, có thể nhận được Đồng Đội và Vết Triều. Bạn có thể chọn một trong hai nhân vật AXE hoặc Mikololo làm Đồng Đội UP. Nếu không lựa chọn,…",
+          "missing": [],
+          "extra": [
+            {
+              "value": "5",
+              "count": 1
+            }
+          ],
+          "explained": [],
+          "unexplainedMissing": [],
+          "unexplainedExtra": [
+            {
+              "value": "5",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "key": "\"UI.Equip.FourPiece\"",
+          "source": "四件",
+          "target": "4 Món",
+          "missing": [],
+          "extra": [
+            {
+              "value": "4",
+              "count": 1
+            }
+          ],
+          "explained": [
+            {
+              "kind": "extra",
+              "value": "4",
+              "count": 1,
+              "reason": "Chinese numeral in source"
+            }
+          ],
+          "unexplainedMissing": [],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "\"UI.Equip.TwoPiece\"",
+          "source": "二件",
+          "target": "2 Món",
+          "missing": [],
+          "extra": [
+            {
+              "value": "2",
+              "count": 1
+            }
+          ],
+          "explained": [
+            {
+              "kind": "extra",
+              "value": "2",
+              "count": 1,
+              "reason": "Chinese numeral in source"
+            }
+          ],
+          "unexplainedMissing": [],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "\"UI.SDeck.AxeLine\"",
+          "source": "感受战栗吧！",
+          "target": "Hài Ảnh Miêu (Đòn Nện Mạnh gây 150 sát thương, có thể hạ gục chỉ bằng một đòn), Sứa Vuốt Hung, Bạch Tuộc.",
+          "missing": [],
+          "extra": [
+            {
+              "value": "150",
+              "count": 1
+            }
+          ],
+          "explained": [],
+          "unexplainedMissing": [],
+          "unexplainedExtra": [
+            {
+              "value": "150",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "key": "\"UI.SDeck.Desc.Fang\"",
+          "source": "前方 1 格有敌人就咬：生命 300 以下的整只吞掉，然后咀嚼 15 秒（照样挡路）；更大的每 1.5 秒咬一口 100，咬到 300 以下再吞。",
+          "target": "Nếu có kẻ địch trong ô phía trước, Fang sẽ cắn mục tiêu: Nuốt chửng toàn bộ mục tiêu có HP không quá 300, sau đó nhai trong 15s (vẫn có thể cản đường). Với mục…",
+          "missing": [
+            {
+              "value": "1",
+              "count": 1
+            }
+          ],
+          "extra": [],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "1",
+              "count": 1
+            }
+          ],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "\"UI.SDeck.Desc.Laimont\"",
+          "source": "不攻击。每 1 秒给自己周围 3×3 的船员各回 10 生命。",
+          "target": "Cua Đỏ Viêm Diễm, Người Lửa xuất hiện theo từng đợt đông.",
+          "missing": [
+            {
+              "value": "1",
+              "count": 1
+            },
+            {
+              "value": "3",
+              "count": 2
+            },
+            {
+              "value": "10",
+              "count": 1
+            }
+          ],
+          "extra": [],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "1",
+              "count": 1
+            },
+            {
+              "value": "3",
+              "count": 2
+            },
+            {
+              "value": "10",
+              "count": 1
+            }
+          ],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "\"UI.SDeck.Desc.Piece\"",
+          "source": "不攻击。放下 10 秒后开始，每 9 秒产出 55 舰能（终极时刻每次 110）。开局第 1 分钟里卡牌冷却只要 5 秒。",
+          "target": "Không tấn công. Sau khi được triển khai 10s, bắt đầu tạo ra 55 Năng Lượng Quy Tắc mỗi 9s (trong trạng thái Tuyệt Kỹ, mỗi lần tạo ra 110). Trong phút đầu tiên c…",
+          "missing": [
+            {
+              "value": "1",
+              "count": 1
+            }
+          ],
+          "extra": [],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "1",
+              "count": 1
+            }
+          ],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "\"UI.SDeck.Desc.Serval7\"",
+          "source": "放下 {0} 秒后潜伏（半透明、不挡路、选不中、范围打不到）。第一个走进他这一格的敌人触发闪身背刺：周围 {1} 格内所有敌人各 {2}，然后现身变成普通近战。",
+          "target": "Sau khi được triển khai 0 giây, Serval sẽ tiến vào trạng thái ẩn nấp (bán trong suốt, không cản đường, không thể bị chọn làm mục tiêu, không thể bị tấn công bằ…",
+          "missing": [],
+          "extra": [
+            {
+              "value": "0",
+              "count": 1
+            },
+            {
+              "value": "2",
+              "count": 1
+            },
+            {
+              "value": "1",
+              "count": 1
+            }
+          ],
+          "explained": [
+            {
+              "kind": "extra",
+              "value": "0",
+              "count": 1,
+              "reason": "lost placeholder value"
+            },
+            {
+              "kind": "extra",
+              "value": "2",
+              "count": 1,
+              "reason": "lost placeholder value"
+            },
+            {
+              "kind": "extra",
+              "value": "1",
+              "count": 1,
+              "reason": "Chinese numeral in source"
+            }
+          ],
+          "unexplainedMissing": [],
+          "unexplainedExtra": []
+        }
+      ]
+    },
+    "unexplainedDigitMismatches": {
+      "count": 19,
+      "nonCommentCount": 17,
+      "examples": [
+        {
+          "key": "\"AvgSummary.3002bb\"",
+          "source": "靠港前，奥普雷和医疗5号向大家介绍维多利亚：这是诺瓦帝国的盟友，也是历任领航者上任后的第一站。防卫3号刚讲完四个城区和宫宴的安排，雷达就发出了灾祸预警。",
+          "target": "：",
+          "missing": [
+            {
+              "value": "5",
+              "count": 1
+            },
+            {
+              "value": "3",
+              "count": 1
+            }
+          ],
+          "extra": [],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "5",
+              "count": 1
+            },
+            {
+              "value": "3",
+              "count": 1
+            }
+          ],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "\"CabinLine.Text.3004007\"",
+          "source": "充电中……电量百分之六十三……领航者，晚安。",
+          "target": "Đang sạc... Dung lượng pin còn 62%... Người Dẫn Lối, chúc ngủ ngon.",
+          "missing": [],
+          "extra": [
+            {
+              "value": "62",
+              "count": 1
+            }
+          ],
+          "explained": [],
+          "unexplainedMissing": [],
+          "unexplainedExtra": [
+            {
+              "value": "62",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "key": "DesLaimont_Ultimate",
+          "source": "手动指定一个区域：半径7码内每个敌人被驱散最多2个增益，每驱散1个，对该敌人造成攻击力60%的法术伤害",
+          "target": "Chủ động chỉ định một khu vực: xóa bỏ tối đa 2 hiệu ứng có lợi trên mỗi kẻ địch trong phạm vi bán kính 7m. Với mỗi hiệu ứng có lợi bị xóa bỏ, gây Sát Thương Ph…",
+          "missing": [
+            {
+              "value": "1",
+              "count": 1
+            }
+          ],
+          "extra": [],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "1",
+              "count": 1
+            }
+          ],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "DesLaimont_Ultimate_1",
+          "source": "手动指定一个区域：半径7码内每个敌人被驱散最多2个增益，每驱散1个，对该敌人造成攻击力80%的法术伤害",
+          "target": "Chủ động chỉ định một khu vực: xóa bỏ tối đa 2 hiệu ứng có lợi trên mỗi kẻ địch trong phạm vi bán kính 7m. Với mỗi hiệu ứng có lợi bị xóa bỏ, gây Sát Thương Ph…",
+          "missing": [
+            {
+              "value": "1",
+              "count": 1
+            }
+          ],
+          "extra": [],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "1",
+              "count": 1
+            }
+          ],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "DesLaimont_Ultimate_2",
+          "source": "手动指定一个区域：半径7码内每个敌人被驱散最多2个增益，每驱散1个，对该敌人造成攻击力80%的法术伤害；每个敌人被驱散的第1个增益不丢弃，转给我方生命百分比最低的单位，持续时间减半",
+          "target": "Chủ động chỉ định một khu vực: Xóa bỏ tối đa 2 hiệu ứng có lợi trên mỗi kẻ địch trong phạm vi bán kính 7m. Với mỗi hiệu ứng có lợi bị xóa bỏ, gây Sát Thương Ph…",
+          "missing": [
+            {
+              "value": "1",
+              "count": 2
+            }
+          ],
+          "extra": [],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "1",
+              "count": 2
+            }
+          ],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "DesLaimont_Ultimate_3",
+          "source": "手动指定一个区域：半径7码内每个敌人被驱散最多2个增益，每驱散1个，对该敌人造成攻击力100%的法术伤害；每个敌人被驱散的第1个增益不丢弃，转给我方生命百分比最低的单位，持续时间减半",
+          "target": "Chủ động chỉ định một khu vực: Xóa bỏ tối đa 2 hiệu ứng có lợi trên mỗi kẻ địch trong phạm vi bán kính 7m. Với mỗi hiệu ứng có lợi bị xóa bỏ, gây Sát Thương Ph…",
+          "missing": [
+            {
+              "value": "1",
+              "count": 2
+            }
+          ],
+          "extra": [],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "1",
+              "count": 2
+            }
+          ],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "DesLaimont_Ultimate_4",
+          "source": "手动指定一个区域：半径7码内每个敌人被驱散最多2个增益，每驱散1个，对该敌人造成攻击力100%的法术伤害；每个敌人被驱散的第1个增益不丢弃，转给我方生命百分比最低的单位，持续时间减半；范围内的友方各随机驱散1个负面效果",
+          "target": "Chủ động chỉ định một khu vực: Xóa bỏ tối đa 2 hiệu ứng có lợi trên mỗi kẻ địch trong phạm vi bán kính 7m. Với mỗi hiệu ứng có lợi bị xóa bỏ, gây Sát Thương Ph…",
+          "missing": [
+            {
+              "value": "1",
+              "count": 2
+            }
+          ],
+          "extra": [],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "1",
+              "count": 2
+            }
+          ],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "DesLaimont_Ultimate_5",
+          "source": "手动指定一个区域：半径7码内每个敌人被驱散最多2个增益，每驱散1个，对该敌人造成攻击力120%的法术伤害；每个敌人被驱散的第1个增益不丢弃，转给我方生命百分比最低的单位，持续时间减半；范围内的友方各随机驱散1个负面效果",
+          "target": "Chủ động chỉ định một khu vực: Xóa bỏ tối đa 2 hiệu ứng có lợi trên mỗi kẻ địch trong phạm vi bán kính 7m. Với mỗi hiệu ứng có lợi bị xóa bỏ, gây Sát Thương Ph…",
+          "missing": [
+            {
+              "value": "1",
+              "count": 2
+            }
+          ],
+          "extra": [],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "1",
+              "count": 2
+            }
+          ],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "DesRTW-5_Attack_1",
+          "source": "射出一枚扫描针，攻击11码内最近的敌人，造成攻击力50%的物理伤害，冷却2秒",
+          "target": "Bắn ra một mũi kim quét về phía kẻ địch gần nhất trong phạm vi 1s, gây Sát Thương Vật Lý bằng 50% Tấn Công. CD: 2s.",
+          "missing": [
+            {
+              "value": "11",
+              "count": 1
+            }
+          ],
+          "extra": [
+            {
+              "value": "1",
+              "count": 1
+            }
+          ],
+          "explained": [
+            {
+              "kind": "extra",
+              "value": "1",
+              "count": 1,
+              "reason": "Chinese numeral in source"
+            }
+          ],
+          "unexplainedMissing": [
+            {
+              "value": "11",
+              "count": 1
+            }
+          ],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "DesRydon_Ultimate_2",
+          "source": "回想全体友方过去5秒受到的伤害，每人立即恢复其中的25%（至少恢复攻击力110%），之后5秒内每秒再恢复攻击力25%的生命",
+          "target": "Ghi lại sát thương mà toàn bộ đồng minh phải chịu trong 3 giây vừa qua, lập tức hồi cho mỗi người lượng HP bằng 25% sát thương đã nhận (tối thiểu bằng 110% Tấn…",
+          "missing": [
+            {
+              "value": "5",
+              "count": 1
+            }
+          ],
+          "extra": [
+            {
+              "value": "3",
+              "count": 1
+            }
+          ],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "5",
+              "count": 1
+            }
+          ],
+          "unexplainedExtra": [
+            {
+              "value": "3",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "key": "DesRydon_Ultimate_3",
+          "source": "回想全体友方过去5秒受到的伤害，每人立即恢复其中的30%（至少恢复攻击力120%），之后5秒内每秒再恢复攻击力30%的生命",
+          "target": "Ghi lại sát thương mà toàn bộ đồng minh phải chịu trong 3 giây vừa qua, lập tức hồi cho mỗi người lượng HP bằng 30% sát thương đã nhận (tối thiểu bằng 120% Tấn…",
+          "missing": [
+            {
+              "value": "5",
+              "count": 1
+            }
+          ],
+          "extra": [
+            {
+              "value": "3",
+              "count": 1
+            }
+          ],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "5",
+              "count": 1
+            }
+          ],
+          "unexplainedExtra": [
+            {
+              "value": "3",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "key": "DesSeverin_Ultimate_4",
+          "source": "倒流之沙发动，全场敌人定格2.5秒，定格期间敌人受到西维林的伤害提高20%；然后对每个敌人各炸一次血爆，造成攻击力150%的法术伤害；花掉全部血焰，每层再造成攻击力20%的法术伤害；血爆后点燃每个敌人，每秒造成攻击力20%的法术伤害，持续4秒",
+          "target": "Kích hoạt Dòng Cát Hồi Chuyển, khiến toàn bộ kẻ địch trên chiến trường bị đóng băng trong 2,5s. Trong thời gian bị đóng băng, sát thương do Severin gây ra lên …",
+          "missing": [
+            {
+              "value": "150",
+              "count": 1
+            }
+          ],
+          "extra": [
+            {
+              "value": "125",
+              "count": 1
+            }
+          ],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "150",
+              "count": 1
+            }
+          ],
+          "unexplainedExtra": [
+            {
+              "value": "125",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "key": "\"Gacha.GachaDescription12\"",
+          "source": "该频段为限定频段，可获得伙伴与汐痕。可从AXE、米可洛洛中任选一位作为UP伙伴，未选择时默认为AXE。 获得5星时，有50%概率为所选的UP伙伴；若该次5星不是UP伙伴，则下一次获得的5星必定为所选的UP伙伴。获得UP伙伴后，下一次5星重新按50%计算。没有被选择的另一位伙伴，仍可能作为非UP的5星出现。 UP伙伴可…",
+          "target": "Đây là Băng Tần Giới Hạn, có thể nhận được Đồng Đội và Vết Triều. Bạn có thể chọn một trong hai nhân vật AXE hoặc Mikololo làm Đồng Đội UP. Nếu không lựa chọn,…",
+          "missing": [],
+          "extra": [
+            {
+              "value": "5",
+              "count": 1
+            }
+          ],
+          "explained": [],
+          "unexplainedMissing": [],
+          "unexplainedExtra": [
+            {
+              "value": "5",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "key": "\"UI.SDeck.AxeLine\"",
+          "source": "感受战栗吧！",
+          "target": "Hài Ảnh Miêu (Đòn Nện Mạnh gây 150 sát thương, có thể hạ gục chỉ bằng một đòn), Sứa Vuốt Hung, Bạch Tuộc.",
+          "missing": [],
+          "extra": [
+            {
+              "value": "150",
+              "count": 1
+            }
+          ],
+          "explained": [],
+          "unexplainedMissing": [],
+          "unexplainedExtra": [
+            {
+              "value": "150",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "key": "\"UI.SDeck.Desc.Fang\"",
+          "source": "前方 1 格有敌人就咬：生命 300 以下的整只吞掉，然后咀嚼 15 秒（照样挡路）；更大的每 1.5 秒咬一口 100，咬到 300 以下再吞。",
+          "target": "Nếu có kẻ địch trong ô phía trước, Fang sẽ cắn mục tiêu: Nuốt chửng toàn bộ mục tiêu có HP không quá 300, sau đó nhai trong 15s (vẫn có thể cản đường). Với mục…",
+          "missing": [
+            {
+              "value": "1",
+              "count": 1
+            }
+          ],
+          "extra": [],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "1",
+              "count": 1
+            }
+          ],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "\"UI.SDeck.Desc.Laimont\"",
+          "source": "不攻击。每 1 秒给自己周围 3×3 的船员各回 10 生命。",
+          "target": "Cua Đỏ Viêm Diễm, Người Lửa xuất hiện theo từng đợt đông.",
+          "missing": [
+            {
+              "value": "1",
+              "count": 1
+            },
+            {
+              "value": "3",
+              "count": 2
+            },
+            {
+              "value": "10",
+              "count": 1
+            }
+          ],
+          "extra": [],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "1",
+              "count": 1
+            },
+            {
+              "value": "3",
+              "count": 2
+            },
+            {
+              "value": "10",
+              "count": 1
+            }
+          ],
+          "unexplainedExtra": []
+        },
+        {
+          "key": "\"UI.SDeck.Desc.Piece\"",
+          "source": "不攻击。放下 10 秒后开始，每 9 秒产出 55 舰能（终极时刻每次 110）。开局第 1 分钟里卡牌冷却只要 5 秒。",
+          "target": "Không tấn công. Sau khi được triển khai 10s, bắt đầu tạo ra 55 Năng Lượng Quy Tắc mỗi 9s (trong trạng thái Tuyệt Kỹ, mỗi lần tạo ra 110). Trong phút đầu tiên c…",
+          "missing": [
+            {
+              "value": "1",
+              "count": 1
+            }
+          ],
+          "extra": [],
+          "explained": [],
+          "unexplainedMissing": [
+            {
+              "value": "1",
+              "count": 1
+            }
+          ],
+          "unexplainedExtra": []
+        }
+      ]
+    },
+    "digitOrderOnlyReorders": {
+      "count": 50,
+      "examples": [
+        {
+          "key": "4StarProbability",
+          "sourceDigits": [
+            "4",
+            "50"
+          ]
+        },
+        {
+          "key": "5StarProbability",
+          "sourceDigits": [
+            "5",
+            "50"
+          ]
+        },
+        {
+          "key": "DesAXE_Attack_1",
+          "sourceDigits": [
+            "5",
+            "7",
+            "3",
+            "2",
+            "5",
+            "1",
+            "5"
+          ]
+        },
+        {
+          "key": "DesAXE_Attack_2",
+          "sourceDigits": [
+            "3",
+            "10",
+            "3",
+            "6"
+          ]
+        },
+        {
+          "key": "DesAXE_Ultimate",
+          "sourceDigits": [
+            "5",
+            "3",
+            "10",
+            "1"
+          ]
+        }
+      ]
+    },
+    "punctuationOnlyTargets": {
+      "count": 1,
+      "examples": [
+        {
+          "key": "\"AvgSummary.3002bb\"",
+          "source": "靠港前，奥普雷和医疗5号向大家介绍维多利亚：这是诺瓦帝国的盟友，也是历任领航者上任后的第一站。防卫3号刚讲完四个城区和宫宴的安排，雷达就发出了灾祸预警。",
+          "target": "："
+        }
+      ]
+    },
+    "suspiciousShortTargets": {
+      "count": 1,
+      "examples": [
+        {
+          "key": "\"AvgSummary.3002bb\"",
+          "source": "靠港前，奥普雷和医疗5号向大家介绍维多利亚：这是诺瓦帝国的盟友，也是历任领航者上任后的第一站。防卫3号刚讲完四个城区和宫宴的安排，雷达就发出了灾祸预警。",
+          "target": "：",
+          "sourceLength": 76,
+          "targetLength": 1
+        }
+      ]
+    },
+    "hanInTarget": {
+      "count": 20,
+      "examples": [
+        {
+          "key": "3.Comment",
+          "target": "Ricochet: Cận chiến. Cứ mỗi `AtkMs`, gây `Atk` sát thương lên một kẻ địch trong phạm vi `Range` phía trước. Nội tại «Phá Phản Đạn» (bổ sung ở v0.7): Khi chém H…"
+        },
+        {
+          "key": "42.Comment",
+          "target": "Lính Đánh Thuê Tinh Nhuệ (11-24, theo yêu cầu của người dùng. Ngoại hình = phóng lớn mô hình Lính Đánh Thuê + khiên tròn Sparta / trường kiếm / mũ giáp Corinth…"
+        },
+        {
+          "key": "\"BlueprintDes.30023\"",
+          "target": "可制作装备：高级雾霭假面。蓝图可反复使用Có thể chế tạo trang bị: Mặt Nạ Mù Sương Cao Cấp Bản vẽ có thể tái sử dụng nhiều lần"
+        },
+        {
+          "key": "\"CV.3001\"",
+          "target": "真理"
+        },
+        {
+          "key": "\"CV.3002\"",
+          "target": "微笑子"
+        },
+        {
+          "key": "\"CV.3003\"",
+          "target": "皮皮"
+        },
+        {
+          "key": "\"CV.3004\"",
+          "target": "方格然"
+        },
+        {
+          "key": "\"CV.3005\"",
+          "target": "万景墨"
+        },
+        {
+          "key": "\"CV.4001\"",
+          "target": "常蓉珊"
+        },
+        {
+          "key": "\"CV.4002\"",
+          "target": "小N"
+        },
+        {
+          "key": "\"CV.4003\"",
+          "target": "杨超然"
+        },
+        {
+          "key": "\"CV.4004\"",
+          "target": "李绍刚"
+        },
+        {
+          "key": "\"CV.4005\"",
+          "target": "豆奶"
+        },
+        {
+          "key": "\"CV.4006\"",
+          "target": "家康"
+        },
+        {
+          "key": "\"CV.5001\"",
+          "target": "山新"
+        },
+        {
+          "key": "\"CV.5002\"",
+          "target": "莫然"
+        },
+        {
+          "key": "\"CV.5003\"",
+          "target": "喵酱"
+        },
+        {
+          "key": "\"CV.5004\"",
+          "target": "闫么么"
+        },
+        {
+          "key": "\"CV.5005\"",
+          "target": "魔暗"
+        },
+        {
+          "key": "\"MaterialDes.265006\"",
+          "target": "Dùng để tăng cấp đột phá cho AXE汐痕."
+        }
+      ]
+    },
+    "targetEqualsSource": {
+      "count": 183,
+      "byKeySuffix": {
+        "Cond": 6,
+        "DataName": 15,
+        "Des": 8,
+        "Effect": 6,
+        "ID": 8,
+        "Icon": 6,
+        "Name": 8,
+        "RereLevel": 6,
+        "DescKey": 9,
+        "Kind": 9,
+        "numeric": 98,
+        "Comment": 1,
+        "Serval": 1,
+        "HeadString_19": 1,
+        "Piece": 1
+      },
+      "examples": [
+        {
+          "key": "0.Cond",
+          "file": "/ScarletTide-ZeroEra-GameTables/Buff.json",
+          "source": "AbyssBuffCond.Passive"
+        },
+        {
+          "key": "0.DataName",
+          "file": "/ScarletTide-ZeroEra-GameTables/Buff.json",
+          "source": "90001_AbyssAtk_Buff"
+        },
+        {
+          "key": "0.Des",
+          "file": "/ScarletTide-ZeroEra-GameTables/Buff.json",
+          "source": "AbyssBuffDes.90001"
+        },
+        {
+          "key": "0.Effect",
+          "file": "/ScarletTide-ZeroEra-GameTables/Buff.json",
+          "source": "AbyssBuffEffect.Output"
+        },
+        {
+          "key": "0.ID",
+          "file": "/ScarletTide-ZeroEra-GameTables/Buff.json",
+          "source": "90001"
+        },
+        {
+          "key": "0.Icon",
+          "file": "/ScarletTide-ZeroEra-GameTables/Buff.json",
+          "source": "AbyssBuff_90001"
+        },
+        {
+          "key": "0.Name",
+          "file": "/ScarletTide-ZeroEra-GameTables/Buff.json",
+          "source": "AbyssBuffName.90001"
+        },
+        {
+          "key": "0.RereLevel",
+          "file": "/ScarletTide-ZeroEra-GameTables/Buff.json",
+          "source": "1"
+        },
+        {
+          "key": "1.Cond",
+          "file": "/ScarletTide-ZeroEra-GameTables/Buff.json",
+          "source": "AbyssBuffCond.Passive"
+        },
+        {
+          "key": "1.DataName",
+          "file": "/ScarletTide-ZeroEra-GameTables/Buff.json",
+          "source": "90002_AbyssShield_Buff"
+        }
+      ]
+    }
+  },
+  "addressTerms": [
+    {
+      "term": "cậu",
+      "segments": 12,
+      "occurrences": 84
+    },
+    {
+      "term": "anh",
+      "segments": 16,
+      "occurrences": 80
+    },
+    {
+      "term": "mình",
+      "segments": 19,
+      "occurrences": 40
+    },
+    {
+      "term": "bạn",
+      "segments": 20,
+      "occurrences": 26
+    },
+    {
+      "term": "họ",
+      "segments": 12,
+      "occurrences": 20
+    },
+    {
+      "term": "chúng ta",
+      "segments": 8,
+      "occurrences": 14
+    },
+    {
+      "term": "chúng tôi",
+      "segments": 6,
+      "occurrences": 11
+    },
+    {
+      "term": "quản lý",
+      "segments": 6,
+      "occurrences": 11
+    },
+    {
+      "term": "cô",
+      "segments": 3,
+      "occurrences": 4
+    },
+    {
+      "term": "chỉ huy",
+      "segments": 2,
+      "occurrences": 2
+    },
+    {
+      "term": "em",
+      "segments": 2,
+      "occurrences": 2
+    },
+    {
+      "term": "hắn",
+      "segments": 1,
+      "occurrences": 2
+    },
+    {
+      "term": "ngươi",
+      "segments": 2,
+      "occurrences": 2
+    },
+    {
+      "term": "ông",
+      "segments": 2,
+      "occurrences": 2
+    },
+    {
+      "term": "chủ tịch",
+      "segments": 1,
+      "occurrences": 1
+    },
+    {
+      "term": "phó chủ tịch",
+      "segments": 1,
+      "occurrences": 1
+    },
+    {
+      "term": "thuyền trưởng",
+      "segments": 1,
+      "occurrences": 1
+    }
+  ],
+  "frequentBigrams": [
+    {
+      "phrase": "sát thương",
+      "count": 274
+    },
+    {
+      "phrase": "tấn công",
+      "count": 224
+    },
+    {
+      "phrase": "kẻ địch",
+      "count": 186
+    },
+    {
+      "phrase": "có thể",
+      "count": 151
+    },
+    {
+      "phrase": "gây sát",
+      "count": 115
+    },
+    {
+      "phrase": "phạm vi",
+      "count": 110
+    },
+    {
+      "phrase": "trong phạm",
+      "count": 104
+    },
+    {
+      "phrase": "toàn bộ",
+      "count": 92
+    },
+    {
+      "phrase": "đồng minh",
+      "count": 87
+    },
+    {
+      "phrase": "mục tiêu",
+      "count": 84
+    },
+    {
+      "phrase": "bản vẽ",
+      "count": 81
+    },
+    {
+      "phrase": "sau khi",
+      "count": 75
+    },
+    {
+      "phrase": "người dẫn",
+      "count": 71
+    },
+    {
+      "phrase": "dẫn lối",
+      "count": 70
+    },
+    {
+      "phrase": "thời gian",
+      "count": 67
+    },
+    {
+      "phrase": "bản thân",
+      "count": 64
+    },
+    {
+      "phrase": "địch trong",
+      "count": 64
+    },
+    {
+      "phrase": "tối đa",
+      "count": 63
+    },
+    {
+      "phrase": "đồng thời",
+      "count": 62
+    },
+    {
+      "phrase": "hiệu ứng",
+      "count": 62
+    },
+    {
+      "phrase": "vật lý",
+      "count": 59
+    },
+    {
+      "phrase": "thương vật",
+      "count": 58
+    },
+    {
+      "phrase": "lý bằng",
+      "count": 56
+    },
+    {
+      "phrase": "sử dụng",
+      "count": 52
+    },
+    {
+      "phrase": "bộ đồng",
+      "count": 51
+    },
+    {
+      "phrase": "tất cả",
+      "count": 50
+    },
+    {
+      "phrase": "tuyệt kỹ",
+      "count": 49
+    },
+    {
+      "phrase": "8 s",
+      "count": 47
+    },
+    {
+      "phrase": "chế tạo",
+      "count": 47
+    },
+    {
+      "phrase": "duy trì",
+      "count": 47
+    },
+    {
+      "phrase": "5 s",
+      "count": 45
+    },
+    {
+      "phrase": "mù sương",
+      "count": 45
+    },
+    {
+      "phrase": "không thể",
+      "count": 43
+    },
+    {
+      "phrase": "sau đó",
+      "count": 43
+    },
+    {
+      "phrase": "trang bị",
+      "count": 43
+    },
+    {
+      "phrase": "phòng ngự",
+      "count": 42
+    },
+    {
+      "phrase": "tạo trang",
+      "count": 42
+    },
+    {
+      "phrase": "sơ cấp",
+      "count": 41
+    },
+    {
+      "phrase": "thể chế",
+      "count": 41
+    },
+    {
+      "phrase": "trung cấp",
+      "count": 41
+    }
+  ],
+  "frequentTrigrams": [
+    {
+      "phrase": "gây sát thương",
+      "count": 115
+    },
+    {
+      "phrase": "trong phạm vi",
+      "count": 104
+    },
+    {
+      "phrase": "người dẫn lối",
+      "count": 70
+    },
+    {
+      "phrase": "kẻ địch trong",
+      "count": 64
+    },
+    {
+      "phrase": "địch trong phạm",
+      "count": 58
+    },
+    {
+      "phrase": "sát thương vật",
+      "count": 58
+    },
+    {
+      "phrase": "thương vật lý",
+      "count": 58
+    },
+    {
+      "phrase": "vật lý bằng",
+      "count": 56
+    },
+    {
+      "phrase": "toàn bộ đồng",
+      "count": 51
+    },
+    {
+      "phrase": "bộ đồng minh",
+      "count": 50
+    },
+    {
+      "phrase": "chế tạo trang",
+      "count": 42
+    },
+    {
+      "phrase": "tạo trang bị",
+      "count": 41
+    },
+    {
+      "phrase": "thể chế tạo",
+      "count": 41
+    },
+    {
+      "phrase": "có thể chế",
+      "count": 40
+    },
+    {
+      "phrase": "sát thương phép",
+      "count": 40
+    },
+    {
+      "phrase": "thương phép bằng",
+      "count": 39
+    },
+    {
+      "phrase": "cấp bản vẽ",
+      "count": 38
+    },
+    {
+      "phrase": "hp tối đa",
+      "count": 38
+    },
+    {
+      "phrase": "tấn công lên",
+      "count": 37
+    },
+    {
+      "phrase": "100 tấn công",
+      "count": 36
+    },
+    {
+      "phrase": "bằng 100 tấn",
+      "count": 36
+    },
+    {
+      "phrase": "cho toàn bộ",
+      "count": 36
+    },
+    {
+      "phrase": "cả kẻ địch",
+      "count": 35
+    },
+    {
+      "phrase": "trong thời gian",
+      "count": 34
+    },
+    {
+      "phrase": "tất cả kẻ",
+      "count": 33
+    }
+  ]
+}

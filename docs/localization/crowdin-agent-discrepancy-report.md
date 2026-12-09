@@ -2,7 +2,7 @@
 
 **Purpose:** factual audit of claims made by earlier agent sessions. Every entry is classified with the same status labels used in the final acceptance report.
 
-**Audit baseline:** live `origin/main` at `3830e92205ead06550770f3c5bb13082a893aceb` (fetched 2026-12-10), GitHub Actions API, Crowdin API data recorded in `data/localization/languages.json` and `data/crowdin/sync-status.json`, run logs for workflow runs `48325308997`, `48342011076`, `48355875685`, `48355931920`, `48356030145`.
+**Audit baseline:** live `origin/main` at `963b1a5da3fe39c378b41f708f58080118548c0a` (fetched 2026-12-10), GitHub Actions API, Crowdin API data recorded in `data/localization/languages.json` and `data/crowdin/sync-status.json`, run logs for workflow runs `48325308997`, `48342011076`, `48355875685`, `48355931920`, `48356030145`, `48411091519`, `48415225710`, and the read-only quality-audit runs listed in `docs/localization/retranslation/vi-retranslation-inventory.md`.
 
 ---
 
@@ -136,6 +136,7 @@
 
 - The rewritten orchestrator calls `POST /projects/{projectId}/approvals` with `{translationId}` and then re-reads the approval resource. Mock tests cover success, LQA blocking and refusal to overwrite another approval.
 - Real API schema verified read-only: approval `1125` exists for translation `105`, string `101`, language `vi`, created 2026-12-07. The response has no `approvalStatus` field; the approval resource's existence is the approval state.
+- After PR #48, run `48415225710` re-read approval `1125` and returned `approved: true`, confirming the correction against the live service.
 - The single-translation endpoint was also observed to omit `stringId` and `languageId`.
 - No real approval write has ever been executed.
 
@@ -156,7 +157,7 @@
 
 **Impact:** nothing was delivered to `main`.
 
-**Correction:** this repair was delivered through PR [#47](https://github.com/hericotta/Sisyphus-Deck/pull/47), merged as `8d29c3e74c20e06b72692808f5eec955254fd158`. Workflow discovery was verified through the Actions API (id `447548762`, state `active`).
+**Correction:** this repair was delivered through PR [#47](https://github.com/hericotta/Sisyphus-Deck/pull/47), merged as `8d29c3e74c20e06b72692808f5eec955254fd158`. The real-schema follow-up was delivered through PR [#48](https://github.com/hericotta/Sisyphus-Deck/pull/48), merged as `963b1a5da3fe39c378b41f708f58080118548c0a`. Workflow discovery was verified through the Actions API (id `447548762`, state `active`).
 
 **Prevention:** accept delivery only when the PR URL and merge SHA exist in the evidence table.
 
@@ -207,9 +208,46 @@
 
 **Impact:** potential safety and correctness defect in the write path.
 
-**Correction:** approval detection now treats an active approval resource as approved; translation associations resolve from the payload, the workflow's `string_id`/`language_id` inputs, or the approval record. Mock fixtures now reproduce the real payload shape. 18/18 tests pass.
+**Correction:** approval detection now treats an active approval resource as approved; translation associations resolve from the payload, the workflow's `string_id`/`language_id` inputs, or the approval record. Mock fixtures now reproduce the real payload shape. 18/18 tests pass. Merged in PR #48 as `963b1a5da3fe39c378b41f708f58080118548c0a`; post-fix read run `48415225710` returned `approved: true`.
 
 **Prevention:** read-only schema verification against the live API is mandatory before enabling writes; fixtures must mirror observed payloads, not assumed ones.
+
+---
+
+### 13. Self-correction: "Untranslated XLIFF targets are empty, so candidates can be selected by an empty target."
+
+**Classification: FALSE (discovered during corpus construction and fixed)**
+
+- The first candidate extractor selected units with no `<target>` text. It returned **0 candidates**.
+- The committed XLIFF has 11,859 `needs-translation` units, and every one carries the Chinese source text in `<target>`. There are zero units with no target element.
+- Selecting by empty target would therefore also have been unsafe if the export later changed: it would either miss everything or confuse source echoes with translations.
+
+**Impact:** the candidate layer was initially empty, and a naive "empty target" rule could have treated Chinese source echoes as valid translations.
+
+**Correction:** the generator now selects candidates by target state (`needs-translation`), excludes the source-echo units from the corpus, filters by Han source content, and produces 8,664 eligible TextMap candidates, 200 stratified entries and 20 pilot-ready entries. Strings `953` and `1087` were then live-verified as untranslated. Tests assert state-based behavior.
+
+**Prevention:** inspect the real export shape before writing selectors; never infer translation state from target emptiness alone.
+
+---
+
+### 14. Operational assumption: "An approved translation is a correct translation."
+
+**Classification: FALSE (assumption disproven by live API reads)**
+
+- Thirteen live-confirmed defective Vietnamese translations are currently approved in Crowdin. The full evidence table is in `docs/localization/retranslation/vi-retranslation-inventory.md`.
+- Examples:
+  - string `15117` (`UI.SDeck.AxeLine`) source is a battle cry, but the approved target is an enemy list;
+  - string `15545` (`UI.SDeck.Desc.Laimont`) source is a passive heal description, but the approved target describes enemy waves;
+  - string `145` (`AvgSummary.3002bb`) has a 76-character source and an approved target of only `：`;
+  - strings `1123`, `1345`, `1535` and `15575` lose placeholders and display literal values;
+  - strings `833`, `1775`, `1815`, `1817` and `1889` contain confirmed numeric/statistic errors.
+- All thirteen have active approval resources. Approval existence is real; it simply does not prove quality.
+
+**Impact:** treating approval progress or approval existence as a quality gate would preserve severe user-facing defects and could let a write pipeline report success while shipping wrong text.
+
+**Correction:** the intelligence layer now includes a retranslation inventory and correction directions. Corrections must go through a revision/candidate layer, all three QA layers, and native review before approval. Existing approved text was not overwritten.
+
+**Prevention:** audit a sample of approved translations, use critical-failure overrides, and never bulk-approve or bulk-reapprove. Keep approval progress and quality status as separate fields.
 
 ---
 
@@ -220,6 +258,7 @@
 3. **No execution gate.** The orchestrator was never run; missing functions and dispatch bugs survived review.
 4. **Documentation written before verification.** Claims about deployment and tests were authored as intent, then treated as fact.
 5. **Web-UI uploads bypassed layout and CI.** Files landed in the repository root and were never parsed by Actions.
+6. **Approval was treated as quality.** No source/target audit of approved strings existed; 13 approved defects were found once the corpus was built and live-read.
 
 ## Preventive controls now in place
 
@@ -228,4 +267,7 @@
 - The workflow is YAML-parsed before commit; its discovery was verified through the Actions API after merge (id `447548762`, state `active`).
 - A read-only production run (`48411091519`) verified authentication, project/language discovery and the real approval schema without modifying data.
 - Operational status is a single document that separates local tests, mock tests, real API tests, deployment and production verification.
+- The localization intelligence generator has a `--check` mode and a six-test invariant suite; CI verifies the committed corpus, metrics, coverage and candidate artifacts against their inputs.
+- Candidate selection uses XLIFF target state, not target emptiness; two candidates were live-verified as untranslated before being recommended.
+- Approved translations are treated as a quality-audit surface, not as correctness evidence. The retranslation inventory records 13 live-confirmed approved defects and correction directions.
 - No production write is performed by this audit or repair.

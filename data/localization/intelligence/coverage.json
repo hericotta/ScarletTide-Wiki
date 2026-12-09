@@ -1,0 +1,505 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-09T22:17:23.840Z",
+  "description": "Coverage evidence from the API registry, the committed XLIFF export and the pruned repository locale exports. Exports are not a live API read.",
+  "inputs": {
+    "languages": "data/localization/languages.json",
+    "languagesSha256": "3336ca9bc5e698f69f289c0557ca18948227e83253b7cfc474d70b553daa3f0a",
+    "xliff": "data/source/Thủy Triều Đỏ_ ZeroERA_vi.xliff",
+    "xliffSha256": "0c8d9e0258869423e3d026616f33a20d6e6feb92a320319bb47e773c496a3aef",
+    "textmap": "data/source/StringCn_zh-Hans.textmap.json",
+    "textmapSha256": "917b8a021a8de696d8d601b337ca663364df331b4c9f2debca015db96fecd0a2"
+  },
+  "api": {
+    "projectId": 950551,
+    "slug": "sca-tid-zeroera",
+    "apiVerifiedAt": "2026-12-09T14:34:04.975Z",
+    "targetLanguages": [
+      {
+        "id": "de",
+        "englishName": "German",
+        "nativeName": "Deutsch",
+        "translationProgress": 0,
+        "approvalProgress": 0,
+        "words": {
+          "total": 217388,
+          "translated": 0,
+          "preTranslateAppliedTo": 0,
+          "approved": 0
+        },
+        "phrases": {
+          "total": 13229,
+          "translated": 0,
+          "preTranslateAppliedTo": 0,
+          "approved": 0
+        },
+        "translationReady": false,
+        "translationComplete": false
+      },
+      {
+        "id": "en",
+        "englishName": "English",
+        "nativeName": "English",
+        "translationProgress": 59,
+        "approvalProgress": 59,
+        "words": {
+          "total": 217388,
+          "translated": 130293,
+          "preTranslateAppliedTo": 130293,
+          "approved": 130293
+        },
+        "phrases": {
+          "total": 13229,
+          "translated": 12916,
+          "preTranslateAppliedTo": 12916,
+          "approved": 12916
+        },
+        "translationReady": true,
+        "translationComplete": true
+      },
+      {
+        "id": "fr",
+        "englishName": "French",
+        "nativeName": "français",
+        "translationProgress": 0,
+        "approvalProgress": 0,
+        "words": {
+          "total": 217388,
+          "translated": 0,
+          "preTranslateAppliedTo": 0,
+          "approved": 0
+        },
+        "phrases": {
+          "total": 13229,
+          "translated": 0,
+          "preTranslateAppliedTo": 0,
+          "approved": 0
+        },
+        "translationReady": false,
+        "translationComplete": false
+      },
+      {
+        "id": "id",
+        "englishName": "Indonesian",
+        "nativeName": "Indonesia",
+        "translationProgress": 0,
+        "approvalProgress": 0,
+        "words": {
+          "total": 217388,
+          "translated": 0,
+          "preTranslateAppliedTo": 0,
+          "approved": 0
+        },
+        "phrases": {
+          "total": 13229,
+          "translated": 0,
+          "preTranslateAppliedTo": 0,
+          "approved": 0
+        },
+        "translationReady": false,
+        "translationComplete": false
+      },
+      {
+        "id": "it",
+        "englishName": "Italian",
+        "nativeName": "italiano",
+        "translationProgress": 0,
+        "approvalProgress": 0,
+        "words": {
+          "total": 217388,
+          "translated": 0,
+          "preTranslateAppliedTo": 0,
+          "approved": 0
+        },
+        "phrases": {
+          "total": 13229,
+          "translated": 0,
+          "preTranslateAppliedTo": 0,
+          "approved": 0
+        },
+        "translationReady": false,
+        "translationComplete": false
+      },
+      {
+        "id": "ja",
+        "englishName": "Japanese",
+        "nativeName": "日本語",
+        "translationProgress": 0,
+        "approvalProgress": 0,
+        "words": {
+          "total": 217388,
+          "translated": 0,
+          "preTranslateAppliedTo": 0,
+          "approved": 0
+        },
+        "phrases": {
+          "total": 13229,
+          "translated": 0,
+          "preTranslateAppliedTo": 0,
+          "approved": 0
+        },
+        "translationReady": false,
+        "translationComplete": false
+      },
+      {
+        "id": "ko",
+        "englishName": "Korean",
+        "nativeName": "한국어",
+        "translationProgress": 0,
+        "approvalProgress": 0,
+        "words": {
+          "total": 217388,
+          "translated": 0,
+          "preTranslateAppliedTo": 0,
+          "approved": 0
+        },
+        "phrases": {
+          "total": 13229,
+          "translated": 0,
+          "preTranslateAppliedTo": 0,
+          "approved": 0
+        },
+        "translationReady": false,
+        "translationComplete": false
+      },
+      {
+        "id": "pt-PT",
+        "englishName": "European Portuguese",
+        "nativeName": "português europeu",
+        "translationProgress": 0,
+        "approvalProgress": 0,
+        "words": {
+          "total": 217388,
+          "translated": 0,
+          "preTranslateAppliedTo": 0,
+          "approved": 0
+        },
+        "phrases": {
+          "total": 13229,
+          "translated": 0,
+          "preTranslateAppliedTo": 0,
+          "approved": 0
+        },
+        "translationReady": false,
+        "translationComplete": false
+      },
+      {
+        "id": "ru",
+        "englishName": "Russian",
+        "nativeName": "русский",
+        "translationProgress": 0,
+        "approvalProgress": 0,
+        "words": {
+          "total": 217388,
+          "translated": 0,
+          "preTranslateAppliedTo": 0,
+          "approved": 0
+        },
+        "phrases": {
+          "total": 13229,
+          "translated": 0,
+          "preTranslateAppliedTo": 0,
+          "approved": 0
+        },
+        "translationReady": false,
+        "translationComplete": false
+      },
+      {
+        "id": "th",
+        "englishName": "Thai",
+        "nativeName": "ไทย",
+        "translationProgress": 0,
+        "approvalProgress": 0,
+        "words": {
+          "total": 217388,
+          "translated": 0,
+          "preTranslateAppliedTo": 0,
+          "approved": 0
+        },
+        "phrases": {
+          "total": 13229,
+          "translated": 0,
+          "preTranslateAppliedTo": 0,
+          "approved": 0
+        },
+        "translationReady": false,
+        "translationComplete": false
+      },
+      {
+        "id": "vi",
+        "englishName": "Vietnamese",
+        "nativeName": "Tiếng Việt",
+        "translationProgress": 14,
+        "approvalProgress": 14,
+        "words": {
+          "total": 217388,
+          "translated": 30887,
+          "preTranslateAppliedTo": 0,
+          "approved": 30887
+        },
+        "phrases": {
+          "total": 13229,
+          "translated": 1370,
+          "preTranslateAppliedTo": 0,
+          "approved": 1370
+        },
+        "translationReady": true,
+        "translationComplete": false
+      }
+    ]
+  },
+  "xliff": {
+    "targetLanguage": "vi",
+    "perFile": {
+      "/StringCn_zh-Hans.textmap.json": {
+        "units": 10396,
+        "translated": 1196,
+        "final": 17,
+        "needsTranslation": 9183,
+        "needsTranslationTargetEchoesSource": 9183,
+        "needsTranslationOtherTargets": 0,
+        "approvedAttrYes": 17
+      },
+      "/ScarletTide-ZeroEra-GameTables/SdUnit.json": {
+        "units": 1645,
+        "translated": 25,
+        "final": 0,
+        "needsTranslation": 1620,
+        "needsTranslationTargetEchoesSource": 1620,
+        "needsTranslationOtherTargets": 0,
+        "approvedAttrYes": 0
+      },
+      "/ScarletTide-ZeroEra-GameTables/SubCard.json": {
+        "units": 649,
+        "translated": 68,
+        "final": 0,
+        "needsTranslation": 581,
+        "needsTranslationTargetEchoesSource": 581,
+        "needsTranslationOtherTargets": 0,
+        "approvedAttrYes": 0
+      },
+      "/ScarletTide-ZeroEra-GameTables/Buff.json": {
+        "units": 64,
+        "translated": 64,
+        "final": 0,
+        "needsTranslation": 0,
+        "needsTranslationTargetEchoesSource": 0,
+        "needsTranslationOtherTargets": 0,
+        "approvedAttrYes": 0
+      },
+      "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json": {
+        "units": 395,
+        "translated": 0,
+        "final": 0,
+        "needsTranslation": 395,
+        "needsTranslationTargetEchoesSource": 395,
+        "needsTranslationOtherTargets": 0,
+        "approvedAttrYes": 0
+      },
+      "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json": {
+        "units": 80,
+        "translated": 0,
+        "final": 0,
+        "needsTranslation": 80,
+        "needsTranslationTargetEchoesSource": 80,
+        "needsTranslationOtherTargets": 0,
+        "approvedAttrYes": 0
+      }
+    },
+    "totals": {
+      "units": 13229,
+      "translated": 1353,
+      "final": 17,
+      "needsTranslation": 11859,
+      "needsTranslationTargetEchoesSource": 11859,
+      "needsTranslationOtherTargets": 0
+    }
+  },
+  "repositoryExports": [
+    {
+      "directory": "en",
+      "textmap": {
+        "keys": 10098,
+        "nonEmpty": 10098,
+        "sha256": "56fc9181917d1978b67b777729b031a740442ea473a89e4ea6375cc78569dd8c"
+      },
+      "gameTables": {
+        "files": [
+          {
+            "file": "Buff.json",
+            "strings": 50,
+            "nonEmpty": 47
+          },
+          {
+            "file": "LetterTemplate.json",
+            "strings": 30,
+            "nonEmpty": 28
+          },
+          {
+            "file": "SdUnit.json",
+            "strings": 141,
+            "nonEmpty": 131
+          },
+          {
+            "file": "ShipCabinSpot.json",
+            "strings": 113,
+            "nonEmpty": 113
+          },
+          {
+            "file": "SubCard.json",
+            "strings": 140,
+            "nonEmpty": 140
+          }
+        ],
+        "strings": 474,
+        "nonEmpty": 459
+      },
+      "duplicateOf": "en-US"
+    },
+    {
+      "directory": "en-US",
+      "textmap": {
+        "keys": 10098,
+        "nonEmpty": 10098,
+        "sha256": "56fc9181917d1978b67b777729b031a740442ea473a89e4ea6375cc78569dd8c"
+      },
+      "gameTables": {
+        "files": [
+          {
+            "file": "Buff.json",
+            "strings": 50,
+            "nonEmpty": 47
+          },
+          {
+            "file": "LetterTemplate.json",
+            "strings": 30,
+            "nonEmpty": 28
+          },
+          {
+            "file": "SdUnit.json",
+            "strings": 141,
+            "nonEmpty": 131
+          },
+          {
+            "file": "ShipCabinSpot.json",
+            "strings": 113,
+            "nonEmpty": 113
+          },
+          {
+            "file": "SubCard.json",
+            "strings": 140,
+            "nonEmpty": 140
+          }
+        ],
+        "strings": 474,
+        "nonEmpty": 459
+      },
+      "duplicateOf": "en"
+    },
+    {
+      "directory": "vi",
+      "textmap": {
+        "keys": 1213,
+        "nonEmpty": 1213,
+        "sha256": "bd1699a3eae6adc88513484633affa6ce03880c3083a7f5ef1ea810b8519b5e7"
+      },
+      "gameTables": {
+        "files": [
+          {
+            "file": "Buff.json",
+            "strings": 50,
+            "nonEmpty": 50
+          },
+          {
+            "file": "LetterTemplate.json",
+            "strings": 80,
+            "nonEmpty": 0
+          },
+          {
+            "file": "SdUnit.json",
+            "strings": 1645,
+            "nonEmpty": 25
+          },
+          {
+            "file": "ShipCabinSpot.json",
+            "strings": 395,
+            "nonEmpty": 0
+          },
+          {
+            "file": "SubCard.json",
+            "strings": 277,
+            "nonEmpty": 8
+          }
+        ],
+        "strings": 2447,
+        "nonEmpty": 83
+      },
+      "duplicateOf": "vi-VN"
+    },
+    {
+      "directory": "vi-VN",
+      "textmap": {
+        "keys": 1213,
+        "nonEmpty": 1213,
+        "sha256": "bd1699a3eae6adc88513484633affa6ce03880c3083a7f5ef1ea810b8519b5e7"
+      },
+      "gameTables": {
+        "files": [
+          {
+            "file": "Buff.json",
+            "strings": 50,
+            "nonEmpty": 50
+          },
+          {
+            "file": "LetterTemplate.json",
+            "strings": 80,
+            "nonEmpty": 0
+          },
+          {
+            "file": "SdUnit.json",
+            "strings": 1645,
+            "nonEmpty": 25
+          },
+          {
+            "file": "ShipCabinSpot.json",
+            "strings": 395,
+            "nonEmpty": 0
+          },
+          {
+            "file": "SubCard.json",
+            "strings": 277,
+            "nonEmpty": 8
+          }
+        ],
+        "strings": 2447,
+        "nonEmpty": 83
+      },
+      "duplicateOf": "vi"
+    }
+  ],
+  "crossChecks": [
+    {
+      "check": "XLIFF vi textmap translated segments equal repository vi textmap non-empty values",
+      "expected": 1213,
+      "observed": 1213,
+      "status": "PASS"
+    },
+    {
+      "check": "XLIFF vi total translated segments equal API translated phrase count",
+      "expected": 1370,
+      "observed": 1370,
+      "status": "PASS"
+    },
+    {
+      "check": "XLIFF vi game-table translated segments equal repository vi game-table non-empty values",
+      "expected": 157,
+      "observed": 83,
+      "status": "MISMATCH"
+    }
+  ],
+  "notes": [
+    "Repository locale exports contain pruned translated values and are not live progress.",
+    "The vi game-table export count differs from the XLIFF count; the XLIFF corpus is used for intelligence and the mismatch is retained as evidence.",
+    "en and en-US exports are byte-identical; vi and vi-VN exports are byte-identical."
+  ]
+}
