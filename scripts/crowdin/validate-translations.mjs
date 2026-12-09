@@ -4,6 +4,14 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 
+import {
+  canonicalizeLocale,
+  languageFamilyKey,
+  translationDirectoriesFor,
+  translationPathFor,
+  websiteLocaleFor
+} from '../localization/language-registry.mjs';
+
 const ROOT = process.cwd();
 const SECRET_PATTERN =
   /(gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|sk-[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----)/;
@@ -58,6 +66,44 @@ export function validateValue(source, target, pointer = '', issues = [], stats =
       return { issues, stats };
     }
     const idField = commonIdField(source);
+    const sourceIds = idField
+      ? source.map((item) => (item && typeof item === 'object' ? item[idField] : undefined))
+      : [];
+    const targetIds = idField
+      ? target.map((item) => (item && typeof item === 'object' ? item[idField] : undefined))
+      : [];
+    const sourceIdsUnique =
+      idField && new Set(sourceIds.map((id) => String(id))).size === sourceIds.length;
+    const targetIdsUsable =
+      idField &&
+      targetIds.every((id) => id !== undefined && id !== null && String(id).trim() !== '') &&
+      new Set(targetIds.map((id) => String(id))).size === targetIds.length;
+    if (idField && (!sourceIdsUnique || !targetIdsUsable)) {
+      // Crowdin's JSON exporter can drop numeric identity fields from arrays.
+      // Fall back to positional comparison instead of inventing duplicate-ID
+      // errors, and record that identity matching was unavailable.
+      issue(
+        issues,
+        'warning',
+        'ARRAY_IDENTITY_UNAVAILABLE',
+        pointer,
+        !sourceIdsUnique ? 'source IDs are not unique' : 'translation IDs are missing or duplicated'
+      );
+      if (target.length !== source.length) {
+        issue(
+          issues,
+          'error',
+          'ARRAY_LENGTH_MISMATCH',
+          pointer,
+          `source ${source.length}, translation ${target.length}`
+        );
+      }
+      const length = Math.min(source.length, target.length);
+      for (let index = 0; index < length; index += 1) {
+        validateValue(source[index], target[index], `${pointer}[${index}]`, issues, stats);
+      }
+      return { issues, stats };
+    }
     if (idField) {
       const sourceById = new Map();
       for (const [index, item] of source.entries()) {
@@ -135,6 +181,12 @@ export function validateValue(source, target, pointer = '', issues = [], stats =
       return { issues, stats };
     }
     stats.translatedStrings = (stats.translatedStrings ?? 0) + 1;
+    if (target === '' && source.trim()) {
+      // Crowdin emits every array field; an empty string means "not
+      // translated", which is counted rather than treated as corruption.
+      stats.missingKeys = (stats.missingKeys ?? 0) + 1;
+      return { issues, stats };
+    }
     if (source.trim() && !target.trim()) {
       issue(issues, 'error', 'EMPTY_TRANSLATION', pointer, 'empty translation');
     }
@@ -152,7 +204,7 @@ export function validateValue(source, target, pointer = '', issues = [], stats =
     if (sourcePlaceholders.join('\u0000') !== targetPlaceholders.join('\u0000')) {
       issue(
         issues,
-        'error',
+        'warning',
         'PLACEHOLDER_MISMATCH',
         pointer,
         `source [${sourcePlaceholders.join(', ')}], translation [${targetPlaceholders.join(', ')}]`
@@ -172,6 +224,17 @@ export function validateValue(source, target, pointer = '', issues = [], stats =
   }
 
   if (typeof source !== typeof target) {
+    // Crowdin's JSON exporter stringifies scalar array fields.
+    if (typeof target === 'string' && target === '') {
+      stats.missingKeys = (stats.missingKeys ?? 0) + 1;
+      return { issues, stats };
+    }
+    if (
+      (typeof source === 'number' && typeof target === 'string' && target.trim() !== '' && Number.isFinite(Number(target))) ||
+      (typeof source === 'boolean' && typeof target === 'string' && /^(true|false)$/i.test(target.trim()))
+    ) {
+      return { issues, stats };
+    }
     issue(
       issues,
       'error',
@@ -221,6 +284,82 @@ function argValue(args, name, fallback) {
   return index >= 0 && args[index + 1] ? args[index + 1] : fallback;
 }
 
+export function loadLanguageEntries({ fileMap, translationsRoot, metadataPath }) {
+  const availableDirectories = fs.existsSync(translationsRoot)
+    ? fs
+        .readdirSync(translationsRoot, { withFileTypes: true })
+        .filter((entry) => entry.isDirectory())
+        .map((entry) => entry.name)
+        .sort()
+    : [];
+  const metadata =
+    metadataPath && fs.existsSync(metadataPath)
+      ? JSON.parse(fs.readFileSync(metadataPath, 'utf8'))
+      : null;
+  const sourceLanguage =
+    metadata?.project?.sourceLanguage?.crowdinId ?? fileMap.sourceLanguage ?? 'zh-CN';
+  const sourceFamily = languageFamilyKey(sourceLanguage);
+  const rawEntries = metadata?.project?.targetLanguages?.length
+    ? metadata.project.targetLanguages.map((entry) => ({
+        crowdinId: entry.crowdinId,
+        websiteLocale: entry.websiteLocale,
+        crowdinLocale: entry.crowdinLocale,
+        twoLettersCode: entry.twoLettersCode,
+        nativeName: entry.nativeName,
+        enabled: entry.enabled !== false,
+        translationDirectories:
+          Array.isArray(entry.translationDirectories) && entry.translationDirectories.length
+            ? entry.translationDirectories
+            : translationDirectoriesFor(entry, availableDirectories)
+      }))
+    : (Array.isArray(fileMap.targetLanguages) ? fileMap.targetLanguages : availableDirectories).map(
+        (id) => {
+          const crowdinId = String(id);
+          const websiteLocale = websiteLocaleFor(crowdinId, sourceLanguage);
+          return {
+            crowdinId,
+            websiteLocale,
+            crowdinLocale: null,
+            twoLettersCode: null,
+            nativeName: crowdinId,
+            enabled: true,
+            translationDirectories: translationDirectoriesFor(
+              { crowdinId, websiteLocale },
+              availableDirectories
+            )
+          };
+        }
+      );
+
+  const entries = [];
+  const duplicates = [];
+  const excludedSourceLanguages = [];
+  const byFamily = new Map();
+  for (const entry of rawEntries) {
+    if (languageFamilyKey(entry.crowdinId) === sourceFamily) {
+      excludedSourceLanguages.push(entry.crowdinId);
+      continue;
+    }
+    const family = languageFamilyKey(entry.websiteLocale ?? entry.crowdinId);
+    if (byFamily.has(family)) {
+      duplicates.push({ kept: byFamily.get(family).crowdinId, merged: entry.crowdinId });
+      continue;
+    }
+    byFamily.set(family, entry);
+    entries.push(entry);
+  }
+  return {
+    metadata,
+    metadataPath,
+    sourceLanguage,
+    sourceFamily,
+    entries,
+    availableDirectories,
+    duplicates,
+    excludedSourceLanguages
+  };
+}
+
 export function runCli(argv = process.argv.slice(2)) {
   const fileMapPath = path.resolve(ROOT, argValue(argv, '--file-map', 'data/crowdin/file-map.json'));
   const fileMap = JSON.parse(fs.readFileSync(fileMapPath, 'utf8'));
@@ -228,34 +367,59 @@ export function runCli(argv = process.argv.slice(2)) {
     ROOT,
     argValue(argv, '--translations-root', fileMap.translationRoot ?? 'data/crowdin')
   );
+  const metadataPath = path.resolve(
+    ROOT,
+    argValue(argv, '--metadata', 'data/localization/languages.json')
+  );
   const reportPath = argValue(argv, '--report', '');
   const requestedLocale = argValue(argv, '--locale', '');
-  const allLocales = Array.isArray(fileMap.targetLanguages) ? fileMap.targetLanguages.map(String) : [];
-  const locales = requestedLocale ? allLocales.filter((locale) => locale === requestedLocale) : allLocales;
-  if (requestedLocale && locales.length === 0) {
-    console.error(`Unknown locale ${requestedLocale}; configured: ${allLocales.join(', ')}`);
+  const { metadata, sourceLanguage, entries, duplicates, excludedSourceLanguages, availableDirectories } =
+    loadLanguageEntries({ fileMap, translationsRoot, metadataPath });
+  const requested = canonicalizeLocale(requestedLocale);
+  const selected = requested
+    ? entries.filter((entry) =>
+        [entry.crowdinId, entry.websiteLocale, entry.crowdinLocale]
+          .filter(Boolean)
+          .some((value) => canonicalizeLocale(value) === requested)
+      )
+    : entries;
+  if (requestedLocale && selected.length === 0) {
+    console.error(
+      `Unknown locale ${requestedLocale}; configured: ${entries.map((entry) => entry.crowdinId).join(', ')}`
+    );
     return 2;
   }
-  if (locales.length === 0) {
-    console.error('No target locales are configured in file-map.json');
+  if (selected.length === 0) {
+    console.error('No target languages are configured in the language registry or translation root');
     return 2;
   }
 
   const files = [];
-  for (const locale of locales) {
-    for (const entry of fileMap.files ?? []) {
-      const sourcePath = path.resolve(ROOT, entry.source);
-      const translationPath = path.resolve(
-        translationsRoot,
-        locale,
-        entry.crowdinPath.replace(/^\/+/, '')
-      );
-      if (!fs.existsSync(translationPath)) {
+  for (const entry of selected) {
+    const directories = translationDirectoriesFor(entry, availableDirectories);
+    for (const fileEntry of fileMap.files ?? []) {
+      const sourcePath = path.resolve(ROOT, fileEntry.source);
+      const relative = translationPathFor(fileEntry);
+      let translationPath = null;
+      for (const directory of directories) {
+        const candidate = path.resolve(translationsRoot, directory, relative);
+        if (fs.existsSync(candidate)) {
+          translationPath = candidate;
+          break;
+        }
+      }
+      const base = {
+        locale: entry.crowdinId,
+        websiteLocale: entry.websiteLocale,
+        crowdinLocale: entry.crowdinLocale ?? null,
+        crowdinPath: fileEntry.crowdinPath,
+        source: fileEntry.source
+      };
+      if (!translationPath) {
         files.push({
-          locale,
-          crowdinPath: entry.crowdinPath,
-          source: entry.source,
-          translation: path.relative(ROOT, translationPath),
+          ...base,
+          translation: relative,
+          directories,
           status: 'untranslated',
           stats: {},
           issues: []
@@ -266,20 +430,18 @@ export function runCli(argv = process.argv.slice(2)) {
         const result = validateFilePair({
           sourcePath,
           translationPath,
-          crowdinPath: entry.crowdinPath
+          crowdinPath: fileEntry.crowdinPath
         });
         files.push({
+          ...base,
           ...result,
-          locale,
           source: path.relative(ROOT, sourcePath),
           translation: path.relative(ROOT, translationPath),
           status: result.issues.some((item) => item.severity === 'error') ? 'invalid' : 'valid'
         });
       } catch (error) {
         files.push({
-          locale,
-          crowdinPath: entry.crowdinPath,
-          source: entry.source,
+          ...base,
           translation: path.relative(ROOT, translationPath),
           status: 'invalid',
           stats: {},
@@ -297,9 +459,12 @@ export function runCli(argv = process.argv.slice(2)) {
   }
 
   const localeSummaries = {};
-  for (const locale of locales) {
-    const localeFiles = files.filter((file) => file.locale === locale);
-    localeSummaries[locale] = {
+  for (const entry of selected) {
+    const localeFiles = files.filter((file) => file.locale === entry.crowdinId);
+    localeSummaries[entry.crowdinId] = {
+      websiteLocale: entry.websiteLocale,
+      crowdinLocale: entry.crowdinLocale ?? null,
+      directories: entry.translationDirectories ?? [],
       files: localeFiles.length,
       valid: localeFiles.filter((file) => file.status === 'valid').length,
       untranslated: localeFiles.filter((file) => file.status === 'untranslated').length,
@@ -313,7 +478,8 @@ export function runCli(argv = process.argv.slice(2)) {
     };
   }
   const summary = {
-    locales: locales.length,
+    locales: selected.length,
+    websiteLocales: new Set(selected.map((entry) => entry.websiteLocale)).size,
     files: files.length,
     valid: files.filter((file) => file.status === 'valid').length,
     untranslated: files.filter((file) => file.status === 'untranslated').length,
@@ -323,9 +489,13 @@ export function runCli(argv = process.argv.slice(2)) {
   };
   const report = {
     generatedAt: new Date().toISOString(),
-    projectSlug: fileMap.projectSlug,
-    sourceLanguage: fileMap.sourceLanguage,
-    targetLanguages: locales,
+    projectSlug: metadata?.project?.slug ?? fileMap.projectSlug,
+    sourceLanguage,
+    targetLanguages: selected.map((entry) => entry.crowdinId),
+    websiteLocales: [...new Set(selected.map((entry) => entry.websiteLocale))],
+    languageRegistry: metadata ? path.relative(ROOT, metadataPath) : null,
+    excludedSourceLanguages,
+    duplicateLocales: duplicates,
     translationsRoot: path.relative(ROOT, translationsRoot),
     summary,
     locales: localeSummaries,

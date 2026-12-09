@@ -50,10 +50,12 @@ jobs:
           node --test \
             tests/admin-auth.test.mjs \
             tests/asset-pipeline.test.mjs \
+            tests/crowdin-translations.test.mjs \
             tests/crowdin-validation.test.mjs \
             tests/entity-display.test.mjs \
             tests/hashes.test.mjs \
             tests/import-analysis.test.mjs \
+            tests/language-registry.test.mjs \
             tests/pagination.test.mjs \
             tests/rust-operations.test.mjs
 

@@ -2,6 +2,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 
+import { loadCrowdinTranslations } from './localization/crowdin-translations.mjs';
+
 const ROOT = process.cwd();
 const SOURCE_DIR = path.join(ROOT, 'data', 'source');
 const SECONDARY_DIR = path.join(ROOT, 'data', 'secondary');
@@ -235,19 +237,55 @@ function loadXliff(file, zhMap) {
 
 let viSourceByKey = new Map();
 let enSourceByKey = new Map();
+let localeSources = new Map();
+
+function genericTranslations(sourceText, zhMap, key) {
+  const translations = {};
+  const translationSources = {};
+  for (const [locale, entry] of localeSources) {
+    if (locale === 'zh') continue;
+    const direct = key ? entry.byKey.get(key) : null;
+    if (direct) {
+      translations[locale] = direct;
+      translationSources[locale] = 'crowdin';
+      continue;
+    }
+    const zhText = key ? zhMap.get(key) : sourceText;
+    const reused = zhText ? entry.byText.get(collapse(zhText)) : null;
+    if (reused) {
+      translations[locale] = reused;
+      translationSources[locale] = 'reuse-crowdin';
+    }
+  }
+  return { translations, translationSources };
+}
 
 function localized(key, zhMap, viMap, enMap = new Map()) {
   const clean = typeof key === 'string' && key.length ? key : null;
-  if (!clean) return { zh: null, vi: null, en: null, key: null, viSource: null, enSource: null };
+  if (!clean) {
+    return {
+      zh: null,
+      vi: null,
+      en: null,
+      key: null,
+      viSource: null,
+      enSource: null,
+      translations: {},
+      translationSources: {}
+    };
+  }
   const vi = viMap.get(clean) ?? null;
   const en = enMap.get(clean) ?? null;
+  const { translations, translationSources } = genericTranslations(null, zhMap, clean);
   return {
     key: clean,
     zh: zhMap.get(clean) ?? null,
     vi,
     en,
     viSource: vi ? viSourceByKey.get(clean) ?? null : null,
-    enSource: en ? enSourceByKey.get(clean) ?? null : null
+    enSource: en ? enSourceByKey.get(clean) ?? null : null,
+    translations,
+    translationSources
   };
 }
 
@@ -367,9 +405,32 @@ function main() {
   const zhRawKeyCount = zhMap.size;
   const itemRows = readJson(itemFile);
 
+  const crowdinFileMap = readJson(path.join(ROOT, 'data', 'crowdin', 'file-map.json'));
+  let languageRegistry = null;
+  try {
+    languageRegistry = readJson(path.join(ROOT, 'data', 'localization', 'languages.json'));
+  } catch {
+    languageRegistry = null;
+  }
+  const downloadedTranslations = loadCrowdinTranslations({
+    root: ROOT,
+    fileMap: crowdinFileMap,
+    metadata: languageRegistry,
+    sourceTextMap: zhMap
+  });
+  localeSources = downloadedTranslations.byWebsiteLocale;
+  for (const warning of downloadedTranslations.warnings) console.warn(`WARN  ${warning}`);
+  console.log(
+    `Downloaded Crowdin languages: ${[...localeSources.keys()].join(', ') || 'none'}`
+  );
+
   console.log('Parsing XLIFF (matched by exact resname/key)...');
   const xliff = loadXliff(xliffFile, zhMap);
-  const crowdinVi = new Map(Object.entries(xliff.vi));
+  const downloadedVi = localeSources.get('vi');
+  const crowdinVi = new Map([
+    ...Object.entries(xliff.vi),
+    ...(downloadedVi?.byKey ?? new Map())
+  ]);
 
   console.log('Loading secondary item translations...');
   const secondaryViRows = readJson(secondaryViFile);
@@ -386,6 +447,9 @@ function main() {
     ['description', 'description_en']
   ]);
   const crowdinViText = collectCrowdinByText(crowdinVi, zhMap);
+  for (const [source, target] of downloadedVi?.byText ?? []) {
+    if (!crowdinViText.byText.has(source)) crowdinViText.byText.set(source, target);
+  }
   const legacyViRows = readJson(legacyViFile);
   const legacyVi = new Map(Object.entries(legacyViRows));
   const legacyViText = collectCrowdinByText(legacyVi, zhMap);
@@ -514,9 +578,11 @@ function main() {
   const recipeRows = tableData.Recipe || [];
   const composeRows = tableData.ItemCompose || [];
 
-  const enMap = new Map();
-  enSourceByKey = new Map();
+  const downloadedEn = localeSources.get('en');
+  const enMap = new Map(downloadedEn?.byKey ?? []);
+  enSourceByKey = new Map([...enMap.keys()].map((key) => [key, 'crowdin']));
   for (const hero of heroRows) {
+    if (enMap.has(hero.Name)) continue;
     if (hero.Name && hero.NameEng) {
       enMap.set(hero.Name, hero.NameEng);
       enSourceByKey.set(hero.Name, 'hero-name');
@@ -524,6 +590,12 @@ function main() {
   }
   for (const [key, zh] of zhMap) {
     if (enMap.get(key)) continue;
+    const downloadedReuse = pickTextTranslation(zh, downloadedEn?.byText ?? new Map());
+    if (downloadedReuse) {
+      enMap.set(key, downloadedReuse);
+      enSourceByKey.set(key, 'reuse-crowdin');
+      continue;
+    }
     const secondary = pickTextTranslation(zh, secondaryEnText.byText);
     if (secondary) {
       enMap.set(key, secondary);
@@ -1412,7 +1484,17 @@ function main() {
     if (keyOrText === null || keyOrText === undefined || keyOrText === '') return null;
     if (typeof keyOrText !== 'string') {
       const zh = safeText(keyOrText);
-      return { key: null, zh, vi: null, en: null, viSource: null, enSource: null };
+      const { translations, translationSources } = genericTranslations(zh, zhMap, null);
+      return {
+        key: null,
+        zh,
+        vi: null,
+        en: null,
+        viSource: null,
+        enSource: null,
+        translations,
+        translationSources
+      };
     }
     if (zhMap.has(keyOrText)) return localized(keyOrText, zhMap, viMap, enMap);
     const matchingKeys = zhTextToKey.get(collapse(keyOrText));
@@ -1421,13 +1503,18 @@ function main() {
     }
     const vi = pickTextTranslation(keyOrText, crowdinViText.byText, secondaryViText.byText);
     const en = pickTextTranslation(keyOrText, secondaryEnText.byText);
+    const { translations, translationSources } = genericTranslations(keyOrText, zhMap, null);
+    if (vi) translations.vi = vi;
+    if (en) translations.en = en;
     return {
       key: null,
       zh: keyOrText,
       vi,
       en,
       viSource: vi ? (crowdinViText.byText.has(collapse(keyOrText)) ? 'reuse-crowdin' : 'secondary') : null,
-      enSource: en ? 'secondary' : null
+      enSource: en ? 'secondary' : null,
+      translations,
+      translationSources
     };
   }
   function localizeLine(line) {
@@ -1794,6 +1881,17 @@ function main() {
       zhRawKeys: zhRawKeyCount,
       zhUniqueTrimmedKeys: new Set([...zhMap.keys()].map((key) => key.trim())).size,
       zhWhitespaceKeys: [...zhMap.keys()].filter((key) => key !== key.trim()).length,
+      languageRegistry: {
+        source: languageRegistry?.source ?? null,
+        generatedAt: languageRegistry?.generatedAt ?? null,
+        configuredTargetLanguages:
+          languageRegistry?.project?.counts?.configuredTargetLanguages ?? localeSources.size,
+        selectableTargetLanguages:
+          languageRegistry?.project?.counts?.selectableTargetLanguages ?? localeSources.size
+      },
+      downloaded: Object.fromEntries(
+        [...localeSources].map(([locale, entry]) => [locale, entry.stats])
+      ),
       vi: {
         ...xliff.stats,
         usableKeys: viMap.size,
@@ -1867,6 +1965,28 @@ function main() {
     viSources: Object.fromEntries(viSourceByKey),
     en: Object.fromEntries(enMap),
     enSources: Object.fromEntries(enSourceByKey),
+    languages: {
+      registry: languageRegistry
+        ? {
+            source: languageRegistry.source,
+            generatedAt: languageRegistry.generatedAt,
+            counts: languageRegistry.project?.counts ?? null,
+            targets: (languageRegistry.project?.targetLanguages ?? []).map((entry) => ({
+              crowdinId: entry.crowdinId,
+              websiteLocale: entry.websiteLocale,
+              nativeName: entry.nativeName,
+              translationReady: entry.translationReady,
+              selectable: entry.selectable
+            }))
+          }
+        : null,
+      downloaded: Object.fromEntries(
+        [...localeSources].map(([locale, entry]) => [
+          locale,
+          { crowdinId: entry.crowdinId, stats: entry.stats }
+        ])
+      )
+    },
     corrections: {
       total: [...viCorrectionCounts.values()].reduce((sum, count) => sum + count, 0),
       byPair: Object.fromEntries(viCorrectionCounts),

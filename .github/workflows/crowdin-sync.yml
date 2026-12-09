@@ -15,8 +15,14 @@ on:
   pull_request:
     paths:
       - 'data/crowdin/**'
+      - 'data/localization/**'
       - 'scripts/crowdin/**'
+      - 'scripts/localization/**'
       - 'tests/crowdin-validation.test.mjs'
+      - 'tests/language-registry.test.mjs'
+      - 'tests/crowdin-translations.test.mjs'
+      - 'src/lib/languages.ts'
+      - 'src/lib/components/LanguageSelector.svelte'
       - 'crowdin.yml'
       - '.github/workflows/crowdin-sync.yml'
 
@@ -25,8 +31,8 @@ permissions:
 
 env:
   CROWDIN_PROJECT_ID: ${{ vars.CROWDIN_PROJECT_ID || '950551' }}
-  DEPLOYMENT_BRANCH: main
-  AUTOMATION_BRANCH: automation/crowdin-main-sync
+  DEPLOYMENT_BRANCH: ${{ vars.CROWDIN_DEPLOYMENT_BRANCH || 'main' }}
+  AUTOMATION_BRANCH: ${{ vars.CROWDIN_AUTOMATION_BRANCH || 'automation/crowdin-main-sync' }}
 
 jobs:
   sync:
@@ -110,14 +116,20 @@ jobs:
           project_id: ${{ env.CROWDIN_PROJECT_ID }}
           user: auto
 
-      - name: Detect translation changes
+      - name: Refresh language registry from Crowdin
+        if: steps.gate.outputs.enabled == 'true' && steps.gate.outputs.mode == 'sync'
+        env:
+          CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
+        run: node scripts/crowdin/sync-languages.mjs --write --keep-on-failure
+
+      - name: Detect translation and language changes
         id: changes
         if: steps.gate.outputs.enabled == 'true' && steps.gate.outputs.mode == 'sync'
         run: |
           changed=false
           existing=false
-          if [ -n "$(git status --porcelain -- data/crowdin)" ]; then changed=true; fi
-          if ! git diff --quiet "origin/$DEPLOYMENT_BRANCH...HEAD" -- data/crowdin; then existing=true; fi
+          if [ -n "$(git status --porcelain -- data/crowdin data/localization)" ]; then changed=true; fi
+          if ! git diff --quiet "origin/$DEPLOYMENT_BRANCH...HEAD" -- data/crowdin data/localization; then existing=true; fi
           echo "changed=$changed" >> "$GITHUB_OUTPUT"
           echo "existing=$existing" >> "$GITHUB_OUTPUT"
           echo "::notice::working-tree changes: $changed; existing branch changes: $existing"
@@ -126,39 +138,26 @@ jobs:
         if: steps.changes.outputs.changed == 'true' || steps.changes.outputs.existing == 'true'
         run: node scripts/crowdin/validate-translations.mjs --report "$RUNNER_TEMP/crowdin-validation.json"
 
-      - name: Run Crowdin validation tests
+      - name: Run Crowdin and language registry tests
         if: steps.changes.outputs.changed == 'true' || steps.changes.outputs.existing == 'true'
-        run: node --test tests/crowdin-validation.test.mjs
+        run: node --test tests/crowdin-validation.test.mjs tests/language-registry.test.mjs tests/crowdin-translations.test.mjs
 
       - name: Write sync status
         if: steps.changes.outputs.changed == 'true'
         env:
           SOURCE_COMMIT: ${{ github.sha }}
           WORKFLOW_RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-        run: |
-          node --input-type=module - <<'NODE'
-          import fs from 'node:fs';
-          const status = {
-            lastSyncAt: new Date().toISOString(),
-            sourceCommit: process.env.SOURCE_COMMIT,
-            workflowRun: process.env.WORKFLOW_RUN,
-            projectSlug: 'sca-tid-zeroera',
-            sourceLanguage: 'zh-CN',
-            targetLanguages: ['en', 'vi'],
-            validation: 'passed'
-          };
-          fs.writeFileSync('data/crowdin/sync-status.json', `${JSON.stringify(status, null, 2)}\n`);
-          NODE
+        run: node scripts/crowdin/write-sync-status.mjs
 
       - name: Commit and push translation branch
         if: steps.changes.outputs.changed == 'true'
         run: |
-          git add -- data/crowdin
+          git add -- data/crowdin data/localization
           if git diff --cached --quiet; then
-            echo "No staged translation changes."
+            echo "No staged translation or language changes."
             exit 0
           fi
-          git commit -m "chore(i18n): sync approved Crowdin translations"
+          git commit -m "chore(i18n): sync approved Crowdin translations and languages"
           git push origin "HEAD:$AUTOMATION_BRANCH"
 
       - name: Create or update translation pull request
@@ -170,18 +169,29 @@ jobs:
         run: |
           PR_NUMBER=$(gh pr list --head "$AUTOMATION_BRANCH" --base "$DEPLOYMENT_BRANCH" --state open --json number --jq '.[0].number')
           BODY_FILE="$RUNNER_TEMP/crowdin-pr-body.md"
+          LANGUAGE_SUMMARY=$(node --input-type=module -e "
+            import fs from 'node:fs';
+            const registry = JSON.parse(fs.readFileSync('data/localization/languages.json', 'utf8'));
+            const project = registry.project;
+            const targets = project.targetLanguages.filter((entry) => entry.enabled !== false);
+            console.log('- Configured target languages: ' + targets.map((entry) => entry.crowdinId).join(', '));
+            console.log('- Website locales: ' + [...new Set(targets.map((entry) => entry.websiteLocale))].join(', '));
+            console.log('- Ready / configured: ' + project.counts.translationReadyLanguages + ' / ' + project.counts.configuredTargetLanguages);
+            console.log('- Registry source: ' + registry.source + ' (generated ' + registry.generatedAt + ')');
+          ")
           cat > "$BODY_FILE" <<EOF
           ## Crowdin translation sync
 
           - Project: \`sca-tid-zeroera\`
           - Source: \`zh-CN\`
-          - Targets: \`en\`, \`vi\`
+          $LANGUAGE_SUMMARY
           - Sync time: $(date -u +%Y-%m-%dT%H:%M:%SZ)
           - Workflow run: $RUN_URL
-          - Validation: passed (keys, placeholders, markup, UTF-8, secrets)
-          - Changed files: $(git diff --name-only "origin/$DEPLOYMENT_BRANCH"...HEAD -- data/crowdin | wc -l)
+          - Validation: passed (keys, placeholders, markup, UTF-8, secrets, language registry)
+          - Changed files: $(git diff --name-only "origin/$DEPLOYMENT_BRANCH"...HEAD -- data/crowdin data/localization | wc -l)
 
-          This PR is generated from Crowdin-approved English and Vietnamese translations only.
+          This PR is generated from Crowdin-approved translations. Languages are
+          discovered from the Crowdin project, never from a hardcoded list.
           EOF
           if [ -z "$PR_NUMBER" ]; then
             gh pr create \
@@ -216,8 +226,11 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
 
+      - name: Validate Crowdin configuration
+        run: node scripts/crowdin/preflight.mjs
+
       - name: Validate Crowdin files
         run: node scripts/crowdin/validate-translations.mjs
 
-      - name: Run Crowdin validation tests
-        run: node --test tests/crowdin-validation.test.mjs
+      - name: Run Crowdin and language registry tests
+        run: node --test tests/crowdin-validation.test.mjs tests/language-registry.test.mjs tests/crowdin-translations.test.mjs
