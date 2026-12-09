@@ -1,11 +1,11 @@
 import type { Handle } from '@sveltejs/kit/hooks';
 import { ADMIN_PASSWORD_HASH, ADMIN_SESSION_SECRET } from '$app/env/private';
-import { isLocale } from '#lib/i18n';
+import { defaultLocale, htmlLangForLocale, isAvailableLocale } from '#lib/languages';
 import { ADMIN_COOKIE, isAuthConfigured, verifySession } from '#lib/server/admin-auth.js';
 
 export const handle: Handle = async ({ event, resolve }) => {
   const cookie = event.cookies.get('locale');
-  event.locals.locale = isLocale(cookie) ? cookie : 'vi';
+  event.locals.locale = isAvailableLocale(cookie) ? (cookie as string) : defaultLocale();
 
   const authConfigured = isAuthConfigured({
     passwordHash: ADMIN_PASSWORD_HASH,
@@ -18,8 +18,7 @@ export const handle: Handle = async ({ event, resolve }) => {
   event.locals.admin = Boolean(session);
 
   const response = await resolve(event, {
-    transformPageChunk: ({ html }) =>
-      html.replace('%lang%', event.locals.locale === 'zh' ? 'zh-Hans' : event.locals.locale)
+    transformPageChunk: ({ html }) => html.replace('%lang%', htmlLangForLocale(event.locals.locale))
   });
 
   response.headers.set('x-content-type-options', 'nosniff');

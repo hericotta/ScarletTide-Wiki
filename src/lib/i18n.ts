@@ -1,10 +1,11 @@
-export type Locale = 'vi' | 'zh' | 'en';
+export type Locale = string;
 
-export const locales: Array<{ code: Locale; label: string; short: string }> = [
-  { code: 'vi', label: 'Tiếng Việt', short: 'VI' },
-  { code: 'zh', label: '简体中文', short: 'ZH' },
-  { code: 'en', label: 'English', short: 'EN' }
-];
+/**
+ * Locale codes are validated against data/localization/languages.json on the
+ * server. This list only describes which UI message catalogues exist; it is
+ * not a list of Crowdin languages and does not control the language selector.
+ */
+export const MESSAGE_LOCALES = ['vi', 'en', 'zh'] as const;
 
 const vi = {
   'site.title': 'Scarlet Tide',
@@ -102,6 +103,13 @@ const vi = {
   'common.noMatch': 'Không có bản ghi phù hợp với bộ lọc.',
   'common.clearSearch': 'Xóa tìm kiếm',
   'common.language': 'Ngôn ngữ',
+  'language.select': 'Chọn ngôn ngữ',
+  'language.original': 'Bản gốc',
+  'language.notReady': 'Chưa đồng bộ',
+  'language.configured': 'ngôn ngữ đã cấu hình',
+  'language.ready': 'khả dụng',
+  'language.selected': 'Đang chọn',
+  'language.close': 'Đóng',
   'common.loading': 'Đang tải…',
   'common.value': 'Giá trị',
   'common.field': 'Trường',
@@ -652,6 +660,13 @@ const en: typeof vi = {
   'common.noMatch': 'No records match the current filters.',
   'common.clearSearch': 'Clear search',
   'common.language': 'Language',
+  'language.select': 'Select language',
+  'language.original': 'Original',
+  'language.notReady': 'Not synced',
+  'language.configured': 'configured languages',
+  'language.ready': 'ready',
+  'language.selected': 'Selected',
+  'language.close': 'Close',
   'common.loading': 'Loading…',
   'common.value': 'Value',
   'common.field': 'Field',
@@ -1200,6 +1215,13 @@ const zh: typeof vi = {
   'common.noMatch': '没有符合筛选条件的记录。',
   'common.clearSearch': '清除搜索',
   'common.language': '语言',
+  'language.select': '选择语言',
+  'language.original': '原文',
+  'language.notReady': '未同步',
+  'language.configured': '已配置语言',
+  'language.ready': '可用',
+  'language.selected': '已选择',
+  'language.close': '关闭',
   'common.loading': '加载中…',
   'common.value': '值',
   'common.field': '字段',
@@ -1652,10 +1674,10 @@ const zh: typeof vi = {
   'error.back': '返回首页'
 };
 
-export const messages: Record<Locale, typeof vi> = { vi, en, zh };
+export const messages: Record<string, Partial<typeof vi>> = { vi, en, zh };
 
 export function t(locale: Locale, key: TranslationKey): string {
-  return messages[locale]?.[key] ?? messages.vi[key] ?? key;
+  return messages[locale]?.[key] ?? messages.en?.[key] ?? messages.vi[key] ?? key;
 }
 
 export function tf(
@@ -1670,6 +1692,10 @@ export function tf(
   return message;
 }
 
+/**
+ * Syntactic locale guard. Whether a locale is actually enabled is decided by
+ * isAvailableLocale() from src/lib/languages.ts using the Crowdin registry.
+ */
 export function isLocale(value: string | null | undefined): value is Locale {
-  return value === 'vi' || value === 'zh' || value === 'en';
+  return typeof value === 'string' && /^[A-Za-z]{2,3}(?:[-_][A-Za-z0-9]{2,8})*$/.test(value);
 }

@@ -10,10 +10,12 @@
   }: { value: Localized | null | undefined; locale: Locale; class?: string; missing?: string } = $props();
 
   let rendered = $derived(display(value, locale));
-  let badge = $derived(locale === 'vi' ? 'ZH' : locale === 'zh' ? 'VI' : 'ZH');
-  let sourceLabel = $derived(
-    locale === 'vi' ? translationSourceLabel(locale, value?.viSource) : locale === 'en' ? translationSourceLabel(locale, value?.enSource) : ''
+  let badge = $derived((rendered.resolvedLocale ?? 'zh').split('-')[0].toUpperCase());
+  let source = $derived(
+    value?.translationSources?.[locale] ??
+      (locale === 'vi' ? value?.viSource : locale === 'en' ? value?.enSource : null)
   );
+  let sourceLabel = $derived(translationSourceLabel(locale, source));
 </script>
 
 {#if rendered.text}

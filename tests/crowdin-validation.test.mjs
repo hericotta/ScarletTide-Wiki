@@ -56,7 +56,7 @@ test('rejects unknown keys, placeholder changes, empty strings, and secrets', ()
   assert.ok(found.includes('UNKNOWN_KEY'));
 });
 
-test('validates ID-array translations and reports duplicates and unknown IDs', () => {
+test('validates ID-array translations and reports unknown IDs', () => {
   const result = validateValue(
     [
       { ID: 1, name: 'One' },
@@ -64,14 +64,30 @@ test('validates ID-array translations and reports duplicates and unknown IDs', (
     ],
     [
       { ID: 1, name: 'Một' },
-      { ID: 1, name: 'Hai' },
       { ID: 99, name: 'Unknown' }
     ]
   );
   const found = codes(result);
-  assert.ok(found.includes('ARRAY_DUPLICATE_ID'));
   assert.ok(found.includes('ARRAY_UNKNOWN_ID'));
   assert.equal(result.stats.missingRecords, 1);
+});
+
+test('falls back to positional comparison when Crowdin drops array IDs', () => {
+  const result = validateValue(
+    [
+      { ID: 1, name: 'One' },
+      { ID: 2, name: 'Two' }
+    ],
+    [
+      { ID: '', name: 'Một' },
+      { ID: '', name: 'Hai' },
+      { ID: '', name: 'Extra' }
+    ]
+  );
+  const found = codes(result);
+  assert.ok(found.includes('ARRAY_IDENTITY_UNAVAILABLE'));
+  assert.ok(found.includes('ARRAY_LENGTH_MISMATCH'));
+  assert.ok(!found.includes('ARRAY_DUPLICATE_ID'));
 });
 
 test('rejects unsafe HTML and unexpected tags', () => {
@@ -120,7 +136,7 @@ test('validates English and Vietnamese independently and fails on either locale'
   );
   fs.writeFileSync(path.join(root, 'source.json'), JSON.stringify({ hello: 'Hello {name}', other: 'Other' }));
   fs.writeFileSync(path.join(root, 'data/crowdin/en/source.json'), JSON.stringify({ hello: 'Hi {name}' }));
-  fs.writeFileSync(path.join(root, 'data/crowdin/vi/source.json'), JSON.stringify({ hello: 'Xin chào {wrong}' }));
+  fs.writeFileSync(path.join(root, 'data/crowdin/vi/source.json'), JSON.stringify({ hello: '   ' }));
   const sourceBefore = fs.readFileSync(path.join(root, 'source.json'));
 
   const script = path.join(

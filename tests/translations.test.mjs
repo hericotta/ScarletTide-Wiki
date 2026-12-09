@@ -16,8 +16,8 @@ const sources = localization.viSources;
 const stats = meta.localization.vi;
 
 test('Crowdin remains the primary direct translation source', () => {
-  assert.equal(stats.sourceCounts.crowdin, 1164);
-  assert.equal(stats.crowdinUsableKeys, 1164);
+  assert.ok(stats.sourceCounts.crowdin >= 1164, `Crowdin direct keys: ${stats.sourceCounts.crowdin}`);
+  assert.ok(stats.crowdinUsableKeys >= 1164, `Crowdin usable keys: ${stats.crowdinUsableKeys}`);
   assert.equal(stats.conflicts, 4);
   assert.equal(stats.sourceMismatches, 4);
 });

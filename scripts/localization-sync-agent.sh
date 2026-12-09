@@ -155,7 +155,7 @@ once() {
   fi
 
   printf '%s %s\n' "$(now_iso)" "$remote_sha" > "$STATE_DIR/last-success"
-  write_status deployed "Crowdin translation update activated (en, vi)" "$remote_sha" "$remote_sha"
+  write_status deployed "Crowdin translation update activated" "$remote_sha" "$remote_sha"
 }
 
 run_loop() {
