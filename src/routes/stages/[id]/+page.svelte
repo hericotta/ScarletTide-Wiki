@@ -1,6 +1,7 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
   import { display, formatNumber } from '#lib/format';
+  import { stageConsumeTypeLabel, stageHardLabel, stageTypeLabel } from '#lib/enum-display';
   import EmptyState from '#lib/components/EmptyState.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import DetailBreadcrumb from '#lib/components/DetailBreadcrumb.svelte';
@@ -35,14 +36,14 @@
         {#if description.text}{description.text}{#if description.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}{:else}<span class="text-ink-500">{t(locale, 'common.noData')}</span>{/if}
       </p>
       <div class="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
-        <div class="stat"><p class="stat-label">{t(locale, 'stage.type')}</p><p class="stat-value">{stage.stageType ?? '—'}</p></div>
-        <div class="stat"><p class="stat-label">{t(locale, 'stage.hard')}</p><p class="stat-value">{stage.stageHard ?? '—'}</p></div>
+        <div class="stat"><p class="stat-label">{t(locale, 'stage.type')}</p><p class="stat-value">{stageTypeLabel(locale, stage.stageType)}</p></div>
+        <div class="stat"><p class="stat-label">{t(locale, 'stage.hard')}</p><p class="stat-value">{stageHardLabel(locale, stage.stageHard)}</p></div>
         <div class="stat"><p class="stat-label">{t(locale, 'stage.level')}</p><p class="stat-value">{stage.commentLevel ?? '—'}</p></div>
-        <div class="stat"><p class="stat-label">{t(locale, 'stage.time')}</p><p class="stat-value">{formatNumber(stage.maxTime)}</p></div>
-        <div class="stat"><p class="stat-label">{t(locale, 'stage.consume')}</p><p class="stat-value">{stage.consumeType ?? '—'} × {stage.consumeAmount ?? '—'}</p></div>
-        <div class="stat"><p class="stat-label">DropCoin</p><p class="stat-value">{formatNumber(stage.dropCoin)}</p></div>
-        <div class="stat"><p class="stat-label">PlayerEXP</p><p class="stat-value">{formatNumber(stage.playerExp)}</p></div>
-        <div class="stat"><p class="stat-label">RebornTime</p><p class="stat-value">{stage.rebornTime ?? '—'}</p></div>
+        <div class="stat"><p class="stat-label">{t(locale, 'stage.time')}</p><p class="stat-value">{formatNumber(stage.maxTime, locale)}</p></div>
+        <div class="stat"><p class="stat-label">{t(locale, 'stage.consume')}</p><p class="stat-value">{stageConsumeTypeLabel(locale, stage.consumeType)} × {stage.consumeAmount ?? '—'}</p></div>
+        <div class="stat"><p class="stat-label">{t(locale, 'enemies.dropCoin')}</p><p class="stat-value">{formatNumber(stage.dropCoin, locale)}</p></div>
+        <div class="stat"><p class="stat-label">{t(locale, 'stage.playerExp')}</p><p class="stat-value">{formatNumber(stage.playerExp, locale)}</p></div>
+        <div class="stat"><p class="stat-label">{t(locale, 'stage.rebornTime')}</p><p class="stat-value">{stage.rebornTime ?? '—'}</p></div>
       </div>
     </div>
 

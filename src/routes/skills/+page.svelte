@@ -1,6 +1,7 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
   import { displayName } from '#lib/format';
+  import { skillTypeLabel } from '#lib/enum-display';
   import PageHeader from '#lib/components/PageHeader.svelte';
   import Pagination from '#lib/components/Pagination.svelte';
   import EmptyState from '#lib/components/EmptyState.svelte';
@@ -56,7 +57,7 @@
       <EntityCard
         href={skill.path}
         title={name.text ?? t(locale, 'skills.title')}
-        subtitle={[skill.type, skill.cd ? `CD ${skill.cd}` : null].filter(Boolean).join(' · ') || t(locale, 'skills.title')}
+        subtitle={[skill.type ? skillTypeLabel(locale, skill.type) : null, skill.cd ? `CD ${skill.cd}` : null].filter(Boolean).join(' · ') || t(locale, 'skills.title')}
         summary={skill.description ?? t(locale, 'common.noData')}
         category="skill"
         badge={skill.isUltimate ? t(locale, 'skills.ultimate') : ''}

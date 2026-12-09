@@ -1,6 +1,7 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
   import { display, displayName, formatNumber, recipeKindLabel } from '#lib/format';
+  import { lifeSkillTypeLabel } from '#lib/enum-display';
   import CandidateLinks from '#lib/components/CandidateLinks.svelte';
   import EmptyState from '#lib/components/EmptyState.svelte';
   import DetailBreadcrumb from '#lib/components/DetailBreadcrumb.svelte';
@@ -37,7 +38,7 @@
       <div class="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
         {#if recipe.kind === 'recipe'}
           <div class="stat"><p class="stat-label">{t(locale, 'common.rarity')}</p><p class="stat-value">{recipe.rareLevel ?? '—'}</p></div>
-          <div class="stat"><p class="stat-label">{t(locale, 'recipes.lifeSkill')}</p><p class="stat-value">{recipe.lifeSkillType ?? '—'}</p></div>
+          <div class="stat"><p class="stat-label">{t(locale, 'recipes.lifeSkill')}</p><p class="stat-value">{lifeSkillTypeLabel(locale, recipe.lifeSkillType)}</p></div>
           <div class="stat"><p class="stat-label">{t(locale, 'recipes.building')}</p><p class="stat-value">{recipe.building ?? '—'}</p></div>
           <div class="stat"><p class="stat-label">{t(locale, 'recipes.time')}</p><p class="stat-value">{formatNumber(recipe.timeCost)}</p></div>
           <div class="stat"><p class="stat-label">{t(locale, 'recipes.coin')}</p><p class="stat-value">{formatNumber(recipe.coinCost)}</p></div>

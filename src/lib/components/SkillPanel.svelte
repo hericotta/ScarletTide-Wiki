@@ -1,6 +1,6 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
-  import { display, formatNumber } from '#lib/format';
+  import { display, formatPermilleAsPercent } from '#lib/format';
   import Icon from './Icon.svelte';
   import EntityPlaceholder from './EntityPlaceholder.svelte';
   import RangeControl from './RangeControl.svelte';
@@ -35,7 +35,7 @@
 
   function rate(value: number | null | undefined): string {
     if (value === null || value === undefined) return '—';
-    return `${(value / 10).toFixed(1)}%`;
+    return formatPermilleAsPercent(value, locale);
   }
 </script>
 
@@ -69,7 +69,7 @@
             {#if selected?.skillRateMil === null || selected?.skillRateMil === undefined}
               <p class="chip chip-missing mt-1 text-[9px]">{t(locale, 'common.noData')}</p>
             {:else}
-              <p class="font-mono text-[12px] text-ink-200">{rate(selected.skillRateMil)} <span class="text-[9px] text-ink-600">({formatNumber(selected.skillRateMil)}‰)</span></p>
+              <p class="font-mono text-[12px] text-ink-200">{rate(selected.skillRateMil)}</p>
             {/if}
           </div>
           <div>
@@ -77,7 +77,7 @@
             {#if selected?.skillRate2Mil === null || selected?.skillRate2Mil === undefined}
               <p class="chip chip-missing mt-1 text-[9px]">{t(locale, 'common.noData')}</p>
             {:else}
-              <p class="font-mono text-[12px] text-ink-200">{rate(selected.skillRate2Mil)} <span class="text-[9px] text-ink-600">({formatNumber(selected.skillRate2Mil)}‰)</span></p>
+              <p class="font-mono text-[12px] text-ink-200">{rate(selected.skillRate2Mil)}</p>
             {/if}
           </div>
         </div>

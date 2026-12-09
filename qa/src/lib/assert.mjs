@@ -35,6 +35,14 @@ export function assertIncludes(haystack, needle, message) {
   );
 }
 
+export function assertNotIncludes(haystack, needle, message) {
+  assert(
+    !String(haystack ?? '').includes(needle),
+    message || `Expected ${JSON.stringify(needle)} to be absent`,
+    { needle, haystack: String(haystack ?? '').slice(0, 1000) }
+  );
+}
+
 export function assertMatch(value, regex, message) {
   assert(
     regex.test(String(value ?? '')),

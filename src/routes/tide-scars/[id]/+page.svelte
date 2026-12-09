@@ -1,6 +1,6 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
-  import { display, formatNumber, rarityLabel } from '#lib/format';
+  import { display, formatNumber, formatPermilleAsPercent, rarityLabel } from '#lib/format';
   import EmptyState from '#lib/components/EmptyState.svelte';
   import Breadcrumbs from '#lib/components/Breadcrumbs.svelte';
   import SplashArt from '#lib/components/SplashArt.svelte';
@@ -100,14 +100,14 @@
           <div class="grid gap-2 sm:grid-cols-[240px_minmax(0,1fr)]">
             <RangeControl id="tide-level" label={t(locale, 'common.level')} min={1} max={maxLevel} bind:value={level} />
             <div class="rounded-lg border border-ink-700/70 bg-ink-900/50 p-2.5">
-              <StatChips value={selectedLevel} columns={3} />
+              <StatChips value={selectedLevel} {locale} columns={3} />
             </div>
           </div>
           <details class="mt-2 rounded-lg border border-ink-700/70 bg-ink-950/40">
             <summary class="px-3 py-2 text-[11px] text-ink-300">{t(locale, 'characters.levelTableToggle')} · {card.levels.length}</summary>
             <div class="max-h-[24rem] overflow-auto border-t border-ink-800/80">
               <table class="data-table">
-                <thead><tr><th>Lv</th><th>HP</th><th>ATK</th><th>DEF</th><th>HP‰</th></tr></thead>
+                <thead><tr><th>{t(locale, 'common.level')}</th><th>{t(locale, 'attr.hp')}</th><th>{t(locale, 'attr.atk')}</th><th>{t(locale, 'attr.def')}</th><th>{t(locale, 'attr.hp')}%</th></tr></thead>
                 <tbody>
                   {#each card.levels as row}
                     <tr>
@@ -115,7 +115,7 @@
                       <td>{formatNumber(row.AttrTypeHp)}</td>
                       <td>{formatNumber(row.AttrTypeAtt)}</td>
                       <td>{formatNumber(row.AttrTypeDef)}</td>
-                      <td>{formatNumber(row.AttrTypeHpPerMil)}</td>
+                      <td>{formatPermilleAsPercent(row.AttrTypeHpPerMil, locale)}</td>
                     </tr>
                   {/each}
                 </tbody>
@@ -135,7 +135,7 @@
             <div class="rounded-lg border border-ink-700/70 bg-ink-900/50 p-2.5">
               <p class="mb-1 text-[11px] text-ink-400">{t(locale, 'tidemarks.heroLevelLimit')}: <b class="text-ink-100">{selectedBreak?.HeroLevelUpLimit ?? '—'}</b></p>
               {#if breakDes.text}<p class="mb-2 text-[11px] leading-5 text-ink-300">{breakDes.text}{#if breakDes.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}</p>{/if}
-              <StatChips value={selectedBreak} columns={3} skip={['HeroLevelUpLimit', 'DeductList', 'StarDes']} />
+              <StatChips value={selectedBreak} {locale} columns={3} skip={['HeroLevelUpLimit', 'DeductList', 'StarDes']} />
             </div>
           </div>
         {:else}

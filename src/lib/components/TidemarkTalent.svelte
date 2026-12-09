@@ -14,8 +14,7 @@
 
 <div class="rounded-lg border border-ink-700/70 bg-ink-900/40 p-3">
   <div class="flex flex-wrap items-center gap-2">
-    <span class="chip font-mono">#{talent.id}</span>
-    <p class="text-[12px] font-medium text-ink-100">{name.text ?? `Talent #${talent.id}`}</p>
+    {#if name.text}<p class="text-[12px] font-medium text-ink-100">{name.text}</p>{/if}
     {#if name.fallback}<span class="text-[9px] text-ink-500">ZH</span>{/if}
     <span class="ml-auto text-[10px] text-ink-500">{talent.levels.length} {t(locale, 'common.levels')}</span>
   </div>
@@ -25,7 +24,7 @@
       <RangeControl id={`talent-${talent.id}`} label={t(locale, 'tidemarks.talentLevel')} min={1} max={maxLevel} bind:value={level} />
       <div>
         {#if selected}
-          <StatChips value={selected.attrs?.reduce((acc: Record<string, unknown>, attr: any) => ({ ...acc, [`Attr ${attr.Type}`]: attr.Val }), {}) ?? {}} columns={2} />
+          <StatChips value={selected.attrs?.reduce((acc: Record<string, unknown>, attr: any) => ({ ...acc, [`attrType:${attr.Type}`]: attr.Val }), {}) ?? {}} {locale} columns={2} />
         {:else}
           <p class="text-[11px] text-ink-600">—</p>
         {/if}
