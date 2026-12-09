@@ -44,7 +44,7 @@
   <a class="btn btn-ghost h-9" href="/database">{t(locale, 'common.reset')}</a>
 </form>
 
-<p class="mb-2 flex items-center gap-1.5 text-[11px] text-ink-500"><Icon name="lock" size={12} /> {t(locale, 'database.immutable')}</p>
+<p class="mb-2 flex items-center gap-1.5 text-[11px] text-ink-500"><Icon name="lock" size={12} /> {t(locale, 'database.immutable')} {t(locale, 'database.rawNotice')}</p>
 
 {#if data.tables.length}
   <div class="table-wrap">
