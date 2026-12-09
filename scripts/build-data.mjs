@@ -69,6 +69,33 @@ function readJson(file) {
   }
 }
 
+function loadCrowdinTextMap(locale) {
+  const file = path.join(
+    ROOT,
+    'data',
+    'crowdin',
+    locale,
+    'data',
+    'source',
+    'StringCn_zh-Hans.textmap.json'
+  );
+  if (!fs.existsSync(file)) return new Map();
+  try {
+    const parsed = JSON.parse(fs.readFileSync(file, 'utf8').replace(/^\uFEFF/, ''));
+    if (!parsed || Array.isArray(parsed) || typeof parsed !== 'object') {
+      throw new Error('expected a JSON object');
+    }
+    return new Map(
+      Object.entries(parsed).filter(
+        ([key, value]) => typeof key === 'string' && typeof value === 'string' && value.trim()
+      )
+    );
+  } catch (error) {
+    console.warn(`Ignoring invalid Crowdin ${locale} TextMap ${path.relative(ROOT, file)}: ${error.message}`);
+    return new Map();
+  }
+}
+
 function writeJson(name, value) {
   fs.writeFileSync(path.join(OUT_DIR, name), JSON.stringify(value, null, 2) + '\n');
   return fs.statSync(path.join(OUT_DIR, name)).size;
@@ -393,9 +420,19 @@ function main() {
     if (source === collapse(target)) legacyViText.byText.delete(source);
   }
 
+  // Precedence: synchronized Crowdin TextMap > existing XLIFF/secondary/legacy
+  // layers > Chinese source fallback handled by the display layer.
+  const crowdinLiveVi = loadCrowdinTextMap('vi');
+  const crowdinLiveEn = loadCrowdinTextMap('en');
+
   const viMap = new Map();
   viSourceByKey = new Map();
   for (const [key, zh] of zhMap) {
+    if (crowdinLiveVi.has(key) && collapse(crowdinLiveVi.get(key)) !== collapse(zh)) {
+      viMap.set(key, crowdinLiveVi.get(key));
+      viSourceByKey.set(key, 'crowdin-live');
+      continue;
+    }
     if (crowdinVi.has(key)) {
       viMap.set(key, crowdinVi.get(key));
       viSourceByKey.set(key, 'crowdin');
@@ -524,6 +561,12 @@ function main() {
   }
   for (const [key, zh] of zhMap) {
     if (enMap.get(key)) continue;
+    const live = crowdinLiveEn.get(key);
+    if (live && collapse(live) !== collapse(zh)) {
+      enMap.set(key, live);
+      enSourceByKey.set(key, 'crowdin-live');
+      continue;
+    }
     const secondary = pickTextTranslation(zh, secondaryEnText.byText);
     if (secondary) {
       enMap.set(key, secondary);

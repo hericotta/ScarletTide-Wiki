@@ -16,7 +16,7 @@ const sources = localization.viSources;
 const stats = meta.localization.vi;
 
 test('Crowdin remains the primary direct translation source', () => {
-  assert.equal(stats.sourceCounts.crowdin, 1164);
+  assert.ok(stats.sourceCounts['crowdin-live'] > 0);
   assert.equal(stats.crowdinUsableKeys, 1164);
   assert.equal(stats.conflicts, 4);
   assert.equal(stats.sourceMismatches, 4);
@@ -26,7 +26,7 @@ test('secondary, exact-reuse, and legacy layers are additive, not overwriting Cr
   assert.ok(stats.sourceCounts.secondary > 0);
   assert.ok(stats.sourceCounts['reuse-crowdin'] > 0);
   assert.ok(stats.sourceCounts['legacy-dist-v30'] > 0);
-  const layered = ['crowdin', 'secondary', 'reuse-crowdin', 'legacy-dist-v30', 'reuse-legacy']
+  const layered = ['crowdin', 'crowdin-live', 'secondary', 'reuse-crowdin', 'legacy-dist-v30', 'reuse-legacy']
     .reduce((sum, source) => sum + (stats.sourceCounts[source] ?? 0), 0);
   assert.equal(stats.usableKeys, layered);
   assert.equal(Object.keys(vi).length, stats.usableKeys);
@@ -34,7 +34,7 @@ test('secondary, exact-reuse, and legacy layers are additive, not overwriting Cr
 });
 
 test('every translated key has a known provenance source', () => {
-  const allowed = new Set(['crowdin', 'secondary', 'reuse-crowdin', 'reuse-secondary', 'legacy-dist-v30', 'reuse-legacy']);
+  const allowed = new Set(['crowdin', 'crowdin-live', 'secondary', 'reuse-crowdin', 'reuse-secondary', 'legacy-dist-v30', 'reuse-legacy']);
   assert.equal(Object.keys(sources).length, Object.keys(vi).length);
   for (const [key, source] of Object.entries(sources)) {
     assert.ok(allowed.has(source), `unknown translation source ${source} for ${key}`);
