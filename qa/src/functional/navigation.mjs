@@ -28,7 +28,9 @@ export const navigationTests = [
       const title = await ctx.page.title();
       assertIncludes(title, 'Scarlet Tide', `Unexpected document title: ${title}`);
       assert(await ctx.page.locator('#main-content').isVisible(), 'Main content is not visible');
-      assert(await ctx.page.locator('#global-search').isVisible(), 'Global search is not visible');
+      const searchTrigger = ctx.page.locator('[data-global-search-trigger]');
+      assert(await searchTrigger.isVisible(), 'Global search trigger is not visible');
+      assertEqual(await searchTrigger.getAttribute('href'), '/search', 'Global search trigger must keep the /search no-JS fallback');
       assert(await ctx.page.locator('#app-sidebar').isVisible(), 'Desktop sidebar is not visible');
       assert(await ctx.page.locator('a[href="#main-content"]').count() === 1, 'Skip link is missing');
       assert(await ctx.page.locator('footer').isVisible(), 'Footer is not visible');
@@ -180,22 +182,23 @@ export const navigationTests = [
   },
   {
     id: 'NAV-007',
-    name: 'Keyboard shortcut "/" focuses global search and submits a query',
+    name: 'Keyboard shortcut "/" opens global search, focuses its input and submits a query',
     suite: 'navigation',
     tags: ['regression'],
     severity: 'P2',
     preconditions: 'The home page is loaded and focus is not inside a form control.',
     steps: [
       'Press "/" on the document.',
-      'Assert #global-search is focused.',
+      'Assert the global-search dialog opens and #global-search-input is focused.',
       'Type a known character name, press Enter and assert search results.'
     ],
-    expected: 'The slash shortcut focuses search, and Enter submits a working GET search.',
+    expected: 'The slash shortcut opens the shell search dialog with its input focused, and Enter submits a working GET search.',
     async run(ctx) {
       await ctx.goto('/');
       await ctx.page.keyboard.press('/');
+      await ctx.page.locator('[data-global-search-dialog]').waitFor({ state: 'visible', timeout: 15000 });
       const focusedId = await ctx.page.evaluate(() => document.activeElement?.id ?? '');
-      assertEqual(focusedId, 'global-search', `Slash shortcut focused "${focusedId}" instead of global-search`);
+      assertEqual(focusedId, 'global-search-input', `Slash shortcut focused "${focusedId}" instead of global-search-input`);
       await ctx.page.keyboard.type('Rydon');
       await ctx.page.keyboard.press('Enter');
       await ctx.page.waitForURL((url) => url.pathname === '/search' && url.searchParams.get('q') === 'Rydon', {

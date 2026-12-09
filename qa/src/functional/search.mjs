@@ -142,5 +142,207 @@ export const searchTests = [
       assertEqual(await resultLinks(ctx.page).count(), 0, 'Reset left result cards visible');
       ctx.setActual('Form submitted q=Rydon with results; Reset returned to a query-free empty search page.');
     }
+  },
+  {
+    id: 'GS-001',
+    name: 'Global search opens by trigger and Ctrl+K, closes by Escape and backdrop, and restores focus',
+    suite: 'search',
+    tags: ['regression', 'smoke', 'shell', 'a11y'],
+    severity: 'P1',
+    preconditions: 'The application shell is loaded with JavaScript enabled.',
+    steps: [
+      'Open / and click the global-search trigger.',
+      'Assert the dialog and input are visible and the input is focused.',
+      'Press Escape and assert the dialog closes and focus returns to the trigger.',
+      'Reopen with Ctrl+K and close by clicking the backdrop.'
+    ],
+    expected: 'Global search is keyboard- and pointer-openable, Escape/backdrop close it, and focus is restored.',
+    async run(ctx) {
+      await ctx.goto('/');
+      const trigger = ctx.page.locator('[data-global-search-trigger]');
+      const dialog = ctx.page.locator('[data-global-search-dialog]');
+      const input = ctx.page.locator('#global-search-input');
+      assert(await trigger.isVisible(), 'Global search trigger is not visible');
+
+      await trigger.click();
+      await dialog.waitFor({ state: 'visible', timeout: 15000 });
+      assert(await input.isVisible(), 'Global search input is not visible');
+      assert(await input.evaluate((element) => element === document.activeElement), 'Search input did not receive focus');
+
+      await ctx.page.keyboard.press('Escape');
+      await dialog.waitFor({ state: 'hidden', timeout: 15000 });
+      await ctx.page.waitForTimeout(100);
+      assert(
+        await trigger.evaluate((element) => element === document.activeElement),
+        'Focus was not restored to the trigger after Escape'
+      );
+
+      await ctx.page.keyboard.press('Control+k');
+      await dialog.waitFor({ state: 'visible', timeout: 15000 });
+      await ctx.page.mouse.click(4, 4);
+      await dialog.waitFor({ state: 'hidden', timeout: 15000 });
+      ctx.setActual('Search opened by click and Ctrl+K; Escape and backdrop closed it; focus returned to the trigger.');
+    }
+  },
+  {
+    id: 'GS-002',
+    name: 'Global search returns real grouped results and keyboard selection navigates',
+    suite: 'search',
+    tags: ['regression', 'shell'],
+    severity: 'P1',
+    preconditions: 'The search index contains Rydon and JavaScript is enabled.',
+    steps: [
+      'Open global search and type Rydon.',
+      'Assert a character group and /characters/3001 result are present.',
+      'Press ArrowDown to focus the first result, then Enter, and assert navigation to its href.'
+    ],
+    expected: 'Results come from the existing search index and keyboard selection opens the correct route.',
+    async run(ctx) {
+      await ctx.goto('/');
+      await ctx.page.locator('[data-global-search-trigger]').click();
+      const dialog = ctx.page.locator('[data-global-search-dialog]');
+      const input = ctx.page.locator('#global-search-input');
+      await dialog.waitFor({ state: 'visible', timeout: 15000 });
+      await input.fill('Rydon');
+      await ctx.page.locator('a[data-search-result]').first().waitFor({ state: 'visible', timeout: 15000 });
+
+      assertAtLeast(
+        await ctx.page.locator('a[data-search-result][href="/characters/3001"]').count(),
+        1,
+        'Rydon global search did not include /characters/3001'
+      );
+      const text = await dialog.innerText();
+      assertIncludes(text, 'Character', 'Global search did not render the character group');
+      const shot = await ctx.screenshot('global-search-desktop');
+      ctx.note('Screenshot', shot?.path ?? 'unavailable');
+
+      await ctx.page.keyboard.press('ArrowDown');
+      const focusedHref = await ctx.page.evaluate(() => document.activeElement?.getAttribute('href'));
+      assert(focusedHref, 'ArrowDown did not focus a result link');
+      await ctx.page.keyboard.press('Enter');
+      await ctx.page.waitForURL((url) => url.pathname === focusedHref, { timeout: 15000 });
+      ctx.setActual(`Rydon returned grouped results; keyboard selection navigated to ${focusedHref}.`);
+    }
+  },
+  {
+    id: 'GS-003',
+    name: 'Global search empty state and clear-query control work',
+    suite: 'search',
+    tags: ['regression', 'shell'],
+    severity: 'P2',
+    preconditions: 'The app shell and search index are available.',
+    steps: [
+      'Open global search and enter a unique nonsense query.',
+      'Assert the no-results state appears.',
+      'Click Clear query and assert the input and results are cleared.'
+    ],
+    expected: 'A no-match query renders an explicit empty state and Clear query resets the dialog.',
+    async run(ctx) {
+      await ctx.goto('/');
+      await ctx.page.locator('[data-global-search-trigger]').click();
+      const dialog = ctx.page.locator('[data-global-search-dialog]');
+      const input = ctx.page.locator('#global-search-input');
+      await dialog.waitFor({ state: 'visible', timeout: 15000 });
+      await input.fill('zzzz-qa-global-no-such-entity-20261209');
+      await dialog.getByText('No results found.', { exact: true }).waitFor({ state: 'visible', timeout: 15000 });
+      assertEqual(await ctx.page.locator('a[data-search-result]').count(), 0, 'No-match query rendered results');
+      await dialog.getByRole('button', { name: 'Clear query' }).click();
+      assertEqual(await input.inputValue(), '', 'Clear query did not empty the input');
+      assertEqual(await ctx.page.locator('a[data-search-result]').count(), 0, 'Clear query left result links visible');
+      ctx.setActual('No-match query showed the empty state; Clear query emptied the input and results.');
+    }
+  },
+  {
+    id: 'GS-004',
+    name: 'Global search error state exposes retry and recovers',
+    suite: 'search',
+    tags: ['regression', 'shell'],
+    severity: 'P2',
+    preconditions: 'The app shell is loaded and the search API can be intercepted.',
+    steps: [
+      'Intercept /api/search and return HTTP 503.',
+      'Open global search, query Rydon, and assert the error state and Retry.',
+      'Remove the interception, click Retry and assert results return.'
+    ],
+    expected: 'Search failures are explicit and retryable without breaking the shell.',
+    async run(ctx) {
+      await ctx.goto('/');
+      await ctx.page.route('**/api/search**', (route) =>
+        route.fulfill({ status: 503, contentType: 'application/json', body: '{}' })
+      );
+      await ctx.page.locator('[data-global-search-trigger]').click();
+      const dialog = ctx.page.locator('[data-global-search-dialog]');
+      const input = ctx.page.locator('#global-search-input');
+      await dialog.waitFor({ state: 'visible', timeout: 15000 });
+      await input.fill('Rydon');
+      await dialog
+        .getByRole('paragraph')
+        .filter({ hasText: 'Search is unavailable. Try again.' })
+        .waitFor({ state: 'visible', timeout: 15000 });
+      const retry = dialog.getByRole('button', { name: 'Retry' });
+      assert(await retry.isVisible(), 'Retry button is not visible in the error state');
+      await ctx.page.unroute('**/api/search**');
+      await retry.click();
+      await ctx.page.locator('a[data-search-result]').first().waitFor({ state: 'visible', timeout: 15000 });
+      ctx.setActual('Injected search 503 showed the error state; Retry recovered real grouped results.');
+    }
+  },
+  {
+    id: 'GS-005',
+    name: 'Global search localizes its placeholder and result type labels',
+    suite: 'search',
+    tags: ['regression', 'shell', 'i18n'],
+    severity: 'P2',
+    preconditions: 'Vietnamese is selectable through the locale endpoint.',
+    steps: [
+      'Switch to Vietnamese via /api/locale/vi.',
+      'Open global search and assert the Vietnamese placeholder.',
+      'Query Rydon and assert the Vietnamese character type label.'
+    ],
+    expected: 'The shell search uses the active locale for its interface and type labels.',
+    async run(ctx) {
+      await ctx.goto('/api/locale/vi?redirect=/');
+      await ctx.page.locator('[data-global-search-trigger]').click();
+      const dialog = ctx.page.locator('[data-global-search-dialog]');
+      const input = ctx.page.locator('#global-search-input');
+      await dialog.waitFor({ state: 'visible', timeout: 15000 });
+      assertIncludes(await input.getAttribute('placeholder'), 'Tìm', 'Global search placeholder is not Vietnamese');
+      await input.fill('Rydon');
+      await ctx.page.locator('a[data-search-result]').first().waitFor({ state: 'visible', timeout: 15000 });
+      assertIncludes(await dialog.innerText(), 'Nhân vật', 'Global search type label is not Vietnamese');
+      ctx.setActual('Vietnamese locale changed both the search placeholder and the character type label.');
+    }
+  },
+  {
+    id: 'GS-006',
+    name: 'Global search fits a 360px viewport without horizontal overflow',
+    suite: 'search',
+    viewport: 'mobile-360',
+    tags: ['regression', 'shell', 'responsive', 'a11y'],
+    severity: 'P2',
+    preconditions: 'The app shell is loaded at 360×800.',
+    steps: [
+      'Open the shell and global search.',
+      'Assert the dialog fits the viewport and the input is visible.',
+      'Assert document width does not exceed the viewport.'
+    ],
+    expected: 'The search dialog is usable at 360×800 with no horizontal page overflow.',
+    async run(ctx) {
+      await ctx.goto('/characters');
+      const trigger = ctx.page.locator('[data-global-search-trigger]');
+      assert(await trigger.isVisible(), 'Global search trigger is not visible at 360px');
+      await trigger.click();
+      const dialog = ctx.page.locator('[data-global-search-dialog]');
+      await dialog.waitFor({ state: 'visible', timeout: 15000 });
+      const box = await dialog.boundingBox();
+      assert(box, 'Global search dialog has no bounding box');
+      assert(box.width <= 360, `Search dialog is ${box.width}px wide at a 360px viewport`);
+      assert(await ctx.page.locator('#global-search-input').isVisible(), 'Search input is not visible at 360px');
+      const widths = await ctx.page.evaluate(() => ({ inner: window.innerWidth, scroll: document.documentElement.scrollWidth }));
+      assert(widths.scroll <= widths.inner + 1, `Horizontal overflow at 360px: ${widths.scroll} > ${widths.inner}`);
+      const shot = await ctx.screenshot('global-search-mobile-360');
+      ctx.note('Screenshot', shot?.path ?? 'unavailable');
+      ctx.setActual(`Search dialog is ${Math.round(box.width)}px wide at 360px with no horizontal overflow.`);
+    }
   }
 ];

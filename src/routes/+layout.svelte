@@ -14,18 +14,6 @@
 
   onMount(() => {
     collapsed = localStorage.getItem('st-sidebar-collapsed') === '1';
-    const onKeydown = (event: KeyboardEvent) => {
-      if (event.key !== '/' || event.metaKey || event.ctrlKey || event.altKey) return;
-      const target = event.target as HTMLElement | null;
-      if (target && /^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName)) return;
-      const input = document.getElementById('global-search') as HTMLInputElement | null;
-      if (input) {
-        event.preventDefault();
-        input.focus();
-      }
-    };
-    window.addEventListener('keydown', onKeydown);
-    return () => window.removeEventListener('keydown', onKeydown);
   });
 
   $effect(() => {
