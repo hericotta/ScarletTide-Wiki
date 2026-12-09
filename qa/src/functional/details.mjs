@@ -372,6 +372,40 @@ export const detailTests = [
     }
   },
   {
+    id: 'DET-012',
+    name: 'Entity detail breadcrumbs share one landmark and current-page semantics',
+    suite: 'details',
+    tags: ['regression', 'accessibility'],
+    severity: 'P2',
+    preconditions: 'Equipment and skill detail fixtures exist.',
+    steps: [
+      'Open each representative entity detail page.',
+      'Assert one breadcrumb landmark.',
+      'Assert exactly one aria-current page item and at least one back link.'
+    ],
+    expected: 'Detail pages use the shared breadcrumb primitive with consistent landmark and current-page semantics.',
+    async run(ctx) {
+      const entities = [
+        ['equipment', ctx.fixtures.equipment],
+        ['skill', ctx.fixtures.skill]
+      ];
+      for (const [label, entity] of entities) {
+        assert(entity, `No ${label} fixture available`);
+        await ctx.goto(entity.path);
+        const breadcrumb = ctx.page.locator('nav[aria-label="Breadcrumb"]');
+        assertEqual(await breadcrumb.count(), 1, `${label} detail has no single breadcrumb landmark`);
+        assert(await breadcrumb.first().isVisible(), `${label} breadcrumb is not visible`);
+        assertEqual(
+          await breadcrumb.locator('[aria-current="page"]').count(),
+          1,
+          `${label} breadcrumb does not expose exactly one current page`
+        );
+        assertAtLeast(await breadcrumb.locator('a[href]').count(), 1, `${label} breadcrumb has no back link`);
+      }
+      ctx.setActual('Equipment and skill detail breadcrumbs expose one landmark, one current page and a back link.');
+    }
+  },
+  {
     id: 'DET-009',
     name: 'Invalid character detail ID returns a 404 page',
     suite: 'details',
