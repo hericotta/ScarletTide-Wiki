@@ -199,3 +199,30 @@ The public tunnel failure is infrastructure/network-side, not a build or applica
 **YES for the verified end-to-end path: Crowdin API → language registry → dropdown → approved translation download → data build → production server (2/2 configured languages, PR #18 merged, production `192028d`).**
 
 **Not yet a complete YES for a live add/remove operation:** the actual addition or removal of a language in the real Crowdin project could not be exercised because there is no local Crowdin credential and the live project was not mutated. That specific step is BLOCKED; fixture tests cover new/disabled/duplicate languages, but they are not claimed as live Crowdin results.
+
+---
+
+## Update 2026-12-09 (Localization v2)
+
+- The real Crowdin project changed from 2 to 11 target languages during the work
+  (`fr, de, it, ja, ko, pt-PT, ru, en, vi, id, th`). The registry was refreshed from the API and
+  now reports **11 configured, 2 ready (`en`, `vi`), 2 selectable, 3 website locales**.
+- Readiness was corrected: an exported file no longer counts as ready. Only files containing
+  actually translated strings do. The 9 languages at 0% remain in the dropdown as disabled
+  (`Chưa đồng bộ`) and are not selectable (`/api/locale/ja` and `/api/locale/de` return 400).
+- Empty exports for not-ready languages are pruned (54 files); `en`/`vi` files are never touched.
+- The production watcher is now running (PID `8028`) and has automatically deployed new main
+  commits (`e3a6d5d`, `71a2224`, `b368226`) with health checks and rollback safety.
+- Public production EN/VI DOM was verified when the tunnel was reachable:
+  `html lang=en` with `Ridon`, `html lang=vi` with `Rydon`; locale redirect keeps query parameters.
+- Browser QA with the expanded 12-option dropdown: **47/47 checks passed** across
+  360×800, 390×844, 768×1024, 1366×768 and 1440×900.
+- The zrok/OpenZiti public tunnel is intermittently unavailable (502/timeouts); retries return 200.
+  This is infrastructure, not an application failure.
+- The **scheduled** Crowdin run after enable is still not observed; GitHub has not fired the
+  `*/30 * * * *` cron since 04:29Z. Manual syncs are not counted as scheduled-run evidence.
+- Live language **removal/disable** and **duplicate locale spelling** remain NOT TESTED because
+  they require changing the real Crowdin project. Addition was observed for real (2 → 11).
+
+Full delivery evidence: `docs/localization/production-translation-delivery-report.md`.
+
