@@ -58,7 +58,9 @@ function loadRuns() {
 
 function classify(runs, now = Date.now()) {
   const completed = runs.filter((run) => run.status === 'completed');
-  const successful = completed.filter((run) => run.conclusion === 'success');
+  const successful = completed.filter(
+    (run) => run.conclusion === 'success' && run.event !== 'pull_request'
+  );
   const latestSuccess = successful
     .map((run) => ({ run, at: Date.parse(run.createdAt || run.updatedAt || '') }))
     .filter((item) => Number.isFinite(item.at))
@@ -111,6 +113,7 @@ function maybeDispatch(report) {
   const runs = loadRuns();
   const now = Date.now();
   const recent = runs.filter((run) => {
+    if (run.event === 'pull_request') return false;
     const at = Date.parse(run.createdAt || '');
     return Number.isFinite(at) && now - at < dedupeWindowMinutes * 60000;
   });
