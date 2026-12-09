@@ -1,0 +1,70 @@
+# Termux production watcher
+
+The production site runs from `main` as a supervised Node process on
+`127.0.0.1:3001`, published through the existing reserved zrok share
+`sisyphus`. `scripts/production-auto-deploy.sh` keeps that process on the
+latest `origin/main` commit without systemd.
+
+## Commands
+
+Run from the production checkout (or a clean worktree whose `.runtime/production`
+points at the real production state):
+
+```bash
+scripts/production-auto-deploy.sh start     # start the background watcher
+scripts/production-auto-deploy.sh status    # structured status JSON
+scripts/production-auto-deploy.sh stop      # stop the watcher (production keeps running)
+scripts/production-auto-deploy.sh once      # one deploy cycle, no daemon
+```
+
+The watcher is a `setsid` background process with a PID file, an advisory
+`flock`, and a stop file. `start` refuses to create a second instance while the
+recorded PID is alive. `status` reports a stale PID as `watcherRunning: false`.
+
+## Safety properties
+
+- It only deploys when `origin/main` differs from `.runtime/production/deployed-sha`.
+- A build or candidate health check failure leaves the running production build untouched.
+- The current build is moved to `build.previous-<timestamp>` before replacement; a failed restart restores it.
+- The candidate server binds an ephemeral free port, so an unrelated process on a fixed port cannot produce a false health pass.
+- It never starts the zrok tunnel; the existing `zrok-public-supervisor.sh` owns the reserved share.
+- It refuses to start a duplicate app server if port 3001 is still occupied or an orphan supervisor exists.
+- The deployed SHA is written only after the production health check succeeds.
+- Builds are bounded by `ZEROERA_BUILD_TIMEOUT` (default 900 seconds).
+
+## Status fields
+
+`status` prints JSON with:
+
+| Field | Meaning |
+| --- | --- |
+| `watcherPid`, `watcherRunning` | Live watcher process, not just a stale PID file |
+| `intervalSeconds` | Poll interval (`ZEROERA_DEPLOY_INTERVAL`, default 300) |
+| `deployedSha`, `originMainSha`, `upToDate` | Deployed vs remote commit |
+| `localProductionHttp` | Local health response from port 3001 |
+| `publicUrl` | Existing reserved zrok URL |
+| `registryUpdatedAt` | Crowdin language registry timestamp |
+| `translationSyncAt` | Last Crowdin translation sync timestamp |
+| `lastBuildResult`, `lastHealthCheck` | Latest build and health outcomes |
+| `lastDeployAt`, `lastDeploySha`, `lastError`, `lastResult` | Latest deployment state |
+| `lastLog` | Final log line for quick inspection |
+
+State is stored in `.runtime/production/auto-deploy-state.json`; the full log is
+`.runtime/production/auto-deploy.log`. No token or credential is written to
+either file.
+
+## Environment overrides
+
+| Variable | Default | Purpose |
+| --- | --- | --- |
+| `ZEROERA_DEPLOY_INTERVAL` | `300` | Seconds between checks |
+| `ZEROERA_DEPLOY_WORKTREE` | `$HOME/.zeroera-production-deploy` | Clean detached build worktree |
+| `ZEROERA_BUILD_TIMEOUT` | `900` | Build timeout in seconds |
+| `ZEROERA_PRODUCTION_PORT` | `3001` | Local production port |
+
+## Known infrastructure limitation
+
+The reserved zrok share can be unreachable when zrok/OpenZiti edge routers are
+unhealthy. That is a tunnel/network failure, not an application failure; the
+watcher and the local production server keep working. DNS, domain, hosting
+provider, and tunnel architecture are not changed to hide it.

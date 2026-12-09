@@ -9,16 +9,40 @@ LOCK="$STATE/auto-deploy.lock"
 DEPLOYED="$STATE/deployed-sha"
 WATCH_PID="$STATE/watcher.pid"
 STOP="$STATE/watcher-stop"
+STATE_JSON="$STATE/auto-deploy-state.json"
 INTERVAL=${ZEROERA_DEPLOY_INTERVAL:-300}
 DEPLOY_WT=${ZEROERA_DEPLOY_WORKTREE:-"$HOME/.zeroera-production-deploy"}
 DEPS_HASH="$DEPLOY_WT/.zeroera-node-modules-lock"
 PUBLIC_URL=https://sisyphus.share.zrok.io
+PRODUCTION_PORT=${ZEROERA_PRODUCTION_PORT:-3001}
+BUILD_TIMEOUT=${ZEROERA_BUILD_TIMEOUT:-900}
 
 mkdir -p "$STATE"
 exec 9>"$LOCK"
 
-log() { printf '%s %s\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$*" | tee -a "$LOG" >&2; }
+now() { date -u +%Y-%m-%dT%H:%M:%SZ; }
+log() { printf '%s %s\n' "$(now)" "$*" | tee -a "$LOG" >&2; }
 die() { log "ERROR: $*"; exit 1; }
+
+set_state() {
+  local key=$1 value=${2:-} tmp="$STATE_JSON.tmp.$$"
+  if [ -f "$STATE_JSON" ]; then
+    jq --arg k "$key" --arg v "$value" '.[$k] = $v' "$STATE_JSON" >"$tmp"
+  else
+    jq -n --arg k "$key" --arg v "$value" '{($k): $v}' >"$tmp"
+  fi
+  mv "$tmp" "$STATE_JSON"
+}
+
+pid_running() {
+  local file=$1 pid
+  [ -f "$file" ] || return 1
+  pid=$(cat "$file" 2>/dev/null || true)
+  case "$pid" in '' | *[!0-9]*) return 1 ;; esac
+  kill -0 "$pid" 2>/dev/null
+}
+
+watcher_running() { pid_running "$WATCH_PID"; }
 
 remote_sha() {
   git -C "$ROOT" fetch origin main >/dev/null 2>&1
@@ -26,6 +50,27 @@ remote_sha() {
 }
 
 deployed_sha() { cat "$DEPLOYED" 2>/dev/null || true; }
+
+port_open() {
+  node -e '
+    const net = require("node:net");
+    const socket = net.connect({ host: "127.0.0.1", port: Number(process.argv[1]) });
+    socket.setTimeout(1000);
+    socket.on("connect", () => { socket.destroy(); process.exit(0); });
+    socket.on("timeout", () => { socket.destroy(); process.exit(1); });
+    socket.on("error", () => process.exit(1));
+  ' "$1"
+}
+
+free_port() {
+  node -e '
+    const server = require("node:net").createServer();
+    server.listen(0, "127.0.0.1", () => {
+      console.log(server.address().port);
+      server.close();
+    });
+  '
+}
 
 ensure_worktree() {
   local sha=$1
@@ -42,44 +87,67 @@ install_deps() {
   lock_hash=$(sha256sum "$DEPLOY_WT/package-lock.json" | awk '{print $1}')
   if [ ! -d "$DEPLOY_WT/node_modules" ] || [ "$(cat "$DEPS_HASH" 2>/dev/null || true)" != "$lock_hash" ]; then
     (cd "$DEPLOY_WT" && npm ci) >>"$LOG" 2>&1
-    printf '%s\n' "$lock_hash" > "$DEPS_HASH"
+    printf '%s\n' "$lock_hash" >"$DEPS_HASH"
   fi
 }
 
 check_build() {
-  local tmp_pid=''
-  (cd "$DEPLOY_WT" && exec env PORT=3002 HOST=127.0.0.1 ORIGIN="$PUBLIC_URL" DATA_DIR="$ROOT/data/normalized" \
+  local port tmp_pid='' ok=false
+  port=$(free_port) || return 1
+  log "event=candidate-start port=$port"
+  (cd "$DEPLOY_WT" && exec env PORT="$port" HOST=127.0.0.1 ORIGIN="$PUBLIC_URL" DATA_DIR="$ROOT/data/normalized" \
     node --env-file="$ROOT/.env" build) >>"$LOG" 2>&1 &
   tmp_pid=$!
-  local ok=false
-  for _ in $(seq 1 20); do
-    if curl -fsS --max-time 2 http://127.0.0.1:3002/ >/dev/null 2>&1; then ok=true; break; fi
+  for _ in $(seq 1 30); do
+    kill -0 "$tmp_pid" 2>/dev/null || break
+    if curl -fsS --max-time 2 "http://127.0.0.1:$port/" >/dev/null 2>&1; then
+      ok=true
+      break
+    fi
     sleep 1
   done
   if [ "$ok" = true ]; then
     for route in / /characters /admin/login; do
-      curl -fsS --max-time 5 "http://127.0.0.1:3002$route" >/dev/null || ok=false
+      curl -fsS --max-time 5 "http://127.0.0.1:$port$route" >/dev/null || ok=false
     done
   fi
   kill -TERM "$tmp_pid" 2>/dev/null || true
   wait "$tmp_pid" 2>/dev/null || true
+  log "event=candidate-health result=$([ "$ok" = true ] && printf pass || printf fail) port=$port"
   [ "$ok" = true ]
 }
 
 restart_production() {
   touch "$STATE/stop"
   for kind in server supervisor; do
-    local f="$STATE/$kind.pid"
-    if [ -f "$f" ]; then
-      local p; p=$(cat "$f")
-      kill -TERM "$p" 2>/dev/null || true
-      for _ in $(seq 1 15); do kill -0 "$p" 2>/dev/null || break; sleep 1; done
-      kill -KILL "$p" 2>/dev/null || true
+    local file="$STATE/$kind.pid"
+    if [ -f "$file" ]; then
+      local process; process=$(cat "$file")
+      kill -TERM "$process" 2>/dev/null || true
+      for _ in $(seq 1 15); do kill -0 "$process" 2>/dev/null || break; sleep 1; done
+      kill -KILL "$process" 2>/dev/null || true
     fi
   done
   rm -f "$STATE/stop"
+
+  for _ in $(seq 1 15); do
+    port_open "$PRODUCTION_PORT" || break
+    sleep 1
+  done
+  if port_open "$PRODUCTION_PORT"; then
+    log "port $PRODUCTION_PORT is still in use; refusing to start a duplicate server"
+    return 1
+  fi
+  if pgrep -f "$STATE/supervisor.sh" >/dev/null 2>&1; then
+    log "an orphan production supervisor is still running; refusing to start a duplicate"
+    return 1
+  fi
+
   nohup setsid bash "$STATE/supervisor.sh" >/dev/null 2>&1 &
-  for _ in $(seq 1 40); do curl -fsS --max-time 2 http://127.0.0.1:3001/ >/dev/null 2>&1 && return 0; sleep 1; done
+  for _ in $(seq 1 40); do
+    curl -fsS --max-time 2 "http://127.0.0.1:$PRODUCTION_PORT/" >/dev/null 2>&1 && return 0
+    sleep 1
+  done
   return 1
 }
 
@@ -93,18 +161,44 @@ restore_previous() {
 
 deploy_once() {
   local remote current previous stamp
+  set_state lastCheckAt "$(now)"
   remote=$(remote_sha)
   current=$(deployed_sha)
+  set_state originMainSha "$remote"
+  set_state deployedSha "$current"
   if [ "$remote" = "$current" ]; then
     log "no change: deployed=$current origin/main=$remote"
+    set_state lastResult no-change
     return 0
   fi
-  if ! flock -n 9; then log "another deployment holds the lock"; return 0; fi
+  if ! flock -n 9; then
+    log "another deployment holds the lock"
+    set_state lastResult locked
+    return 0
+  fi
   log "new main commit detected: deployed=${current:-none} remote=$remote"
+  set_state lastResult deploying
+  set_state lastDeployTargetSha "$remote"
   ensure_worktree "$remote"
   install_deps
-  (cd "$DEPLOY_WT" && npm run build) >>"$LOG" 2>&1 || { log "build failed; production untouched"; flock -u 9; return 1; }
-  check_build || { log "candidate health check failed; production untouched"; flock -u 9; return 1; }
+  if ! (cd "$DEPLOY_WT" && timeout --kill-after=30 "$BUILD_TIMEOUT" npm run build) >>"$LOG" 2>&1; then
+    log "build failed; production untouched"
+    set_state lastBuildResult failure
+    set_state lastError "build failed for $remote"
+    set_state lastResult build-failed
+    flock -u 9
+    return 1
+  fi
+  set_state lastBuildResult success
+  if ! check_build; then
+    log "candidate health check failed; production untouched"
+    set_state lastHealthCheck failure
+    set_state lastError "candidate health check failed for $remote"
+    set_state lastResult candidate-health-failed
+    flock -u 9
+    return 1
+  fi
+  set_state lastHealthCheck pass
 
   stamp=$(date -u +%Y%m%dT%H%M%SZ)
   previous="$STATE/build.previous-$stamp"
@@ -112,49 +206,110 @@ deploy_once() {
   cp -a "$DEPLOY_WT/build" "$STATE/build"
   if ! restart_production; then
     log "production restart failed; rolling back"
+    set_state lastError "production restart failed for $remote"
     restore_previous "$previous" || true
+    set_state lastResult restart-failed
     flock -u 9
     return 1
   fi
-  printf '%s\n' "$remote" > "$DEPLOYED"
+  printf '%s\n' "$remote" >"$DEPLOYED"
+  set_state deployedSha "$remote"
+  set_state lastDeployAt "$(now)"
+  set_state lastDeploySha "$remote"
+  set_state lastError ""
+  set_state lastResult deployed
   log "deployed $remote successfully"
   flock -u 9
 }
 
 watcher() {
-  printf '%s\n' "$$" > "$WATCH_PID"
-  trap 'touch "$STOP"; exit 0' TERM INT
+  printf '%s\n' "$$" >"$WATCH_PID"
+  set_state watcherPid "$$"
+  set_state watcherRunning true
+  set_state watcherStartedAt "$(now)"
+  trap 'touch "$STOP"; rm -f "$WATCH_PID"; set_state watcherRunning false; exit 0' TERM INT
   while [ ! -f "$STOP" ]; do
     deploy_once || log "deployment attempt failed; will retry after $INTERVAL seconds"
-    sleep "$INTERVAL"
+    for _ in $(seq 1 "$INTERVAL"); do
+      [ -f "$STOP" ] && break
+      sleep 1
+    done
   done
   rm -f "$WATCH_PID"
+  set_state watcherRunning false
 }
 
 start() {
-  if [ -f "$WATCH_PID" ] && kill -0 "$(cat "$WATCH_PID")" 2>/dev/null; then log "watcher already running"; return 0; fi
-  rm -f "$STOP"
+  if watcher_running; then
+    log "watcher already running (pid $(cat "$WATCH_PID"))"
+    return 0
+  fi
+  rm -f "$WATCH_PID" "$STOP"
   nohup setsid bash "$0" run >>"$LOG" 2>&1 &
-  for _ in $(seq 1 10); do [ -f "$WATCH_PID" ] && return 0; sleep 1; done
+  for _ in $(seq 1 10); do
+    if watcher_running; then
+      log "watcher started (pid $(cat "$WATCH_PID"))"
+      return 0
+    fi
+    sleep 1
+  done
   die "watcher did not start"
 }
 
 stop() {
   touch "$STOP"
-  if [ -f "$WATCH_PID" ]; then
+  if watcher_running; then
     local pid; pid=$(cat "$WATCH_PID")
     kill -TERM -- "-$pid" 2>/dev/null || kill -TERM "$pid" 2>/dev/null || true
+    for _ in $(seq 1 15); do kill -0 "$pid" 2>/dev/null || break; sleep 1; done
+    kill -KILL -- "-$pid" 2>/dev/null || kill -KILL "$pid" 2>/dev/null || true
   fi
+  rm -f "$WATCH_PID"
+  set_state watcherRunning false
   log "watcher stopped"
 }
 
 status() {
+  local pid='' running=false deployed remote registry sync local_health state='{}'
+  deployed=$(deployed_sha)
+  remote=$(git -C "$ROOT" rev-parse origin/main 2>/dev/null || true)
+  if watcher_running; then pid=$(cat "$WATCH_PID"); running=true; fi
+  registry=$(jq -r '.generatedAt // empty' "$ROOT/data/localization/languages.json" 2>/dev/null || true)
+  sync=$(jq -r '.lastSyncAt // empty' "$ROOT/data/crowdin/sync-status.json" 2>/dev/null || true)
+  local_health=$(curl -sS --max-time 2 -o /dev/null -w '%{http_code}' "http://127.0.0.1:$PRODUCTION_PORT/" 2>/dev/null || true)
+  [ -f "$STATE_JSON" ] && state=$(cat "$STATE_JSON")
   jq -n \
-    --arg deployed "$(deployed_sha)" \
-    --arg remote "$(git -C "$ROOT" rev-parse origin/main 2>/dev/null || true)" \
-    --arg pid "$(cat "$WATCH_PID" 2>/dev/null || true)" \
-    --arg last "$(tail -n 1 "$LOG" 2>/dev/null || true)" \
-    '{deployedSha:$deployed, originMainSha:$remote, watcherPid:$pid, lastLog:$last}'
+    --arg deployed "$deployed" \
+    --arg remote "$remote" \
+    --arg pid "$pid" \
+    --argjson running "$running" \
+    --arg interval "$INTERVAL" \
+    --arg localHealth "$local_health" \
+    --arg registryUpdatedAt "$registry" \
+    --arg translationSyncAt "$sync" \
+    --arg publicUrl "$PUBLIC_URL" \
+    --arg lastLog "$(tail -n 1 "$LOG" 2>/dev/null || true)" \
+    --argjson state "$state" \
+    '{
+      watcherPid: (if $pid == "" then null else $pid end),
+      watcherRunning: $running,
+      intervalSeconds: ($interval | tonumber),
+      deployedSha: (if $deployed == "" then null else $deployed end),
+      originMainSha: (if $remote == "" then null else $remote end),
+      upToDate: ($deployed != "" and $deployed == $remote),
+      localProductionHttp: $localHealth,
+      publicUrl: $publicUrl,
+      registryUpdatedAt: (if $registryUpdatedAt == "" then null else $registryUpdatedAt end),
+      translationSyncAt: (if $translationSyncAt == "" then null else $translationSyncAt end),
+      lastBuildResult: ($state.lastBuildResult // null),
+      lastHealthCheck: ($state.lastHealthCheck // null),
+      lastDeployAt: ($state.lastDeployAt // null),
+      lastDeploySha: ($state.lastDeploySha // null),
+      lastError: ($state.lastError // null),
+      lastResult: ($state.lastResult // null),
+      lastCheckAt: ($state.lastCheckAt // null),
+      lastLog: $lastLog
+    }'
 }
 
 case "${1:-}" in
