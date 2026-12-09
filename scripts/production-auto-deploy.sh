@@ -101,6 +101,15 @@ install_deps() {
   fi
 }
 
+candidate_asset_matches() {
+  local port=$1 relative expected actual
+  relative=$(cd "$DEPLOY_WT/build/client" && find _app/immutable -type f \( -name '*.css' -o -name '*.js' \) | sort | head -1)
+  [ -n "$relative" ] || { log "candidate build has no client asset to identify"; return 1; }
+  expected=$(sha256sum "$DEPLOY_WT/build/client/$relative" | awk '{print $1}')
+  actual=$(curl -fsS --max-time 5 "http://127.0.0.1:$port/$relative" 2>/dev/null | sha256sum | awk '{print $1}')
+  [ "$expected" = "$actual" ]
+}
+
 check_build() {
   local port tmp_pid='' ok=false
   port=$(free_port) || return 1
@@ -109,18 +118,38 @@ check_build() {
     node --env-file="$ENV_FILE" build) >>"$LOG" 2>&1 &
   tmp_pid=$!
   for _ in $(seq 1 30); do
-    kill -0 "$tmp_pid" 2>/dev/null || break
+    if ! kill -0 "$tmp_pid" 2>/dev/null; then
+      log "candidate exited before responding on port $port"
+      break
+    fi
     if curl -fsS --max-time 2 "http://127.0.0.1:$port/" >/dev/null 2>&1; then
       ok=true
       break
     fi
     sleep 1
   done
+
+  if [ "$ok" = true ] && ! kill -0 "$tmp_pid" 2>/dev/null; then
+    log "candidate pid $tmp_pid died during health check"
+    ok=false
+  fi
+  if [ "$ok" = true ] && ! candidate_asset_matches "$port"; then
+    log "candidate asset identity does not match on port $port (pid=$tmp_pid)"
+    ok=false
+  fi
   if [ "$ok" = true ]; then
     for route in / /characters /admin/login; do
-      curl -fsS --max-time 5 "http://127.0.0.1:$port$route" >/dev/null || ok=false
+      if ! curl -fsS --max-time 5 "http://127.0.0.1:$port$route" >/dev/null; then
+        log "candidate route failed: $route (pid=$tmp_pid port=$port)"
+        ok=false
+        break
+      fi
     done
   fi
+  if [ "$ok" = false ]; then
+    log "candidate verification FAILED pid=$tmp_pid port=$port"
+  fi
+
   kill -TERM "$tmp_pid" 2>/dev/null || true
   wait "$tmp_pid" 2>/dev/null || true
   log "event=candidate-health result=$([ "$ok" = true ] && printf pass || printf fail) port=$port"
@@ -322,6 +351,10 @@ status() {
       lastLog: $lastLog
     }'
 }
+
+if [ "${BASH_SOURCE[0]}" != "$0" ]; then
+  return 0
+fi
 
 case "${1:-}" in
   once) deploy_once ;;
