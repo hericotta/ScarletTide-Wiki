@@ -16,12 +16,22 @@ DEPS_HASH="$DEPLOY_WT/.zeroera-node-modules-lock"
 PUBLIC_URL=https://sisyphus.share.zrok.io
 PRODUCTION_PORT=${ZEROERA_PRODUCTION_PORT:-3001}
 BUILD_TIMEOUT=${ZEROERA_BUILD_TIMEOUT:-900}
+ENV_FILE=${ZEROERA_ENV_FILE:-"$ROOT/.env"}
+NORMALIZED_DATA=${ZEROERA_DATA_DIR:-"$ROOT/data/normalized"}
 
 mkdir -p "$STATE"
 exec 9>"$LOCK"
 
 now() { date -u +%Y-%m-%dT%H:%M:%SZ; }
-log() { printf '%s %s\n' "$(now)" "$*" | tee -a "$LOG" >&2; }
+log() {
+  local line
+  line="$(now) $*"
+  if [ "${ZEROERA_WATCHER_MODE:-0}" = "1" ]; then
+    printf '%s\n' "$line" >>"$LOG"
+  else
+    printf '%s\n' "$line" | tee -a "$LOG" >&2
+  fi
+}
 die() { log "ERROR: $*"; exit 1; }
 
 set_state() {
@@ -95,8 +105,8 @@ check_build() {
   local port tmp_pid='' ok=false
   port=$(free_port) || return 1
   log "event=candidate-start port=$port"
-  (cd "$DEPLOY_WT" && exec env PORT="$port" HOST=127.0.0.1 ORIGIN="$PUBLIC_URL" DATA_DIR="$ROOT/data/normalized" \
-    node --env-file="$ROOT/.env" build) >>"$LOG" 2>&1 &
+  (cd "$DEPLOY_WT" && exec env PORT="$port" HOST=127.0.0.1 ORIGIN="$PUBLIC_URL" DATA_DIR="$NORMALIZED_DATA" \
+    node --env-file="$ENV_FILE" build) >>"$LOG" 2>&1 &
   tmp_pid=$!
   for _ in $(seq 1 30); do
     kill -0 "$tmp_pid" 2>/dev/null || break
@@ -223,6 +233,7 @@ deploy_once() {
 }
 
 watcher() {
+  export ZEROERA_WATCHER_MODE=1
   printf '%s\n' "$$" >"$WATCH_PID"
   set_state watcherPid "$$"
   set_state watcherRunning true
