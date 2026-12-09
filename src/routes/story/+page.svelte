@@ -81,9 +81,7 @@
         {:else}
           <p class="mt-1 text-[11px] text-ink-600">{t(locale, 'story.noLines')}</p>
         {/if}
-        {#if entry.comment}
-          <p class="mt-1 truncate text-[10px] text-ink-600">{t(locale, 'story.sourceComment')}: {entry.comment}</p>
-        {/if}
+
       </a>
     {/each}
   </div>

@@ -39,6 +39,8 @@
     "admin:bootstrap": "node scripts/setup-local-admin-auth.mjs",
     "crowdin:preflight": "node scripts/crowdin/preflight.mjs",
     "crowdin:validate": "node scripts/crowdin/validate-translations.mjs",
+    "ops:status": "node scripts/operations/ops-status.mjs",
+    "ops:watchdog": "node scripts/operations/crowdin-schedule-watchdog.mjs",
     "test:crowdin": "node --test tests/crowdin-validation.test.mjs",
     "localization:agent": "bash scripts/localization-sync-agent.sh once",
     "localization:agent:status": "bash scripts/localization-sync-agent.sh status",

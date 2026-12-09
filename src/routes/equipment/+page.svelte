@@ -1,6 +1,7 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
   import { display, displayName, rarityLabel } from '#lib/format';
+  import { equipmentPositionLabel } from '#lib/enum-display';
   import PageHeader from '#lib/components/PageHeader.svelte';
   import Pagination from '#lib/components/Pagination.svelte';
   import EmptyState from '#lib/components/EmptyState.svelte';
@@ -24,7 +25,7 @@
     <select class="select" name="position">
       <option value="">{t(locale, 'common.all')}</option>
       {#each data.facets.positions as position}
-        <option value={position} selected={String(position) === data.filters.position}>{position}</option>
+        <option value={position} selected={String(position) === data.filters.position}>{equipmentPositionLabel(locale, position)}</option>
       {/each}
     </select>
   </label>

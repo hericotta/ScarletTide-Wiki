@@ -6,6 +6,7 @@
   import DetailHeader from '#lib/components/DetailHeader.svelte';
   import RangeControl from '#lib/components/RangeControl.svelte';
   import StatChips from '#lib/components/StatChips.svelte';
+  import { enemyCareerLabel, enemyElementLabel } from '#lib/enum-display';
 
   let { data }: { data: any } = $props();
   let locale: Locale = $derived(data.locale);
@@ -18,7 +19,7 @@
   let selectedGrowth = $derived(enemy.growth.find((row: any) => row.level === growthLevel) ?? enemy.growth[0] ?? null);
 </script>
 
-<svelte:head><title>{name.text ?? `Monster #${enemy.id}`} · {t(locale, 'enemies.title')}</title></svelte:head>
+<svelte:head><title>{name.text ?? t(locale, 'enemies.title')} · {t(locale, 'enemies.title')}</title></svelte:head>
 
 <DetailBreadcrumb items={[{ label: t(locale, 'enemies.title'), href: '/enemies' }, { label: name.text ?? t(locale, 'enemies.title') }]} />
 
@@ -28,8 +29,8 @@
       title={name.text ?? t(locale, 'enemies.title')}
       fallback={name.fallback}
       chips={[
-        { label: `Rating ${enemy.rating ?? '—'}`, tone: 'ember' },
-        { label: `Career ${enemy.career ?? '—'}` }
+        { label: `${t(locale, 'enemies.rating')}: ${enemy.rating ?? '—'}`, tone: 'ember' },
+        { label: `${t(locale, 'enemies.career')}: ${enemyCareerLabel(locale, enemy.career)}` }
       ]}
     />
     <p class="mt-3 text-[13px] leading-5 text-ink-300">
@@ -37,9 +38,9 @@
     </p>
 
     <div class="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
-      <div class="stat"><p class="stat-label">HpRate</p><p class="stat-value">{formatNumber(enemy.hpRate)}</p></div>
-      <div class="stat"><p class="stat-label">AtkRate</p><p class="stat-value">{formatNumber(enemy.atkRate)}</p></div>
-      <div class="stat"><p class="stat-label">DefRate</p><p class="stat-value">{formatNumber(enemy.defRate)}</p></div>
+      <div class="stat"><p class="stat-label">{t(locale, 'attr.hp')}</p><p class="stat-value">{formatNumber(enemy.hpRate, locale)}</p></div>
+      <div class="stat"><p class="stat-label">{t(locale, 'attr.atk')}</p><p class="stat-value">{formatNumber(enemy.atkRate, locale)}</p></div>
+      <div class="stat"><p class="stat-label">{t(locale, 'attr.def')}</p><p class="stat-value">{formatNumber(enemy.defRate, locale)}</p></div>
     </div>
 
     <div class="mt-5">
@@ -49,17 +50,17 @@
         <div class="rounded-lg border border-ink-700/70 bg-ink-950/40 p-3">
           <div class="mb-2 flex flex-wrap items-center gap-2 text-[11px]">
             <span class="chip chip-jade">{t(locale, 'enemies.unit')}</span>
-            {#if enemy.unit.comment}<span class="text-[10px] text-ink-500">{enemy.unit.comment}</span>{/if}
+
           </div>
           <dl class="grid grid-cols-2 gap-2 text-[11px] sm:grid-cols-4">
-            <div class="stat"><dt class="stat-label">{t(locale, 'enemies.damageType')}</dt><dd class="stat-value text-base">{enemy.unit.damageType ?? '—'}</dd></div>
-            <div class="stat"><dt class="stat-label">{t(locale, 'enemies.occupation')}</dt><dd class="stat-value text-base">{enemy.unit.occupation ?? '—'}</dd></div>
-            <div class="stat"><dt class="stat-label">{t(locale, 'enemies.position')}</dt><dd class="stat-value text-base">{enemy.unit.position ?? '—'}</dd></div>
+            <div class="stat"><dt class="stat-label">{t(locale, 'enemies.damageType')}</dt><dd class="stat-value text-base">{enemy.unit.damageType === null || enemy.unit.damageType === undefined ? '—' : t(locale, 'common.unverifiedValue')}</dd></div>
+            <div class="stat"><dt class="stat-label">{t(locale, 'enemies.occupation')}</dt><dd class="stat-value text-base">{enemy.unit.occupation === null || enemy.unit.occupation === undefined ? '—' : t(locale, 'common.unverifiedValue')}</dd></div>
+            <div class="stat"><dt class="stat-label">{t(locale, 'enemies.position')}</dt><dd class="stat-value text-base">{enemy.unit.position === null || enemy.unit.position === undefined ? '—' : t(locale, 'common.unverifiedValue')}</dd></div>
             <div class="stat"><dt class="stat-label">{t(locale, 'enemies.rank')}</dt><dd class="stat-value text-base">{enemy.unit.rank ?? '—'}</dd></div>
-            <div class="stat"><dt class="stat-label">{t(locale, 'enemies.searchRadius')}</dt><dd class="stat-value text-base">{formatNumber(enemy.unit.searchRadius)}</dd></div>
-            <div class="stat"><dt class="stat-label">{t(locale, 'enemies.moveSpeed')}</dt><dd class="stat-value text-base">{formatNumber(enemy.unit.moveSpeed)}</dd></div>
-            <div class="stat"><dt class="stat-label">{t(locale, 'enemies.physResist')}</dt><dd class="stat-value text-base">{formatNumber(enemy.unit.physResist)}</dd></div>
-            <div class="stat"><dt class="stat-label">{t(locale, 'enemies.magicResist')}</dt><dd class="stat-value text-base">{formatNumber(enemy.unit.magicResist)}</dd></div>
+            <div class="stat"><dt class="stat-label">{t(locale, 'enemies.searchRadius')}</dt><dd class="stat-value text-base">{formatNumber(enemy.unit.searchRadius, locale)}</dd></div>
+            <div class="stat"><dt class="stat-label">{t(locale, 'enemies.moveSpeed')}</dt><dd class="stat-value text-base">{formatNumber(enemy.unit.moveSpeed, locale)}</dd></div>
+            <div class="stat"><dt class="stat-label">{t(locale, 'enemies.physResist')}</dt><dd class="stat-value text-base">{formatNumber(enemy.unit.physResist, locale)}</dd></div>
+            <div class="stat"><dt class="stat-label">{t(locale, 'enemies.magicResist')}</dt><dd class="stat-value text-base">{formatNumber(enemy.unit.magicResist, locale)}</dd></div>
           </dl>
         </div>
       {:else}
@@ -67,15 +68,15 @@
       {/if}
 
       <div class="mt-3 flex flex-wrap gap-1.5 text-[10px]">
-        <span class="chip chip-ember">{t(locale, 'enemies.strongElement')}: {enemy.strongElement ?? '—'}</span>
-        <span class="chip chip-missing">{t(locale, 'enemies.weakElement')}: {enemy.weakElement ?? '—'}</span>
-        <span class="chip">{t(locale, 'enemies.growth')}: curve {enemy.growthCurve ?? '—'}</span>
+        <span class="chip chip-ember">{t(locale, 'enemies.strongElement')}: {enemyElementLabel(locale, enemy.strongElement)}</span>
+        <span class="chip chip-missing">{t(locale, 'enemies.weakElement')}: {enemyElementLabel(locale, enemy.weakElement)}</span>
+        <span class="chip">{t(locale, 'enemies.growth')}: {t(locale, 'enemies.growthUnknown')}</span>
       </div>
 
       {#if enemy.combatSkills.length}
         <div class="table-wrap mt-2">
           <table class="data-table">
-            <thead><tr><th>CD</th><th>InitCD</th><th>{t(locale, 'common.status')}</th></tr></thead>
+            <thead><tr><th>CD</th><th>{t(locale, 'enemies.initialCd')}</th><th>{t(locale, 'common.status')}</th></tr></thead>
             <tbody>
               {#each enemy.combatSkills as skill}
                 <tr>
@@ -173,7 +174,7 @@
         <div class="grid gap-2 sm:grid-cols-[240px_minmax(0,1fr)]">
           <RangeControl id="enemy-growth" label={t(locale, 'common.level')} min={enemy.growthRange?.min ?? 1} max={enemy.growthRange?.max ?? maxGrowth} bind:value={growthLevel} />
           <div class="rounded-lg border border-ink-700/70 bg-ink-900/50 p-2.5">
-            <StatChips value={selectedGrowth} columns={3} />
+            <StatChips value={selectedGrowth} {locale} columns={3} />
           </div>
         </div>
       {:else}
@@ -185,22 +186,22 @@
       <h2 class="section-title mb-2">{t(locale, 'enemies.levels')}</h2>
       {#if maxLevel}
         <div class="mb-2 grid grid-cols-2 gap-2 sm:grid-cols-4">
-          <div class="stat"><p class="stat-label">Max Lv</p><p class="stat-value">{maxLevel.Level}</p></div>
-          <div class="stat"><p class="stat-label">AttrHp</p><p class="stat-value">{formatNumber(maxLevel.AttrTypeHp)}</p></div>
-          <div class="stat"><p class="stat-label">AttrAtt</p><p class="stat-value">{formatNumber(maxLevel.AttrTypeAtt)}</p></div>
-          <div class="stat"><p class="stat-label">AttrDef</p><p class="stat-value">{formatNumber(maxLevel.AttrTypeDef)}</p></div>
+          <div class="stat"><p class="stat-label">{t(locale, 'common.level')}</p><p class="stat-value">{maxLevel.Level}</p></div>
+          <div class="stat"><p class="stat-label">{t(locale, 'attr.hp')}</p><p class="stat-value">{formatNumber(maxLevel.AttrTypeHp, locale)}</p></div>
+          <div class="stat"><p class="stat-label">{t(locale, 'attr.atk')}</p><p class="stat-value">{formatNumber(maxLevel.AttrTypeAtt, locale)}</p></div>
+          <div class="stat"><p class="stat-label">{t(locale, 'attr.def')}</p><p class="stat-value">{formatNumber(maxLevel.AttrTypeDef, locale)}</p></div>
         </div>
         <details class="rounded-lg border border-ink-700/70 bg-ink-950/40">
-          <summary class="px-3 py-2 text-[11px] text-ink-300">{enemy.levels.length} levels</summary>
+          <summary class="px-3 py-2 text-[11px] text-ink-300">{enemy.levels.length} {t(locale, 'common.levels')}</summary>
           <div class="max-h-[22rem] overflow-auto border-t border-ink-800/80">
             <table class="data-table">
-              <thead><tr><th>Lv</th><th>AttrHp</th><th>Att</th><th>Def</th><th>DropCoin</th><th>DropGoods1</th></tr></thead>
+              <thead><tr><th>{t(locale, 'common.level')}</th><th>{t(locale, 'attr.hp')}</th><th>{t(locale, 'attr.atk')}</th><th>{t(locale, 'attr.def')}</th><th>{t(locale, 'enemies.dropCoin')}</th><th>{t(locale, 'enemies.dropGoods')}</th></tr></thead>
               <tbody>
                 {#each enemy.levels as level}
                   <tr>
                     <td>{level.Level}</td>
-                    <td>{formatNumber(level.AttrTypeHp)}</td><td>{formatNumber(level.AttrTypeAtt)}</td><td>{formatNumber(level.AttrTypeDef)}</td>
-                    <td>{formatNumber(level.DropCoin)}</td><td>{formatNumber(level.DropGoods1)}</td>
+                    <td>{formatNumber(level.AttrTypeHp, locale)}</td><td>{formatNumber(level.AttrTypeAtt, locale)}</td><td>{formatNumber(level.AttrTypeDef, locale)}</td>
+                    <td>{formatNumber(level.DropCoin, locale)}</td><td>{formatNumber(level.DropGoods1, locale)}</td>
                   </tr>
                 {/each}
               </tbody>

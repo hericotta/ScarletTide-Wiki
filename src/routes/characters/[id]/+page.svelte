@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import { t, type Locale } from '#lib/i18n';
-  import { display, displayName, formatNumber, rarityLabel } from '#lib/format';
+  import { display, displayName, formatBirthday, formatNumber, rarityLabel } from '#lib/format';
   import EmptyState from '#lib/components/EmptyState.svelte';
   import Breadcrumbs from '#lib/components/Breadcrumbs.svelte';
   import Icon from '#lib/components/Icon.svelte';
@@ -45,12 +45,12 @@
     { label: 'ATK', value: formatNumber(selectedLevel?.AttrTypeAtt) },
     { label: 'DEF', value: formatNumber(selectedLevel?.AttrTypeDef) },
     { label: 'EXP', value: formatNumber(selectedLevel?.RequireExp) },
-    { label: 'Gold', value: formatNumber(selectedLevel?.RequireGold), tone: 'accent' as const }
+    { label: t(locale, 'characters.gold'), value: formatNumber(selectedLevel?.RequireGold, locale), tone: 'accent' as const }
   ]);
 
   let overviewStats = $derived([
     { label: t(locale, 'characters.rarity'), value: rarityLabel(character.rareLevel) },
-    { label: t(locale, 'characters.birthday'), value: character.birthday ?? '—' },
+    { label: t(locale, 'characters.birthday'), value: formatBirthday(character.raw?.Birthday ?? character.birthday, locale) },
     { label: t(locale, 'characters.cv'), value: cv.text ?? '—' },
     { label: t(locale, 'characters.power'), value: character.power ?? '—' },
     { label: t(locale, 'characters.skills'), value: character.skills.length },
@@ -122,7 +122,7 @@
         {#if description.text}{description.text}{#if description.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}{:else}<span class="text-ink-500">{t(locale, 'common.noData')}</span>{/if}
       </p>
       <dl class="mt-3 grid grid-cols-2 gap-x-4 gap-y-2 text-[11px] sm:grid-cols-4">
-        <div><dt class="text-ink-500">{t(locale, 'characters.birthday')}</dt><dd class="mt-0.5 text-ink-200">{character.birthday ?? '—'}</dd></div>
+        <div><dt class="text-ink-500">{t(locale, 'characters.birthday')}</dt><dd class="mt-0.5 text-ink-200">{formatBirthday(character.raw?.Birthday ?? character.birthday, locale)}</dd></div>
         <div><dt class="text-ink-500">{t(locale, 'characters.cv')}</dt><dd class="mt-0.5 text-ink-200">{cv.text ?? '—'}</dd></div>
         <div><dt class="text-ink-500">{t(locale, 'characters.power')}</dt><dd class="mt-0.5 text-ink-200">{character.power ?? '—'}</dd></div>
         <div><dt class="text-ink-500">{t(locale, 'characters.subcards')}</dt><dd class="mt-0.5 text-ink-200">{character.subcards.length}</dd></div>
@@ -372,7 +372,7 @@
               {@const voiceName = display(voice.name, locale)}
               {@const voiceDes = display(voice.description, locale)}
               <div class="border-b border-ink-800/60 py-1 text-[10px]">
-                <span class="block truncate text-ink-300">{voiceName.text ?? voice.Comment ?? t(locale, 'characters.voicesProfile')}</span>
+                <span class="block truncate text-ink-300">{voiceName.text ?? t(locale, 'characters.voicesProfile')}</span>
                 {#if voiceDes.text}<p class="mt-0.5 line-clamp-2 text-ink-500">{voiceDes.text}</p>{/if}
               </div>
             {/each}

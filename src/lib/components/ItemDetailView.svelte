@@ -1,6 +1,7 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
-  import { display, displayName } from '#lib/format';
+  import { display, displayName, rarityLabel } from '#lib/format';
+  import { itemTypeLabel } from '#lib/enum-display';
   import EmptyState from '#lib/components/EmptyState.svelte';
   import DetailHeader from '#lib/components/DetailHeader.svelte';
   import Icon from '#lib/components/Icon.svelte';
@@ -29,7 +30,7 @@
   <DetailHeader
     title={name.text ?? t(locale, 'items.title')}
     fallback={name.fallback}
-    chips={[{ label: isSource ? (item.itemType ?? t(locale, 'items.tab.source')) : item.type }]}
+    chips={[{ label: isSource ? itemTypeLabel(locale, item.itemType ? String(item.itemType) : null) : itemTypeLabel(locale, item.type) }]}
   />
 
   <p class="mt-4 whitespace-pre-wrap text-[13px] leading-6 text-ink-300">
@@ -37,8 +38,8 @@
   </p>
 
   <div class="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3">
-    <div class="stat"><p class="stat-label">{t(locale, 'items.itemType')}</p><p class="stat-value text-base">{isSource ? (item.itemType ?? '—') : item.type}</p></div>
-    <div class="stat"><p class="stat-label">Rare</p><p class="stat-value text-base">{isSource ? (item.rareLevel ?? '—') : '—'}</p></div>
+    <div class="stat"><p class="stat-label">{t(locale, 'items.itemType')}</p><p class="stat-value text-base">{isSource ? itemTypeLabel(locale, item.itemType ? String(item.itemType) : null) : itemTypeLabel(locale, item.type)}</p></div>
+    <div class="stat"><p class="stat-label">{t(locale, 'characters.rarity')}</p><p class="stat-value text-base">{isSource ? rarityLabel(item.rareLevel) : '—'}</p></div>
     <div class="stat"><p class="stat-label">{t(locale, 'common.status')}</p><p class="stat-value text-base">{isSource ? t(locale, 'items.tab.source') : t(locale, 'items.tab.itemdb')}</p></div>
   </div>
 
@@ -52,7 +53,7 @@
               <span class="grid h-9 w-9 shrink-0 place-items-center rounded-md border border-ink-600 bg-ink-800 text-gold-300"><Icon name="package" size={15} /></span>
               <div class="min-w-0">
                 <p class="truncate text-[13px] text-ink-100">{displayName(linked, locale).text ?? t(locale, 'items.title')}</p>
-                <p class="text-[10px] text-ink-500">{linked.type}</p>
+                <p class="text-[10px] text-ink-500">{itemTypeLabel(locale, linked.type)}</p>
               </div>
               <Icon name="arrow-right" size={13} className="ml-auto text-ink-600" />
             </a>

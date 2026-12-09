@@ -2,7 +2,9 @@ name: Crowdin localization sync
 
 on:
   schedule:
-    - cron: '*/30 * * * *'
+    # Intentionally off the :00/:30 boundaries: GitHub's scheduler is least
+    # reliable at the top of the hour/half hour. This still runs every 30 min.
+    - cron: '7,37 * * * *'
   workflow_dispatch:
     inputs:
       mode:
@@ -40,6 +42,8 @@ jobs:
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      CROWDIN_TRIGGER_EVENT: ${{ github.event_name }}
     concurrency:
       group: crowdin-sync
       cancel-in-progress: false
@@ -53,6 +57,7 @@ jobs:
           MODE: ${{ inputs.mode || 'sync' }}
           SYNC_ENABLED: ${{ vars.CROWDIN_SYNC_ENABLED }}
         run: |
+          echo "::notice::Crowdin sync trigger event: ${CROWDIN_TRIGGER_EVENT}"
           if [ "$MODE" = "sync" ] && [ "$SYNC_ENABLED" != "true" ]; then
             echo "enabled=false" >> "$GITHUB_OUTPUT"
             echo "::notice::Real Crowdin sync is disabled. Set repository variable CROWDIN_SYNC_ENABLED=true after reviewing a dry-run."
