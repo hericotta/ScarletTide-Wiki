@@ -248,6 +248,7 @@ export const adminTests = [
         redirect: 'manual',
         headers: {
           'content-type': 'application/x-www-form-urlencoded',
+          origin: ctx.baseUrl,
           accept: 'text/html,application/json;q=0.9,*/*;q=0.8'
         },
         body

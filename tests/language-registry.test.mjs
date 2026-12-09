@@ -91,6 +91,11 @@ test('counts configured languages from the fixture and only marks downloaded one
     progress: []
   };
   const root = makeWorkspace(fixture);
+  fs.mkdirSync(path.join(root, 'data/crowdin/ja/data/source'), { recursive: true });
+  fs.writeFileSync(
+    path.join(root, 'data/crowdin/ja/data/source/source.json'),
+    JSON.stringify({ hello: 'Hello' })
+  );
   const result = runSync(root, ['--fixture', 'fixture.json', '--write', '--now', '2026-12-09T00:00:00.000Z']);
   assert.equal(result.status, 0, result.stderr);
   const registry = JSON.parse(fs.readFileSync(path.join(root, 'data/localization/languages.json'), 'utf8'));
@@ -99,6 +104,8 @@ test('counts configured languages from the fixture and only marks downloaded one
   assert.equal(registry.project.counts.selectableTargetLanguages, 2);
   assert.equal(registry.project.sourceLanguageExcludedFromTargets, 1);
   const japanese = registry.project.targetLanguages.find((entry) => entry.crowdinId === 'ja');
+  assert.equal(japanese.filesPresent, 1);
+  assert.equal(japanese.usableStrings, 0);
   assert.equal(japanese.translationReady, false);
   assert.equal(japanese.selectable, false);
   assert.ok(!registry.project.targetLanguages.some((entry) => entry.crowdinId === 'zh-CN'));
