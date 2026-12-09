@@ -99,5 +99,46 @@ function classify(runs, now = Date.now()) {
 }
 
 const report = classify(loadRuns());
+const dispatchIfStale = args.includes('--dispatch-if-stale');
+const dryRun = args.includes('--dry-run');
+const dedupeWindowMinutes = Number(argValue('--dedupe-minutes', '10'));
+
+function maybeDispatch(report) {
+  if (!report.stale || !dispatchIfStale) return { dispatched: false };
+  if (process.env.ZEROERA_ALLOW_AUTO_DISPATCH !== '1') {
+    return { dispatched: false, reason: 'ZEROERA_ALLOW_AUTO_DISPATCH is not 1' };
+  }
+  const runs = loadRuns();
+  const now = Date.now();
+  const recent = runs.filter((run) => {
+    const at = Date.parse(run.createdAt || '');
+    return Number.isFinite(at) && now - at < dedupeWindowMinutes * 60000;
+  });
+  if (recent.length > 0) {
+    return { dispatched: false, reason: `recent run exists within ${dedupeWindowMinutes}m dedupe window`, recentRunId: recent[0].databaseId };
+  }
+  if (dryRun) return { dispatched: false, dryRun: true, wouldDispatch: 'crowdin-sync.yml mode=sync ref=main' };
+  const dispatch = spawnSync(
+    'gh',
+    ['workflow', 'run', 'crowdin-sync.yml', '--repo', repo, '--ref', 'main', '-f', 'mode=sync'],
+    { encoding: 'utf8' }
+  );
+  if (dispatch.status !== 0) {
+    return { dispatched: false, error: (dispatch.stderr || 'gh workflow run failed').trim().slice(0, 500) };
+  }
+  const after = loadRuns();
+  const created = after
+    .filter((run) => run.event === 'workflow_dispatch')
+    .sort((a, b) => Date.parse(b.createdAt || '') - Date.parse(a.createdAt || ''))[0];
+  return {
+    dispatched: true,
+    runId: created?.databaseId ?? null,
+    runUrl: created?.databaseId ? `https://github.com/${repo}/actions/runs/${created.databaseId}` : null,
+    stdout: (dispatch.stdout || '').trim().slice(0, 500)
+  };
+}
+
+report.dispatch = maybeDispatch(report);
+if (report.dispatch.dispatched) report.verdict = 'RECOVERING';
 console.log(JSON.stringify(report, null, 2));
-process.exitCode = report.stale ? 2 : 0;
+process.exitCode = report.stale && !report.dispatch.dispatched ? 2 : 0;

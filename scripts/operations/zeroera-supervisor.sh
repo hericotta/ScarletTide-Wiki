@@ -280,6 +280,7 @@ start_cmd() {
   fi
   rm -f "$STOP_FILE"
   export ZEROERA_SUPERVISOR_MODE=1
+  export ZEROERA_ALLOW_AUTO_DISPATCH="${ZEROERA_ALLOW_AUTO_DISPATCH:-1}"
   nohup setsid bash "$0" run >/dev/null 2>&1 &
   for _ in $(seq 1 10); do
     [ -f "$SUPERVISOR_PID_FILE" ] && return 0
@@ -310,6 +311,7 @@ restart_cmd() {
 
 run_cmd() {
   export ZEROERA_SUPERVISOR_MODE=1
+  export ZEROERA_ALLOW_AUTO_DISPATCH="${ZEROERA_ALLOW_AUTO_DISPATCH:-1}"
   printf '%s\n' "$$" >"$SUPERVISOR_PID_FILE"
   trap 'touch "$STOP_FILE"; rm -f "$SUPERVISOR_PID_FILE"; exit 0' TERM INT
   local failures=0
@@ -317,6 +319,13 @@ run_cmd() {
     if ensure_all; then
       failures=0
       write_state "$(overall_state)"
+      # Bounded Crowdin schedule recovery: dispatch at most once per dedupe
+      # window, only when ZEROERA_ALLOW_AUTO_DISPATCH=1 (set by start_cmd).
+      if [ -f "$ROOT/scripts/operations/crowdin-schedule-watchdog.mjs" ]; then
+        timeout 120 node "$ROOT/scripts/operations/crowdin-schedule-watchdog.mjs" --dispatch-if-stale >/dev/null 2>&1 \
+          && log "crowdin watchdog: recent sync OK" \
+          || log "crowdin watchdog: stale-sync recovery checked (see ops:watchdog)"
+      fi
     else
       failures=$((failures + 1))
       log "ensure_all failed (count=$failures)"

@@ -73,6 +73,32 @@ test('watchdog flags stale syncs and accepts recent successes', () => {
   fs.rmSync(dir, { recursive: true, force: true });
 });
 
+test('watchdog auto-dispatch is gated and deduped', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'zeroera-watchdog-dispatch-'));
+  const staleFile = path.join(dir, 'stale.json');
+  fs.writeFileSync(staleFile, JSON.stringify({
+    runs: [{
+      databaseId: 9, event: 'schedule', status: 'completed', conclusion: 'success',
+      createdAt: new Date(Date.now() - 600 * 60000).toISOString(),
+      updatedAt: new Date(Date.now() - 600 * 60000).toISOString()
+    }]
+  }));
+  const gated = spawnSync(process.execPath, [WATCHDOG, '--fixture', staleFile, '--dispatch-if-stale'], {
+    cwd: ROOT, encoding: 'utf8', env: { ...process.env, ZEROERA_ALLOW_AUTO_DISPATCH: '0' }
+  });
+  const gatedReport = JSON.parse(gated.stdout);
+  assert.equal(gatedReport.dispatch.dispatched, false);
+  assert.match(gatedReport.dispatch.reason, /ZEROERA_ALLOW_AUTO_DISPATCH/);
+
+  const dry = spawnSync(process.execPath, [WATCHDOG, '--fixture', staleFile, '--dispatch-if-stale', '--dry-run'], {
+    cwd: ROOT, encoding: 'utf8', env: { ...process.env, ZEROERA_ALLOW_AUTO_DISPATCH: '1' }
+  });
+  const dryReport = JSON.parse(dry.stdout);
+  assert.equal(dryReport.dispatch.dispatched, false);
+  assert.equal(dryReport.dispatch.dryRun, true);
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
 test('status command never prints credential-like values', () => {
   const text = fs.readFileSync(path.join(ROOT, 'scripts/operations/ops-status.mjs'), 'utf8');
   assert.doesNotMatch(text, /CROWDIN_PERSONAL_TOKEN\s*=/);
