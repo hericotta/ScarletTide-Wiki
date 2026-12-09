@@ -57,7 +57,9 @@ owns() {
   return 0
 }
 http_code() {
-  curl -sS --max-time "${2:-8}" -o /dev/null -w '%{http_code}' "$1" 2>/dev/null || printf '000'
+  local code
+  code=$(curl -sS --max-time "${2:-8}" -o /dev/null -w '%{http_code}' "$1" 2>/dev/null) || code=000
+  printf '%s' "${code:-000}"
 }
 http_ttfb() {
   curl -sS --max-time "${2:-20}" -o /dev/null -w '%{time_starttransfer}' "$1" 2>/dev/null || printf '0'
