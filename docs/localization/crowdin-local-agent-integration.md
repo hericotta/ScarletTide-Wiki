@@ -4,204 +4,235 @@ Date: 2026-12-09
 
 Repository: `hericotta/Sisyphus-Deck`
 
-Worktree: `docs/crowdin-local-agent-integration`
+Worktree: `feat/crowdin-agent-workflow`
 
 Crowdin project: `950551` (`sca-tid-zeroera`, “Thủy Triều Đỏ: ZeroERA”)
 
 ## Final answer
 
-**SETUP COMPLETE UP TO AUTHENTICATION. LOCAL WRITE ACCESS IS NOT VERIFIED.**
+**THE LOCAL AGENT DOES NOT RECEIVE A CROWDIN TOKEN. IT USES A PROTECTED GITHUB
+ACTIONS WORKFLOW THAT USES THE EXISTING REPOSITORY SECRET.**
 
-What is ready:
+The requested credential reuse is implemented as a GitHub Actions bridge:
 
-- Crowdin CLI **5.6.1** runs on this Termux device through a Debian proot wrapper.
-- A dedicated credential directory exists outside the repository:
-  `~/.config/zeroera-crowdin/` with mode `700`; `agent.env` has mode `600`.
-- The token file is intentionally empty. No local token has been created or used.
-- The actual Crowdin project has **11 enabled target languages**, not only `en` and `vi`.
-- Read-only discovery was completed through the existing Crowdin MCP connector:
-  project metadata, language list, progress, 157-file inventory, a sample of source
-  strings and a sample of English/Vietnamese translations.
-- The repository’s dynamic-language code was exercised with a read-only fixture:
-  it discovered all 11 targets without a code change.
+```text
+Termux local agent
+  -> gh workflow run / GitHub API
+  -> GitHub Actions job on refs/heads/main
+  -> Crowdin API
+  -> safe JSON result in the Actions log
+```
 
-What is not ready:
+The Crowdin token stays in GitHub Actions as `secrets.CROWDIN_PERSONAL_TOKEN`.
+It is not written to a local file, repository file, command-line argument,
+artifact, step summary, or workflow log. The local agent only has a GitHub CLI
+session, which it uses to request the workflow and read its result.
 
-- No `READ PASS`, `UPLOAD PASS`, `EDIT PASS` or `WRITE PASS` is claimed for the
-  local agent. The local PAT is missing.
-- No translation was uploaded, edited, approved, deleted, or otherwise changed.
-- No source string, project language, project setting, workflow, or existing
-  approval was changed.
-- The existing GitHub Actions Crowdin token was not read, exported, or reused.
-- No temporary workflow was created to obtain a repository secret.
+### Status of the four requested conclusions
 
-**The only remaining authentication action is for the user to create a dedicated
-token and place it in `~/.config/zeroera-crowdin/agent.env` locally. The token must
-not be sent through chat.**
-
-## 1. Skills and references read
-
-All eight requested skills and their reference files were read before setup:
-
-| Skill | References read |
+| Conclusion | Status |
 | --- | --- |
-| `crowdin-api-client` | `SKILL.md`, `references/recipes.md` |
-| `crowdin-cli` | `SKILL.md`, `references/commands.md`, `references/configuration.md`, `references/context.md`, `references/migrating-from-v4.md` |
-| `translate` | `SKILL.md`, `references/formats.md`, `references/large-runs.md`, `references/resources.md` |
-| `context-extraction` | `SKILL.md` |
-| `glossary-terms-extraction` | `SKILL.md`, `references/cli.md`, `references/connector.md` |
-| `glossary-term-translations` | `SKILL.md` |
-| `lqa-evaluation` | `SKILL.md`, `references/cli.md`, `references/connector.md` |
-| `integration-sync` | `SKILL.md`, `references/cli.md`, `references/connector.md` |
+| Local agent can read Crowdin | **YES, through GitHub Actions.** No direct Crowdin token is given to the agent. A fresh read-only workflow run on `main` succeeded. |
+| Local agent can request the workflow to edit Crowdin | **YES, after the protected workflow is merged.** The request is a `workflow_dispatch`; write runs need environment review. |
+| Local agent can upload a translation | **Implemented in the workflow; not yet executed against Crowdin.** `UPLOAD PASS` is not claimed. |
+| Content can be verified after upload | **Implemented as a read-back in the same job; not yet executed against Crowdin.** |
 
-## 2. Crowdin CLI installation on Termux
+The missing item is an **approved test project/resource**. Project `950551` was not
+used for a write test. Production writes are disabled by a repository variable.
+No translation was uploaded, edited, approved, deleted, or otherwise changed.
 
-### Native npm path
+The protected workflow is prepared on branch `feat/crowdin-agent-workflow` (PR to
+be opened after review). It is not merged into `main` yet, so the local agent
+cannot dispatch it until that review/merge is done.
 
-`npm install -g @crowdin/cli` installed **5.6.1**, but the launcher failed:
+## 1. Repository secret check
 
-```text
-Crowdin CLI could not find its binary for android-arm64
-(expected in the @crowdin/cli-android-arm64 package)
-```
-
-There is no `@crowdin/cli-android-arm64` package. The Linux arm64 package is built
-against glibc, while Termux uses Android bionic, so it cannot run natively.
-
-### Working path
-
-Crowdin CLI is installed inside a Debian proot container:
+Checked with the authenticated GitHub CLI:
 
 ```text
-Host command:   /data/data/com.termux/files/usr/bin/crowdin
-Guest command:  /usr/local/bin/crowdin
-Guest wrapper:  /usr/local/bin/crowdin-agent
-Container:      proot-distro Debian
-Version:        5.6.1
+$ gh secret list -R hericotta/Sisyphus-Deck
+CROWDIN_PERSONAL_TOKEN    2026-12-07T15:35:42Z
 ```
 
-The host wrapper preserves the current working directory, so `crowdin.yml` in the
-repository is found normally. It sources the token file inside the guest through
-the default Termux/proot bind mount. The token is never placed in command-line
-arguments.
+This confirms only that the repository secret **exists** and when it was updated.
+GitHub does not expose secret values to repository users, APIs, or this agent. I did
+not read, print, export, or copy the value.
 
-Verified:
+The existing `.github/workflows/crowdin-sync.yml` references it only through
+`${{ secrets.CROWDIN_PERSONAL_TOKEN }}`. A fresh read-only `workflow_dispatch`
+dry-run was executed on `main`:
+
+| Run | Event | Ref | Result | Relevant steps |
+| --- | --- | --- | --- | --- |
+| `48275027480` | `workflow_dispatch` | `main` | **success** | `Validate Crowdin project and token`: success; `Crowdin dry-run`: success; upload/download sync steps: skipped |
+
+That run proves the existing repository secret is usable by the existing workflow
+for read-only project validation and Crowdin dry-run. It does not prove translation
+write scope, because no write was attempted.
+
+The run is read-only by construction: `mode=dry-run`, `upload_translations: false`,
+`download_translations: false`, and `dryrun_action: true`.
+
+## 2. Why there is no local Crowdin token
+
+The previous local-token plan is superseded by this request. The credential state is:
+
+| Item | State |
+| --- | --- |
+| Local Crowdin PAT in `~/.config/zeroera-crowdin/agent.env` | **Not created and not requested** |
+| Local credential directory | `~/.config/zeroera-crowdin/`, mode `700` |
+| Local `agent.env` | Mode `600`, token intentionally empty; unused by this integration |
+| Crowdin token in repository | **No** |
+| Crowdin token in `crowdin.yml` | **No**; only environment variable names |
+| Crowdin token in local logs/files | **No** |
+| Crowdin token in GitHub Actions artifacts | **No artifacts are created** |
+| Crowdin token returned to the local agent | **No** |
+
+The local `crowdin` CLI 5.6.1 installation on Termux remains available for manual
+debugging, but it is not used by the protected upload/edit path because its local
+token is empty. The workflow uses a Node REST client with the repository secret.
+
+## 3. Protected workflow
+
+New file: `.github/workflows/crowdin-agent.yml`.
+
+Properties:
+
+- `workflow_dispatch` only; no `pull_request`, no `pull_request_target`, no
+  `push`, and no repository-dispatch trigger.
+- The `read` job can run `read` and `verify` operations.
+- The `write` job can run `upload` and `edit` operations.
+- Both jobs require `github.ref == 'refs/heads/main'`.
+- Both jobs check out `ref: main` with `persist-credentials: false`, so code run by
+  the job is the trusted main-branch code.
+- Both jobs use `permissions: contents: read` and no write permission to the
+  repository.
+- The read job uses the `crowdin-read` environment.
+- The write job uses the `crowdin-write` environment with required reviewer
+  `hericotta` and a custom deployment branch policy limited to `main`.
+- The write job has a non-cancelling concurrency group, so two write requests do
+  not overlap.
+- The write job requires `confirm: I_UNDERSTAND` and a second environment-level
+  reviewer approval.
+- The Crowdin token is injected only as a step environment variable from
+  `secrets.CROWDIN_PERSONAL_TOKEN`. It is never interpolated into a shell command,
+  URL, file, artifact, summary, or JavaScript output.
+- No `set -x`, `env` dump, `curl -v`, or token echo exists in the workflow.
+- The workflow prints one safe JSON line with the prefix
+  `CROWDIN_AGENT_RESULT=`. The local agent reads that line with
+  `gh run view <run-id> --log`.
+
+The existing `.github/workflows/crowdin-sync.yml` sync job was also given the
+`crowdin-sync` environment. That environment is restricted to `main`, has no
+reviewer (scheduled sync must remain automatic), and has
+`can_admins_bypass: false`. This prevents a manual dispatch of that secret-using
+job on an arbitrary branch. The new workflow is not merged yet; the environment
+change takes effect only after the workflow change is merged.
+
+## 4. Workflow operations and Crowdin API calls
+
+The implementation is `scripts/crowdin/agent-request.mjs`.
+
+| Operation | Crowdin API | Repository write | Approval | Project settings | Source write |
+| --- | --- | --- | --- | --- | --- |
+| `read` | `GET` project, languages, language progress, optional source string and translations | No | No | No | No |
+| `verify` | `GET` translation/translations and source string | No | No | No | No |
+| `upload` | `POST /projects/{projectId}/translations` | No | No | No | No |
+| `edit` | `PATCH /projects/{projectId}/translations` with `op: replace`, `path: /<translationId>` | No | No | No | No |
+
+Upload body:
+
+```json
+{
+  "stringId": 123,
+  "languageId": "vi",
+  "text": "…",
+  "pluralCategoryName": "other",
+  "addToTm": false
+}
+```
+
+`pluralCategoryName` is omitted for non-plural strings. `addToTm: false` avoids
+adding test or draft content to the project translation memory.
+
+The script never calls:
+
+- `POST /projects/{projectId}/approvals`
+- `PATCH /projects/{projectId}` or target-language changes
+- source-string create/update/delete
+- translation delete
+- file imports, builds, downloads, or exports
+- project member, task, report, webhook, glossary-write, or billing endpoints
+
+The edit endpoint is a batch JSON Patch operation. It is not `PUT
+/translations/{translationId}`, which is a restore operation and is not used.
+
+### Read-back verification
+
+Every successful `upload` or `edit` performs an immediate read-back:
+
+1. Upload returns a translation id, or the script locates the new translation by
+   `languageId` and `stringId`.
+2. The script calls `GET /projects/{projectId}/translations/{translationId}`.
+3. It compares exact text, string id, and language id.
+4. It emits `verified: true` only when all comparisons pass.
+
+A separate `verify` operation can read the translation again later, without a
+write, using the same repository secret. The read job uses the `crowdin-read`
+environment, so verification does not require a write reviewer.
+
+### Translation validation before a write
+
+The write path validates before calling `POST` or `PATCH`:
+
+- the project has the target language enabled;
+- the source string exists;
+- the target text is non-empty and at most 20,000 characters;
+- the source string's plural category exists when the source is plural;
+- placeholders/interpolation variables are set-equal;
+- unexpected HTML tags are rejected;
+- missing HTML tags are rejected;
+- `<script>`/`javascript:` and credential-like values are rejected;
+- a severe length truncation is reported as a warning;
+- NUL characters and empty translations are rejected.
+
+The existing repository file-level validator
+`scripts/crowdin/validate-translations.mjs` remains responsible for whole-file
+checks such as missing/duplicate keys, array identity, and source/target file
+comparison. Number/unit/symbol semantics and game-context suitability still
+require human review; the workflow does not auto-approve a translation.
+
+## 5. Production and test-project write gates
+
+The workflow is fail-closed for writes:
 
 ```text
-$ crowdin --version
-5.6.1
-
-$ crowdin status
-Crowdin agent: CROWDIN_PERSONAL_TOKEN is empty.
-Create a token and put it in /data/data/com.termux/files/home/.config/zeroera-crowdin/agent.env (chmod 600); do not paste it into chat.
-exit=78
+write request
+  -> confirm must equal I_UNDERSTAND
+  -> if project is 950551:
+       CROWDIN_PRODUCTION_WRITES_ENABLED must be true
+     else:
+       project must be listed in CROWDIN_WRITE_TEST_PROJECT_IDS
+  -> environment crowdin-write reviewer approval
+  -> API write
+  -> read-back
 ```
 
-The native npm package was removed after the failed attempt so there is no broken
-`crowdin` shim.
+Current repository settings:
 
-## 3. Local authentication design
-
-### Credential storage
-
-```text
-~/.config/zeroera-crowdin/                  mode 700
-~/.config/zeroera-crowdin/agent.env         mode 600, empty token
-~/.config/zeroera-crowdin/README.md         local instructions, no secret
-```
-
-The credential file is outside the repository. The repository `.gitignore` now
-also excludes `.crowdin/`, the scratch area used by the translation/context
-skills. `.env` and `.env.*` were already ignored.
-
-`agent.env` contains only names and the project ID:
-
-```dotenv
-CROWDIN_PERSONAL_TOKEN=
-CROWDIN_PROJECT_ID=950551
-CROWDIN_BASE_URL=https://api.crowdin.com
-```
-
-`crowdin.yml` references `CROWDIN_PROJECT_ID` and `CROWDIN_PERSONAL_TOKEN`; it
-contains no literal token.
-
-### Token creation
-
-Create the token in Crowdin:
-
-<https://crowdin.com/settings#api-key>
-
-Suggested name: `ZeroERA local agent (Termux)`.
-
-The database/source repo has an existing GitHub Actions token with the same secret
-name. **That token is not the local token and must not be reused.** The local token
-must be created separately for this agent.
-
-## 4. Recommended token scopes
-
-Minimum for the requested read/upload/edit workflow:
-
-| Scope | Access | Purpose |
+| Variable | Current value | Meaning |
 | --- | --- | --- |
-| `project.settings` | Read | Project metadata and target language IDs |
-| `project.status` | Read | Translation and approval progress |
-| `project.source` | Read | Source files and source strings |
-| `project.translation` | Read and Write | Read translations, upload translations, edit translations |
-| `glossary` | Read | Read the project glossary, if the scope is available |
-| `style-guide` | Read | Read assigned style guides |
-| `tm` | Read | Read assigned translation memories |
+| `CROWDIN_PRODUCTION_WRITES_ENABLED` | `false` | Production project `950551` writes are blocked |
+| `CROWDIN_WRITE_TEST_PROJECT_IDS` | Not configured | No test project is allow-listed, so all non-production writes are blocked |
 
-Do **not** select:
+Therefore **no write can be performed by the prepared workflow right now**, even
+if it were merged and dispatched. This is intentional until an approved test
+resource exists.
 
-| Scope | Reason |
-| --- | --- |
-| `project.settings` Write | Would allow project settings and target-language changes |
-| `language` | Organization language management |
-| `project.source` Write | Would allow source edits/deletes |
-| `project.member` | Member management |
-| `project.task` | Task management, not required |
-| `project.report` | Reports, not required |
-| `project.webhook` | Webhooks, not required |
-| `billing` | Not required |
-| `*` | Never |
+## 6. Actual Crowdin project and target languages
 
-### Approval limitation
-
-Crowdin does not expose a separate “edit but never approve” token scope.
-`project.translation` Write covers adding and managing translations and may also
-allow approvals. The “never approve” rule therefore has two layers:
-
-1. **Agent policy:** no approval endpoint, no `--auto-approve-imported`, no
-   `auto-translate --auto-approve-option`.
-2. **Role boundary (recommended):** use a dedicated Crowdin project member with
-   the **Translator** role, not Proofreader or Manager, and issue the token for
-   that member. Then approval is blocked by the project role, not only by prompt
-   instructions.
-
-The current local token plan does not grant project settings, language management,
-source writes, member management, or approval policy changes.
-
-### Optional scopes not granted
-
-These are not needed for translation editing, and are **not** included:
-
-- `application.proxy` — required only for `crowdin app api` calls, including the
-  `lqa-next` LQA app. Local LQA is therefore not verified.
-- `project.source` Write — required to upload AI context (`crowdin context upload`)
-  or to modify source strings. Context enrichment is local-only unless this is
-  explicitly approved.
-- `glossary` Write — required to add glossary terms/translations. The project
-  glossary is currently read-only for this plan.
-- `project.task` Write, `project.report` Write, `project.webhook`, `billing`.
-
-## 5. Actual project discovery
-
-Read-only discovery used the existing OpenCode Crowdin MCP connector. That
-connector is authenticated as the project owner account and was used only for
-GET/read operations. It is **not** the local agent credential and is not counted
-as a local-agent READ verification. No MCP write tool was called.
-
-### Project metadata
+Read-only discovery, previously completed through the owner-scoped Crowdin MCP
+connector, found:
 
 | Field | Value |
 | --- | --- |
@@ -210,459 +241,338 @@ as a local-agent READ verification. No MCP write tool was called.
 | Name | `Thủy Triều Đỏ: ZeroERA` |
 | Type | `file-based` |
 | Source language | `zh-CN` |
-| Target languages | 11 enabled IDs (below) |
+| Enabled target languages | **11** |
 | Visibility | `open` |
-| Language access policy | `open` |
 | Export approved only | `false` |
 | Skip untranslated strings | `false` |
-| Default glossary | `749823` |
+| Default glossary | `749823`, currently 0 terms |
 
-`zh-CN` is the source language and is excluded from the target list. The discovery
-code uses `project.targetLanguageIds`, so a disabled language is not processed;
-existing translation files are not deleted when a language is disabled.
+The 11 actual target languages, with locale mappings, are:
 
-### Target languages
+| Crowdin ID | English name | Native name | Locale | Translation | Approval |
+| --- | --- | --- | --- | ---: | ---: |
+| `fr` | French | français | `fr-FR` | 0% | 0% |
+| `de` | German | Deutsch | `de-DE` | 0% | 0% |
+| `it` | Italian | italiano | `it-IT` | 0% | 0% |
+| `ja` | Japanese | 日本語 | `ja-JP` | 0% | 0% |
+| `ko` | Korean | 한국어 | `ko-KR` | 0% | 0% |
+| `pt-PT` | Portuguese (Portugal) | português europeu | `pt-PT` | 0% | 0% |
+| `ru` | Russian | русский | `ru-RU` | 0% | 0% |
+| `en` | English | English | `en-US` | 59% | 59% |
+| `vi` | Vietnamese | Tiếng Việt | `vi-VN` | 14% | 14% |
+| `id` | Indonesian | Indonesia | `id-ID` | 0% | 0% |
+| `th` | Thai | ไทย | `th-TH` | 0% | 0% |
 
-All target languages returned by the project endpoint at discovery time:
+The new workflow does not hardcode `en`/`vi`. It reads
+`project.targetLanguageIds` from the Crowdin API for every run. A target language
+that is disabled in Crowdin is simply not returned and is not processed. Existing
+translations are not deleted when a language is disabled.
 
-| Crowdin ID | English name | Native name | Locale | Direction | Plurals | Translation | Approval | Local files |
-| --- | --- | --- | --- | --- | --- | ---: | ---: | ---: |
-| `fr` | French | français | `fr-FR` | ltr | one/other | 0% | 0% | 0/6 |
-| `de` | German | Deutsch | `de-DE` | ltr | one/other | 0% | 0% | 0/6 |
-| `it` | Italian | italiano | `it-IT` | ltr | one/other | 0% | 0% | 0/6 |
-| `ja` | Japanese | 日本語 | `ja-JP` | ltr | other | 0% | 0% | 0/6 |
-| `ko` | Korean | 한국어 | `ko-KR` | ltr | other | 0% | 0% | 0/6 |
-| `pt-PT` | Portuguese (Portugal) | português europeu | `pt-PT` | ltr | one/other | 0% | 0% | 0/6 |
-| `ru` | Russian | русский | `ru-RU` | ltr | one/few/many/other | 0% | 0% | 0/6 |
-| `en` | English | English | `en-US` | ltr | one/other | 59% | 59% | 6/6 |
-| `vi` | Vietnamese | Tiếng Việt | `vi-VN` | ltr | other | 14% | 14% | 6/6 |
-| `id` | Indonesian | Indonesia | `id-ID` | ltr | other | 0% | 0% | 0/6 |
-| `th` | Thai | ไทย | `th-TH` | ltr | other | 0% | 0% | 0/6 |
+### Repository coverage caveat
 
-Notes:
+The live project has **157 files**: 6 active/imported and 151 `not_imported`.
+The local `data/crowdin/file-map.json` and `crowdin.yml` map only the six active
+files. The new workflow can read and write individual strings in any enabled target
+language through the API, but a complete download/validation pipeline for the 151
+unimported files does not exist yet.
 
-- Every target language currently has the same six active Crowdin files and the
-  same maximum word/phrase totals: **217,388 words** and **13,229 phrases**.
-- English: 130,293 words / 12,916 phrases translated and approved.
-- Vietnamese: 30,887 words / 1,370 phrases translated and approved.
-- The other nine languages have zero translated and zero approved phrases.
-- “Local files” is the number of downloaded local translation files, not the
-  number of active Crowdin files.
+The committed `data/localization/languages.json` registry is still the older
+`en`/`vi` registry. The workflow itself is dynamic, but refreshing the committed
+registry requires a sync run that writes repository files. That is outside the
+read/write translation workflow and was not run here.
 
-### Active source files in Crowdin
+The UI message catalogs are also currently limited to `vi`, `en`, and `zh`; new
+locales have game-data translations but fall back to English UI messages.
 
-The project’s active, imported source files are six. They account for the whole
-217,388-word total:
+## 7. API permissions
 
-| File ID | Crowdin path | Words | Phrases |
-| ---: | --- | ---: | ---: |
-| 1 | `/StringCn_zh-Hans.textmap.json` | 204,652 | 10,396 |
-| 5 | `/ScarletTide-ZeroEra-GameTables/SdUnit.json` | 9,924 | 1,645 |
-| 7 | `/ScarletTide-ZeroEra-GameTables/SubCard.json` | 695 | 649 |
-| 9 | `/ScarletTide-ZeroEra-GameTables/Buff.json` | 235 | 64 |
-| 11 | `/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json` | 734 | 395 |
-| 13 | `/ScarletTide-ZeroEra-GameTables/LetterTemplate.json` | 1,148 | 80 |
-|  | **Total** | **217,388** | **13,229** |
+The workflow uses the existing token; token scopes are not exposed by GitHub. The
+operations it needs are:
 
-### Project file inventory gap
+| Scope | Access | Used for |
+| --- | --- | --- |
+| `project.settings` | Read | Project metadata and enabled target languages |
+| `project.status.progress` | Read | Language translation/approval progress |
+| `project.source.string` | Read | Source string text, context, plural forms |
+| `project.translation` | Read and Write | Read, upload, edit, and read back translations |
+| `glossary` | Read (optional) | Glossary lookup, if used by the drafting workflow |
+| `style-guide` | Read (optional) | Style-guide lookup |
+| `tm` | Read (optional) | Translation-memory lookup |
 
-The Crowdin project lists **157 source files**:
+Not used: project settings write, language management, source write, translation
+delete, approvals, members, tasks, reports, webhooks, billing.
 
-- **6 active** imported files (the six above).
-- **151 `not_imported`** files, including files such as `ResDungeon.json`,
-  `LifeSkill.json`, `HeroTalentLevel.json`, `Map.json`, `Goods.json`, and others.
+Crowdin does not provide a separate “edit but never approve” token scope.
+`project.translation` write may also permit approval. This integration therefore
+has two approval controls:
 
-The repository’s `data/crowdin/file-map.json` maps only the six active files.
-`crowdin.yml` also defines only those six file groups.
+1. **Code control:** the workflow has no approval endpoint and no auto-approve
+   option.
+2. **Human control:** no approval is performed; any future approval requires a
+   separate explicit policy and a separate workflow change.
 
-This means:
+For a hard technical boundary, use a dedicated Crowdin member with the Translator
+role rather than a Manager/Proofreader owner token. That was **not** done here
+because the user explicitly requested reuse of the existing repository secret and
+no new token.
 
-- **API-level project inventory:** readable; all 157 entries were listed.
-- **Local production scope:** only 6/157 files are mapped and downloaded.
-- **Full source-string read:** not performed for all 157 files; a sample of file 1
-  was read successfully.
-- The 151 `not_imported` files are a separate project/import issue. The local
-  translation agent does not have permission to fix source imports, and this
-  report did not modify them.
+## 8. Workflow protection and residual risk
 
-### Glossary and style guides
-
-- Default glossary: `749823` (`Thủy Triều Đỏ: ZeroERA's Glossary`), source
-  language `zh-CN`.
-- Glossary terms: **0** at discovery time.
-- Project style guides: **0** assigned at discovery time.
-- Translation memories: not verified locally because the local token is absent.
-
-Consequence: there is currently no populated project glossary or style guide to
-drive terminology validation. The agent can use a local glossary/draft for
-terminology, but uploading glossary terms would require a separate write scope and
-explicit approval. That is not enabled by this plan.
-
-## 6. Dynamic language support in the repository
-
-The current code is already designed for dynamic Crowdin languages. It does not
-hardcode `en`/`vi`.
-
-Relevant files:
-
-- `crowdin.yml` — no `export_languages` limit; uses `%locale%` translation paths
-  and `CROWDIN_PROJECT_ID` / `CROWDIN_PERSONAL_TOKEN`.
-- `data/crowdin/file-map.json` — six mapped active files; source `zh-CN`.
-- `scripts/crowdin/preflight.mjs` — validates config, registry, token, and optional
-  API verification.
-- `scripts/crowdin/sync-languages.mjs` — fetches project metadata, all supported
-  languages, target IDs, progress, and writes the public registry.
-- `scripts/localization/language-registry.mjs` — locale normalization, native
-  names, language-family deduplication, file-path helpers; no target-language list.
-- `src/lib/languages.ts` — reads `data/localization/languages.json` and builds the
-  UI language options dynamically.
-- `src/lib/i18n.ts` — UI message catalogs are currently `vi`, `en`, and `zh` only.
-
-### Registry is stale
-
-`data/localization/languages.json` currently contains only **en** and **vi**; its
-last successful sync was 2026-12-09T05:20:51Z. That is stale relative to the actual
-11 target languages.
-
-The code path was tested without touching Crowdin or the repository registry:
+Added `.github/CODEOWNERS`:
 
 ```text
-node scripts/crowdin/sync-languages.mjs \
-  --fixture /data/data/com.termux/files/usr/tmp/opencode/crowdin-languages-fixture.json \
-  --metadata /data/data/com.termux/files/usr/tmp/opencode/crowdin-languages-generated.json \
-  --write
+/.github/workflows/ @hericotta
+/.github/CODEOWNERS @hericotta
 ```
 
-Fixture result:
+Existing repository ruleset `Protect main - Production` is active and requires:
 
-```text
-configuredTargetLanguages: 11
-translationReadyLanguages: 2   # en, vi (downloads exist)
-selectableTargetLanguages: 2   # en, vi
-websiteLocales: 3              # zh source + en + vi
-```
+- a pull request before merging to `main`;
+- Node checks and Rust checks;
+- no deletion and no non-fast-forward updates.
 
-This proves the discovery code handles 11 targets without a code change. The
-fixture was written outside the repository and is not committed. The real registry
-must be refreshed with the local token:
+Current repository collaborator state: only `hericotta` has admin/write access.
+Fork pull requests do not receive repository secrets.
+
+**Limitation:** the ruleset currently has `require_code_owner_review: false`.
+The repository has only one maintainer. Enabling mandatory code-owner review would
+make workflow PRs unmergeable because GitHub does not count a PR author's own
+approval. CODEOWNERS is therefore declarative protection today; the hard runtime
+control is the main-only environment plus required reviewer on the write job.
+Add a second trusted maintainer and enable “Require review from Code Owners” when
+that is possible.
+
+**Residual GitHub limitation:** repository secrets are not scoped to one workflow
+file. A workflow on a same-repository branch pushed by a user with write access
+could request the repository secret. With only `hericotta` as a collaborator, that
+requires compromise of the owner account. The dedicated workflow and existing
+sync job are restricted to `main` by environments, and main is PR-only, but
+absolute per-workflow secret isolation would require moving the existing token to
+an environment secret or a dedicated bot account. That would require re-entering
+the existing token in GitHub settings; the agent did not read or move the value.
+
+## 9. Verification matrix
+
+| Capability | Status | Evidence |
+| --- | --- | --- |
+| Repository secret exists | **PASS** | `gh secret list` returned the name, not the value |
+| Existing workflow can use the secret | **PASS** | Run `48275027480`: token validation and Crowdin dry-run succeeded on `main` |
+| Read project metadata/languages/progress | **PASS via existing workflow read-only run** | Same run; new read script also has a mocked API test |
+| Read source string/translations | **PASS via read-only MCP discovery; new script mocked test** | 11 languages and sample strings read earlier; no new real read test |
+| Dynamic all-language support | **PASS in code and tests** | Project `targetLanguageIds`; test uses 3 targets, not hardcoded `en`/`vi` |
+| Upload translation | **IMPLEMENTED; NOT VERIFIED against Crowdin** | Unit/integration mock test passed; no real write |
+| Edit translation | **IMPLEMENTED; NOT VERIFIED against Crowdin** | Mock `PATCH` and read-back test passed; no real write |
+| Verify after upload | **IMPLEMENTED; NOT VERIFIED against Crowdin** | Mock upload/read-back and verify tests passed |
+| Approval | **NOT PERFORMED** | No approval endpoint in code; policy forbids |
+| Project settings/language changes | **NOT PERFORMED** | No settings PATCH; no language endpoint |
+| Source changes/deletes | **NOT PERFORMED** | No source write endpoint |
+| Translation delete | **NOT PERFORMED** | No delete endpoint |
+| `READ PASS` for the new workflow | **NOT YET** | New workflow is not merged/run; existing workflow read-only run passed |
+| `UPLOAD PASS` | **NOT CLAIMED** | No real upload |
+| `EDIT PASS` | **NOT CLAIMED** | No real edit |
+| `WRITE PASS` | **NOT CLAIMED** | No approved test resource |
+
+A successful `--version`, a read-only API call, a mock-server test, or a probe that
+does not persist data is not a write verification.
+
+## 10. Approved test-resource plan and blocker
+
+`WRITE PASS` requires an approved test resource. `950551` is production and was
+not used.
+
+Required steps:
+
+1. Choose or create a Crowdin test project/resource. It must not be `950551`.
+2. Ensure the existing repository token can read and write translations there.
+3. Add the test project id to the repository variable
+   `CROWDIN_WRITE_TEST_PROJECT_IDS` (comma-separated list).
+4. Merge the protected workflow into `main`.
+5. Run `upload` against one test string in one test language.
+6. Read the translation back with `verify`; compare exact text, string id, and
+   language id.
+7. Run `edit` against the new translation; read back again.
+8. Confirm the translation remained unapproved and no settings/source/language
+   changed.
+9. Only after those steps pass, decide whether to set
+   `CROWDIN_PRODUCTION_WRITES_ENABLED=true`.
+
+Current blocker: **no approved test project/resource id was provided**, and the
+test allowlist is empty. Therefore the workflow correctly refuses all writes.
+
+## 11. How the local agent requests an operation
+
+The local agent uses its existing GitHub CLI session. It does not receive the
+Crowdin token.
+
+Read project languages and progress:
 
 ```bash
-cd /data/data/com.termux/files/usr/tmp/opencode/zeroera-crowdin-local-agent
-node scripts/crowdin/sync-languages.mjs --write
+gh workflow run crowdin-agent.yml --ref main \
+  -f operation=read \
+  -f project_id=950551
 ```
 
-### UI shell limitation
+Read one string and its translations in all enabled target languages:
 
-The Crowdin target list is dynamic, but the application’s UI message catalogs are
-only `vi`, `en`, and `zh` (`UI_MESSAGE_LOCALES`). A new Crowdin locale can have its
-game-data translations, but its UI shell currently falls back to the available UI
-messages (English). Full UI localization for `fr`, `de`, `it`, `ja`, `ko`,
-`pt-PT`, `ru`, `id`, and `th` is a separate product/content task and is not solved
-by language discovery alone.
-
-## 7. Permission and verification status
-
-The existing MCP connector is a read-only discovery path in this task. The local
-agent has no token, so the following matrix separates the two.
-
-| Capability | Local agent PAT | Read-only MCP discovery | Evidence |
-| --- | --- | --- | --- |
-| Read project metadata | **BLOCKED** | **PASS** | project 950551, name, slug, source `zh-CN`, 11 targets |
-| Read target languages | **BLOCKED** | **PASS** | 11 IDs returned |
-| Read translation status/progress | **BLOCKED** | **PASS** | `get_project_progress` for 11 languages |
-| Read source file inventory | **BLOCKED** | **PASS** | 157 files, 6 active + 151 not imported |
-| Read source strings | **BLOCKED** | **PASS (sample)** | file 1, string IDs 1 and 3 |
-| Read translations | **BLOCKED** | **PASS (sample)** | en and vi, two strings each |
-| Read glossary/style guide | **BLOCKED** | **PASS** | glossary 749823, 0 terms; 0 style guides |
-| Upload translations | **BLOCKED / NOT TESTED** | Not allowed | no upload call made |
-| Edit translations | **BLOCKED / NOT TESTED** | Not allowed | CLI has no translation-edit command; API PATCH documented below |
-| Verify after upload | **BLOCKED / NOT TESTED** | Not allowed | no write to verify |
-| Approve translations | **NOT GRANTED** | Not allowed | no approval call; policy forbids |
-| Manage languages/settings | **NOT GRANTED** | Not allowed | no PATCH project call |
-| Delete source/translation | **NOT GRANTED** | Not allowed | no delete call |
-| Build/download translations | **BLOCKED** | Not run | no local token |
-| GitHub sync / deployment | **NOT RUN** | Not applicable | no repo translation changes |
-
-**No `WRITE PASS` is claimed.** A successful `--version`, a read-only API call, or
-a POST/PATCH probe that does not persist data is not write verification.
-
-### Direct translation edit
-
-The CLI command reference includes `crowdin string edit` for **source strings**,
-not an individual translation edit command. Direct translation editing must use the
-Crowdin API v2:
-
-```http
-PATCH /api/v2/projects/{projectId}/translations
-Content-Type: application/json
-
-[
-  { "op": "replace", "path": "/<translationId>", "value": { "text": "..." } }
-]
+```bash
+gh workflow run crowdin-agent.yml --ref main \
+  -f operation=read \
+  -f project_id=950551 \
+  -f string_id=123
 ```
 
-The repository currently uses REST `fetch` rather than
-`@crowdin/crowdin-api-client`. A small authenticated edit script would be required
-before claiming direct-edit capability. None was created, because there is no local
-token and no approved test resource.
+Verify a known translation:
 
-## 8. Crowdin API surface for the planned workflow
+```bash
+gh workflow run crowdin-agent.yml --ref main \
+  -f operation=verify \
+  -f project_id=950551 \
+  -f translation_id=456
+```
 
-Read-only:
+Read the safe result:
+
+```bash
+gh run list --workflow=crowdin-agent.yml --limit 1 \
+  --json databaseId,status,conclusion,event,headBranch,createdAt
+gh run view <run-id> --log | grep '^CROWDIN_AGENT_RESULT='
+```
+
+Upload to an allow-listed test project (after merge and test approval):
+
+```bash
+gh workflow run crowdin-agent.yml --ref main \
+  -f operation=upload \
+  -f project_id=<test-project-id> \
+  -f language_id=vi \
+  -f string_id=<test-string-id> \
+  -f text='Xin chào {name}' \
+  -f confirm=I_UNDERSTAND
+```
+
+The write job waits at the `crowdin-write` environment approval gate. The reviewer
+approves in the GitHub UI. The job then writes, reads back, and prints a result
+with `"verified": true`.
+
+For multi-line translation text, use a JSON body with `gh api` instead of shell
+quoting, for example:
+
+```bash
+jq -n \
+  --arg text "$TRANSLATION_TEXT" \
+  '{ref:"main",inputs:{operation:"upload",project_id:"<test>",language_id:"vi",string_id:"<id>",text:$text,confirm:"I_UNDERSTAND"}}' \
+| gh api -X POST repos/hericotta/Sisyphus-Deck/actions/workflows/crowdin-agent.yml/dispatches --input -
+```
+
+## 12. Evidence and local checks
 
 ```text
-GET  /api/v2/projects/{projectId}
-GET  /api/v2/projects/{projectId}/languages/progress
-GET  /api/v2/projects/{projectId}/files
-GET  /api/v2/projects/{projectId}/strings?fileId={fileId}
-GET  /api/v2/projects/{projectId}/translations?languageId={languageId}
+Repository secret name check
+  CROWDIN_PERSONAL_TOKEN, updated 2026-12-07T15:35:42Z
+  Value not read or printed.
+
+Existing read-only workflow
+  Run 48275027480, event workflow_dispatch, headBranch main
+  conclusion success
+  Validate Crowdin project and token: success
+  Crowdin dry-run: success
+  Crowdin sync / upload / download: skipped
+
+Environment setup
+  crowdin-read:  main-only, no reviewer, can_admins_bypass=false
+  crowdin-sync:  main-only, no reviewer, can_admins_bypass=false
+  crowdin-write: main-only, required reviewer hericotta,
+                 can_admins_bypass=false
+
+Repository variable
+  CROWDIN_PRODUCTION_WRITES_ENABLED=false
+
+Protected workflow code
+  .github/workflows/crowdin-agent.yml
+  scripts/crowdin/agent-request.mjs
+
+Targeted tests
+  node --test tests/crowdin-agent-workflow.test.mjs
+  7 passed, 0 failed
+  Includes read, upload/read-back, edit/read-back, verify, production gate,
+  test-project gate, placeholder mismatch.
+  No test calls the approval endpoint.
+
+No Crowdin write was performed.
+No approval was performed.
+No source string, project setting, language, or existing translation was changed.
 ```
 
-Translation write:
+The full repository test suite was also attempted locally; unrelated pre-existing
+tests require generated `data/normalized` files and the `fflate` dependency, which
+are absent in this worktree. The new Crowdin workflow tests pass independently.
 
-```text
-POST  /api/v2/projects/{projectId}/translations
-      body: { stringId, languageId, text }
+## 13. Acceptance answers
 
-PATCH /api/v2/projects/{projectId}/translations
-      JSON Patch: [{ op: "replace", path: "/<translationId>", value: { text } }]
-```
+1. **Can the local agent read the Crowdin project?**
+   **Yes, through GitHub Actions, without a direct Crowdin token.** The existing
+   read-only workflow run on `main` succeeded and the new workflow has read/verify
+   operations. It reads project metadata, all enabled target languages, progress,
+   source strings by id, and translations. It does not perform a bulk download of
+   all 157 files in one request.
 
-Important: `PUT /api/v2/projects/{projectId}/translations/{translationId}` is a
-restore operation, not a text edit.
+2. **Can it work with all target languages, not only EN/VI?**
+   **Yes for the workflow.** It reads `project.targetLanguageIds` dynamically. The
+   live project has 11 targets: `fr`, `de`, `it`, `ja`, `ko`, `pt-PT`, `ru`, `en`,
+   `vi`, `id`, `th`. Disabled languages are not processed. The committed website
+   registry and UI catalogs are still stale/limited, which is a separate delivery
+   issue.
 
-File translation import and build:
+3. **Can it edit translations?**
+   **The workflow implements the supported API edit and read-back, but it has not
+   been verified against Crowdin.** `EDIT PASS` is not claimed. The edit path is
+   `PATCH /projects/{projectId}/translations` with a JSON Patch replace operation.
 
-```text
-POST /api/v2/projects/{projectId}/translations/imports
-GET  /api/v2/projects/{projectId}/translations/imports/{importId}
-POST /api/v2/projects/{projectId}/translations/builds
-GET  /api/v2/projects/{projectId}/translations/builds/{buildId}/download
-```
+4. **Can it upload translations?**
+   **The workflow implements upload and read-back, but no real upload has been
+   performed.** `UPLOAD PASS` is not claimed. The test-project allowlist is empty
+   and production writes are disabled.
 
-Prohibited for this agent:
+5. **Can content be verified after upload?**
+   **The workflow implements exact read-back verification; it has only been tested
+   against a mock API so far.** A real test-project upload is still required before
+   claiming verification against Crowdin.
 
-```text
-POST  /api/v2/projects/{projectId}/approvals      # no approval
-PATCH /api/v2/projects/{projectId}                # no settings/language changes
-      with targetLanguageIds
-DELETE /api/v2/projects/{projectId}/...           # no deletes
-```
+6. **Can a new locale be handled without code changes?**
+   **Yes for Crowdin discovery, reading, and translation operations.** The workflow
+   derives the target list from the project. The website UI shell still needs a
+   message catalog for full UI localization; otherwise it falls back to English.
 
-## 9. Workflow design
-
-The workflow follows the read → context/glossary → draft → validate → upload →
-verify → download → GitHub sync → deployment order.
-
-1. **Preflight and discovery**
-   - `node scripts/crowdin/preflight.mjs --require-token --verify-api`
-   - `crowdin project list -o json`
-   - `crowdin language list --verbose -o json`
-   - `node scripts/crowdin/sync-languages.mjs --write` (registry refresh only)
-   - Snapshot the current language list, progress, file inventory, and target
-     strings before changing anything.
-
-2. **Read source and resources**
-   - Read source files/strings through the API or `crowdin string list`.
-   - Read the assigned glossary, style guides, and TM language pair when available.
-   - The current glossary has zero terms and there are no style guides; build a
-     local terminology sheet in `.crowdin/` first.
-   - Context/AI-context writes require a write scope beyond source read
-     (normally `project.source` write); if not explicitly granted, keep context
-     local and do not call `crowdin context upload`.
-
-3. **Draft per language**
-   - One language at a time; use the `translate` skill’s gap rule and format rules.
-   - Preserve placeholders, interpolation variables, HTML/Markdown tags, numbers,
-     units, symbols, plural categories, and game context.
-   - Use `.crowdin/translate/` scratch files; `.crowdin/` is gitignored.
-   - Do not translate the source into itself, do not modify source strings.
-
-4. **Validate before upload**
-   - Run the repository validator where applicable.
-   - Add a hard pre-upload gate for placeholder mismatches. The current
-     `validate-translations.mjs` records `PLACEHOLDER_MISMATCH` as a **warning**, so
-     the agent must promote placeholder mismatches to a blocking condition for
-     upload.
-   - Check ICU/plural forms against `language list --verbose` plural categories.
-   - Check missing/duplicate keys, HTML/Markdown tags, numbers/units/symbols,
-     length for UI fields, and terminology consistency.
-   - Do not upload if any blocking check fails.
-
-5. **Upload**
-   - Preferred: `crowdin upload translations <file> -l <languageId>` with no
-     `--auto-approve-imported`.
-   - Or API `POST /translations` for individual strings.
-   - `crowdin.yml` uses `update_option: update_as_unapproved`, which supports the
-     “unapproved until human review” policy.
-   - Never use `--auto-approve-imported` or auto-translate approval options.
-
-6. **Verify after upload**
-   - Read the same string back with `GET /translations?languageId=...` or the
-     equivalent CLI/API read.
-   - Compare text, language ID, string ID, and approval state.
-   - If the read-back does not match, treat the upload as failed and report it.
-   - Only after a real persisting write and successful read-back may the result be
-     called `WRITE PASS`.
-
-7. **Download and repository sync**
-   - The production workflow downloads approved translations only
-     (`export_only_approved: true`) and skips untranslated strings.
-   - The local agent should download to a scratch location or a dedicated branch,
-     validate, and open a PR; it must not push directly to `main`.
-   - GitHub synchronization remains the existing scheduled workflow’s job. No
-     GitHub token is used by the local Crowdin agent.
-
-8. **Deployment**
-   - Existing deployment pipeline remains unchanged.
-   - A local Crowdin edit does not deploy automatically; approval and the approved-
-     only download/PR path remain in between.
-
-9. **Integration skill applicability**
-   - `integration-sync` applies to CMS/app connectors, not to this file-based
-     project. No Crowdin app integration is configured for this workflow.
-   - `lqa-evaluation` via the `lqa-next` app requires `application.proxy`; that
-     scope is not in the minimal token. LQA is therefore not verified locally.
-
-## 10. Write verification plan (not executed)
-
-`WRITE PASS` is blocked until all of the following exist:
-
-1. A local PAT in `~/.config/zeroera-crowdin/agent.env`.
-2. A **test project or test resource explicitly approved by the user**. Project
-   `950551` must not be used for the write test.
-3. A baseline read of the test string/translation.
-4. One real persisting write (upload or edit).
-5. A read-back that shows the exact new value.
-6. A second edit and read-back if edit capability is being claimed.
-7. Evidence that approval status remained unapproved and no project language or
-   source string changed.
-
-Planned test sequence:
-
-```text
-read baseline (test resource)
-  → POST/PATCH one translation
-  → GET read-back
-  → compare exact text and language
-  → PATCH edit
-  → GET read-back
-  → confirm unapproved
-  → record IDs/timestamps
-```
-
-No cleanup/delete will be performed without separate approval. A write that cannot
-be read back is a failure, not a partial pass.
-
-## 11. Blockers and decisions needed
+## 14. Blockers and next actions
 
 | Blocker | Impact | Resolution |
 | --- | --- | --- |
-| No local PAT | All local read/write verification blocked | User creates dedicated token in `agent.env` |
-| Registry only en/vi | UI language registry stale | Run `sync-languages.mjs --write` after token |
-| 151 `not_imported` files; 6 mapped | Full local project coverage impossible today | Decide whether to import/expand file map; requires project/source work outside this agent’s write scope |
-| Glossary has 0 terms; no style guides | Terminology validation has no project source | Build local glossary/draft; upload later only with separate approval/scope |
-| `project.translation` write may permit approval | Policy-only approval guard | Use dedicated Translator-role member for technical boundary |
-| No translation-edit CLI command | Direct edit needs API script | Add an authenticated REST edit script after test approval |
-| LQA app needs `application.proxy` | LQA app not available with minimal token | Keep LQA local or approve the extra scope |
-| Context/glossary writes need extra scopes | Context/glossary upload blocked | Keep local, or approve source/glossary write explicitly |
-| UI messages only vi/en/zh | New locales have English UI shell | Add UI catalogs per locale if full UI localization is required |
-| No approved test project/resource | `WRITE PASS` impossible to claim | User provides test target and confirmation |
-| Production delivery may still be en/vi-focused | New locales may not reach public site | Product decision on enabling locales/UI/deployment |
+| Protected workflow not merged | Local agent cannot dispatch it on `main` | Review/merge the PR; environment protections are already configured |
+| No approved test project/resource | `UPLOAD PASS`, `EDIT PASS`, `WRITE PASS` impossible | Provide an approved test project id; add it to `CROWDIN_WRITE_TEST_PROJECT_IDS` |
+| Production writes disabled | No production upload/edit | Keep false until a real test passes; then explicitly enable |
+| Existing token write scope unknown | Write test may fail with 403 | Test against the approved test project; do not probe production |
+| No second maintainer | CODEOWNERS review cannot be mandatory | Add a trusted second maintainer, then enable code-owner review |
+| Repository secret is repo-scoped | Not isolated to one workflow | Optional stronger isolation: move the existing token to an environment secret or dedicated bot; requires re-entering the value in GitHub settings |
+| 151 files not imported; 6 mapped | Full local file coverage incomplete | Separate source/file-map/import decision |
+| Registry only en/vi; UI catalogs only vi/en/zh | New locales not fully delivered | Separate sync/UI localization work |
+| No automatic approval policy | Unapproved translations only | Keep manual review; do not add approval without explicit policy |
 
-## 12. Acceptance answers
-
-1. **Can the local agent read the entire Crowdin project?**
-   **Conditionally, at API level.** The project inventory of 157 files and the
-   language/progress metadata are readable, and a source-string sample was read.
-   A full local-agent read is **BLOCKED** because there is no local PAT. The local
-   repository maps only 6/157 files, so “entire project” is not complete in the
-   local sync pipeline.
-
-2. **Can it work with all target languages, not only en/vi?**
-   **Yes for discovery and code design; blocked for local execution.** The live
-   project has 11 targets, and the fixture test discovered all 11 without a code
-   change. The committed registry is stale at 2, and the local agent cannot refresh
-   it until the token exists.
-
-3. **Can it edit translations directly?**
-   **Not yet verified.** The API supports `PATCH /translations`; the CLI does not
-   provide an individual translation-edit command. No edit script was added and no
-   test write was performed. This is **BLOCKED**, not `EDIT PASS`.
-
-4. **Can it upload translations?**
-   **Not yet verified.** The CLI/API path is documented and configured, but no
-   upload occurred. This is **BLOCKED**, not `UPLOAD PASS`.
-
-5. **Can it verify after upload?**
-   **Not yet tested.** The read-back plan is defined, but there is no token and no
-   approved test resource. No `WRITE PASS` is claimed.
-
-6. **Can a new locale be handled without code changes?**
-   **Yes for discovery/data.** `sync-languages.mjs` and `languageOptions()` use the
-   project’s live target list; the 11-language fixture proves it. Caveats: the
-   registry must be refreshed with the token, and the UI shell falls back to
-   English for locales without UI message catalogs.
-
-## 13. Evidence log (no secrets)
-
-```text
-CLI
-  crowdin --version
-  → 5.6.1
-
-  crowdin status
-  → exit 78: CROWDIN_PERSONAL_TOKEN is empty
-
-Repository preflight
-  node scripts/crowdin/preflight.mjs
-  → projectId 950551, source zh-CN,
-    registeredTargetLanguages [en, vi],
-    mappedFiles 6, tokenPresent false, apiVerified false
-
-  node scripts/crowdin/preflight.mjs --require-token --verify-api
-  → exit 1: CROWDIN_PERSONAL_TOKEN is not available in this environment
-
-Read-only project discovery (MCP)
-  → project 950551 / sca-tid-zeroera / zh-CN
-  → 11 target languages
-  → 217,388 words / 13,229 phrases per target
-  → 157 files: 6 active, 151 not_imported
-  → source sample: file 1, string IDs 1 and 3
-  → translation samples: en and vi
-  → default glossary 749823, 0 terms; 0 style guides
-
-Dynamic-language fixture
-  → configuredTargetLanguages: 11
-  → translationReadyLanguages: 2
-  → selectableTargetLanguages: 2
-
-Credential storage
-  → directory mode 700
-  → agent.env mode 600, empty token
-  → no token in repository, crowdin.yml, logs, or command-line arguments
-```
-
-## 14. Final operational status
+## 15. Final operational status
 
 | Area | Status |
 | --- | --- |
-| Crowdin CLI 5.6.1 installed and executable | **PASS** |
-| Termux-compatible wrapper | **PASS (proot Debian)** |
-| Credential file outside repository | **PASS (mode 600)** |
-| Local token provisioned | **BLOCKED** |
-| Local authentication | **BLOCKED** |
-| Read-only project discovery | **PASS via MCP only; not local PAT** |
-| 11 target languages discovered | **PASS via MCP** |
-| Dynamic registry code handles 11 | **PASS (fixture)** |
-| Committed registry refreshed to 11 | **BLOCKED (no token)** |
-| Local READ verification | **BLOCKED** |
-| Translation upload | **BLOCKED / NOT TESTED** |
-| Translation edit | **BLOCKED / NOT TESTED** |
-| Post-upload verification | **BLOCKED / NOT TESTED** |
-| Approval | **NOT PERFORMED; policy forbids** |
-| Project languages/settings changed | **NO** |
+| Existing repository Crowdin secret confirmed | **PASS (name/metadata only; value never read)** |
+| Existing workflow can use the secret | **PASS (fresh read-only dry-run on main)** |
+| Local agent receives Crowdin token | **NO; by design** |
+| Protected read workflow | **Prepared in branch/PR; environment configured** |
+| Protected write workflow | **Prepared in branch/PR; environment configured** |
+| All 11 target languages supported dynamically | **PASS in code and tests** |
+| Real upload to Crowdin | **NOT PERFORMED** |
+| Real edit to Crowdin | **NOT PERFORMED** |
+| Real post-upload verification | **NOT PERFORMED** |
+| Translation approval | **NOT PERFORMED; no approval endpoint** |
+| Project settings/languages changed | **NO** |
 | Source strings changed | **NO** |
-| GitHub Actions token reused | **NO** |
-| Temporary secret-extraction workflow | **NO** |
+| Translation deleted | **NO** |
+| Crowdin token written to repository/local file/log/artifact | **NO** |
 | `WRITE PASS` | **NOT CLAIMED** |
