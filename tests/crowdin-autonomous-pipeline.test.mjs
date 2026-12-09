@@ -27,7 +27,7 @@ async function startMock(options = {}) {
     requests: [],
     nextTranslationId: 900,
     nextApprovalId: 1,
-    omitTranslationAssociations: options.omitTranslationAssociations ?? false,
+    omitTranslationAssociations: options.omitTranslationAssociations ?? true,
     project: {
       id: PROJECT_ID,
       identifier: 'agent-test',
@@ -163,6 +163,7 @@ async function startMock(options = {}) {
         if (state.omitTranslationAssociations) {
           delete item.stringId;
           delete item.languageId;
+          delete item.approvalStatus;
         }
         return { data: item };
       });
@@ -177,9 +178,12 @@ async function startMock(options = {}) {
     );
     if (req.method === 'GET' && translationMatch) {
       const translation = state.translations.get(Number(translationMatch[1]));
-      return translation
-        ? json(res, 200, { data: translation })
-        : json(res, 404, { error: { message: 'not found' } });
+      if (!translation) return json(res, 404, { error: { message: 'not found' } });
+      const item = { ...translation };
+      delete item.stringId;
+      delete item.languageId;
+      delete item.approvalStatus;
+      return json(res, 200, { data: item });
     }
 
     if (
@@ -197,7 +201,11 @@ async function startMock(options = {}) {
         approvalStatus: null
       };
       state.translations.set(translation.id, translation);
-      return json(res, 201, { data: translation });
+      const item = { ...translation };
+      delete item.stringId;
+      delete item.languageId;
+      delete item.approvalStatus;
+      return json(res, 201, { data: item });
     }
 
     if (
@@ -213,7 +221,15 @@ async function startMock(options = {}) {
         translation.text = operation.value.text;
         updated.push(translation);
       }
-      return json(res, 200, { data: updated.map((translation) => ({ data: translation })) });
+      return json(res, 200, {
+        data: updated.map((translation) => {
+          const item = { ...translation };
+          delete item.stringId;
+          delete item.languageId;
+          delete item.approvalStatus;
+          return { data: item };
+        })
+      });
     }
 
     if (
@@ -228,7 +244,13 @@ async function startMock(options = {}) {
           (!stringId || String(approval.stringId) === stringId)
       );
       return json(res, 200, {
-        data: matches.map((approval) => ({ data: approval })),
+        data: matches.map((approval) => {
+          const item = { ...approval };
+          delete item.stringId;
+          delete item.languageId;
+          delete item.approvalStatus;
+          return { data: item };
+        }),
         pagination: { offset: 0, limit: 500, total: matches.length }
       });
     }
@@ -247,12 +269,16 @@ async function startMock(options = {}) {
         translationId: translation.id,
         stringId: translation.stringId,
         languageId: translation.languageId,
-        approvalStatus: 'approved',
         createdAt: '2026-12-10T00:00:00+00:00'
       };
-      translation.approvalStatus = 'approved';
       state.approvals.set(approval.id, approval);
-      return json(res, 201, { data: approval });
+      return json(res, 201, {
+        data: {
+          id: approval.id,
+          translationId: approval.translationId,
+          createdAt: approval.createdAt
+        }
+      });
     }
 
     return json(res, 404, { error: { message: 'unexpected endpoint' } });
@@ -321,13 +347,10 @@ function seedApproval(mock, approval = {}) {
     translationId: 900,
     stringId: 103,
     languageId: 'vi',
-    approvalStatus: 'approved',
     createdAt: '2026-12-10T00:00:00+00:00',
     ...approval
   };
   mock.state.approvals.set(record.id, record);
-  const translation = mock.state.translations.get(record.translationId);
-  if (translation) translation.approvalStatus = 'approved';
   return record;
 }
 
@@ -409,10 +432,11 @@ test('upload reuses an identical unapproved draft instead of duplicating it', as
   assert.ok(!mock.state.requests.some((request) => request.method === 'POST'));
 });
 
-test('upload refuses to replace an approved translation', async (t) => {
+test('upload refuses to replace a translation with an approval resource', async (t) => {
   const mock = await startMock();
   t.after(mock.close);
-  seedTranslation(mock, { approvalStatus: 'approved' });
+  seedTranslation(mock);
+  seedApproval(mock);
 
   const result = await runPipeline(mock.baseUrl, {
     CROWDIN_AGENT_OPERATION: 'upload',
@@ -487,6 +511,8 @@ test('edit revises the draft while preserving the translation id', async (t) => 
   const result = await runPipeline(mock.baseUrl, {
     CROWDIN_AGENT_OPERATION: 'edit',
     CROWDIN_AGENT_TRANSLATION_ID: '900',
+    CROWDIN_AGENT_STRING_ID: '103',
+    CROWDIN_AGENT_LANGUAGE_ID: 'vi',
     CROWDIN_AGENT_TEXT: 'Salut {name}',
     ...WRITE_ENV
   });
@@ -502,14 +528,17 @@ test('edit revises the draft while preserving the translation id', async (t) => 
   assert.ok(mock.state.requests.some((request) => request.method === 'PATCH'));
 });
 
-test('edit refuses to touch an approved translation', async (t) => {
+test('edit refuses to touch a translation with an approval resource', async (t) => {
   const mock = await startMock();
   t.after(mock.close);
-  seedTranslation(mock, { approvalStatus: 'approved' });
+  seedTranslation(mock);
+  seedApproval(mock);
 
   const result = await runPipeline(mock.baseUrl, {
     CROWDIN_AGENT_OPERATION: 'edit',
     CROWDIN_AGENT_TRANSLATION_ID: '900',
+    CROWDIN_AGENT_STRING_ID: '103',
+    CROWDIN_AGENT_LANGUAGE_ID: 'vi',
     CROWDIN_AGENT_TEXT: 'Salut {name}',
     ...WRITE_ENV
   });
@@ -527,6 +556,8 @@ test('verify-after-edit proves text and id stability', async (t) => {
   const result = await runPipeline(mock.baseUrl, {
     CROWDIN_AGENT_OPERATION: 'verify-after-edit',
     CROWDIN_AGENT_TRANSLATION_ID: '900',
+    CROWDIN_AGENT_STRING_ID: '103',
+    CROWDIN_AGENT_LANGUAGE_ID: 'vi',
     CROWDIN_AGENT_TEXT: 'Salut {name}'
   });
 
@@ -544,7 +575,9 @@ test('lqa blocks a placeholder mismatch without calling approvals', async (t) =>
 
   const result = await runPipeline(mock.baseUrl, {
     CROWDIN_AGENT_OPERATION: 'lqa',
-    CROWDIN_AGENT_TRANSLATION_ID: '900'
+    CROWDIN_AGENT_TRANSLATION_ID: '900',
+    CROWDIN_AGENT_STRING_ID: '103',
+    CROWDIN_AGENT_LANGUAGE_ID: 'vi'
   });
 
   assert.equal(result.code, 1);
@@ -565,6 +598,8 @@ test('approve posts to the approvals endpoint and verifies the record', async (t
   const result = await runPipeline(mock.baseUrl, {
     CROWDIN_AGENT_OPERATION: 'approve',
     CROWDIN_AGENT_TRANSLATION_ID: '900',
+    CROWDIN_AGENT_STRING_ID: '103',
+    CROWDIN_AGENT_LANGUAGE_ID: 'vi',
     ...WRITE_ENV
   });
 
@@ -572,14 +607,14 @@ test('approve posts to the approvals endpoint and verifies the record', async (t
   const payload = resultFrom(result.stdout);
   assert.equal(payload.operation, 'approve');
   assert.equal(payload.approvalStatus, 'approved');
-  assert.equal(payload.translation.approvalStatus, 'approved');
+  assert.equal(payload.approvalStatusSource, 'approval-resource');
   assert.ok(payload.approval.id >= 1);
   assert.ok(
     mock.state.requests.some(
       (request) => request.method === 'POST' && request.pathname.endsWith('/approvals')
     )
   );
-  assert.equal(mock.state.translations.get(900).approvalStatus, 'approved');
+  assert.equal(mock.state.approvals.size, 1);
 });
 
 test('approve is blocked by LQA failures', async (t) => {
@@ -590,6 +625,8 @@ test('approve is blocked by LQA failures', async (t) => {
   const result = await runPipeline(mock.baseUrl, {
     CROWDIN_AGENT_OPERATION: 'approve',
     CROWDIN_AGENT_TRANSLATION_ID: '900',
+    CROWDIN_AGENT_STRING_ID: '103',
+    CROWDIN_AGENT_LANGUAGE_ID: 'vi',
     ...WRITE_ENV
   });
 
@@ -611,6 +648,8 @@ test('approve refuses to overwrite another approved translation', async (t) => {
   const result = await runPipeline(mock.baseUrl, {
     CROWDIN_AGENT_OPERATION: 'approve',
     CROWDIN_AGENT_TRANSLATION_ID: '900',
+    CROWDIN_AGENT_STRING_ID: '103',
+    CROWDIN_AGENT_LANGUAGE_ID: 'vi',
     ...WRITE_ENV
   });
 
@@ -630,11 +669,35 @@ test('final-read fails when the approval record is missing', async (t) => {
 
   const result = await runPipeline(mock.baseUrl, {
     CROWDIN_AGENT_OPERATION: 'final-read',
-    CROWDIN_AGENT_TRANSLATION_ID: '900'
+    CROWDIN_AGENT_TRANSLATION_ID: '900',
+    CROWDIN_AGENT_STRING_ID: '103',
+    CROWDIN_AGENT_LANGUAGE_ID: 'vi'
   });
 
   assert.equal(result.code, 1);
   assert.match(result.stderr, /no approval record/);
+});
+
+test('final-read succeeds when an approval resource exists without a status field', async (t) => {
+  const mock = await startMock();
+  t.after(mock.close);
+  seedTranslation(mock);
+  seedApproval(mock);
+
+  const result = await runPipeline(mock.baseUrl, {
+    CROWDIN_AGENT_OPERATION: 'final-read',
+    CROWDIN_AGENT_TRANSLATION_ID: '900',
+    CROWDIN_AGENT_STRING_ID: '103',
+    CROWDIN_AGENT_LANGUAGE_ID: 'vi'
+  });
+
+  assert.equal(result.code, 0, result.stderr);
+  const payload = resultFrom(result.stdout);
+  assert.equal(payload.operation, 'final-read');
+  assert.equal(payload.approvalStatus, 'approved');
+  assert.equal(payload.approvalStatusSource, 'approval-resource');
+  assert.equal(payload.approval.translationId, 900);
+  assert.equal(payload.approval.approved, true);
 });
 
 test('full-pipeline executes all eight stages and preserves the translation id', async (t) => {
@@ -657,9 +720,10 @@ test('full-pipeline executes all eight stages and preserves the translation id',
   assert.equal(payload.success, true);
   assert.equal(payload.finalText, 'Chào bạn {name}');
   assert.equal(payload.translation.text, 'Chào bạn {name}');
-  assert.equal(payload.translation.approvalStatus, 'approved');
+  assert.equal(payload.approvalStatus, 'approved');
+  assert.equal(payload.approvalStatusSource, 'approval-resource');
   assert.equal(mock.state.translations.get(payload.translationId).text, 'Chào bạn {name}');
-  assert.equal(mock.state.translations.get(payload.translationId).approvalStatus, 'approved');
+  assert.equal(mock.state.approvals.size, 1);
 
   const methods = mock.state.requests.map((request) => `${request.method} ${request.pathname}`);
   assert.ok(methods.some((entry) => entry === `POST /api/v2/projects/${PROJECT_ID}/translations`));
