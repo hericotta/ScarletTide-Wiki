@@ -1,0 +1,102 @@
+[
+	{
+		"Comment": "Generic knowledge of day 7 (main line 261028 redrafted, AI prepared, text plan confirmation)",
+		"Day": 7,
+		"HeroId": 0,
+		"ID": 1007,
+		"Review": 0,
+		"Text": "The pilot：\n\nis unconscious and we know that a week has passed. This is a few days more new things on the ship and think back that you all seem to have.\n\nI remember the time I spent these days. Although the export is a bit unpleasant, I would like to say an：thank you.\n\nI would like to learn more later.",
+		"TextKey": "LetterTemplate.",
+		"Type": 1
+	},
+	{
+		"Comment": "General • Awareness Day 30 (to be written)",
+		"Day": 30,
+		"HeroId": 0,
+		"ID": 1030,
+		"Review": 0,
+		"Text": "The pilot：\n\nis the thirtieth day we know today. A month is a short time and a short time and the ship's days seem to be particularly fast because you are there.\n\nIt is sometimes time to think about what you just see and it will not smile. Now we can talk a lot already.\n\nLet's go together next 30 days.",
+		"TextKey": "LetterTemplate.1030",
+		"Type": 1
+	},
+	{
+		"Comment": "General • Awareness Day 100 (to be written)",
+		"Day": 100,
+		"HeroId": 0,
+		"ID": 1100,
+		"Review": 0,
+		"Text": "",
+		"TextKey": "LetterTemplate.1100",
+		"Type": 1
+	},
+	{
+		"Comment": "General knowledge of day 365 (to be written)",
+		"Day": 365,
+		"HeroId": 0,
+		"ID": 1365,
+		"Review": 0,
+		"Text": "The pilot：\n\nhas been a full year.\n\nToday we meet for the first time a year ago. I may not have thought and will experience so many things with you afterwards.\n\nThis year, thanks to your care, and thanks for your trust. This year, I want to go further and look at more scenes with you in the next year.\n\nI also ask for more tutorials every day to come.",
+		"TextKey": "LetterTemplate.1365",
+		"Type": 1
+	},
+	{
+		"Comment": "General · His birthday (to be written)",
+		"Day": 0,
+		"HeroId": 0,
+		"ID": 2000,
+		"Review": 0,
+		"Text": "The pilot：\n\nis my birthday. A great deal of blessing was received early in the morning and a little wonder about how to respond.\n\nis the best guy to write to tell you, and I am very happy to spend this day with you.\n\nI want to join you today next year.",
+		"TextKey": "LetterTemplate.2000",
+		"Type": 2
+	},
+	{
+		"Comment": "Zero Awareness Day 7 (to be writed)",
+		"Day": 7,
+		"HeroId": 5001,
+		"ID": 50011007,
+		"Review": 0,
+		"Text": "Leader!\n\nis the 7th day we know! I steal the circle on the calendar, draw one day and draw a lot of things like\n\nI know how many new things：in the restaurant, seabirds on the deck, and who say \"good in the morning\" every day. But happy, I still see the pilot every day!\n\nwill be about it again?\n\n— zero",
+		"TextKey": "LetterTemplate.1001",
+		"Type": 1
+	},
+	{
+		"Comment": "Zero Awareness Day 30 (to be writed)",
+		"Day": 30,
+		"HeroId": 5001,
+		"ID": 50011030,
+		"Review": 0,
+		"Text": "Leader!\n\na month! Opresre says “What a month is commemorating”, but I think super is worth remembering it!\n\nFor these 30 days, the pilot taught me how many things were. Although my previous memories were not seen, there is now a new recollection every day, full of nothing.\n\nAlso like next month, please teach one half of the Butin you today!\n\n— zero is zero",
+		"TextKey": "LetterTemplate.50011030",
+		"Type": 1
+	},
+	{
+		"Comment": "Zero Awareness Day 100 (to be written)",
+		"Day": 100,
+		"HeroId": 5001,
+		"ID": 50011100,
+		"Review": 0,
+		"Text": "",
+		"TextKey": "LetterTemplate.50011100",
+		"Type": 1
+	},
+	{
+		"Comment": "Zero awareness day 365 (main line 261028 redrafted, AI prepared, text plan confirmation)",
+		"Day": 365,
+		"HeroId": 5001,
+		"ID": 50011365,
+		"Review": 0,
+		"Text": "The pilot：\n\nwas a year later,\n\nwas a pilot who brought me back from the sea. I did not know my name even then. “Zer” was my own choosing, you said I liked it as long as I liked — I had my name from that day and I had so many partners.\n\nThe pilot cared for me many times this year. Then came to protect the pilot, so good? If I wasn't the pilot, I was able to walk you along.\n\nnext year, and every year thereafter!\n\n— zero — no one has gone along.",
+		"TextKey": "LetterTemplate.50011365",
+		"Type": 1
+	},
+	{
+		"Comment": "Zero birthday (pending)",
+		"Day": 0,
+		"HeroId": 5001,
+		"ID": 50012000,
+		"Review": 0,
+		"Text": "Leader!\n\nis a zero birthday today! Everyone comes to me with the Happy Birthday, Opule also pretending that I got out of a cake and got away and hey.\n\nI am not really aware of the day of my real birthday. But I do not need to have a life on this ship, with the pilot, and today is the most special day!\n\nwill have to come together next year!\n\n— zero",
+		"TextKey": "LetterTemplate.50012000",
+		"Type": 2
+	}
+]

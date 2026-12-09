@@ -1,0 +1,811 @@
+[
+	{
+		"Baseinfo": "",
+		"Cexprience": "",
+		"Comment": "",
+		"DataName": "Ricochet_Data",
+		"Description": "",
+		"DisassembleItem": "",
+		"DisassembleItemNum": "",
+		"EquipBuff": [
+			"5021_RicochetSub1T_0",
+			"5021_RicochetSub1T_1",
+			"5021_RicochetSub1T_2",
+			"5021_RicochetSub1T_3",
+			"5021_RicochetSub1T_4",
+			"5021_RicochetSub1T_5"
+		],
+		"EquipDesc": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"HeroID": "",
+		"ID": "",
+		"Name": "",
+		"NewGetScript": "",
+		"RareLevel": "",
+		"SameItemID0": "",
+		"UnlockTalentPools": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		]
+	},
+	{
+		"Baseinfo": "",
+		"Cexprience": "",
+		"Comment": "",
+		"DataName": "",
+		"Description": "",
+		"DisassembleItem": "",
+		"DisassembleItemNum": "",
+		"EquipBuff": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"EquipDesc": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"HeroID": "",
+		"ID": "",
+		"Name": "",
+		"NewGetScript": "",
+		"RareLevel": "",
+		"SameItemID0": "",
+		"SkinID": "",
+		"UnlockTalentPools": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		]
+	},
+	{
+		"Baseinfo": "",
+		"Cexprience": "",
+		"Comment": "",
+		"DataName": "",
+		"Description": "",
+		"DisassembleItem": "",
+		"DisassembleItemNum": "",
+		"EquipBuff": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"EquipDesc": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"HeroID": "",
+		"ID": "",
+		"Name": "",
+		"NewGetScript": "",
+		"RareLevel": "",
+		"SameItemID0": "",
+		"SkinID": "",
+		"UnlockTalentPools": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		]
+	},
+	{
+		"Baseinfo": "",
+		"Cexprience": "",
+		"Comment": "",
+		"DataName": "",
+		"Description": "",
+		"DisassembleItem": "",
+		"DisassembleItemNum": "",
+		"EquipBuff": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"EquipDesc": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"HeroID": "",
+		"ID": "",
+		"Name": "",
+		"NewGetScript": "",
+		"RareLevel": "",
+		"SameItemID0": "",
+		"UnlockTalentPools": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		]
+	},
+	{
+		"Baseinfo": "",
+		"Cexprience": "",
+		"Comment": "",
+		"DataName": "",
+		"Description": "",
+		"DisassembleItem": "",
+		"DisassembleItemNum": "",
+		"EquipBuff": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"EquipDesc": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"HeroID": "",
+		"ID": "",
+		"Name": "",
+		"NewGetScript": "",
+		"RareLevel": "",
+		"SameItemID0": "",
+		"UnlockTalentPools": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		]
+	},
+	{
+		"Baseinfo": "",
+		"Cexprience": "",
+		"Comment": "",
+		"DataName": "",
+		"Description": "",
+		"DisassembleItem": "",
+		"DisassembleItemNum": "",
+		"EquipBuff": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"EquipDesc": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"HeroID": "",
+		"ID": "",
+		"Name": "",
+		"NewGetScript": "",
+		"RareLevel": "",
+		"SameItemID0": "",
+		"SkinID": "",
+		"UnlockTalentPools": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		]
+	},
+	{
+		"Baseinfo": "",
+		"Cexprience": "",
+		"Comment": "",
+		"DataName": "",
+		"Description": "",
+		"DisassembleItem": "",
+		"DisassembleItemNum": "",
+		"EquipBuff": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"EquipDesc": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"HeroID": "",
+		"ID": "",
+		"Name": "",
+		"NewGetScript": "",
+		"RareLevel": "",
+		"SameItemID0": "",
+		"SkinID": "",
+		"UnlockTalentPools": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		]
+	},
+	{
+		"Baseinfo": "",
+		"Cexprience": "",
+		"Comment": "",
+		"DataName": "",
+		"Description": "",
+		"DisassembleItem": "",
+		"DisassembleItemNum": "",
+		"EquipBuff": [
+			"5022_ScorpionSub1T_0",
+			"5022_ScorpionSub1T_1",
+			"5022_ScorpionSub1T_2",
+			"5022_ScorpionSub1T_3",
+			"5022_ScorpionSub1T_4",
+			"5022_ScorpionSub1T_5"
+		],
+		"EquipDesc": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"HeroID": "",
+		"ID": "",
+		"Name": "",
+		"NewGetScript": "",
+		"RareLevel": "",
+		"SameItemID0": "",
+		"SkinID": "",
+		"UnlockTalentPools": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		]
+	},
+	{
+		"Baseinfo": "",
+		"Cexprience": "",
+		"Comment": "",
+		"DataName": "",
+		"Description": "",
+		"DisassembleItem": "",
+		"DisassembleItemNum": "",
+		"EquipBuff": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"EquipDesc": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"HeroID": "",
+		"ID": "",
+		"Name": "",
+		"NewGetScript": "",
+		"RareLevel": "",
+		"SameItemID0": "",
+		"SkinID": "",
+		"UnlockTalentPools": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		]
+	},
+	{
+		"Baseinfo": "",
+		"Cexprience": "",
+		"Comment": "",
+		"DataName": "",
+		"Description": "",
+		"DisassembleItem": "",
+		"DisassembleItemNum": "",
+		"EquipBuff": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"EquipDesc": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"HeroID": "",
+		"ID": "",
+		"Name": "",
+		"NewGetScript": "",
+		"RareLevel": "",
+		"SameItemID0": "",
+		"SkinID": "",
+		"UnlockTalentPools": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		]
+	},
+	{
+		"Baseinfo": "",
+		"Cexprience": "",
+		"Comment": "",
+		"DataName": "Laimont_Data",
+		"Description": "",
+		"DisassembleItem": "",
+		"DisassembleItemNum": "",
+		"EquipBuff": [
+			"5026_LaimontSub1T_0",
+			"5026_LaimontSub1T_1",
+			"5026_LaimontSub1T_2",
+			"5026_LaimontSub1T_3",
+			"5026_LaimontSub1T_4",
+			"5026_LaimontSub1T_5"
+		],
+		"EquipDesc": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"HeroID": "",
+		"ID": "",
+		"Name": "",
+		"NewGetScript": "",
+		"RareLevel": "",
+		"SameItemID0": "",
+		"SkinID": "",
+		"UnlockTalentPools": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		]
+	},
+	{
+		"Baseinfo": "",
+		"Cexprience": "",
+		"Comment": "",
+		"DataName": "Liufeng_Data",
+		"Description": "",
+		"DisassembleItem": "",
+		"DisassembleItemNum": "",
+		"EquipBuff": [
+			"5023_LiufengSub1T_0",
+			"5023_LiufengSub1T_1",
+			"5023_LiufengSub1T_2",
+			"5023_LiufengSub1T_3",
+			"5023_LiufengSub1T_4",
+			"5023_LiufengSub1T_5"
+		],
+		"EquipDesc": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"HeroID": "",
+		"ID": "",
+		"Name": "",
+		"NewGetScript": "",
+		"RareLevel": "",
+		"SameItemID0": "",
+		"SkinID": "",
+		"UnlockTalentPools": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		]
+	},
+	{
+		"Baseinfo": "",
+		"Cexprience": "",
+		"Comment": "",
+		"DataName": "",
+		"Description": "",
+		"DisassembleItem": "",
+		"DisassembleItemNum": "",
+		"EquipBuff": [
+			"5025_HemingSub1T_0",
+			"5025_HemingSub1T_1",
+			"5025_HemingSub1T_2",
+			"5025_HemingSub1T_3",
+			"5025_HemingSub1T_4",
+			"5025_HemingSub1T_5"
+		],
+		"EquipDesc": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"HeroID": "",
+		"ID": "",
+		"Name": "",
+		"NewGetScript": "",
+		"RareLevel": "",
+		"SameItemID0": "",
+		"SkinID": "",
+		"UnlockTalentPools": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		]
+	},
+	{
+		"Baseinfo": "",
+		"Cexprience": "",
+		"Comment": "",
+		"DataName": "",
+		"Description": "",
+		"DisassembleItem": "",
+		"DisassembleItemNum": "",
+		"EquipBuff": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"EquipDesc": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"HeroID": "",
+		"ID": "",
+		"Name": "",
+		"NewGetScript": "",
+		"RareLevel": "",
+		"SameItemID0": "",
+		"SkinID": "",
+		"UnlockTalentPools": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		]
+	},
+	{
+		"Baseinfo": "",
+		"Cexprience": "",
+		"Comment": "",
+		"DataName": "",
+		"Description": "",
+		"DisassembleItem": "",
+		"DisassembleItemNum": "",
+		"EquipBuff": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"EquipDesc": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"HeroID": "",
+		"ID": "",
+		"Name": "",
+		"NewGetScript": "",
+		"RareLevel": "",
+		"SameItemID0": "",
+		"SkinID": "",
+		"UnlockTalentPools": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		]
+	},
+	{
+		"Baseinfo": "",
+		"Cexprience": "",
+		"Comment": "",
+		"DataName": "Fang_Data",
+		"Description": "",
+		"DisassembleItem": "",
+		"DisassembleItemNum": "",
+		"EquipBuff": [
+			"5020_FangSub1T_0",
+			"5020_FangSub1T_1",
+			"5020_FangSub1T_2",
+			"5020_FangSub1T_3",
+			"5020_FangSub1T_4",
+			"5020_FangSub1T_5"
+		],
+		"EquipDesc": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"HeroID": "",
+		"ID": "",
+		"Name": "",
+		"NewGetScript": "",
+		"RareLevel": "",
+		"SameItemID0": "",
+		"SkinID": "",
+		"UnlockTalentPools": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		]
+	},
+	{
+		"Baseinfo": "",
+		"Cexprience": "",
+		"Comment": "",
+		"DataName": "Sacador_Data",
+		"Description": "",
+		"DisassembleItem": "",
+		"DisassembleItemNum": "",
+		"EquipBuff": [
+			"5019_SacadorSub1T_0",
+			"5019_SacadorSub1T_1",
+			"5019_SacadorSub1T_2",
+			"5019_SacadorSub1T_3",
+			"5019_SacadorSub1T_4",
+			"5019_SacadorSub1T_5"
+		],
+		"EquipDesc": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"HeroID": "",
+		"ID": "",
+		"Name": "",
+		"NewGetScript": "",
+		"RareLevel": "",
+		"SameItemID0": "",
+		"SkinID": "",
+		"UnlockTalentPools": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		]
+	},
+	{
+		"Baseinfo": "",
+		"Cexprience": "",
+		"Comment": "",
+		"DataName": "Severin_Data",
+		"Description": "",
+		"DisassembleItem": "",
+		"DisassembleItemNum": "",
+		"EquipBuff": [
+			"5038_SeverinSub1T_0",
+			"5038_SeverinSub1T_1",
+			"5038_SeverinSub1T_2",
+			"5038_SeverinSub1T_3",
+			"5038_SeverinSub1T_4",
+			"5038_SeverinSub1T_5"
+		],
+		"EquipDesc": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"HeroID": "",
+		"ID": "",
+		"Name": "",
+		"NewGetScript": "",
+		"RareLevel": "",
+		"SameItemID0": "",
+		"SkinID": "",
+		"UnlockTalentPools": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		]
+	},
+	{
+		"Baseinfo": "",
+		"Cexprience": "",
+		"Comment": "",
+		"DataName": "",
+		"Description": "",
+		"DisassembleItem": "",
+		"DisassembleItemNum": "",
+		"EquipBuff": [
+			"5024_OpraySub1T_0",
+			"5024_OpraySub1T_1",
+			"5024_OpraySub1T_2",
+			"5024_OpraySub1T_3",
+			"5024_OpraySub1T_4",
+			"5024_OpraySub1T_5"
+		],
+		"EquipDesc": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"HeroID": "",
+		"ID": "",
+		"Name": "",
+		"NewGetScript": "",
+		"RareLevel": "",
+		"SameItemID0": "",
+		"SkinID": "",
+		"UnlockTalentPools": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		]
+	},
+	{
+		"Baseinfo": "",
+		"Cexprience": "",
+		"Comment": "AXE",
+		"DataName": "Axe_Data",
+		"Description": "",
+		"DisassembleItem": "",
+		"DisassembleItemNum": "",
+		"EquipBuff": [
+			"5036_AxeSub1T_0",
+			"5036_AxeSub1T_1",
+			"5036_AxeSub1T_2",
+			"5036_AxeSub1T_3",
+			"5036_AxeSub1T_4",
+			"5036_AxeSub1T_5"
+		],
+		"EquipDesc": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		],
+		"HeroID": "",
+		"ID": "",
+		"Name": "",
+		"NewGetScript": "",
+		"RareLevel": "",
+		"SameItemID0": "",
+		"SkinID": "",
+		"UnlockTalentPools": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		]
+	}
+]
