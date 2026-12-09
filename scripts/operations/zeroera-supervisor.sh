@@ -15,7 +15,7 @@ SUPERVISOR_PID_FILE="$STATE/zeroera-supervisor.pid"
 STOP_FILE="$STATE/zeroera-supervisor-stop"
 WATCHDOG_INTERVAL=${ZEROERA_WATCHDOG_INTERVAL:-60}
 MAX_RESTARTS=${ZEROERA_MAX_RESTARTS:-5}
-PUBLIC_URL=https://sisyphus.share.zrok.io
+PUBLIC_URL=${PUBLIC_BASE_URL:-https://sisyphus.share.zrok.io}
 LOCAL_PORT=${ZEROERA_PRODUCTION_PORT:-3001}
 mkdir -p "$STATE" "$OPS_STATE"
 exec 9>"$LOCK"
@@ -163,6 +163,7 @@ write_state() {
     --argjson zrokShare "$(zrok_share_ok && printf true || printf false)" \
     --arg localHttp "$local_code" \
     --arg publicHttp "$public_code" \
+    --arg publicUrl "$PUBLIC_URL" \
     --arg localTtfb "$local_ttfb" \
     --arg publicTtfb "$public_ttfb" \
     --arg registryUpdatedAt "$registry_at" \
@@ -189,7 +190,7 @@ write_state() {
         localTtfbSeconds: ($localTtfb | tonumber),
         publicHttp: $publicHttp,
         publicTtfbSeconds: ($publicTtfb | tonumber),
-        publicUrl: "https://sisyphus.share.zrok.io"
+        publicUrl: $publicUrl
       },
       crowdin: {
         registryUpdatedAt: (if $registryUpdatedAt == "" then null else $registryUpdatedAt end),
