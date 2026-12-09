@@ -1,0 +1,12 @@
+{
+  "lastSyncAt": "2026-12-09T02:07:52.080Z",
+  "sourceCommit": "f98898a8fafa5e66aa7c6537a0cdb2b65e1f115b",
+  "workflowRun": "https://github.com/hericotta/Sisyphus-Deck/actions/runs/48210469808",
+  "projectSlug": "sca-tid-zeroera",
+  "sourceLanguage": "zh-CN",
+  "targetLanguages": [
+    "en",
+    "vi"
+  ],
+  "validation": "passed"
+}
