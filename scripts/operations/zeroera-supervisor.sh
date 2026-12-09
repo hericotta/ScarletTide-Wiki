@@ -79,7 +79,7 @@ start_app() {
   fi
   log "starting application supervisor"
   DATA_DIR="${ZEROERA_DATA_DIR:-$ROOT/data/normalized}" \
-    nohup setsid bash "$STATE/supervisor.sh" >/dev/null 2>&1 &
+    nohup setsid bash "$STATE/supervisor.sh" >/dev/null 2>&1 9>&- &
   for _ in $(seq 1 20); do
     app_ok && app_child_ok && return 0
     sleep 1
@@ -98,7 +98,7 @@ start_watcher() {
   log "starting deployment watcher (root=$watcher_root)"
   ZEROERA_ENV_FILE="${ZEROERA_ENV_FILE:-$watcher_root/.env}" \
   ZEROERA_DATA_DIR="${ZEROERA_DATA_DIR:-$watcher_root/data/normalized}" \
-    bash "$watcher_root/scripts/production-auto-deploy.sh" start >/dev/null 2>&1 || true
+    bash "$watcher_root/scripts/production-auto-deploy.sh" start >/dev/null 2>&1 9>&- || true
   for _ in $(seq 1 10); do
     watcher_ok && return 0
     sleep 1
@@ -118,7 +118,7 @@ start_zrok() {
     return 1
   fi
   log "starting zrok public supervisor"
-  nohup setsid bash "$STATE/zrok-public-supervisor.sh" >/dev/null 2>&1 &
+  nohup setsid bash "$STATE/zrok-public-supervisor.sh" >/dev/null 2>&1 9>&- &
   for _ in $(seq 1 20); do
     zrok_sup_ok && zrok_share_ok && return 0
     sleep 1
@@ -281,7 +281,7 @@ start_cmd() {
   rm -f "$STOP_FILE"
   export ZEROERA_SUPERVISOR_MODE=1
   export ZEROERA_ALLOW_AUTO_DISPATCH="${ZEROERA_ALLOW_AUTO_DISPATCH:-1}"
-  nohup setsid bash "$0" run >/dev/null 2>&1 &
+  nohup setsid bash "$0" run >/dev/null 2>&1 9>&- &
   for _ in $(seq 1 10); do
     [ -f "$SUPERVISOR_PID_FILE" ] && return 0
     sleep 1

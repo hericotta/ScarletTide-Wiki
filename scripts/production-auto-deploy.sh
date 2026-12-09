@@ -167,7 +167,7 @@ install_deps() {
   local lock_hash
   lock_hash=$(sha256sum "$DEPLOY_WT/package-lock.json" | awk '{print $1}')
   if [ ! -d "$DEPLOY_WT/node_modules" ] || [ "$(cat "$DEPS_HASH" 2>/dev/null || true)" != "$lock_hash" ]; then
-    (cd "$DEPLOY_WT" && npm ci) >>"$LOG" 2>&1
+    (cd "$DEPLOY_WT" && npm ci) >>"$LOG" 2>&1 9>&-
     printf '%s\n' "$lock_hash" >"$DEPS_HASH"
   fi
 }
@@ -206,7 +206,7 @@ check_build() {
   : >"$candidate_log"
   log "event=candidate-start port=$port"
   (cd "$DEPLOY_WT" && exec env PORT="$port" HOST=127.0.0.1 ORIGIN="$PUBLIC_URL" DATA_DIR="$NORMALIZED_DATA" \
-    node --env-file="$ENV_FILE" build) >>"$candidate_log" 2>&1 &
+    node --env-file="$ENV_FILE" build) >>"$candidate_log" 2>&1 9>&- &
   tmp_pid=$!
   for _ in $(seq 1 30); do
     if ! kill -0 "$tmp_pid" 2>/dev/null; then
@@ -289,7 +289,7 @@ restart_production() {
     return 1
   fi
 
-  nohup setsid bash "$STATE/supervisor.sh" >/dev/null 2>&1 &
+  nohup setsid bash "$STATE/supervisor.sh" >/dev/null 2>&1 9>&- &
   for _ in $(seq 1 40); do
     curl -fsS --max-time 2 "http://127.0.0.1:$PRODUCTION_PORT/" >/dev/null 2>&1 && return 0
     sleep 1
@@ -327,7 +327,7 @@ deploy_once() {
   set_state lastDeployTargetSha "$remote"
   ensure_worktree "$remote"
   install_deps
-  if ! (cd "$DEPLOY_WT" && timeout --kill-after=30 "$BUILD_TIMEOUT" npm run build) >>"$LOG" 2>&1; then
+  if ! (cd "$DEPLOY_WT" && timeout --kill-after=30 "$BUILD_TIMEOUT" npm run build) >>"$LOG" 2>&1 9>&-; then
     log "build failed; production untouched"
     set_state lastBuildResult failure
     set_state lastError "build failed for $remote"

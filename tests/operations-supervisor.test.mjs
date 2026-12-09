@@ -99,6 +99,17 @@ test('watchdog auto-dispatch is gated and deduped', () => {
   fs.rmSync(dir, { recursive: true, force: true });
 });
 
+test('child processes never inherit the deploy lock fd', () => {
+  const watcher = fs.readFileSync(path.join(ROOT, 'scripts/production-auto-deploy.sh'), 'utf8');
+  const supervisor = fs.readFileSync(SUPERVISOR, 'utf8');
+  // A spawned production supervisor inheriting fd 9 keeps flock held forever
+  // and blocks every later deploy cycle.
+  for (const script of [watcher, supervisor]) {
+    assert.match(script, /9>&-/);
+  }
+  assert.match(watcher, /supervisor\.sh.*9>&-/);
+});
+
 test('status command never prints credential-like values', () => {
   const text = fs.readFileSync(path.join(ROOT, 'scripts/operations/ops-status.mjs'), 'utf8');
   assert.doesNotMatch(text, /CROWDIN_PERSONAL_TOKEN\s*=/);
