@@ -61,6 +61,8 @@ either file.
 | `ZEROERA_DEPLOY_WORKTREE` | `$HOME/.zeroera-production-deploy` | Clean detached build worktree |
 | `ZEROERA_BUILD_TIMEOUT` | `900` | Build timeout in seconds |
 | `ZEROERA_PRODUCTION_PORT` | `3001` | Local production port |
+| `ZEROERA_ENV_FILE` | `$ROOT/.env` | Env file for the candidate server |
+| `ZEROERA_DATA_DIR` | `$ROOT/data/normalized` | Normalized data for the candidate check |
 
 ## Known infrastructure limitation
 
