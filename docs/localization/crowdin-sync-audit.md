@@ -172,9 +172,9 @@ history.
 | Readiness rule | A language is ready only when exported files contain actually translated strings |
 | Empty exports | Pruned only for not-ready languages with 0 usable strings (54 files); en/vi never touched |
 | Translation PR target | `main` |
-| Translation PRs merged | #18 `192028d`, #24 `1938dea` |
-| Termux watcher | Running, PID `26076`, 300 s interval |
-| Automatic deployment | Verified: `e3a6d5d`, `71a2224`, and `1938dea` each detected, built, health-checked and deployed |
+| Translation PRs merged | #18 `192028d`, #24 `b368226` |
+| Termux watcher | Running, PID `8028`, 300 s interval |
+| Automatic deployment | Verified: `e3a6d5d`, `71a2224`, and `b368226` each detected, built, health-checked and deployed |
 | Production public EN/VI DOM | **PASS** when the tunnel is reachable (`Ridon` vs `Rydon`, `html lang` en/vi) |
 | Public tunnel | Intermittent 502/timeouts from zrok/OpenZiti edge-router network; retries return 200 |
 | Post-enable scheduled execution | **STILL NOT OBSERVED** (GitHub scheduler has not fired the cron since 04:29Z) |

@@ -12,16 +12,18 @@ Verified at report time:
 
 | Item | Value |
 | --- | --- |
-| `origin/main` | `1938dea` (`chore(i18n): sync approved Crowdin translations (#24)`) |
-| Production deployed SHA | `1938dea` (`1938deacdabb0f62db98acdeaab9a3afb8924409`) |
-| Previous deployed SHA | `71a2224` |
+| `origin/main` | `b368226` (`Harden production candidate identity verification (#25)`) |
+| Production deployed SHA | `b368226` (`b3682265537aaeeaaa00410fa676e270453c1b61`) |
+| Previous deployed SHA | `1938dea` |
 | Deployment source | `scripts/production-auto-deploy.sh` |
-| Watcher PID | `26076` (alive) |
+| Watcher PID | `8028` (alive) |
 | Watcher interval | 300 seconds |
 
 The watcher was started from a clean worktree whose `.runtime/production` points at the real
 production state, with `ZEROERA_ENV_FILE` and `ZEROERA_DATA_DIR` pointing at the production
-checkout. The production server itself keeps its original working directory and port.
+checkout. The watcher then automatically deployed `71a2224` (09:49Z) and `1938dea` (10:02Z) and, after the
+candidate-identity hardening, reports `deployed b368226` at `10:32:55Z` with `lastResult: no-change`
+on subsequent polls. The production server itself keeps its original working directory and port.
 
 ## 2. Scheduled run ID and event
 
@@ -75,11 +77,11 @@ Translation PRs:
 
 ```json
 {
-  "watcherPid": "26076",
+  "watcherPid": "8028",
   "watcherRunning": true,
   "intervalSeconds": 300,
-  "deployedSha": "1938dea",
-  "originMainSha": "1938dea",
+  "deployedSha": "b368226",
+  "originMainSha": "b368226",
   "upToDate": true,
   "localProductionHttp": "200",
   "publicUrl": "https://sisyphus.share.zrok.io",

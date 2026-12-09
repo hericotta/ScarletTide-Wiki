@@ -211,8 +211,8 @@ The public tunnel failure is infrastructure/network-side, not a build or applica
   actually translated strings do. The 9 languages at 0% remain in the dropdown as disabled
   (`Chưa đồng bộ`) and are not selectable (`/api/locale/ja` and `/api/locale/de` return 400).
 - Empty exports for not-ready languages are pruned (54 files); `en`/`vi` files are never touched.
-- The production watcher is now running (PID `26076`) and has automatically deployed new main
-  commits (`e3a6d5d`, `71a2224`, `1938dea`) with health checks and rollback safety.
+- The production watcher is now running (PID `8028`) and has automatically deployed new main
+  commits (`e3a6d5d`, `71a2224`, `b368226`) with health checks and rollback safety.
 - Public production EN/VI DOM was verified when the tunnel was reachable:
   `html lang=en` with `Ridon`, `html lang=vi` with `Rydon`; locale redirect keeps query parameters.
 - Browser QA with the expanded 12-option dropdown: **47/47 checks passed** across

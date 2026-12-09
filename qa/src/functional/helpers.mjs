@@ -37,12 +37,18 @@ export async function mainHeading(page) {
 }
 
 export async function setRange(page, selector, value) {
-  await page.locator(selector).evaluate((element, nextValue) => {
-    element.value = String(nextValue);
-    element.dispatchEvent(new Event('input', { bubbles: true }));
-    element.dispatchEvent(new Event('change', { bubbles: true }));
-  }, value);
-  await page.waitForTimeout(200);
+  const expected = String(value);
+  for (let attempt = 0; attempt < 20; attempt += 1) {
+    await page.locator(selector).evaluate((element, nextValue) => {
+      element.value = String(nextValue);
+      element.dispatchEvent(new Event('input', { bubbles: true }));
+      element.dispatchEvent(new Event('change', { bubbles: true }));
+    }, value);
+    await page.waitForTimeout(250);
+    // A range control can be visible before Svelte hydration is complete.
+    // Retry until the bound chip reflects the value instead of racing hydration.
+    if ((await rangeChipText(page, selector)) === expected) return;
+  }
 }
 
 export async function rangeChipText(page, selector) {
