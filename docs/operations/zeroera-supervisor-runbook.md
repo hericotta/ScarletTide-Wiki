@@ -63,4 +63,17 @@ chmod +x ~/.termux/boot/00-zeroera
 
 4. Reboot once and verify with `zeroera-supervisor.sh status` plus a public probe.
 
+Validate the installation without starting anything first:
+
+```bash
+bash scripts/operations/termux-boot-zeroera.sh --preflight
+```
+
+It must print `ok` for the supervisor script, both production supervisor scripts, the env file,
+and normalized data. The script resolves the deploy worktree first, pins
+`ZEROERA_STATE_DIR` to the production state directory, checks files with `-f` (repo scripts are
+mode 600, not executable), and logs failures to `.runtime/production/zeroera-boot.log`.
+Boot persistence is **not** classified PASS until a real reboot is followed by verified recovery
+(activation check: `zeroera-supervisor.sh status` shows overall HEALTHY after that reboot).
+
 No root is required and no Android security setting is bypassed by this script.
