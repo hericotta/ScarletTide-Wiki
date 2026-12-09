@@ -152,9 +152,7 @@ export function loadCrowdinTranslations({ root, fileMap, metadata, sourceTextMap
     }
     seenFamilies.add(family);
 
-    const directories = entry.translationDirectories?.length
-      ? entry.translationDirectories
-      : translationDirectoriesFor(entry, availableDirectories);
+    const directories = translationDirectoriesFor(entry, availableDirectories);
     const byKey = new Map();
     const textIndex = new Map();
     const stats = {

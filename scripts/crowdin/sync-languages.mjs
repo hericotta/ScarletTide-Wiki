@@ -194,6 +194,7 @@ function buildEntry(language, { sourceLanguage, availableDirectories, fileMap, p
   entry.filesPresent = files.filter((file) => file.status === 'present').length;
   entry.filesMissing = files.filter((file) => file.status === 'missing').map((file) => file.translationPath);
   entry.translationReady = entry.filesPresent > 0;
+  entry.translationComplete = entry.filesExpected > 0 && entry.filesPresent === entry.filesExpected;
   entry.uiMessages = UI_MESSAGE_LOCALES.includes(localeBase(websiteLocale));
   entry.selectable = entry.enabled && (entry.translationReady || entry.websiteLocale === 'zh');
   entry.translationFiles = files;

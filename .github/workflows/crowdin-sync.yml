@@ -87,12 +87,6 @@ jobs:
             git checkout -B "$AUTOMATION_BRANCH" "origin/$DEPLOYMENT_BRANCH"
           fi
 
-      - name: Refresh language registry from Crowdin
-        if: steps.gate.outputs.enabled == 'true' && steps.gate.outputs.mode == 'sync'
-        env:
-          CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
-        run: node scripts/crowdin/sync-languages.mjs --write --keep-on-failure
-
       - name: Crowdin dry-run
         if: steps.gate.outputs.enabled == 'true' && steps.gate.outputs.mode == 'dry-run'
         uses: crowdin/github-action@c056ce8775da27bb0648edc1b2164349b2a25cc0 # v3.6.1
@@ -121,6 +115,12 @@ jobs:
           token: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
           project_id: ${{ env.CROWDIN_PROJECT_ID }}
           user: auto
+
+      - name: Refresh language registry from Crowdin
+        if: steps.gate.outputs.enabled == 'true' && steps.gate.outputs.mode == 'sync'
+        env:
+          CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
+        run: node scripts/crowdin/sync-languages.mjs --write --keep-on-failure
 
       - name: Detect translation and language changes
         id: changes

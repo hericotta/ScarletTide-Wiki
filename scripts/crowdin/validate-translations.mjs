@@ -373,7 +373,7 @@ export function runCli(argv = process.argv.slice(2)) {
   );
   const reportPath = argValue(argv, '--report', '');
   const requestedLocale = argValue(argv, '--locale', '');
-  const { metadata, sourceLanguage, entries, duplicates, excludedSourceLanguages } =
+  const { metadata, sourceLanguage, entries, duplicates, excludedSourceLanguages, availableDirectories } =
     loadLanguageEntries({ fileMap, translationsRoot, metadataPath });
   const requested = canonicalizeLocale(requestedLocale);
   const selected = requested
@@ -396,10 +396,7 @@ export function runCli(argv = process.argv.slice(2)) {
 
   const files = [];
   for (const entry of selected) {
-    const directories =
-      entry.translationDirectories?.length
-        ? entry.translationDirectories
-        : translationDirectoriesFor(entry, []);
+    const directories = translationDirectoriesFor(entry, availableDirectories);
     for (const fileEntry of fileMap.files ?? []) {
       const sourcePath = path.resolve(ROOT, fileEntry.source);
       const relative = translationPathFor(fileEntry);
