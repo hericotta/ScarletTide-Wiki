@@ -25,6 +25,13 @@ checkout. The watcher then automatically deployed `71a2224` (09:49Z) and `1938de
 candidate-identity hardening, reports `deployed b368226` at `10:32:55Z` with `lastResult: no-change`
 on subsequent polls. The production server itself keeps its original working directory and port.
 
+Final-hardening update (later on 2026-12-09): the watcher also deployed `e315c5b`
+(PR #29) at `12:43:20Z` with `event=candidate-health result=pass`; the previous
+build was retained as `.runtime/production/build.previous-20261209T124314Z`.
+Verify the current value with `scripts/production-auto-deploy.sh status`
+(`deployedSha` in `.runtime/production/deployed-sha` is authoritative; the legacy
+`deployed-commit.json` still names an older commit and is not used).
+
 ## 2. Scheduled run ID and event
 
 **No scheduled execution after the sync was enabled has been observed. This item is BLOCKED.**
@@ -40,6 +47,14 @@ on subsequent polls. The production server itself keeps its original working dir
 
 The cron is `*/30 * * * *` and the workflow is active, but GitHub's scheduler has not fired it
 for several hours. The manual runs are **not** counted as a scheduled-sync PASS.
+
+Precision on run `48228898706` (the required scheduled-run evidence ID): its log shows
+`SYNC_ENABLED: true` and an executed `DOWNLOAD TRANSLATIONS` step, i.e. it was a real
+synchronization in the 2-language era, before the v2 registry/readiness changes. It is
+therefore evidence that a scheduled run can perform a real sync, but it is **not** evidence
+that the post-v2 scheduled trigger fires: no `schedule`-event run exists after 04:29Z
+(`gh run list --workflow crowdin-sync.yml --event schedule` shows only `48228898706`,
+`48144620205`, `48010070347`). Post-v2 scheduled execution remains **NOT OBSERVED**.
 
 ## 3. Crowdin sync result
 
@@ -187,7 +202,67 @@ Language payload after the 11-language registry deploy: all 12 entries are prese
   header in the QA request itself; after adding it, ADM-003 passed.
 - A final full QA run against the public URL is recorded in `qa/reports/latest/report.md`.
 
-## 10. Remaining blockers
+- Final-hardening browser QA (`qa/scripts/language-selector-qa.mjs`, Playwright +
+  Termux `headless_shell`, against running production): **36 PASS, 0 FAIL, 2 GAP**,
+  complementing the 47/47 run above. It additionally covered focus behaviour after
+  Escape and ArrowUp/ArrowDown movement, which the earlier suite did not probe.
+  Evidence: `qa/reports/latest/language-selector/results.json` + screenshots
+  (git-ignored). Two real GAPs were found in `LanguageSelector.svelte`:
+  (1) arrow keys do not move focus between options (no arrow-key handler; Tab/Enter work);
+  (2) Escape does not return focus to the trigger (focus lands on `<body>` when the
+  focused link unmounts). These are recorded, not waived; they do not affect
+  translation delivery correctness.
+
+## 10. Candidate health-check defect — final hardening
+
+Original defect: the candidate used fixed port `3002`; a stale Vite server held it, the
+real candidate died with `EADDRINUSE`, and curl still received HTTP 200 from the foreign
+process — a false PASS. PR #25 (`b368226`) fixed the core by using an ephemeral port,
+tracking the candidate PID, and requiring served-asset SHA-256 identity.
+
+This acceptance change hardens `check_build` further in
+`scripts/production-auto-deploy.sh`:
+
+- **Bind pre-check before startup** (`port_is_bindable`): auto mode retries up to 5
+  ephemeral ports; a forced `ZEROERA_CANDIDATE_PORT` that is occupied fails the
+  deployment immediately (`event=candidate-port-occupied`).
+- **PID verification**: candidate PID logged at start/health and re-verified
+  (`kill -0` + ownership) after the first response, after asset identity, and after
+  all route probes.
+- **Listen ownership**: verified via `ss -ltnp` or `/proc/net/tcp` inode matching
+  where available. On Termux/Android neither works (no `ss`; `/proc/net/tcp`
+  permission-denied), so ownership is logged as unverifiable and the bind pre-check
+  + PID liveness + asset identity carry the proof.
+- **`EADDRINUSE` detection**: candidate output goes to a dedicated
+  `candidate-check.log`; a match fails the check and is logged with PID/port.
+- **Failure safety**: candidate failure leaves production build, supervisor, and
+  deployed SHA untouched; only the deployment-started candidate PID is terminated.
+
+Regression tests (`tests/production-watcher.test.mjs`, **7/7 PASS**, sandbox fake
+candidate, never touching port 3001): available port passes and cleans up; occupied
+port fails immediately leaving the foreign process and deployed SHA intact; startup
+failure fails; `EADDRINUSE` fails and is reported; HTTP 200 with wrong asset identity
+fails; death during health check fails; rollback restores the previous build without
+advancing the deployed SHA.
+
+Regression for this change: `npm run check` PASS (0/0 after clean `npm ci`),
+`npm test` PASS (72 pass / 1 pre-existing skip), `npm run build` PASS,
+`data:build`/`data:validate` PASS (2 pre-existing warnings).
+
+## 11. Translation key end-to-end trace
+
+Key `Heroname.3001` (character 3001, route `/characters/3001`), chosen because EN and VI
+values are distinct and both originate in Crowdin:
+
+| Stage | Evidence |
+| --- | --- |
+| Crowdin (live, read-only) | String id `4703`, identifier `"Heroname.3001"`, source `瑞冬`; EN translation `5859` = `Ridon`, VI translation `28313` = `Rydon` |
+| GitHub `main` | `data/crowdin/en-US/data/source/StringCn_zh-Hans.textmap.json` = `Ridon`; `data/crowdin/vi-VN/…` = `Rydon` |
+| Build | `scripts/build-data.mjs` (via `loadCrowdinTranslations`) records `enSource/viSource = crowdin` for this key |
+| Generated data | Fresh `npm run data:build`: `characters.json` id 3001 name en=`Ridon` vi=`Rydon`; production-served normalized maps identical (0 differing EN/VI keys). Caveat: `deploy_once` does not run `data:build`; regeneration after future syncs remains an operational step |
+| DOM | Local and public `/characters/3001`: `<h1>Ridon</h1>` (EN), `<h1>Rydon</h1>` (VI) |
+
+## 12. Remaining blockers
 
 | Item | Status | Condition to unblock |
 | --- | --- | --- |
@@ -203,4 +278,21 @@ Language payload after the 11-language registry deploy: all 12 entries are prese
 Production delivery of the real Crowdin translations is verified end-to-end for the currently
 translated languages: Crowdin → registry → validated download → PR → `main` → Termux watcher →
 production build → public DOM in EN/VI. The 30-minute **scheduled** trigger remains unverified
-because GitHub has not fired it; this report does not claim that item as PASS.
+because GitHub has not fired it since 04:29Z (run `48228898706`, a real pre-v2 sync); this
+report does not claim that item as PASS.
+
+## 13. Acceptance mapping (final hardening)
+
+| Criterion | Result | Evidence |
+| --- | --- | --- |
+| Candidate isolation | PASS | §10 bind pre-check + occupied-port regression test |
+| PID verification | PASS (scoped) | §10 PID re-verified after every probe; listen ownership unverifiable on Android, logged (§12) |
+| Deployment identity | PASS | §10 served-asset SHA-256; wrong-identity test |
+| Failure safety | PASS | §10 failure + rollback tests; deployed SHA unchanged on failure |
+| Translation trace | PASS | §11 `Heroname.3001` end-to-end |
+| Public EN/VI | PASS | §7/§8/§11 local + public DOM |
+| Dropdown interaction | PASS with 2 GAPs | §9 (36 PASS final QA; arrow-key + focus-return GAPs) |
+| Documentation | PASS | This report, sync-audit and selector-report addenda, `qa/reports/latest/report.md` |
+| Production | PASS | §1/§4 watcher transitions, deployed SHA, backup builds |
+
+Overall: **PASS (SCOPED)** — not FULL PASS while the §12 items remain open.
