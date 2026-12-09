@@ -167,39 +167,95 @@ try {
   await page.waitForTimeout(300);
   record('close', 'dropdown closes on outside click', !(await menuOpen(page)) ? 'PASS' : 'FAIL', '');
 
-  // Close by Escape (+ focus behaviour afterwards).
-  await openMenu(page);
-  await page.keyboard.press('Tab');
-  await page.keyboard.press('Escape');
-  await page.waitForTimeout(300);
-  const closedByEscape = !(await menuOpen(page));
-  const focusAfterEscape = await page.evaluate(() => {
+  // --- Keyboard / focus regression suite (post-PR#30 GAP closure) -------------
+  // Focus model under test: native focus on the selectable <a> options
+  // (disabled options are non-focusable <div>s); Arrow keys move between
+  // selectable options only; Escape closes and returns focus to the trigger.
+  const focusState = (targetPage = page) => targetPage.evaluate((sel) => {
     const el = document.activeElement;
-    return el ? `${el.tagName} aria-haspopup=${el.getAttribute?.('aria-haspopup')} text=${(el.innerText || el.getAttribute?.('aria-label') || '').slice(0, 40)}` : 'none';
-  });
-  record('close', 'dropdown closes on Escape', closedByEscape ? 'PASS' : 'FAIL', `focus after Escape: ${focusAfterEscape}`);
-  record('focus', 'focus returns to trigger on Escape', /aria-haspopup=listbox/.test(focusAfterEscape) ? 'PASS' : 'GAP',
-    `activeElement after Escape: ${focusAfterEscape}`);
+    const triggerEl = document.querySelector(sel);
+    const href = el?.getAttribute?.('href') ?? '';
+    const match = href.match(/\/api\/locale\/([^?]+)/);
+    return { isTrigger: el === triggerEl, code: match ? match[1] : null, tag: el?.tagName ?? 'none' };
+  }, TRIGGER);
+  const pressAndState = async (key, targetPage = page) => {
+    await targetPage.keyboard.press(key);
+    await targetPage.waitForTimeout(150);
+    return focusState(targetPage);
+  };
 
-  // Keyboard: focus trigger, open with Enter, Tab into options, arrow keys.
+  // 1) Open with Enter, Tab into list, Escape from the FIRST option.
   await page.locator(TRIGGER).evaluate((el) => el.focus());
   await page.keyboard.press('Enter');
   await page.waitForTimeout(300);
-  const openedByKeyboard = await menuOpen(page);
-  record('keyboard', 'trigger opens dropdown with keyboard (Enter)', openedByKeyboard ? 'PASS' : 'FAIL', '');
-  if (openedByKeyboard) {
-    await page.keyboard.press('Tab');
-    await page.waitForTimeout(200);
-    const focusedAfterTab = await page.evaluate(() => document.activeElement?.getAttribute?.('role') ?? document.activeElement?.tagName);
-    record('keyboard', 'Tab moves focus into the option list', focusedAfterTab === 'option' || focusedAfterTab === 'A' ? 'PASS' : 'FAIL', `activeElement=${focusedAfterTab}`);
-    const before = await page.evaluate(() => document.activeElement?.innerText?.slice(0, 40) ?? '');
-    await page.keyboard.press('ArrowDown');
-    await page.waitForTimeout(200);
-    const afterArrow = await page.evaluate(() => document.activeElement?.innerText?.slice(0, 40) ?? '');
-    record('keyboard', 'ArrowDown moves focus between options', before !== afterArrow ? 'PASS' : 'GAP',
-      `before="${before}" after ArrowDown="${afterArrow}" (component has no arrow-key handler)`);
-    await page.keyboard.press('Escape');
-  }
+  record('keyboard', 'trigger opens dropdown with keyboard (Enter)', await menuOpen(page) ? 'PASS' : 'FAIL', '');
+  let st = await pressAndState('Tab');
+  record('keyboard', 'Tab from trigger focuses first selectable option (en, disabled skipped)',
+    st.code === 'en' ? 'PASS' : 'FAIL', JSON.stringify(st));
+  st = await pressAndState('Escape');
+  record('focus', 'Escape from first option closes dropdown', !(await menuOpen(page)) ? 'PASS' : 'FAIL', '');
+  record('focus', 'Escape from first option returns focus to trigger', st.isTrigger ? 'PASS' : 'FAIL', JSON.stringify(st));
+
+  // 2) Arrow traversal: clamp at head, skip disabled, clamp at tail. Locale unchanged.
+  await openMenu(page);
+  await optionByCode(page, 'en').then((el) => el.evaluate((node) => node.focus()));
+  st = await pressAndState('ArrowUp');
+  record('keyboard', 'ArrowUp at first selectable option stays (clamped)', st.code === 'en' ? 'PASS' : 'FAIL', JSON.stringify(st));
+  st = await pressAndState('ArrowDown');
+  record('keyboard', 'ArrowDown en -> vi (skips disabled locales)', st.code === 'vi' ? 'PASS' : 'FAIL', JSON.stringify(st));
+  st = await pressAndState('ArrowDown');
+  record('keyboard', 'ArrowDown vi -> zh (source option)', st.code === 'zh' ? 'PASS' : 'FAIL', JSON.stringify(st));
+  st = await pressAndState('ArrowDown');
+  record('keyboard', 'ArrowDown at last option stays (clamped)', st.code === 'zh' ? 'PASS' : 'FAIL', JSON.stringify(st));
+  st = await pressAndState('ArrowUp');
+  record('keyboard', 'ArrowUp zh -> vi', st.code === 'vi' ? 'PASS' : 'FAIL', JSON.stringify(st));
+
+  // 3) Escape from a MIDDLE option returns focus to trigger; locale unchanged by arrows/Escape.
+  st = await pressAndState('Escape');
+  record('focus', 'Escape from middle option closes + returns focus to trigger',
+    !(await menuOpen(page)) && st.isTrigger ? 'PASS' : 'FAIL', JSON.stringify(st));
+  record('focus', 'arrow navigation and Escape do not change locale',
+    (await page.getAttribute('html', 'lang')) === 'vi' ? 'PASS' : 'FAIL',
+    `html lang=${await page.getAttribute('html', 'lang')}`);
+
+  // 4) Escape from the LAST option.
+  await openMenu(page);
+  await optionByCode(page, 'zh').then((el) => el.evaluate((node) => node.focus()));
+  st = await pressAndState('Escape');
+  record('focus', 'Escape from last option closes + returns focus to trigger',
+    !(await menuOpen(page)) && st.isTrigger ? 'PASS' : 'FAIL', JSON.stringify(st));
+
+  // 5) Tab / Shift+Tab still traverse selectable options in order.
+  await page.locator(TRIGGER).evaluate((el) => el.focus());
+  await page.keyboard.press('Enter');
+  await page.waitForTimeout(300);
+  st = await pressAndState('Tab');
+  const tab1 = st.code;
+  st = await pressAndState('Tab');
+  const tab2 = st.code;
+  st = await pressAndState('Shift+Tab');
+  record('keyboard', 'Tab traverses options and Shift+Tab moves back',
+    tab1 === 'en' && tab2 === 'vi' && st.code === 'en' ? 'PASS' : 'FAIL',
+    `tab1=${tab1} tab2=${tab2} shiftTabBack=${st.code}`);
+  await pressAndState('Escape');
+
+  // 6) Keyboard behaviour on a mobile viewport (390x844).
+  const mobileCtx = await browser.newContext({ viewport: { width: 390, height: 844 } });
+  const mobilePage = await mobileCtx.newPage();
+  mobilePage.on('pageerror', (err) => consoleErrors.push(`[mobile-keyboard] pageerror: ${err.message}`));
+  await mobileCtx.addCookies([{ name: 'locale', value: 'vi', url: BASE, sameSite: 'Lax' }]);
+  await mobilePage.goto(`${BASE}/characters`, { waitUntil: 'domcontentloaded' });
+  await mobilePage.waitForSelector('#main-content');
+  await mobilePage.locator(TRIGGER).click();
+  await mobilePage.locator(LISTBOX).waitFor({ state: 'visible', timeout: 5000 });
+  const mobileEn = await optionByCode(mobilePage, 'en');
+  if (mobileEn) await mobileEn.evaluate((node) => node.focus());
+  let mst = await pressAndState('ArrowDown', mobilePage);
+  const mobileArrow = mst.code;
+  mst = await pressAndState('Escape', mobilePage);
+  record('keyboard', 'mobile viewport: ArrowDown skips disabled, Escape returns focus to trigger',
+    mobileArrow === 'vi' && mst.isTrigger ? 'PASS' : 'FAIL', `afterArrowDown=${mobileArrow} afterEscape=${JSON.stringify(mst)}`);
+  await mobileCtx.close();
 
   // Select English: route + query preserved, cookie + html lang switch.
   await openMenu(page);

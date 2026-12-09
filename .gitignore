@@ -12,6 +12,9 @@ data/imports
 .DS_Store
 *.log
 
+# Crowdin local agent scratch resources (context, glossary, TM, drafts)
+.crowdin/
+
 # Local Netlify folder
 .netlify
 

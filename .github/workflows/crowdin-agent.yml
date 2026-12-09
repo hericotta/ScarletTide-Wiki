@@ -1,0 +1,154 @@
+name: Crowdin agent request
+
+# This is the only workflow allowed to perform individual Crowdin translation
+# reads, uploads, edits, and read-back verification from the local agent.
+#
+# Security properties:
+# - workflow_dispatch only; never pull_request or pull_request_target;
+# - jobs run only from refs/heads/main;
+# - the read job uses the "crowdin-read" environment (main branch policy only);
+# - the write job uses the "crowdin-write" environment (main + required reviewer);
+# - the Crowdin PAT is referenced only through secrets.CROWDIN_PERSONAL_TOKEN;
+# - no token is written to an artifact, summary, command line, or log;
+# - no approval, project-settings, source-write, delete, or build endpoint is used.
+on:
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: Read, upload, edit, or verify a translation
+        required: true
+        type: choice
+        options:
+          - read
+          - upload
+          - edit
+          - verify
+      project_id:
+        description: Crowdin project id (production 950551 or an allow-listed test project)
+        required: true
+        default: '950551'
+        type: string
+      language_id:
+        description: Target Crowdin language id (for example en, vi, fr)
+        required: false
+        type: string
+      string_id:
+        description: Crowdin source string id
+        required: false
+        type: string
+      translation_id:
+        description: Crowdin translation id (required for edit; optional for verify)
+        required: false
+        type: string
+      plural_category:
+        description: Plural category for plural source strings
+        required: false
+        type: choice
+        options:
+          - none
+          - zero
+          - one
+          - two
+          - few
+          - many
+          - other
+        default: none
+      text:
+        description: Translation text for upload/edit. Never paste a token or secret here.
+        required: false
+        type: string
+      confirm:
+        description: Type I_UNDERSTAND to authorize upload/edit; the write environment also requires reviewer approval
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  read:
+    name: Read or verify Crowdin
+    if: ${{ github.ref == 'refs/heads/main' && (github.event.inputs.operation == 'read' || github.event.inputs.operation == 'verify') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: crowdin-read
+    steps:
+      - name: Checkout trusted main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+
+      - name: Refuse non-main refs
+        if: ${{ github.ref != 'refs/heads/main' }}
+        run: |
+          echo "::error::Crowdin agent jobs may only run from refs/heads/main."
+          exit 1
+
+      - name: Read Crowdin through the repository secret
+        env:
+          CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
+          CROWDIN_AGENT_OPERATION: ${{ github.event.inputs.operation }}
+          CROWDIN_AGENT_PROJECT_ID: ${{ github.event.inputs.project_id }}
+          CROWDIN_AGENT_LANGUAGE_ID: ${{ github.event.inputs.language_id }}
+          CROWDIN_AGENT_STRING_ID: ${{ github.event.inputs.string_id }}
+          CROWDIN_AGENT_TRANSLATION_ID: ${{ github.event.inputs.translation_id }}
+          CROWDIN_AGENT_PLURAL_CATEGORY: ${{ github.event.inputs.plural_category }}
+        run: |
+          set -euo pipefail
+          echo '```json' >> "$GITHUB_STEP_SUMMARY"
+          node scripts/crowdin/agent-request.mjs | tee -a "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+
+  write:
+    name: Upload or edit a Crowdin translation
+    if: ${{ github.ref == 'refs/heads/main' && (github.event.inputs.operation == 'upload' || github.event.inputs.operation == 'edit') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: crowdin-agent-write
+      cancel-in-progress: false
+    environment:
+      name: crowdin-write
+    steps:
+      - name: Checkout trusted main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+
+      - name: Refuse non-main refs
+        if: ${{ github.ref != 'refs/heads/main' }}
+        run: |
+          echo "::error::Crowdin agent jobs may only run from refs/heads/main."
+          exit 1
+
+      - name: Upload or edit through the repository secret
+        env:
+          CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
+          CROWDIN_AGENT_OPERATION: ${{ github.event.inputs.operation }}
+          CROWDIN_AGENT_PROJECT_ID: ${{ github.event.inputs.project_id }}
+          CROWDIN_AGENT_LANGUAGE_ID: ${{ github.event.inputs.language_id }}
+          CROWDIN_AGENT_STRING_ID: ${{ github.event.inputs.string_id }}
+          CROWDIN_AGENT_TRANSLATION_ID: ${{ github.event.inputs.translation_id }}
+          CROWDIN_AGENT_PLURAL_CATEGORY: ${{ github.event.inputs.plural_category }}
+          CROWDIN_AGENT_TEXT: ${{ github.event.inputs.text }}
+          CROWDIN_AGENT_CONFIRM: ${{ github.event.inputs.confirm }}
+          CROWDIN_PRODUCTION_WRITES_ENABLED: ${{ vars.CROWDIN_PRODUCTION_WRITES_ENABLED }}
+          CROWDIN_WRITE_TEST_PROJECT_IDS: ${{ vars.CROWDIN_WRITE_TEST_PROJECT_IDS }}
+        run: |
+          set -euo pipefail
+          echo '```json' >> "$GITHUB_STEP_SUMMARY"
+          node scripts/crowdin/agent-request.mjs | tee -a "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
