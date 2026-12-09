@@ -24,6 +24,10 @@ NORMALIZED_DATA=${ZEROERA_DATA_DIR:-"$DEPLOY_WT/data/normalized"}
 RAW_TABLES=${ZEROERA_TABLE_DIR:-"$DEPLOY_WT/data/source/game-tables/ScarletTide-ZeroEra-GameTables"}
 
 mkdir -p "$STATE"
+# Deployment flock on fd 9. Every long-lived or background child spawned by
+# this script must close fd 9 (`9>&-`): flock locks are tied to the open file
+# description, so an inheriting child (supervisor, candidate, lingering npm
+# grandchild) would keep the lock held forever if this process died mid-deploy.
 exec 9>"$LOCK"
 
 now() { date -u +%Y-%m-%dT%H:%M:%SZ; }
@@ -421,6 +425,9 @@ watcher() {
   set_state watcherPid "$$"
   set_state watcherRunning true
   set_state watcherStartedAt "$(now)"
+  # Startup diagnostic: which checkout's script is actually running, so a
+  # stale worktree controlling deployment is visible in the log immediately.
+  log "event=watcher-start root=$ROOT head=$(git -C "$ROOT" rev-parse --short HEAD 2>/dev/null || printf unknown) deployWorktree=$DEPLOY_WT"
   trap 'touch "$STOP"; rm -f "$WATCH_PID"; set_state watcherRunning false; exit 0' TERM INT
   while [ ! -f "$STOP" ]; do
     deploy_once || log "deployment attempt failed; will retry after $INTERVAL seconds"
@@ -465,6 +472,8 @@ stop() {
 
 status() {
   local pid='' running=false deployed remote registry sync local_health state='{}'
+  local watcher_head
+  watcher_head=$(git -C "$ROOT" rev-parse --short HEAD 2>/dev/null || printf unknown)
   deployed=$(deployed_sha)
   remote=$(git -C "$ROOT" rev-parse origin/main 2>/dev/null || true)
   if watcher_running; then pid=$(cat "$WATCH_PID"); running=true; fi
@@ -482,11 +491,15 @@ status() {
     --arg registryUpdatedAt "$registry" \
     --arg translationSyncAt "$sync" \
     --arg publicUrl "$PUBLIC_URL" \
+    --arg watcherRoot "$ROOT" \
+    --arg watcherHeadSha "$watcher_head" \
     --arg lastLog "$(tail -n 1 "$LOG" 2>/dev/null || true)" \
     --argjson state "$state" \
     '{
       watcherPid: (if $pid == "" then null else $pid end),
       watcherRunning: $running,
+      watcherRoot: $watcherRoot,
+      watcherHeadSha: $watcherHeadSha,
       intervalSeconds: ($interval | tonumber),
       deployedSha: (if $deployed == "" then null else $deployed end),
       originMainSha: (if $remote == "" then null else $remote end),
