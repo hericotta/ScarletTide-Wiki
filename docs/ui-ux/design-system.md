@@ -129,6 +129,14 @@ Elevation is expressed by border + background + shadow, not by stacking many sha
 - Summary has a visible label and chevron rotation.
 - Content is inside the same panel; no nested focus traps.
 
+### Detail breadcrumb
+
+- `DetailBreadcrumb` is the shared landmark: `nav[aria-label="Breadcrumb"]`.
+- Items are ordered; the last item is `aria-current="page"`.
+- Non-last items without an `href` remain plain text rather than falsely claiming current-page state.
+- Back links use the normal muted link treatment; separators are decorative chevrons.
+- Do not duplicate raw `<nav>` breadcrumb markup in a new detail route.
+
 ### Filters
 
 - Search first, then the most useful facets, then sort.

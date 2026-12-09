@@ -3,6 +3,7 @@
   import { display, formatNumber } from '#lib/format';
   import EmptyState from '#lib/components/EmptyState.svelte';
   import Icon from '#lib/components/Icon.svelte';
+  import DetailBreadcrumb from '#lib/components/DetailBreadcrumb.svelte';
 
   let { data }: { data: any } = $props();
   let locale: Locale = $derived(data.locale);
@@ -16,11 +17,7 @@
 
 <svelte:head><title>{name.text ?? stage.stageIndex ?? `Stage #${stage.id}`} · {t(locale, 'stage.title')}</title></svelte:head>
 
-<nav class="mb-3 flex items-center gap-1.5 text-[11px] text-ink-500">
-  <span>{t(locale, 'stage.title')}</span>
-  <Icon name="chevron-right" size={11} />
-  <span class="text-ink-300">{stage.stageIndex ?? stage.id}</span>
-</nav>
+<DetailBreadcrumb items={[{ label: t(locale, 'stage.title') }, { label: stage.stageIndex ?? t(locale, 'stage.title') }]} />
 
 <div class="space-y-4">
   <section class="space-y-4">

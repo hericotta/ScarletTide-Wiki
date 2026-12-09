@@ -19,13 +19,13 @@ Status: `NEW`, `TRIAGED`, `IN PROGRESS`, `IMPLEMENTED`, `VERIFIED`, `BLOCKED`, `
 | ID | Area | Problem / evidence | Action | Status |
 | --- | --- | --- | --- | --- |
 | UX-004 | Character detail | The section bar is anchor-based (`AnchorTabs`), not a true Nanoka-style ARIA tab panel. Content is one long page. | Implement `SectionTabs` with ARIA tablist/tabpanel semantics, roving tabindex, Arrow/Home/End keys, hash deep links and a no-JS fallback where all panels remain visible. | **VERIFIED** (`SectionTabs.svelte`, `DET-011`) |
-| UX-005 | Character detail | Skill icons are 44px slots but are placeholders; real skill asset mapping is not verified. | Verify skill icon assets; map per skill; keep 44×44 and alt/aria semantics. | **TRIAGED** |
+| UX-005 | Character detail | Skill icons are 44px slots but are placeholders; real skill asset mapping is not verified. | Verified 2026-12-09: `static/` has only `placeholders/skill.svg`; the asset manifest has 65 assets, **0 skill assets**, 0 verified assets. Cannot map real icons. | **BLOCKED** (missing skill assets; keep placeholder) |
 | UX-006 | Character detail | Level table and ascension/break table were separate; users had to switch mental models. | Unified progression table with type, level/break, HP/ATK/DEF, EXP, gold, cap. | **VERIFIED** (character detail) |
 | UX-007 | Character detail | Splash art mode was implicit; no user control when both animated and still exist. | Add explicit animated/still toggle with reduced-motion fallback. | **VERIFIED** (`SplashArt`, `DET-001`) |
 | UX-008 | Character listing | Cards need consistent rarity and portrait treatment; mobile must remain three columns. | Keep 3:4 portrait, 3-col mobile, rarity badge, consistent truncation. | **VERIFIED** (`CHAR-001/003`) |
 | UX-009 | Equipment performance | Public `/equipment` measured ~4.1s once; local server TTFB is 19–33ms. | Measure server vs browser; classify tunnel latency; add local performance budget; do not remove content. | **VERIFIED (APP) / MONITORING (TUNNEL)** (`PERF-001`) |
 | UX-010 | Visual QA | No screenshot baseline across representative viewports. | Add screenshot suite with 5 viewports and approved baselines; keep platform-specific baselines out of the default cross-platform suite. | **VERIFIED** (`qa/src/visual/visual.mjs`) |
-| UX-011 | Other public pages | Detail-page vocabulary and layout still vary between modules (buffs, drops, enemies, recipes, skills, stages, story). | Audit one module family per cycle; extract shared detail primitives. | **IN PROGRESS** |
+| UX-011 | Other public pages | Detail-page vocabulary and layout still vary between modules (buffs, drops, enemies, recipes, skills, stages, story). | Audit one module family per cycle; extract shared detail primitives. First primitive delivered: `DetailBreadcrumb` on buffs, drops, enemies, equipment, recipes, skills and stages; `DET-012` covers landmark/current-page semantics. | **IN PROGRESS** |
 | UX-012 | Navigation | Global search is a route, not a shell-level command search (`Ctrl K`). | Add shell search affordance with focus management; reuse existing search API. | **TRIAGED** |
 
 ## P2
@@ -58,4 +58,4 @@ Status: `NEW`, `TRIAGED`, `IN PROGRESS`, `IMPLEMENTED`, `VERIFIED`, `BLOCKED`, `
 
 ## Next cycle selection rule
 
-Choose the highest-priority item that is not blocked and has reproducible evidence. For the next cycle, the leading candidate is **UX-005** (real skill icon mapping), then **UX-011** (shared detail primitives). Do not restyle accepted components without new evidence.
+Choose the highest-priority item that is not blocked and has reproducible evidence. **UX-005 is currently BLOCKED** by missing skill assets. The next candidate is to continue **UX-011** with a shared detail header/aside primitive, then **UX-012** (shell-level global search). Do not restyle accepted components without new evidence.

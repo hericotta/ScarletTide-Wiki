@@ -2,7 +2,7 @@
   import { t, type Locale } from '#lib/i18n';
   import { display, displayName } from '#lib/format';
   import EmptyState from '#lib/components/EmptyState.svelte';
-  import Icon from '#lib/components/Icon.svelte';
+  import DetailBreadcrumb from '#lib/components/DetailBreadcrumb.svelte';
 
   let { data }: { data: any } = $props();
   let locale: Locale = $derived(data.locale);
@@ -13,11 +13,7 @@
 
 <svelte:head><title>{name.text ?? `Skill #${skill.id}`} · {t(locale, 'skills.title')}</title></svelte:head>
 
-<nav class="mb-3 flex items-center gap-1.5 text-[11px] text-ink-500">
-  <a href="/skills" class="hover:text-ink-200">{t(locale, 'skills.title')}</a>
-  <Icon name="chevron-right" size={11} />
-  <span class="text-ink-300">{name.text ?? t(locale, 'skills.title')}</span>
-</nav>
+<DetailBreadcrumb items={[{ label: t(locale, 'skills.title'), href: '/skills' }, { label: name.text ?? t(locale, 'skills.title') }]} />
 
 <div class="grid gap-4 lg:grid-cols-[minmax(0,1fr)_300px]">
   <section class="panel p-5">
