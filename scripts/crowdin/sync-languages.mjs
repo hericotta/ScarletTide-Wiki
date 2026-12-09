@@ -176,8 +176,8 @@ function buildEntry(language, { sourceLanguage, availableDirectories, fileMap, p
     twoLettersCode: language.twoLettersCode ?? localeBase(crowdinId),
     threeLettersCode: language.threeLettersCode ?? null,
     websiteLocale,
-    nativeName: nativeLanguageName(language.locale ?? crowdinId),
-    englishName: englishLanguageName(language.locale ?? crowdinId),
+    nativeName: nativeLanguageName(crowdinId || language.locale),
+    englishName: englishLanguageName(crowdinId || language.locale),
     htmlLang: htmlLangFor(crowdinId),
     shortCode: shortCodeFor(crowdinId),
     enabled: true,
@@ -219,8 +219,8 @@ function buildRegistry(data, existing) {
     crowdinId: sourceLanguageId,
     crowdinLocale: sourceLanguage.locale ? canonicalizeLocale(sourceLanguage.locale) : null,
     websiteLocale: 'zh',
-    nativeName: nativeLanguageName(sourceLanguage.locale ?? sourceLanguageId),
-    englishName: englishLanguageName(sourceLanguage.locale ?? sourceLanguageId),
+    nativeName: nativeLanguageName(sourceLanguageId || sourceLanguage.locale),
+    englishName: englishLanguageName(sourceLanguageId || sourceLanguage.locale),
     htmlLang: htmlLangFor(sourceLanguageId),
     role: 'source'
   };

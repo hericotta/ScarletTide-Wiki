@@ -82,7 +82,17 @@ jobs:
           git fetch origin "$DEPLOYMENT_BRANCH"
           if git fetch origin "$AUTOMATION_BRANCH"; then
             git checkout -B "$AUTOMATION_BRANCH" "origin/$AUTOMATION_BRANCH"
-            git merge --no-edit "origin/$DEPLOYMENT_BRANCH"
+            if ! git merge --no-edit "origin/$DEPLOYMENT_BRANCH"; then
+              echo "Merge conflict with the deployment branch; keeping its generated localization data."
+              git checkout --theirs -- data/crowdin data/localization 2>/dev/null || true
+              git add -A -- data/crowdin data/localization
+              if [ -n "$(git diff --name-only --diff-filter=U)" ]; then
+                echo "Unresolved conflicts outside generated localization data:"
+                git diff --name-only --diff-filter=U
+                exit 1
+              fi
+              git commit --no-edit
+            fi
           else
             git checkout -B "$AUTOMATION_BRANCH" "origin/$DEPLOYMENT_BRANCH"
           fi
