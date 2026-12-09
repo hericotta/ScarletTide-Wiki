@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { onMount } from 'svelte';
   import { t, type Locale } from '#lib/i18n';
   import { display, displayName, formatNumber, rarityLabel } from '#lib/format';
   import EmptyState from '#lib/components/EmptyState.svelte';
@@ -7,7 +8,7 @@
   import SplashArt from '#lib/components/SplashArt.svelte';
   import RangeControl from '#lib/components/RangeControl.svelte';
   import StatList from '#lib/components/StatList.svelte';
-  import AnchorTabs from '#lib/components/AnchorTabs.svelte';
+  import SectionTabs from '#lib/components/SectionTabs.svelte';
   import SkillPanel from '#lib/components/SkillPanel.svelte';
   import TalentPanel from '#lib/components/TalentPanel.svelte';
 
@@ -20,6 +21,22 @@
   let baseinfo = $derived(display(character.baseinfo, locale));
   let cv = $derived(display(character.cv, locale));
 
+  const TAB_IDS = ['overview', 'skills', 'progression', 'tidemarks', 'story'];
+  let tabsReady = $state(false);
+  let activeTab = $state('overview');
+
+  onMount(() => {
+    tabsReady = true;
+    const hash = window.location.hash.slice(1);
+    if (TAB_IDS.includes(hash)) activeTab = hash;
+  });
+
+  $effect(() => {
+    if (!tabsReady) return;
+    const hash = `#${activeTab}`;
+    if (window.location.hash !== hash) history.replaceState(null, '', hash);
+  });
+
   let maxLevel = $derived(Math.max(1, character.levels.length));
   let level = $state(1);
   let selectedLevel = $derived(character.levels.find((row: any) => row.Level === level) ?? character.levels[0] ?? null);
@@ -29,6 +46,17 @@
     { label: 'DEF', value: formatNumber(selectedLevel?.AttrTypeDef) },
     { label: 'EXP', value: formatNumber(selectedLevel?.RequireExp) },
     { label: 'Gold', value: formatNumber(selectedLevel?.RequireGold), tone: 'accent' as const }
+  ]);
+
+  let overviewStats = $derived([
+    { label: t(locale, 'characters.rarity'), value: rarityLabel(character.rareLevel) },
+    { label: t(locale, 'characters.birthday'), value: character.birthday ?? '—' },
+    { label: t(locale, 'characters.cv'), value: cv.text ?? '—' },
+    { label: t(locale, 'characters.power'), value: character.power ?? '—' },
+    { label: t(locale, 'characters.skills'), value: character.skills.length },
+    { label: t(locale, 'characters.talents'), value: character.talents.length },
+    { label: t(locale, 'characters.tidemarkSection'), value: character.subcards.length },
+    { label: t(locale, 'characters.voicesProfile'), value: character.voices.length }
   ]);
 
   let progressionRows = $derived([
@@ -70,19 +98,7 @@
   ]}
 />
 
-<AnchorTabs
-  label={t(locale, 'characters.title')}
-  items={[
-    { id: 'overview', label: t(locale, 'characters.overview') },
-    { id: 'skills', label: t(locale, 'characters.skills') },
-    { id: 'talents', label: t(locale, 'characters.talents') },
-    { id: 'levels', label: t(locale, 'characters.levelTable') },
-    { id: 'tidemarks', label: t(locale, 'characters.tidemarkSection') },
-    { id: 'story', label: t(locale, 'characters.storySection') }
-  ]}
-/>
-
-<section id="overview" class="panel overflow-hidden">
+<section class="panel overflow-hidden">
   <div class="border-b border-ink-700/60 bg-gradient-to-br from-ember-500/10 via-ink-900 to-ink-900 p-3 sm:p-5">
     <SplashArt
       assets={character.assets}
@@ -114,9 +130,50 @@
     </div>
   </div>
 
-  <div class="grid gap-4 p-4 lg:grid-cols-[minmax(0,1fr)_320px]">
-    <div class="space-y-5">
-      <section id="skills">
+  <div class="p-3 sm:p-4">
+    {#if tabsReady}
+      <SectionTabs
+        label={t(locale, 'characters.title')}
+        bind:active={activeTab}
+        items={[
+          { id: 'overview', label: t(locale, 'characters.overview') },
+          { id: 'skills', label: t(locale, 'characters.skills') },
+          { id: 'progression', label: t(locale, 'characters.levelTable') },
+          { id: 'tidemarks', label: t(locale, 'characters.tidemarkSection') },
+          { id: 'story', label: t(locale, 'characters.storySection') }
+        ]}
+      />
+    {/if}
+
+    <div
+      id="panel-overview"
+      role={tabsReady ? 'tabpanel' : undefined}
+      aria-labelledby={tabsReady ? 'tab-overview' : undefined}
+      hidden={tabsReady && activeTab !== 'overview'}
+      class="space-y-4"
+    >
+      <StatList items={overviewStats} />
+      {#if character.topics.length}
+        <section class="panel-flat p-3">
+          <h2 class="mb-2 text-[11px] font-medium uppercase tracking-wider text-ink-400">{t(locale, 'characters.crewTopics')}</h2>
+          <ul class="space-y-1.5">
+            {#each character.topics as topic}
+              {@const topicName = display(topic.title, locale)}
+              <li><a href={`/story/crew-topic-${topic.id}`} class="link text-[12px]">{topicName.text ?? t(locale, 'story.kind.crew-topic')}</a></li>
+            {/each}
+          </ul>
+        </section>
+      {/if}
+    </div>
+
+    <div
+      id="panel-skills"
+      role={tabsReady ? 'tabpanel' : undefined}
+      aria-labelledby={tabsReady ? 'tab-skills' : undefined}
+      hidden={tabsReady && activeTab !== 'skills'}
+      class="space-y-5"
+    >
+      <section>
         <div class="mb-2 flex items-center justify-between gap-2">
           <h2 class="section-title">{t(locale, 'characters.skills')}</h2>
           <span class="chip">{character.skills.length}</span>
@@ -168,7 +225,7 @@
         {/if}
       </section>
 
-      <section id="talents">
+      <section>
         <div class="mb-2 flex items-center justify-between gap-2">
           <h2 class="section-title">{t(locale, 'characters.talents')}</h2>
           <span class="chip">{character.talents.length}</span>
@@ -196,78 +253,95 @@
           <EmptyState icon="sparkles" />
         {/if}
       </section>
-
-      <section id="levels">
-        <div class="mb-2 flex items-center justify-between gap-2">
-          <h2 class="section-title">{t(locale, 'characters.levelTable')} / {t(locale, 'characters.breakSection')}</h2>
-          <span class="chip">{progressionRows.length}</span>
-        </div>
-        {#if character.levels.length}
-          <div class="grid gap-2 sm:grid-cols-[240px_minmax(0,1fr)]">
-            <RangeControl id="hero-level" label={t(locale, 'characters.levelPicker')} min={1} max={maxLevel} bind:value={level} />
-            <StatList items={levelStats} />
-          </div>
-          {#if progressionRows.length}
-            <details class="mt-2 rounded-lg border border-ink-700/70 bg-ink-950/40">
-              <summary class="flex cursor-pointer list-none items-center gap-2 px-3 py-2 text-[11px] text-ink-300" aria-label={t(locale, 'characters.levelTableToggle')} title={t(locale, 'characters.levelTableToggle')}>
-                <Icon name="table" size={13} />
-                <span>{t(locale, 'characters.levelTableToggle')}</span>
-              </summary>
-              <div class="max-h-[28rem] overflow-auto border-t border-ink-800/80">
-                <table class="data-table">
-                  <thead><tr><th>{t(locale, 'common.type')}</th><th>{t(locale, 'common.level')}</th><th>HP</th><th>ATK</th><th>DEF</th><th>EXP</th><th>Gold</th><th>Cap</th></tr></thead>
-                  <tbody>
-                    {#each progressionRows as row}
-                      <tr class={row.type === t(locale, 'characters.levelTable') && row.key === level ? 'bg-gold-500/10' : ''}>
-                        <td class="whitespace-nowrap text-[10px] text-ink-400">{row.type}</td>
-                        <td>{row.key}</td>
-                        <td>{formatNumber(row.hp)}</td>
-                        <td>{formatNumber(row.atk)}</td>
-                        <td>{formatNumber(row.def)}</td>
-                        <td>{formatNumber(row.exp)}</td>
-                        <td>{formatNumber(row.gold)}</td>
-                        <td>{row.cap ?? '—'}</td>
-                      </tr>
-                    {/each}
-                  </tbody>
-                </table>
-              </div>
-            </details>
-          {/if}
-        {:else}
-          <EmptyState icon="activity" title={t(locale, 'characters.noLevels')} />
-        {/if}
-      </section>
-
-      <section id="tidemarks">
-        <h2 class="section-title mb-2">{t(locale, 'characters.tidemarkSection')}</h2>
-        {#if character.subcards.length}
-          <div class="grid gap-2 sm:grid-cols-2">
-            {#each character.subcards as card}
-              {@const cardName = display(card.name, locale)}
-              <a href={card.path} class="panel-flat flex items-center gap-3 p-3 transition hover:border-gold-500/40">
-                {#if card.thumbSrc}
-                  <img src={card.thumbSrc} alt="" loading="lazy" class="h-11 w-11 shrink-0 rounded-md border border-ink-600 object-cover object-top" />
-                {:else}
-                  <span class="grid h-11 w-11 shrink-0 place-items-center rounded-md border border-ink-600 bg-ink-800 text-gold-300"><Icon name="layers" size={15} /></span>
-                {/if}
-                <div class="min-w-0">
-                  <p class="truncate text-[13px] text-ink-100">{cardName.text ?? t(locale, 'tidemarks.title')}</p>
-                  <p class="text-[10px] text-ink-500">{card.rareLevel ?? '—'}★ · Lv {card.levelRange?.min ?? '—'}–{card.levelRange?.max ?? '—'}</p>
-                </div>
-                <Icon name="arrow-right" size={13} className="ml-auto text-ink-600" />
-              </a>
-            {/each}
-          </div>
-        {:else}
-          <EmptyState icon="layers" />
-        {/if}
-      </section>
     </div>
 
-    <aside id="story" class="space-y-3">
+    <div
+      id="panel-progression"
+      role={tabsReady ? 'tabpanel' : undefined}
+      aria-labelledby={tabsReady ? 'tab-progression' : undefined}
+      hidden={tabsReady && activeTab !== 'progression'}
+      class="space-y-4"
+    >
+      <div class="flex items-center justify-between gap-2">
+        <h2 class="section-title">{t(locale, 'characters.levelTable')} / {t(locale, 'characters.breakSection')}</h2>
+        <span class="chip">{progressionRows.length}</span>
+      </div>
+      {#if character.levels.length}
+        <div class="grid gap-2 sm:grid-cols-[240px_minmax(0,1fr)]">
+          <RangeControl id="hero-level" label={t(locale, 'characters.levelPicker')} min={1} max={maxLevel} bind:value={level} />
+          <StatList items={levelStats} />
+        </div>
+        {#if progressionRows.length}
+          <details class="rounded-lg border border-ink-700/70 bg-ink-950/40">
+            <summary class="flex cursor-pointer list-none items-center gap-2 px-3 py-2 text-[11px] text-ink-300" aria-label={t(locale, 'characters.levelTableToggle')} title={t(locale, 'characters.levelTableToggle')}>
+              <Icon name="table" size={13} />
+              <span>{t(locale, 'characters.levelTableToggle')}</span>
+            </summary>
+            <div class="max-h-[28rem] overflow-auto border-t border-ink-800/80">
+              <table class="data-table">
+                <thead><tr><th>{t(locale, 'common.type')}</th><th>{t(locale, 'common.level')}</th><th>HP</th><th>ATK</th><th>DEF</th><th>EXP</th><th>Gold</th><th>Cap</th></tr></thead>
+                <tbody>
+                  {#each progressionRows as row}
+                    <tr class={row.type === t(locale, 'characters.levelTable') && row.key === level ? 'bg-gold-500/10' : ''}>
+                      <td class="whitespace-nowrap text-[10px] text-ink-400">{row.type}</td>
+                      <td>{row.key}</td>
+                      <td>{formatNumber(row.hp)}</td>
+                      <td>{formatNumber(row.atk)}</td>
+                      <td>{formatNumber(row.def)}</td>
+                      <td>{formatNumber(row.exp)}</td>
+                      <td>{formatNumber(row.gold)}</td>
+                      <td>{row.cap ?? '—'}</td>
+                    </tr>
+                  {/each}
+                </tbody>
+              </table>
+            </div>
+          </details>
+        {/if}
+      {:else}
+        <EmptyState icon="activity" title={t(locale, 'characters.noLevels')} />
+      {/if}
+    </div>
+
+    <div
+      id="panel-tidemarks"
+      role={tabsReady ? 'tabpanel' : undefined}
+      aria-labelledby={tabsReady ? 'tab-tidemarks' : undefined}
+      hidden={tabsReady && activeTab !== 'tidemarks'}
+    >
+      <h2 class="section-title mb-2">{t(locale, 'characters.tidemarkSection')}</h2>
+      {#if character.subcards.length}
+        <div class="grid gap-2 sm:grid-cols-2">
+          {#each character.subcards as card}
+            {@const cardName = display(card.name, locale)}
+            <a href={card.path} class="panel-flat flex items-center gap-3 p-3 transition hover:border-gold-500/40">
+              {#if card.thumbSrc}
+                <img src={card.thumbSrc} alt="" loading="lazy" class="h-11 w-11 shrink-0 rounded-md border border-ink-600 object-cover object-top" />
+              {:else}
+                <span class="grid h-11 w-11 shrink-0 place-items-center rounded-md border border-ink-600 bg-ink-800 text-gold-300"><Icon name="layers" size={15} /></span>
+              {/if}
+              <div class="min-w-0">
+                <p class="truncate text-[13px] text-ink-100">{cardName.text ?? t(locale, 'tidemarks.title')}</p>
+                <p class="text-[10px] text-ink-500">{card.rareLevel ?? '—'}★ · Lv {card.levelRange?.min ?? '—'}–{card.levelRange?.max ?? '—'}</p>
+              </div>
+              <Icon name="arrow-right" size={13} className="ml-auto text-ink-600" />
+            </a>
+          {/each}
+        </div>
+      {:else}
+        <EmptyState icon="layers" />
+      {/if}
+    </div>
+
+    <div
+      id="panel-story"
+      role={tabsReady ? 'tabpanel' : undefined}
+      aria-labelledby={tabsReady ? 'tab-story' : undefined}
+      hidden={tabsReady && activeTab !== 'story'}
+      class="grid gap-3 lg:grid-cols-2"
+    >
       {#if story.text}
-        <details class="group panel-flat p-3" open>
+        <details class="group panel-flat p-3 lg:col-span-2" open>
           <summary class="flex list-none items-center justify-between gap-2 text-[11px] font-medium uppercase tracking-wider text-ink-300 [&::-webkit-details-marker]:hidden">
             <span>{t(locale, 'characters.storySection')}</span>
             <Icon name="chevron-down" size={14} className="shrink-0 transition group-open:rotate-180" />
@@ -286,20 +360,8 @@
         </details>
       {/if}
 
-      {#if character.topics.length}
-        <section class="panel-flat p-3">
-          <h3 class="mb-2 text-[11px] font-medium uppercase tracking-wider text-ink-400">{t(locale, 'characters.crewTopics')}</h3>
-          <ul class="space-y-1.5">
-            {#each character.topics as topic}
-              {@const topicName = display(topic.title, locale)}
-              <li><a href={`/story/crew-topic-${topic.id}`} class="link text-[12px]">{topicName.text ?? t(locale, 'story.kind.crew-topic')}</a></li>
-            {/each}
-          </ul>
-        </section>
-      {/if}
-
       {#if character.voices.length}
-        <details class="group panel-flat p-3">
+        <details class="group panel-flat p-3 lg:col-span-2">
           <summary class="flex list-none items-center justify-between gap-2 text-[11px] font-medium uppercase tracking-wider text-ink-300 [&::-webkit-details-marker]:hidden">
             <span>{t(locale, 'characters.voicesProfile')} · {character.voices.length}</span>
             <Icon name="chevron-down" size={14} className="shrink-0 transition group-open:rotate-180" />
@@ -317,6 +379,6 @@
           </div>
         </details>
       {/if}
-    </aside>
+    </div>
   </div>
 </section>

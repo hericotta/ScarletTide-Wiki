@@ -112,7 +112,9 @@ Elevation is expressed by border + background + shadow, not by stacking many sha
 - Sticky under the topbar where used.
 - Active item uses the ember fill; inactive items are muted and hover to ink-200.
 - Minimum target 44px high.
-- Current implementation is an anchor-based section bar (`AnchorTabs`), Nanoka-inspired but not a full ARIA tab panel yet. See backlog `UX-004`.
+- `SectionTabs` implements `role="tablist"` / `role="tab"` / `role="tabpanel"`, `aria-selected`, `aria-controls`, roving `tabindex`, ArrowLeft/Right/Home/End keys and hash deep links.
+- Tabs are rendered after client mount. Without JavaScript all panels stay visible; with JavaScript inactive panels are hidden. This preserves content for no-JS readers while giving JS users the tab pattern.
+- `AnchorTabs` remains available for simple in-page section navigation where panels are not being switched.
 
 ### Splash art
 

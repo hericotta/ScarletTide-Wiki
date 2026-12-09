@@ -18,7 +18,7 @@ Status: `NEW`, `TRIAGED`, `IN PROGRESS`, `IMPLEMENTED`, `VERIFIED`, `BLOCKED`, `
 
 | ID | Area | Problem / evidence | Action | Status |
 | --- | --- | --- | --- | --- |
-| UX-004 | Character detail | The section bar is anchor-based (`AnchorTabs`), not a true Nanoka-style ARIA tab panel. Content is one long page. | Prototype a keyboard-accessible tab bar with panels or an accessible disclosure model; do not hide content from no-JS users. | **TRIAGED** (partial pattern P-001) |
+| UX-004 | Character detail | The section bar is anchor-based (`AnchorTabs`), not a true Nanoka-style ARIA tab panel. Content is one long page. | Implement `SectionTabs` with ARIA tablist/tabpanel semantics, roving tabindex, Arrow/Home/End keys, hash deep links and a no-JS fallback where all panels remain visible. | **VERIFIED** (`SectionTabs.svelte`, `DET-011`) |
 | UX-005 | Character detail | Skill icons are 44px slots but are placeholders; real skill asset mapping is not verified. | Verify skill icon assets; map per skill; keep 44×44 and alt/aria semantics. | **TRIAGED** |
 | UX-006 | Character detail | Level table and ascension/break table were separate; users had to switch mental models. | Unified progression table with type, level/break, HP/ATK/DEF, EXP, gold, cap. | **VERIFIED** (character detail) |
 | UX-007 | Character detail | Splash art mode was implicit; no user control when both animated and still exist. | Add explicit animated/still toggle with reduced-motion fallback. | **VERIFIED** (`SplashArt`, `DET-001`) |
@@ -58,4 +58,4 @@ Status: `NEW`, `TRIAGED`, `IN PROGRESS`, `IMPLEMENTED`, `VERIFIED`, `BLOCKED`, `
 
 ## Next cycle selection rule
 
-Choose the highest-priority item that is not blocked and has reproducible evidence. For the next cycle, the leading candidate is **UX-004** (true character tab semantics) followed by **UX-005** (real skill icon mapping). Do not restyle accepted components without new evidence.
+Choose the highest-priority item that is not blocked and has reproducible evidence. For the next cycle, the leading candidate is **UX-005** (real skill icon mapping), then **UX-011** (shared detail primitives). Do not restyle accepted components without new evidence.
