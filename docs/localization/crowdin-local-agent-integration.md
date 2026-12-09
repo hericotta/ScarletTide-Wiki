@@ -493,6 +493,7 @@ Pull request
   #27 (draft, open, not merged)
   Node checks: success
   Rust checks: success
+  Local staging QA: success
   Crowdin sync validate-pr: success
 
 Protected workflow code
