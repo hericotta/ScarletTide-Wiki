@@ -26,7 +26,7 @@ recorded PID is alive. `status` reports a stale PID as `watcherRunning: false`.
 - It only deploys when `origin/main` differs from `.runtime/production/deployed-sha`.
 - A build or candidate health check failure leaves the running production build untouched.
 - The current build is moved to `build.previous-<timestamp>` before replacement; a failed restart restores it.
-- The candidate server binds an ephemeral free port, so an unrelated process on a fixed port cannot produce a false health pass.
+- The candidate server binds an ephemeral port whose bindability is proven immediately before startup (`port_is_bindable`), so an unrelated process on a fixed port cannot produce a false health pass. An occupied forced port (`ZEROERA_CANDIDATE_PORT`) fails the deployment at once. The candidate's exact PID is recorded and re-verified after every probe; where the platform allows it (`ss` or readable `/proc/net/tcp`), listen-socket ownership by that PID is also required — on Termux/Android it is unavailable and logged as unverifiable. Candidate output goes to a dedicated log so `EADDRINUSE` is detected explicitly, and the served immutable asset's SHA-256 must match this build's asset bytes before any swap. Regression coverage: `tests/production-watcher.test.mjs`.
 - It never starts the zrok tunnel; the existing `zrok-public-supervisor.sh` owns the reserved share.
 - It refuses to start a duplicate app server if port 3001 is still occupied or an orphan supervisor exists.
 - The deployed SHA is written only after the production health check succeeds.
@@ -61,6 +61,7 @@ either file.
 | `ZEROERA_DEPLOY_WORKTREE` | `$HOME/.zeroera-production-deploy` | Clean detached build worktree |
 | `ZEROERA_BUILD_TIMEOUT` | `900` | Build timeout in seconds |
 | `ZEROERA_PRODUCTION_PORT` | `3001` | Local production port |
+| `ZEROERA_CANDIDATE_PORT` | ephemeral | Force the candidate health-check port (tests); an occupied port fails the deployment before startup |
 | `ZEROERA_ENV_FILE` | `$ROOT/.env` | Env file for the candidate server |
 | `ZEROERA_DATA_DIR` | `$ROOT/data/normalized` | Normalized data for the candidate check |
 

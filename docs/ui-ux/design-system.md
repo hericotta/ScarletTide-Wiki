@@ -145,6 +145,16 @@ Elevation is expressed by border + background + shadow, not by stacking many sha
 - The header is layout-neutral: the route supplies the panel/padding, not the component.
 - Story/equipment/skill/items are covered by `DET-013`.
 
+### Global search
+
+- Lives in the application topbar on every route (`GlobalSearch.svelte`) and opens a modal dialog; the trigger is an anchor to `/search`, which remains the no-JS fallback and the full-results page.
+- Open by click, `Ctrl/Cmd+K`, or `/` (when focus is not in an editable control); close by Escape, backdrop click, or selecting a result. Focus moves to the input on open and returns to the previously focused element on close.
+- Keyboard: `ArrowUp`/`ArrowDown` move between results, `Home`/`End` jump to first/last, `Enter` in the input opens the full `/search` page for the query.
+- Results are grouped by entity type with localized type labels (`typeLabel`/`typeTone`), a type icon, localized title, subtitle and a short text excerpt. No fabricated imagery or metadata.
+- States: debounced loading (250ms, previous request aborted), explicit empty state, and error state with retry. Query and result counts are announced via an `aria-live` status region.
+- Data comes from `GET /api/search?q=…`, a thin wrapper over the existing server `search()` index (max 5 items per type, 40 items total, non-public paths filtered out). Search semantics, ranking and index are unchanged.
+- At mobile widths the trigger collapses to an icon button; the dialog is capped at `min(92vw, 760px)` and `82dvh` and must never overflow the viewport.
+
 ### Filters
 
 - Search first, then the most useful facets, then sort.
@@ -248,3 +258,4 @@ Rules:
 | 2026-12-09 | Added 3:4 portrait and three-column mobile character rules | Existing implementation + Nanoka reference |
 | 2026-12-09 | Added 44px skill icon rule | Nanoka/reference consistency |
 | 2026-12-09 | Added responsive QA viewports | Visual QA requirements |
+| 2026-12-09 | Added Global Search shell dialog contract (`Ctrl/Cmd+K`, grouped results, `/api/search`) | UX-012 shell-level command search |

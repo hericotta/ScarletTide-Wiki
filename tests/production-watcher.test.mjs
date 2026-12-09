@@ -1,0 +1,216 @@
+import assert from 'node:assert/strict';
+import { spawn, spawnSync } from 'node:child_process';
+import fs from 'node:fs';
+import net from 'node:net';
+import os from 'node:os';
+import path from 'node:path';
+import test from 'node:test';
+import { fileURLToPath } from 'node:url';
+
+// Regression coverage for the production candidate health-check defect:
+// an old Vite server squatted on candidate port 3002, the real candidate
+// died with EADDRINUSE, and `curl` against 3002 still returned HTTP 200
+// from the foreign process, so the watcher recorded a false PASS.
+// check_build must now prove bindability before startup, track the exact
+// candidate PID, verify the served bytes are this build's bytes, and
+// re-verify the PID after every probe. A failure must never touch the
+// running production build or the recorded deployed SHA.
+
+const HERE = path.dirname(fileURLToPath(import.meta.url));
+const SCRIPT = path.join(HERE, '..', 'scripts/production-auto-deploy.sh');
+
+const FAKE_SERVER = `
+const fs = require('node:fs');
+const http = require('node:http');
+const path = require('node:path');
+const mode = process.env.FAKE_MODE || 'good';
+if (mode === 'exit') { console.error('fake candidate boom'); process.exit(3); }
+const assetFile = path.join(__dirname, 'client', '_app', 'immutable', 'chunks', 'asset.js');
+const goodBytes = fs.readFileSync(assetFile);
+let died = false;
+const server = http.createServer((req, res) => {
+  if (req.url.startsWith('/_app/immutable/')) {
+    res.writeHead(200, { 'content-type': 'text/javascript' });
+    if (mode === 'wrong') res.end('WRONG-BYTES');
+    else if (mode === 'old') res.end('OLD-PROCESS-BYTES');
+    else if (mode === 'die' && !died) {
+      // Die deterministically right after the identity probe is served:
+      // every later probe (PID re-verify, route checks) must then fail,
+      // regardless of how fast the host machine is.
+      died = true;
+      res.end(goodBytes, () => process.exit(0));
+    } else res.end(goodBytes);
+    return;
+  }
+  res.writeHead(200, { 'content-type': 'text/html' });
+  res.end('<html>fake candidate</html>');
+});
+server.on('error', (err) => { console.error(err.code || err.message); process.exit(1); });
+const bindPort = mode === 'eaddrinuse' ? Number(process.env.FAKE_BIND_PORT) : Number(process.env.PORT);
+server.listen(bindPort, '127.0.0.1', () => console.log('fake listening on ' + bindPort));
+`;
+
+function freePort() {
+  return new Promise((resolve, reject) => {
+    const server = net.createServer();
+    server.once('error', reject);
+    server.listen(0, '127.0.0.1', () => {
+      const { port } = server.address();
+      server.close(() => resolve(port));
+    });
+  });
+}
+
+function portAccepts(port) {
+  return new Promise((resolve) => {
+    const socket = net.connect({ host: '127.0.0.1', port });
+    socket.setTimeout(1000);
+    socket.once('connect', () => { socket.destroy(); resolve(true); });
+    socket.once('timeout', () => { socket.destroy(); resolve(false); });
+    socket.once('error', () => resolve(false));
+  });
+}
+
+function makeSandbox(t) {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'zeroera-watcher-'));
+  t.after(() => fs.rmSync(root, { recursive: true, force: true }));
+  const sandboxScript = path.join(root, 'scripts', 'production-auto-deploy.sh');
+  fs.mkdirSync(path.dirname(sandboxScript), { recursive: true });
+  fs.copyFileSync(SCRIPT, sandboxScript);
+  const deployWt = path.join(root, 'deploywt');
+  const buildDir = path.join(deployWt, 'build');
+  const assetDir = path.join(buildDir, 'client', '_app', 'immutable', 'chunks');
+  fs.mkdirSync(assetDir, { recursive: true });
+  fs.writeFileSync(path.join(assetDir, 'asset.js'), 'GOOD-CANDIDATE-BYTES\n');
+  fs.writeFileSync(path.join(buildDir, 'index.js'), FAKE_SERVER);
+  const envFile = path.join(root, '.env');
+  fs.writeFileSync(envFile, '');
+  const state = path.join(root, '.runtime', 'production');
+  fs.mkdirSync(state, { recursive: true });
+  return { root, sandboxScript, deployWt, envFile, state };
+}
+
+function runCheckBuild(sandbox, { mode = 'good', candidatePort = null, extraEnv = {} } = {}) {
+  const env = {
+    ...process.env,
+    ZEROERA_DEPLOY_WORKTREE: sandbox.deployWt,
+    ZEROERA_ENV_FILE: sandbox.envFile,
+    ZEROERA_DATA_DIR: path.join(sandbox.root, 'data'),
+    FAKE_MODE: mode,
+    ...extraEnv
+  };
+  delete env.ZEROERA_CANDIDATE_PORT;
+  if (candidatePort !== null) env.ZEROERA_CANDIDATE_PORT = String(candidatePort);
+  const result = spawnSync('bash', ['-c', `source "${sandbox.sandboxScript}"; check_build`], {
+    encoding: 'utf8',
+    env,
+    timeout: 120000
+  });
+  return { status: result.status, output: `${result.stdout ?? ''}\n${result.stderr ?? ''}` };
+}
+
+async function startFakeOldProcess(sandbox, port) {
+  const child = spawn(process.execPath, [path.join(sandbox.deployWt, 'build', 'index.js')], {
+    env: { ...process.env, FAKE_MODE: 'old', PORT: String(port) },
+    stdio: ['ignore', 'pipe', 'pipe']
+  });
+  await new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error('old process did not start')), 10000);
+    child.stdout.on('data', (chunk) => {
+      if (String(chunk).includes('listening')) { clearTimeout(timer); resolve(); }
+    });
+    child.once('error', (err) => { clearTimeout(timer); reject(err); });
+  });
+  return child;
+}
+
+async function fetchText(port, route = '/') {
+  const response = await fetch(`http://127.0.0.1:${port}${route}`);
+  return { status: response.status, body: await response.text() };
+}
+
+test('candidate on an available port passes and is cleaned up', async (t) => {
+  const sandbox = makeSandbox(t);
+  const { status, output } = runCheckBuild(sandbox, { mode: 'good' });
+  assert.equal(status, 0, output);
+  assert.match(output, /event=candidate-health result=pass/);
+  const portLine = output.match(/event=candidate-start port=(\d+)/);
+  assert.ok(portLine, output);
+  assert.equal(await portAccepts(Number(portLine[1])), false, 'candidate process must be stopped after the check');
+});
+
+test('port occupied by a foreign process fails immediately and leaves it untouched', async (t) => {
+  const sandbox = makeSandbox(t);
+  const port = await freePort();
+  const old = await startFakeOldProcess(sandbox, port);
+  t.after(() => { old.kill('SIGKILL'); });
+  const deployedFile = path.join(sandbox.state, 'deployed-sha');
+  fs.writeFileSync(deployedFile, 'sentinel-sha\n');
+
+  const { status, output } = runCheckBuild(sandbox, { mode: 'good', candidatePort: port });
+  assert.notEqual(status, 0, output);
+  assert.match(output, /candidate-port-occupied/);
+  assert.match(output, /candidate verification FAILED/);
+
+  const after = await fetchText(port);
+  assert.equal(after.status, 200);
+  assert.equal(after.body, '<html>fake candidate</html>', 'foreign process must not be killed or replaced');
+  assert.equal(fs.readFileSync(deployedFile, 'utf8'), 'sentinel-sha\n', 'deployed SHA must not change on candidate failure');
+});
+
+test('candidate startup failure (immediate exit) fails the check', (t) => {
+  const sandbox = makeSandbox(t);
+  const { status, output } = runCheckBuild(sandbox, { mode: 'exit' });
+  assert.notEqual(status, 0, output);
+  assert.match(output, /candidate exited before responding/);
+  assert.match(output, /candidate verification FAILED/);
+});
+
+test('candidate EADDRINUSE is reported and fails the check', async (t) => {
+  const sandbox = makeSandbox(t);
+  const occupied = await freePort();
+  const old = await startFakeOldProcess(sandbox, occupied);
+  t.after(() => { old.kill('SIGKILL'); });
+  const { status, output } = runCheckBuild(sandbox, {
+    mode: 'eaddrinuse',
+    extraEnv: { FAKE_BIND_PORT: String(occupied) }
+  });
+  assert.notEqual(status, 0, output);
+  assert.match(output, /EADDRINUSE/);
+  assert.match(output, /candidate verification FAILED/);
+});
+
+test('HTTP 200 with the wrong deployment identity fails', (t) => {
+  const sandbox = makeSandbox(t);
+  const { status, output } = runCheckBuild(sandbox, { mode: 'wrong' });
+  assert.notEqual(status, 0, output);
+  assert.match(output, /asset identity does not match/);
+});
+
+test('candidate dying during the health check fails', (t) => {
+  const sandbox = makeSandbox(t);
+  const { status, output } = runCheckBuild(sandbox, { mode: 'die' });
+  assert.notEqual(status, 0, output);
+  assert.match(output, /candidate verification FAILED/);
+});
+
+test('rollback restores the previous build when production restart fails', (t) => {
+  const sandbox = makeSandbox(t);
+  const state = sandbox.state;
+  fs.mkdirSync(path.join(state, 'build'), { recursive: true });
+  fs.writeFileSync(path.join(state, 'build', 'marker.txt'), 'new-bad-build\n');
+  const previous = path.join(state, 'build.previous-test');
+  fs.mkdirSync(previous, { recursive: true });
+  fs.writeFileSync(path.join(previous, 'marker.txt'), 'previous-good-build\n');
+  fs.writeFileSync(path.join(state, 'deployed-sha'), 'previous-sha\n');
+
+  const result = spawnSync('bash', ['-c', [
+    `source "${sandbox.sandboxScript}"`,
+    'restart_production() { return 1; }',
+    `restore_previous "${previous}"`
+  ].join('; ')], { encoding: 'utf8', timeout: 60000 });
+
+  assert.equal(result.status, 0, `${result.stdout}\n${result.stderr}`);
+  assert.equal(fs.readFileSync(path.join(state, 'build', 'marker.txt'), 'utf8'), 'previous-good-build\n');
+  assert.equal(fs.readFileSync(path.join(state, 'deployed-sha'), 'utf8'), 'previous-sha\n', 'rollback must not advance the deployed SHA');
+});

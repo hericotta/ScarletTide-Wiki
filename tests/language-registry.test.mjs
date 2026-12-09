@@ -56,6 +56,29 @@ test('normalizes locale spelling without merging distinct scripts', () => {
   assert.equal(websiteLocaleFor('zh-Hans', 'zh-CN'), 'zh');
   assert.equal(websiteLocaleFor('zh-TW', 'zh-CN'), 'zh-TW');
   assert.equal(websiteLocaleFor('pt-BR', 'zh-CN'), 'pt-BR');
+  // Same Crowdin lang id, different locale spelling: stays one canonical entry.
+  assert.equal(languageFamilyKey('pt-PT'), languageFamilyKey('pt-pt'));
+  assert.equal(canonicalizeLocale('pt-pt'), 'pt-PT');
+  assert.equal(websiteLocaleFor('pt-PT', 'zh-CN'), 'pt-PT');
+  // en-GB and en-US share the en base, so both map to the same website locale.
+  assert.equal(languageFamilyKey('en-GB'), languageFamilyKey('en-US'));
+  assert.equal(websiteLocaleFor('en-GB', 'zh-CN'), 'en');
+});
+
+test('keeps Crowdin language ids while collapsing duplicate locales', () => {
+  const deduped = dedupeLanguageEntries([
+    { crowdinId: 'pt-PT', websiteLocale: 'pt-PT', translationReady: false, enabled: true },
+    { crowdinId: 'pt-pt', websiteLocale: 'pt-PT', translationReady: true, enabled: true },
+    { crowdinId: 'en', websiteLocale: 'en', translationReady: true, enabled: true },
+    { crowdinId: 'en-GB', websiteLocale: 'en', translationReady: false, enabled: true }
+  ]);
+  const byCrowdin = new Map(deduped.map((entry) => [entry.crowdinId, entry]));
+  assert.equal(deduped.length, 2);
+  assert.deepEqual(byCrowdin.get('pt-pt')?.mergedFrom, ['pt-PT']);
+  assert.deepEqual(byCrowdin.get('en')?.mergedFrom, ['en-GB']);
+  // No id is invented or dropped silently: winners keep mergedFrom.
+  const allIds = deduped.flatMap((entry) => [entry.crowdinId, ...(entry.mergedFrom ?? [])]).sort();
+  assert.deepEqual(allIds, ['en', 'en-GB', 'pt-PT', 'pt-pt']);
 });
 
 test('native language names come from Intl, not a hardcoded list', () => {

@@ -192,6 +192,49 @@ The public tunnel failure is infrastructure/network-side, not a build or applica
 | Visual regression on physical mobile devices | NOT TESTED | Viewport-level Chromium checks (390 px) passed; no physical device was available. |
 | UI strings for a brand-new language | PARTIAL | New languages fall back to the English UI catalogue until a message catalogue is added; content translations still work. |
 
+## Final hardening addendum (2026-12-09)
+
+- **Scheduled-run evidence (precise).** Scheduled run `48228898706`
+  (`2026-12-09T04:29:47Z`, `schedule`, `success`) executed a real download sync
+  (`SYNC_ENABLED=true` in its log) in the 2-language era, before the v2 changes;
+  no scheduled run has fired since, so the post-v2 scheduled trigger remains
+  NOT OBSERVED (see the v2 update at the end of this file). Manual syncs
+  (run `48274500784`, PR #24 → `1938dea`, PR #26 → `71a2224`) kept the registry
+  current: 11 configured
+  target languages, 2 translation-ready/selectable (`en`, `vi`), source `zh`.
+  The dropdown now renders all 11 configured languages, with the 9 not-ready
+  ones disabled (`aria-disabled`, "Not synced"/"Chưa đồng bộ").
+- **Production watcher running.** PID `8028`, 300 s interval; deployments
+  observed `192028d → f6290f5` (06:32:39Z → 06:50:45Z), `b368226` (10:32:55Z),
+  `e315c5b` (12:43:20Z). Candidate verification was hardened again (bind
+  pre-check, PID re-verification, `EADDRINUSE` detection, asset identity;
+  7 regression tests) — see `production-translation-delivery-report.md` §3.
+  The public URL returned HTTP 200 during this acceptance (local `<h1>` and
+  public `<h1>` both verified for EN/VI on `/characters/3001`).
+- **Browser QA (final).** `qa/scripts/language-selector-qa.mjs` drove real
+  Chromium (Termux `headless_shell`) against production: **36 PASS, 0 FAIL,
+  2 GAP**. Passing includes open/outside-close/Escape-close, EN+VI selection
+  preserving route and query, current-locale highlight following selection,
+  native names/codes, disabled not-ready options, scrollable capped list
+  (643px content vs 414px viewport), all five required viewports with no
+  horizontal overflow, HTTP 400 for the non-selectable `de` locale with
+  default-locale fallback for a `de` cookie, and a clean console.
+  GAPs: no ArrowDown/ArrowUp focus movement between options, and focus is not
+  returned to the trigger after Escape (lands on `<body>`). Screenshots and
+  `results.json` are in `qa/reports/latest/language-selector/` (git-ignored).
+- **Translation trace.** Key `Heroname.3001`: Crowdin string 4703
+  (EN `Ridon`, VI `Rydon`) → `data/crowdin/{en-US,vi-VN}/…textmap.json` on
+  `main` → `build-data.mjs` → `data/normalized` → DOM `<h1>` on
+  `/characters/3001` (local and public). Full chain in
+  `production-translation-delivery-report.md` §4.
+
+The “BLOCKED / NOT TESTED” table in §11 is updated accordingly: the
+production-watcher row moves to PASS (running, auto-deploying); the
+scheduled-run row stays NOT OBSERVED post-v2 (run `48228898706` predates v2, see
+above); real Crowdin remove/duplicate-language and physical-device rows remain
+BLOCKED/NOT TESTED; the public-URL row is intermittent-infrastructure rather
+than hard-blocked.
+
 ## Final acceptance question
 
 **Can the website now discover the real Crowdin language count, update the dropdown, and sync the corresponding translations without manual code edits?**
@@ -199,3 +242,30 @@ The public tunnel failure is infrastructure/network-side, not a build or applica
 **YES for the verified end-to-end path: Crowdin API → language registry → dropdown → approved translation download → data build → production server (2/2 configured languages, PR #18 merged, production `192028d`).**
 
 **Not yet a complete YES for a live add/remove operation:** the actual addition or removal of a language in the real Crowdin project could not be exercised because there is no local Crowdin credential and the live project was not mutated. That specific step is BLOCKED; fixture tests cover new/disabled/duplicate languages, but they are not claimed as live Crowdin results.
+
+---
+
+## Update 2026-12-09 (Localization v2)
+
+- The real Crowdin project changed from 2 to 11 target languages during the work
+  (`fr, de, it, ja, ko, pt-PT, ru, en, vi, id, th`). The registry was refreshed from the API and
+  now reports **11 configured, 2 ready (`en`, `vi`), 2 selectable, 3 website locales**.
+- Readiness was corrected: an exported file no longer counts as ready. Only files containing
+  actually translated strings do. The 9 languages at 0% remain in the dropdown as disabled
+  (`Chưa đồng bộ`) and are not selectable (`/api/locale/ja` and `/api/locale/de` return 400).
+- Empty exports for not-ready languages are pruned (54 files); `en`/`vi` files are never touched.
+- The production watcher is now running (PID `8028`) and has automatically deployed new main
+  commits (`e3a6d5d`, `71a2224`, `b368226`) with health checks and rollback safety.
+- Public production EN/VI DOM was verified when the tunnel was reachable:
+  `html lang=en` with `Ridon`, `html lang=vi` with `Rydon`; locale redirect keeps query parameters.
+- Browser QA with the expanded 12-option dropdown: **47/47 checks passed** across
+  360×800, 390×844, 768×1024, 1366×768 and 1440×900.
+- The zrok/OpenZiti public tunnel is intermittently unavailable (502/timeouts); retries return 200.
+  This is infrastructure, not an application failure.
+- The **scheduled** Crowdin run after enable is still not observed; GitHub has not fired the
+  `*/30 * * * *` cron since 04:29Z. Manual syncs are not counted as scheduled-run evidence.
+- Live language **removal/disable** and **duplicate locale spelling** remain NOT TESTED because
+  they require changing the real Crowdin project. Addition was observed for real (2 → 11).
+
+Full delivery evidence: `docs/localization/production-translation-delivery-report.md`.
+

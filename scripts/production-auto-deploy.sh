@@ -82,6 +82,77 @@ free_port() {
   '
 }
 
+# Succeeds only if this process can actually bind the port right now.
+# A connect probe is not enough: a foreign listener would look "open".
+port_is_bindable() {
+  node -e '
+    const net = require("node:net");
+    const server = net.createServer();
+    server.once("error", () => process.exit(1));
+    server.listen(Number(process.argv[1]), "127.0.0.1", () => server.close(() => process.exit(0)));
+  ' "$1"
+}
+
+# Is $1 (pid) the process listening on $2 (port)?
+# Exit 0 = verified owner, 1 = verified NOT owner, 2 = cannot verify here.
+# Android/Termux hides /proc/net/tcp and has no ss, so 2 is expected there;
+# callers must then rely on the bind pre-check (port was free before startup),
+# the candidate PID staying alive, and the served-asset identity hash.
+pid_listens_on_port() {
+  local pid=$1 port=$2
+  if command -v ss >/dev/null 2>&1; then
+    if ss -ltnp 2>/dev/null | grep -E "127\.0\.0\.1:${port}[[:space:]]" | grep -qE "pid=${pid}[,)]"; then
+      return 0
+    fi
+    return 1
+  fi
+  node -e '
+    const fs = require("node:fs");
+    const pid = process.argv[1];
+    const portHex = Number(process.argv[2]).toString(16).toUpperCase().padStart(4, "0");
+    let inodes;
+    try {
+      inodes = new Set(fs.readdirSync(`/proc/${pid}/fd`).map((fd) => {
+        try { return fs.readlinkSync(`/proc/${pid}/fd/${fd}`); } catch { return ""; }
+      }).filter((l) => l.startsWith("socket:[")).map((l) => l.slice(8, -1)));
+    } catch { process.exit(2); }
+    if (inodes.size === 0) process.exit(2);
+    let tables = "";
+    for (const f of ["/proc/net/tcp", "/proc/net/tcp6"]) {
+      try { tables += fs.readFileSync(f, "utf8"); } catch { /* unreadable counts as unverifiable */ }
+    }
+    if (!tables) process.exit(2);
+    for (const line of tables.split("\n").slice(1)) {
+      const cols = line.trim().split(/\s+/);
+      if (cols.length < 10) continue;
+      const local = cols[1].split(":");
+      if (local[local.length - 1] === portHex && cols[3] === "0A" && inodes.has(cols[9])) {
+        process.exit(0);
+      }
+    }
+    process.exit(1);
+  ' "$pid" "$port" 2>/dev/null
+}
+
+# Verifies the recorded candidate PID is alive and (where the platform allows
+# it) actually owns the listen socket on the candidate port.
+candidate_pid_verified() {
+  local pid=$1 port=$2 rc=0
+  kill -0 "$pid" 2>/dev/null || return 1
+  pid_listens_on_port "$pid" "$port" || rc=$?
+  case "$rc" in
+    0) return 0 ;;
+    1)
+      log "candidate pid $pid does not own listen socket on port $port"
+      return 1
+      ;;
+    *)
+      log "candidate listen ownership unverifiable on this platform (pid=$pid port=$port); relying on bind pre-check + asset identity"
+      return 0
+      ;;
+  esac
+}
+
 ensure_worktree() {
   local sha=$1
   if [ ! -d "$DEPLOY_WT/.git" ] && [ ! -f "$DEPLOY_WT/.git" ]; then
@@ -101,29 +172,94 @@ install_deps() {
   fi
 }
 
+candidate_asset_matches() {
+  local port=$1 relative expected actual
+  relative=$(cd "$DEPLOY_WT/build/client" && find _app/immutable -type f \( -name '*.css' -o -name '*.js' \) | sort | head -1)
+  [ -n "$relative" ] || { log "candidate build has no client asset to identify"; return 1; }
+  expected=$(sha256sum "$DEPLOY_WT/build/client/$relative" | awk '{print $1}')
+  actual=$(curl -fsS --max-time 5 "http://127.0.0.1:$port/$relative" 2>/dev/null | sha256sum | awk '{print $1}')
+  [ "$expected" = "$actual" ]
+}
+
 check_build() {
-  local port tmp_pid='' ok=false
-  port=$(free_port) || return 1
+  local tmp_pid='' ok=false candidate_log="$STATE/candidate-check.log"
+  local port=${ZEROERA_CANDIDATE_PORT:-}
+  # Never assume a port is free: prove bindability before startup. A forced
+  # port that is occupied fails the deployment immediately (the original
+  # EADDRINUSE defect: an old Vite server on 3002 answered curl with HTTP 200
+  # while the real candidate had already died).
+  if [ -n "$port" ]; then
+    if ! port_is_bindable "$port"; then
+      log "event=candidate-port-occupied port=$port; refusing to start candidate"
+      log "candidate verification FAILED pid=none port=$port reason=port-not-bindable"
+      return 1
+    fi
+  else
+    local attempt
+    for attempt in 1 2 3 4 5; do
+      port=$(free_port) || return 1
+      port_is_bindable "$port" && break
+      port=''
+      [ "$attempt" = 5 ] && { log "no bindable candidate port after 5 attempts"; return 1; }
+    done
+  fi
+  : >"$candidate_log"
   log "event=candidate-start port=$port"
   (cd "$DEPLOY_WT" && exec env PORT="$port" HOST=127.0.0.1 ORIGIN="$PUBLIC_URL" DATA_DIR="$NORMALIZED_DATA" \
-    node --env-file="$ENV_FILE" build) >>"$LOG" 2>&1 &
+    node --env-file="$ENV_FILE" build) >>"$candidate_log" 2>&1 &
   tmp_pid=$!
   for _ in $(seq 1 30); do
-    kill -0 "$tmp_pid" 2>/dev/null || break
+    if ! kill -0 "$tmp_pid" 2>/dev/null; then
+      log "candidate exited before responding on port $port"
+      break
+    fi
     if curl -fsS --max-time 2 "http://127.0.0.1:$port/" >/dev/null 2>&1; then
       ok=true
       break
     fi
     sleep 1
   done
+
+  if [ "$ok" = true ] && ! candidate_pid_verified "$tmp_pid" "$port"; then
+    log "candidate pid $tmp_pid died or lost its listen socket during health check"
+    ok=false
+  fi
+  # Deployment identity: the bytes served must be this build's asset bytes.
+  # HTTP 200 alone proves nothing about which process answered.
+  if [ "$ok" = true ] && ! candidate_asset_matches "$port"; then
+    log "candidate asset identity does not match on port $port (pid=$tmp_pid)"
+    ok=false
+  fi
+  if [ "$ok" = true ] && ! candidate_pid_verified "$tmp_pid" "$port"; then
+    log "candidate pid $tmp_pid died during health check"
+    ok=false
+  fi
   if [ "$ok" = true ]; then
     for route in / /characters /admin/login; do
-      curl -fsS --max-time 5 "http://127.0.0.1:$port$route" >/dev/null || ok=false
+      if ! curl -fsS --max-time 5 "http://127.0.0.1:$port$route" >/dev/null; then
+        log "candidate route failed: $route (pid=$tmp_pid port=$port)"
+        ok=false
+        break
+      fi
     done
   fi
+  if [ "$ok" = true ] && ! candidate_pid_verified "$tmp_pid" "$port"; then
+    log "candidate pid $tmp_pid died during health check"
+    ok=false
+  fi
+  if grep -qi 'EADDRINUSE' "$candidate_log" 2>/dev/null; then
+    log "candidate failed with EADDRINUSE on port $port (pid=$tmp_pid)"
+    ok=false
+  fi
+  if [ "$ok" = false ]; then
+    log "candidate verification FAILED pid=$tmp_pid port=$port"
+    tail -n 20 "$candidate_log" 2>/dev/null | while IFS= read -r line; do log "candidate-log: $line"; done
+  fi
+
+  # Only ever stop the candidate process this deployment started.
   kill -TERM "$tmp_pid" 2>/dev/null || true
   wait "$tmp_pid" 2>/dev/null || true
-  log "event=candidate-health result=$([ "$ok" = true ] && printf pass || printf fail) port=$port"
+  log "event=candidate-health result=$([ "$ok" = true ] && printf pass || printf fail) port=$port pid=$tmp_pid"
   [ "$ok" = true ]
 }
 
@@ -322,6 +458,10 @@ status() {
       lastLog: $lastLog
     }'
 }
+
+if [ "${BASH_SOURCE[0]}" != "$0" ]; then
+  return 0
+fi
 
 case "${1:-}" in
   once) deploy_once ;;

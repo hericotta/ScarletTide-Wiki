@@ -155,3 +155,57 @@ data/crowdin/sync-status.json
 | Translation PR creation and merge | **PASS** |
 | Post-enable scheduled execution | **NOT TESTED** |
 | Production website translation delivery | **BLOCKED** |
+
+<---
+
+## Localization v2 update (2026-12-09)
+
+This section supersedes the status rows above where they differ; the earlier text is kept as
+history.
+
+| Area | v2 status |
+| --- | --- |
+| Language list source | Crowdin API `targetLanguageIds`, written to `data/localization/languages.json` |
+| Hardcoded language arrays | Removed from `crowdin.yml`, file map, preflight, validator, workflow status and PR body |
+| Project languages observed | 11 targets (`fr, de, it, ja, ko, pt-PT, ru, en, vi, id, th`) + source `zh-CN` |
+| Languages with real translations | 2 (`en` 59%, `vi` 14%); the other 9 are 0% |
+| Readiness rule | A language is ready only when exported files contain actually translated strings |
+| Empty exports | Pruned only for not-ready languages with 0 usable strings (54 files); en/vi never touched |
+| Translation PR target | `main` |
+| Translation PRs merged | #18 `192028d`, #24 `1938dea`, #26 `71a2224` |
+| Termux watcher | Running, PID `8028`, 300 s interval |
+| Automatic deployment | Verified: `e3a6d5d`, `71a2224`, and `b368226` each detected, built, health-checked and deployed |
+| Production public EN/VI DOM | **PASS** when the tunnel is reachable (`Ridon` vs `Rydon`, `html lang` en/vi) |
+| Public tunnel | Intermittent 502/timeouts from zrok/OpenZiti edge-router network; retries return 200 |
+| Post-enable scheduled execution | **STILL NOT OBSERVED** (GitHub scheduler has not fired the cron since 04:29Z) |
+| Live language removal/duplicate test | **NOT TESTED** (would require changing the real Crowdin project) |
+
+Evidence report: `docs/localization/production-translation-delivery-report.md`.
+
+## Final hardening addendum (2026-12-09)
+
+Superseding the v2 table only where stated:
+
+- **Scheduled run `48228898706` (precise status).** The run (2026-12-09T04:29:47Z,
+  `schedule`, `success`) executed a real download (`SYNC_ENABLED=true` in its log)
+  in the 2-language era, before v2. No scheduled run has fired since, so the
+  post-v2 scheduled trigger remains **NOT OBSERVED**; manual dispatch runs
+  (`48274500784` etc.) are not counted as scheduled evidence. The v2 row above stands.
+- **Production delivery: PASS (SCOPED).** Translation PRs target `main`; the watcher
+  (PID 8028) deploys each new `main` SHA on a 300 s loop. Observed transitions include
+  `192028d → f6290f5` (2026-12-09T06:32:39Z → 06:50:45Z), `b368226` (10:32:55Z),
+  `e315c5b` (12:43:20Z). Full evidence: `docs/localization/production-translation-delivery-report.md`.
+- **Candidate health-check defect** (stale Vite server on port 3002 answering
+  curl while the real candidate had died with `EADDRINUSE`) is fixed by bind
+  pre-checks, candidate-PID re-verification, served-asset identity hashing, and
+  explicit `EADDRINUSE` detection, with 7 regression tests in
+  `tests/production-watcher.test.mjs`. Listen-owner verification per PID is
+  not available on Android (no `ss`, `/proc/net/tcp` denied) and is logged as
+  unverifiable instead of being assumed.
+- **Translation key trace:** `Heroname.3001` reconciled Crowdin (string 4703;
+  EN `Ridon`, VI `Rydon`) → GitHub files on `main` → `build-data.mjs` →
+  generated normalized data → local and public DOM `<h1>` on
+  `/characters/3001`.
+- Remaining caveat: `deploy_once` does not itself run `data:build`; the
+  production checkout's normalized data must be regenerated after a future
+  sync changes EN/VI values (verified byte-identical maps for current main).
