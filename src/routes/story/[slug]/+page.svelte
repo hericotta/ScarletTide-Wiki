@@ -3,6 +3,7 @@
   import { display, storyKindLabel, translationSourceLabel } from '#lib/format';
   import Breadcrumbs from '#lib/components/Breadcrumbs.svelte';
   import Icon from '#lib/components/Icon.svelte';
+  import DetailHeader from '#lib/components/DetailHeader.svelte';
 
   let { data }: { data: any } = $props();
   let locale: Locale = $derived(data.locale);
@@ -31,24 +32,20 @@
 <div class="space-y-4">
   <section class="space-y-4">
     <div class="panel p-5">
-      <div class="flex flex-wrap items-center gap-2">
-        <span class="chip chip-gold">{storyKindLabel(locale, entry.kind)}</span>
-        {#if title.fallback}<span class="chip chip-missing">ZH</span>{/if}
-      </div>
-      <h1 class="mt-3 text-2xl font-semibold leading-8 text-ink-100">{title.text ?? `Story #${entry.id}`}</h1>
-      <p class="mt-1 text-[11px] text-ink-500">{entry.section}</p>
-      <div class="mt-2 flex flex-wrap gap-1.5">
-        {#if hasVi}
-          <span class="chip chip-jade" title={translationSourceLabel(locale, entry.titleValue?.viSource ?? entry.textValue?.viSource)}>VI</span>
-        {:else}
-          <span class="chip chip-missing">{t(locale, 'common.missingVi')}</span>
-        {/if}
-        {#if hasEn}
-          <span class="chip chip-jade" title={translationSourceLabel(locale, entry.titleValue?.enSource ?? entry.textValue?.enSource)}>EN</span>
-        {:else}
-          <span class="chip chip-missing">{t(locale, 'common.missingEn')}</span>
-        {/if}
-      </div>
+      <DetailHeader
+        kicker={storyKindLabel(locale, entry.kind)}
+        title={title.text ?? t(locale, 'story.title')}
+        fallback={title.fallback}
+        description={entry.section}
+        chips={[
+          ...(hasVi
+            ? [{ label: 'VI', tone: 'jade' as const, title: translationSourceLabel(locale, entry.titleValue?.viSource ?? entry.textValue?.viSource) }]
+            : [{ label: t(locale, 'common.missingVi'), tone: 'missing' as const }]),
+          ...(hasEn
+            ? [{ label: 'EN', tone: 'jade' as const, title: translationSourceLabel(locale, entry.titleValue?.enSource ?? entry.textValue?.enSource) }]
+            : [{ label: t(locale, 'common.missingEn'), tone: 'missing' as const }])
+        ]}
+      />
     </div>
 
     {#if body.text}
