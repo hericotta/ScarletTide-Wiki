@@ -712,13 +712,13 @@
 - **Severity hint:** P2
 - **Tags:** `regression`, `i18n`
 - **Preconditions:** No locale cookie is set in the browser context.
-- **Expected:** Without a cookie the app serves Vietnamese and marks VI as the current locale.
+- **Expected:** Without a cookie the app serves Vietnamese and marks Tiếng Việt as the current language option.
 
 | # | Step |
 | ---: | --- |
 | 1 | Clear browser cookies. |
 | 2 | Open / and assert html lang=vi and a Vietnamese document title. |
-| 3 | Assert exactly one locale link is marked current. |
+| 3 | Open the language dropdown and assert exactly one language option is marked current. |
 | 4 | Restore the functional-test locale cookie. |
 
 #### LOC-002 — Locale switch to English updates html lang and persists across reload
@@ -733,7 +733,7 @@
 | # | Step |
 | ---: | --- |
 | 1 | Set locale=vi and open /characters. |
-| 2 | Click the English locale link in the top bar. |
+| 2 | Open the language dropdown and click the English option in the top bar. |
 | 3 | Assert html lang=en and cookie persistence after reload. |
 
 #### LOC-003 — Locale switch to Chinese exposes zh-Hans html lang
@@ -748,7 +748,7 @@
 | # | Step |
 | ---: | --- |
 | 1 | Navigate to /api/locale/zh?redirect=/characters. |
-| 2 | Assert html lang=zh-Hans and Chinese locale link current. |
+| 2 | Assert html lang=zh-Hans and the Chinese language option is current. |
 | 3 | Restore English. |
 
 #### LOC-004 — Invalid locale endpoint returns HTTP 400 without setting a locale

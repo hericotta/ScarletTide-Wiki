@@ -11,6 +11,23 @@ async function localeCookie(context) {
   return cookies.find((cookie) => cookie.name === 'locale')?.value ?? '';
 }
 
+async function openLanguageMenu(page) {
+  const trigger = page.locator('header button[aria-haspopup="listbox"]');
+  await trigger.click();
+  const menu = page.locator('[role="listbox"]');
+  await menu.waitFor({ state: 'visible' });
+  return { trigger, menu };
+}
+
+async function selectedLanguage(page) {
+  const { menu } = await openLanguageMenu(page);
+  const selected = menu.locator('[role="option"][aria-selected="true"]');
+  const count = await selected.count();
+  const text = count ? await selected.first().innerText() : '';
+  await page.keyboard.press('Escape');
+  return { count, text };
+}
+
 export const localeTests = [
   {
     id: 'LOC-001',
@@ -22,10 +39,10 @@ export const localeTests = [
     steps: [
       'Clear browser cookies.',
       'Open / and assert html lang=vi and a Vietnamese document title.',
-      'Assert exactly one locale link is marked current.',
+      'Open the language dropdown and assert exactly one language option is marked current.',
       'Restore the functional-test locale cookie.'
     ],
-    expected: 'Without a cookie the app serves Vietnamese and marks VI as the current locale.',
+    expected: 'Without a cookie the app serves Vietnamese and marks Tiếng Việt as the current language option.',
     async run(ctx) {
       try {
         await ctx.context.clearCookies();
@@ -33,9 +50,9 @@ export const localeTests = [
         assertEqual(await ctx.page.getAttribute('html', 'lang'), 'vi', 'Default html lang is not vi');
         const title = await ctx.page.title();
         assertIncludes(title, 'Scarlet Tide', `Unexpected default title: ${title}`);
-        const current = ctx.page.locator('header a[aria-current="true"]');
-        assertEqual(await current.count(), 1, 'Expected exactly one current locale link');
-        assertEqual((await current.first().getAttribute('title')) ?? '', 'Tiếng Việt', 'VI is not the current locale');
+        const current = await selectedLanguage(ctx.page);
+        assertEqual(current.count, 1, 'Expected exactly one current language option');
+        assertIncludes(current.text, 'Tiếng Việt', 'VI is not the current locale');
         const heading = await mainHeading(ctx.page);
         ctx.setActual(`Default locale vi served; title="${title}"; H1="${heading}".`);
       } finally {
@@ -52,7 +69,7 @@ export const localeTests = [
     preconditions: 'The browser context starts in Vietnamese.',
     steps: [
       'Set locale=vi and open /characters.',
-      'Click the English locale link in the top bar.',
+      'Open the language dropdown and click the English option in the top bar.',
       'Assert html lang=en and cookie persistence after reload.'
     ],
     expected: 'Switching to English changes the document language, navigation labels and persists via cookie.',
@@ -61,7 +78,8 @@ export const localeTests = [
         await setLocaleCookie(ctx.context, ctx.baseUrl, 'vi');
         await ctx.goto('/characters');
         assertEqual(await ctx.page.getAttribute('html', 'lang'), 'vi', 'Precondition failed: page is not vi');
-        const english = ctx.page.locator('header a[title="English"]').first();
+        await openLanguageMenu(ctx.page);
+        const english = ctx.page.locator('[role="listbox"] a[role="option"]').filter({ hasText: 'English' }).first();
         assert(await english.isVisible(), 'English locale link is not visible');
         await english.click();
         await ctx.page.waitForFunction(() => document.documentElement.lang === 'en', null, { timeout: 15000 });
@@ -86,7 +104,7 @@ export const localeTests = [
     preconditions: 'The browser context is available.',
     steps: [
       'Navigate to /api/locale/zh?redirect=/characters.',
-      'Assert html lang=zh-Hans and Chinese locale link current.',
+      'Assert html lang=zh-Hans and the Chinese language option is current.',
       'Restore English.'
     ],
     expected: 'Chinese locale uses html lang=zh-Hans and applies the Chinese translation catalog.',
@@ -95,8 +113,9 @@ export const localeTests = [
         await ctx.page.goto(`${ctx.baseUrl}/api/locale/zh?redirect=/characters`, { waitUntil: 'domcontentloaded' });
         await ctx.page.waitForSelector('#main-content');
         assertEqual(await ctx.page.getAttribute('html', 'lang'), 'zh-Hans', 'Chinese locale did not set html lang=zh-Hans');
-        const current = ctx.page.locator('header a[title="简体中文"]');
-        assertEqual(await current.getAttribute('aria-current'), 'true', 'Chinese locale link is not marked current');
+        const current = await selectedLanguage(ctx.page);
+        assertEqual(current.count, 1, 'Expected exactly one current language option');
+        assertIncludes(current.text, '中文', 'Chinese language option is not marked current');
         const heading = await mainHeading(ctx.page);
         assert(heading.length > 0, 'Chinese character list H1 is empty');
         assertEqual(await localeCookie(ctx.context), 'zh', 'Locale cookie was not updated to zh');
