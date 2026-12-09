@@ -1,0 +1,1287 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-09T22:17:23.840Z",
+  "method": "Frequency observations over the exported Vietnamese targets. Key families are derived from XLIFF resname prefixes. This is not a glossary and does not assert term equivalence.",
+  "caveats": [
+    "Capitalized-phrase frequency includes sentence-initial noise that survived filtering; review before use.",
+    "Key-family examples show actual segment renderings, not a canonical term translation.",
+    "Frequency is not correctness. No observation here is approved terminology."
+  ],
+  "capitalizedPhrases": [
+    {
+      "phrase": "Tấn Công",
+      "count": 157,
+      "examples": [
+        "Kỵ Sĩ Khiên Ma Pháp (Đợt 8, ngoại hình = Kỵ Sĩ Ma Quái trong cốt truyện chính): Sở hữu Màng Chắn Ma Pháp. Các đòn cận chiến của thủy thủ đoàn (Ricochet, đòn ch…",
+        "Trong trận này, Tấn Công của toàn đội tăng 5%",
+        "Gảy Chiến Phủ Cầm, tấu lên một đoạn nhạc Rock mạnh mẽ: Triệu hồi 5 tia sét giáng xuống ngẫu nhiên trong phạm vi 5m xung quanh bản thân, mỗi tia gây Sát Thương …"
+      ]
+    },
+    {
+      "phrase": "Người Dẫn Lối",
+      "count": 69,
+      "examples": [
+        "Người Dẫn Lối tỉnh dậy trong phòng thí nghiệm của Tập đoàn Công nghệ Zero-Alignment, nhưng lại không thể nhớ nổi bản thân là ai. Dưới sự thuyết phục của người …",
+        "Sau chiến thắng đầu tiên, Ricochet, thành viên Phòng An ninh của Tập đoàn Zero-Alignment, đến chuyển lời, yêu cầu hai người đến gặp Paracel. Cùng lúc đó, bên c…",
+        "Người Dẫn Lối tranh thủ dịp này để nhờ Opray bổ sung kiến thức, tìm hiểu về Tập đoàn Zero-Alignment và lai lịch của Paracel. Thế nhưng, lời còn chưa dứt, tai h…"
+      ]
+    },
+    {
+      "phrase": "Sát Thương Vật Lý",
+      "count": 57,
+      "examples": [
+        "Trong vòng 10s sau khi bắt đầu trận, toàn phe địch chịu 50 điểm Sát Thương mỗi giây và lượng Sát Thương Vật Lý phải chịu tăng thêm 10%.",
+        "Dùng Chiến Phủ Cầm chém kẻ địch gần nhất trong phạm vi 5m, gây Sát Thương Vật Lý bằng 7% HP tối đa của mục tiêu. Cứ mỗi đòn đánh thứ 3, thuận thế quét dây đàn,…",
+        "Nhảy vào giữa đội hình địch, tạo dáng anh hùng đầy khí thế. Khi tiếp đất, tia điện bùng nổ, gây Sát Thương Vật Lý bằng 10% HP tối đa lên tất cả kẻ địch trong p…"
+      ]
+    },
+    {
+      "phrase": "Tuyệt Kỹ",
+      "count": 42,
+      "examples": [
+        "Gảy Chiến Phủ Cầm, tấu lên một đoạn nhạc Rock mạnh mẽ: Triệu hồi 5 tia sét giáng xuống ngẫu nhiên trong phạm vi 5m xung quanh bản thân, mỗi tia gây Sát Thương …",
+        "Tụ lực trong 2s, trong thời gian này miễn nhiễm khống chế và không thể bị ngắt quãng. Sau đó, đập mạnh xuống đất, gây Sát Thương Vật Lý bằng 160% Phòng Ngự của…",
+        "Tụ lực trong 2s, trong thời gian này miễn nhiễm khống chế và không thể bị ngắt quãng. Sau đó, đập mạnh xuống đất, gây Sát Thương Vật Lý bằng 200% Phòng Ngự của…"
+      ]
+    },
+    {
+      "phrase": "Sát Thương Phép",
+      "count": 40,
+      "examples": [
+        "Trong vòng 10s sau khi bắt đầu trận, toàn phe địch chịu 50 điểm Sát Thương mỗi giây và lượng Sát Thương Phép phải chịu tăng thêm 10%.",
+        "Sau 1s, bắn ra một mũi tiêm thuốc gây mê (tốc độ 30), gây Sát Thương Phép bằng 75% Tấn Công lên kẻ địch trúng đòn. CD: 2s.",
+        "Trượng Phép phóng ra một màn sương u ám, tấn công kẻ địch gần nhất trong phạm vi 11m, gây Sát Thương Phép bằng 50% Tấn Công và áp dụng 1 tầng \"Ăn Mòn\": giảm 3%…"
+      ]
+    },
+    {
+      "phrase": "Phòng Ngự",
+      "count": 36,
+      "examples": [
+        "Gây Sát Thương Vật Lý lên mục tiêu bằng 100% Phòng Ngự của bản thân. CD: 1,5s.",
+        "Liên tục tấn công 4 lần, mỗi lần gây Sát Thương Vật Lý bằng 45% Phòng Ngự của bản thân và khiêu khích mục tiêu trong 4s. CD: 5s.",
+        "Tụ lực trong 2s, trong thời gian này miễn nhiễm khống chế và không thể bị ngắt quãng. Sau đó, đập mạnh xuống đất, gây Sát Thương Vật Lý bằng 120% Phòng Ngự của…"
+      ]
+    },
+    {
+      "phrase": "Anh Hùng Điện Lam",
+      "count": 18,
+      "examples": [
+        "Q: Chúc mừng anh một lần nữa giành được giải thưởng Nam Diễn Viên Được Yêu Thích Nhất! Anh nghĩ đâu là yếu tố then chốt giúp mình đạt được giải thưởng này? Nhâ…",
+        "“Dù sao thì thế giới này cũng đã đầy rẫy những thứ ô uế rồi. Thay vì để màu trắng phải hy sinh một cách vô nghĩa, chi bằng cứ để cả thế giới chìm hẳn vào bóng …",
+        "“Cậu muốn trở thành anh hùng sao?” “Muốn! Tôi muốn!!” Đang đi trên phố thì bất ngờ bị một người xa lạ chặn lại, hỏi một câu chẳng đầu chẳng đuôi như vậy, thế m…"
+      ]
+    },
+    {
+      "phrase": "Hài Ảnh Miêu",
+      "count": 18,
+      "examples": [
+        "Ricochet: Cận chiến. Cứ mỗi `AtkMs`, gây `Atk` sát thương lên một kẻ địch trong phạm vi `Range` phía trước. Nội tại «Phá Phản Đạn» (bổ sung ở v0.7): Khi chém H…",
+        "AXE: Đòn Nện Mạnh Khởi Đầu (v0.7 bổ sung: Khắc tinh thứ hai của Hài Ảnh Miêu, chọn một trong hai đơn vị này hoặc Đạn Ngân). Cận chiến, cứ mỗi AtkMs tấn công At…",
+        "Hài Ảnh Miêu (Đòn Nện Mạnh gây 150 sát thương, có thể hạ gục chỉ bằng một đòn), Sứa Vuốt Hung, Bạch Tuộc."
+      ]
+    },
+    {
+      "phrase": "Trúng Độc",
+      "count": 16,
+      "examples": [
+        "Trúng Độc",
+        "Ném một lọ thuốc độc, gây Sát Thương Vật Lý bằng 100% Tấn Công lên tất cả kẻ địch trong phạm vi bán kính 3m, đồng thời cộng thêm 1 tầng Trúng Độc. Mỗi tầng Trú…",
+        "Quét nhanh đuôi gai 4 lần theo chiều ngang, mỗi lần gây Sát Thương Vật Lý bằng 35% Tấn Công lên tất cả kẻ địch trong phạm vi 8m, đồng thời cộng thêm 1 tầng Trú…"
+      ]
+    },
+    {
+      "phrase": "Tiếp Tế",
+      "count": 15,
+      "examples": [
+        "Niệm phép, gắn hiệu ứng Tiếp Tế lên đồng minh có HP thấp nhất (bao gồm cả Vật Triệu Hồi) trong 12s: Hồi HP bằng 10% HP tối đa của Mikololo. Khi mục tiêu mang h…",
+        "Hồi HP cho toàn bộ đồng minh (bao gồm cả Vật Triệu Hồi) bằng 15% HP tối đa của Mikololo, đồng thời tạo lá chắn có độ bền bằng 10% HP tối đa của Mikololo. Tất c…",
+        "Hồi HP cho toàn bộ đồng minh (bao gồm cả Vật Triệu Hồi) bằng 18% HP tối đa của Mikololo, đồng thời tạo lá chắn có độ bền bằng 12% HP tối đa của Mikololo. Tất c…"
+      ]
+    },
+    {
+      "phrase": "Thiêu Đốt",
+      "count": 13,
+      "examples": [
+        "Leo Tháp · Thiêu Đốt: Trong vòng 10 giây sau khi trận chiến bắt đầu, toàn bộ kẻ địch sẽ chịu 50 điểm sát thương mỗi giây và giảm Kháng Vật Lý 10% (giá trị giảm…",
+        "Thiêu Đốt",
+        "Dùng một cú đấm móc phải, gây Sát Thương Vật Lý bằng 45% Tấn Công; tiếp đó tung một cú đấm thẳng trái bọc lửa, gây Sát Thương Vật Lý bằng 25% Tấn Công lên mục …"
+      ]
+    },
+    {
+      "phrase": "Màn Sương U Ám",
+      "count": 12,
+      "examples": [
+        "Giải phóng Màn Sương U Ám, nhập vào kẻ địch có Phòng Ngự cao nhất trong phạm vi 11s, duy trì 8s: giảm 20% Phòng Ngự của mục tiêu và lập tức giáng xuống một Cột…",
+        "Giải phóng Màn Sương U Ám, nhập vào kẻ địch có Phòng Ngự cao nhất trong phạm vi 11s, duy trì 8s: giảm 30% Phòng Ngự của mục tiêu và lập tức giáng xuống một Cột…",
+        "Giải phóng Màn Sương U Ám, nhập vào kẻ địch có Phòng Ngự cao nhất trong phạm vi 11m, duy trì 8s: giảm 30% Phòng Ngự của mục tiêu và lập tức giáng xuống một Cột…"
+      ]
+    },
+    {
+      "phrase": "Tín Đồ Màu Xanh Cuồng",
+      "count": 12,
+      "examples": [
+        "Q: Chúc mừng anh một lần nữa giành được giải thưởng Nam Diễn Viên Được Yêu Thích Nhất! Anh nghĩ đâu là yếu tố then chốt giúp mình đạt được giải thưởng này? Nhâ…",
+        "【Phòng Trò Chuyện Rôm Rả】 「Bot Dị Thường」: 1609, gửi bài. Khoảng 6 giờ chiều nay, hình như có người bay trên trời ở Công Viên Hadley? Có ai khác nhìn thấy khôn…"
+      ]
+    },
+    {
+      "phrase": "Cấp\nBản",
+      "count": 11,
+      "examples": [
+        "Có thể chế tạo trang bị: Áo Choàng Mù Sương Sơ Cấp Bản vẽ có thể tái sử dụng nhiều lần",
+        "Có thể chế tạo trang bị: Giày Da Mù Sương Sơ Cấp Bản vẽ có thể tái sử dụng nhiều lần",
+        "Có thể chế tạo trang bị: Mặt Nạ Mù Sương Sơ Cấp Bản vẽ có thể tái sử dụng nhiều lần"
+      ]
+    },
+    {
+      "phrase": "Tấn Công Thường",
+      "count": 11,
+      "examples": [
+        "Tấn Công Thường"
+      ]
+    },
+    {
+      "phrase": "Ảo Ảnh Quang Học",
+      "count": 10,
+      "examples": [
+        "Q: Chúc mừng anh một lần nữa giành được giải thưởng Nam Diễn Viên Được Yêu Thích Nhất! Anh nghĩ đâu là yếu tố then chốt giúp mình đạt được giải thưởng này? Nhâ…",
+        "【Phòng Trò Chuyện Rôm Rả】 「Bot Dị Thường」: 1609, gửi bài. Khoảng 6 giờ chiều nay, hình như có người bay trên trời ở Công Viên Hadley? Có ai khác nhìn thấy khôn…"
+      ]
+    },
+    {
+      "phrase": "Dòng Cát Hồi Chuyển",
+      "count": 10,
+      "examples": [
+        "Kích hoạt Dòng Cát Hồi Chuyển, khiến toàn bộ kẻ địch trên chiến trường bị đóng băng trong 1,5s. Sau đó, mỗi kẻ địch chịu một vụ nổ máu riêng biệt, gây Sát Thươ…",
+        "Kích hoạt Dòng Cát Hồi Chuyển, khiến toàn bộ kẻ địch trên chiến trường bị đóng băng trong 2,5s. Trong thời gian bị đóng băng, sát thương do Severin gây ra lên …",
+        "Dòng Cát Hồi Chuyển · Vĩnh Hằng"
+      ]
+    },
+    {
+      "phrase": "Người Qua Đường Nhiệt Tình",
+      "count": 10,
+      "examples": [
+        "Q: Chúc mừng anh một lần nữa giành được giải thưởng Nam Diễn Viên Được Yêu Thích Nhất! Anh nghĩ đâu là yếu tố then chốt giúp mình đạt được giải thưởng này? Nhâ…",
+        "【Phòng Trò Chuyện Rôm Rả】 「Bot Dị Thường」: 1609, gửi bài. Khoảng 6 giờ chiều nay, hình như có người bay trên trời ở Công Viên Hadley? Có ai khác nhìn thấy khôn…"
+      ]
+    },
+    {
+      "phrase": "Số Một",
+      "count": 10,
+      "examples": [
+        "Q: Chúc mừng anh một lần nữa giành được giải thưởng Nam Diễn Viên Được Yêu Thích Nhất! Anh nghĩ đâu là yếu tố then chốt giúp mình đạt được giải thưởng này? Nhâ…",
+        "【Phòng Trò Chuyện Rôm Rả】 「Bot Dị Thường」: 1609, gửi bài. Khoảng 6 giờ chiều nay, hình như có người bay trên trời ở Công Viên Hadley? Có ai khác nhìn thấy khôn…"
+      ]
+    },
+    {
+      "phrase": "Thần Tượng Của Tôi Là",
+      "count": 10,
+      "examples": [
+        "Q: Chúc mừng anh một lần nữa giành được giải thưởng Nam Diễn Viên Được Yêu Thích Nhất! Anh nghĩ đâu là yếu tố then chốt giúp mình đạt được giải thưởng này? Nhâ…",
+        "【Phòng Trò Chuyện Rôm Rả】 「Bot Dị Thường」: 1609, gửi bài. Khoảng 6 giờ chiều nay, hình như có người bay trên trời ở Công Viên Hadley? Có ai khác nhìn thấy khôn…"
+      ]
+    },
+    {
+      "phrase": "Con Mồi",
+      "count": 9,
+      "examples": [
+        "Nhảy vồ vào kẻ địch có phần trăm HP thấp nhất trong phạm vi 8m, gây Sát Thương Vật Lý bằng 150% Tấn Công, đồng thời đánh dấu mục tiêu là «Con Mồi» trong 6s: sá…",
+        "Lẩn vào bóng tối rồi lao về phía Con Mồi, liên tục cắn xé 3 lần, mỗi lần gây Sát Thương Vật Lý bằng 80% Tấn Công. Đòn cuối cùng kích nổ toàn bộ tầng «Xé Toạc» …",
+        "Lẩn vào bóng tối rồi lao về phía Con Mồi, liên tục cắn xé 3 lần, mỗi lần gây Sát Thương Vật Lý bằng 90% Tấn Công. Đòn cuối cùng kích nổ toàn bộ tầng «Xé Toạc» …"
+      ]
+    },
+    {
+      "phrase": "Lính Mũ Sắt",
+      "count": 9,
+      "examples": [
+        "Kỵ Sĩ Khiên Ma Pháp (Đợt 8, ngoại hình = Kỵ Sĩ Ma Quái trong cốt truyện chính): Sở hữu Màng Chắn Ma Pháp. Các đòn cận chiến của thủy thủ đoàn (Ricochet, đòn ch…",
+        "Thợ Mỏ Hắc Đao (Đợt 8, đơn vị Thợ Mỏ theo yêu cầu của người dùng, tương tự Thây Ma Thợ Mỏ trong Plants vs. Zombies; sử dụng mô hình Hắc Đao): Khi xuất hiện, đà…",
+        "Gây sát thương duy trì (khiến Lính Mũ Sắt và Lính Quân Y trúng độc)."
+      ]
+    },
+    {
+      "phrase": "Mũ Thủy Thủ Viễn Dương",
+      "count": 9,
+      "examples": [
+        "Có thể chế tạo trang bị: Mũ Thủy Thủ Viễn Dương Sơ Cấp. Bản vẽ có thể sử dụng nhiều lần",
+        "Có thể chế tạo trang bị: Mũ Thủy Thủ Viễn Dương Trung Cấp Bản vẽ có thể tái sử dụng nhiều lần",
+        "Có thể chế tạo trang bị: Mũ Thủy Thủ Viễn Dương Cao Cấp Bản vẽ có thể tái sử dụng nhiều lần"
+      ]
+    },
+    {
+      "phrase": "Công Viên Hadley",
+      "count": 8,
+      "examples": [
+        "Q: Chúc mừng anh một lần nữa giành được giải thưởng Nam Diễn Viên Được Yêu Thích Nhất! Anh nghĩ đâu là yếu tố then chốt giúp mình đạt được giải thưởng này? Nhâ…",
+        "【Phòng Trò Chuyện Rôm Rả】 「Bot Dị Thường」: 1609, gửi bài. Khoảng 6 giờ chiều nay, hình như có người bay trên trời ở Công Viên Hadley? Có ai khác nhìn thấy khôn…"
+      ]
+    },
+    {
+      "phrase": "Đội Vệ Binh Lam Hải",
+      "count": 8,
+      "examples": [
+        "Q: Chúc mừng anh một lần nữa giành được giải thưởng Nam Diễn Viên Được Yêu Thích Nhất! Anh nghĩ đâu là yếu tố then chốt giúp mình đạt được giải thưởng này? Nhâ…",
+        "“Cậu muốn trở thành anh hùng sao?” “Muốn! Tôi muốn!!” Đang đi trên phố thì bất ngờ bị một người xa lạ chặn lại, hỏi một câu chẳng đầu chẳng đuôi như vậy, thế m…"
+      ]
+    },
+    {
+      "phrase": "Huyết Diễm",
+      "count": 8,
+      "examples": [
+        "Bắn một viên đạn máu về phía khu vực tập trung đông kẻ địch nhất, gây Sát Thương Phép bằng 75% Tấn Công lên mục tiêu. Sau 1s, viên đạn phát nổ thành vụ nổ máu,…",
+        "Kích hoạt Dòng Cát Hồi Chuyển, khiến toàn bộ kẻ địch trên chiến trường bị đóng băng trong 1,5s. Sau đó, mỗi kẻ địch chịu một vụ nổ máu riêng biệt, gây Sát Thươ…",
+        "Kích hoạt Dòng Cát Hồi Chuyển, khiến toàn bộ kẻ địch trên chiến trường bị đóng băng trong 2,5s. Trong thời gian bị đóng băng, sát thương do Severin gây ra lên …"
+      ]
+    },
+    {
+      "phrase": "Nhật Ký Heo Con",
+      "count": 8,
+      "examples": [
+        "Q: Chúc mừng anh một lần nữa giành được giải thưởng Nam Diễn Viên Được Yêu Thích Nhất! Anh nghĩ đâu là yếu tố then chốt giúp mình đạt được giải thưởng này? Nhâ…",
+        "【Phòng Trò Chuyện Rôm Rả】 「Bot Dị Thường」: 1609, gửi bài. Khoảng 6 giờ chiều nay, hình như có người bay trên trời ở Công Viên Hadley? Có ai khác nhìn thấy khôn…"
+      ]
+    },
+    {
+      "phrase": "Tôi Là Chủ Bài",
+      "count": 8,
+      "examples": [
+        "Q: Chúc mừng anh một lần nữa giành được giải thưởng Nam Diễn Viên Được Yêu Thích Nhất! Anh nghĩ đâu là yếu tố then chốt giúp mình đạt được giải thưởng này? Nhâ…",
+        "【Phòng Trò Chuyện Rôm Rả】 「Bot Dị Thường」: 1609, gửi bài. Khoảng 6 giờ chiều nay, hình như có người bay trên trời ở Công Viên Hadley? Có ai khác nhìn thấy khôn…"
+      ]
+    },
+    {
+      "phrase": "Cá Chó",
+      "count": 7,
+      "examples": [
+        "Thợ Mỏ Hắc Đao (Đợt 8, đơn vị Thợ Mỏ theo yêu cầu của người dùng, tương tự Thây Ma Thợ Mỏ trong Plants vs. Zombies; sử dụng mô hình Hắc Đao): Khi xuất hiện, đà…",
+        "Hài Ảnh Miêu, Cá Chó, Thỏ Lớn, Lính Quân Y (có thể nuốt chửng mục tiêu dưới 300 HP)",
+        "Cá Chó, Hắc Nam Tước, lính nhỏ áp sát"
+      ]
+    },
+    {
+      "phrase": "Đồng Đội UP",
+      "count": 7,
+      "examples": [
+        "Đây là Băng Tần Giới Hạn, có thể nhận được Đồng Đội và Vết Triều. Bạn có thể chọn một trong hai nhân vật AXE hoặc Mikololo làm Đồng Đội UP. Nếu không lựa chọn,…"
+      ]
+    },
+    {
+      "phrase": "Hồi HP",
+      "count": 7,
+      "examples": [
+        "Niệm phép, gắn hiệu ứng Tiếp Tế lên đồng minh có HP thấp nhất (bao gồm cả Vật Triệu Hồi) trong 12s: Hồi HP bằng 10% HP tối đa của Mikololo. Khi mục tiêu mang h…",
+        "Hồi HP cho toàn bộ đồng minh (bao gồm cả Vật Triệu Hồi) bằng 15% HP tối đa của Mikololo, đồng thời tạo lá chắn có độ bền bằng 10% HP tối đa của Mikololo. Tất c…",
+        "Hồi HP cho toàn bộ đồng minh (bao gồm cả Vật Triệu Hồi) bằng 18% HP tối đa của Mikololo, đồng thời tạo lá chắn có độ bền bằng 12% HP tối đa của Mikololo. Tất c…"
+      ]
+    },
+    {
+      "phrase": "Vật Triệu Hồi",
+      "count": 7,
+      "examples": [
+        "Niệm phép, gắn hiệu ứng Tiếp Tế lên đồng minh có HP thấp nhất (bao gồm cả Vật Triệu Hồi) trong 12s: Hồi HP bằng 10% HP tối đa của Mikololo. Khi mục tiêu mang h…",
+        "Hồi HP cho toàn bộ đồng minh (bao gồm cả Vật Triệu Hồi) bằng 15% HP tối đa của Mikololo, đồng thời tạo lá chắn có độ bền bằng 10% HP tối đa của Mikololo. Tất c…",
+        "Hồi HP cho toàn bộ đồng minh (bao gồm cả Vật Triệu Hồi) bằng 18% HP tối đa của Mikololo, đồng thời tạo lá chắn có độ bền bằng 12% HP tối đa của Mikololo. Tất c…"
+      ]
+    },
+    {
+      "phrase": "Xé Toạc",
+      "count": 7,
+      "examples": [
+        "Dùng đòn đâm cận chiến vào mục tiêu hiện tại, gây Sát Thương Vật Lý bằng 75% Tấn Công. Cứ mỗi đòn đánh thứ 3, sẽ dùng vuốt thú cào xé, gây Sát Thương Vật Lý bằ…",
+        "Lẩn vào bóng tối rồi lao về phía Con Mồi, liên tục cắn xé 3 lần, mỗi lần gây Sát Thương Vật Lý bằng 80% Tấn Công. Đòn cuối cùng kích nổ toàn bộ tầng «Xé Toạc» …",
+        "Lẩn vào bóng tối rồi lao về phía Con Mồi, liên tục cắn xé 3 lần, mỗi lần gây Sát Thương Vật Lý bằng 90% Tấn Công. Đòn cuối cùng kích nổ toàn bộ tầng «Xé Toạc» …"
+      ]
+    },
+    {
+      "phrase": "Cột Sáng Phán Xét",
+      "count": 6,
+      "examples": [
+        "Giải phóng Màn Sương U Ám, nhập vào kẻ địch có Phòng Ngự cao nhất trong phạm vi 11s, duy trì 8s: giảm 20% Phòng Ngự của mục tiêu và lập tức giáng xuống một Cột…",
+        "Giải phóng Màn Sương U Ám, nhập vào kẻ địch có Phòng Ngự cao nhất trong phạm vi 11s, duy trì 8s: giảm 30% Phòng Ngự của mục tiêu và lập tức giáng xuống một Cột…",
+        "Giải phóng Màn Sương U Ám, nhập vào kẻ địch có Phòng Ngự cao nhất trong phạm vi 11m, duy trì 8s: giảm 30% Phòng Ngự của mục tiêu và lập tức giáng xuống một Cột…"
+      ]
+    },
+    {
+      "phrase": "Cua Đỏ Viêm Diễm",
+      "count": 6,
+      "examples": [
+        "Cua Đỏ Viêm Diễm",
+        "Cua Đỏ Viêm Diễm, Người Lửa xuất hiện theo từng đợt đông.",
+        "Nhóm lính nhỏ xuất hiện thành từng cụm (dùng để dụ đối phương tiêu hao Đòn Nện Mạnh), Lính Mũ Sắt, Lính Khiên / Cua Đỏ Viêm Diễm (HP cao)."
+      ]
+    },
+    {
+      "phrase": "Dị Thường Giả",
+      "count": 6,
+      "examples": [
+        "Q: Chúc mừng anh một lần nữa giành được giải thưởng Nam Diễn Viên Được Yêu Thích Nhất! Anh nghĩ đâu là yếu tố then chốt giúp mình đạt được giải thưởng này? Nhâ…",
+        "【Phòng Trò Chuyện Rôm Rả】 「Bot Dị Thường」: 1609, gửi bài. Khoảng 6 giờ chiều nay, hình như có người bay trên trời ở Công Viên Hadley? Có ai khác nhìn thấy khôn…"
+      ]
+    },
+    {
+      "phrase": "Đòn Nện Mạnh",
+      "count": 6,
+      "examples": [
+        "AXE: Đòn Nện Mạnh Khởi Đầu (v0.7 bổ sung: Khắc tinh thứ hai của Hài Ảnh Miêu, chọn một trong hai đơn vị này hoặc Đạn Ngân). Cận chiến, cứ mỗi AtkMs tấn công At…",
+        "Hài Ảnh Miêu (Đòn Nện Mạnh gây 150 sát thương, có thể hạ gục chỉ bằng một đòn), Sứa Vuốt Hung, Bạch Tuộc.",
+        "Nhóm lính nhỏ xuất hiện thành từng cụm (dùng để dụ đối phương tiêu hao Đòn Nện Mạnh), Lính Mũ Sắt, Lính Khiên / Cua Đỏ Viêm Diễm (HP cao)."
+      ]
+    },
+    {
+      "phrase": "Đồng Đội",
+      "count": 6,
+      "examples": [
+        "Đồng Đội: AXE (có thể chọn UP) / Mikololo (có thể chọn UP) / Zero / Fang / Paracel Vết Triều: Cô Minh Thời / Đêm Bồ Câu Tung Cánh",
+        "Đây là Băng Tần Giới Hạn, có thể nhận được Đồng Đội và Vết Triều. Bạn có thể chọn một trong hai nhân vật AXE hoặc Mikololo làm Đồng Đội UP. Nếu không lựa chọn,…"
+      ]
+    },
+    {
+      "phrase": "Đồng Hồ Bỏ Túi Bích",
+      "count": 6,
+      "examples": [
+        "Có thể chế tạo trang bị hiếm: Đồng Hồ Bỏ Túi Bích Sơ Cấp Bản vẽ sẽ biến mất sau khi sử dụng",
+        "Có thể chế tạo trang bị hiếm: Đồng Hồ Bỏ Túi Bích Trung Cấp Bản vẽ sẽ biến mất sau khi sử dụng",
+        "Có thể chế tạo trang bị hiếm: Đồng Hồ Bỏ Túi Bích Cao Cấp Bản vẽ sẽ biến mất sau khi sử dụng"
+      ]
+    },
+    {
+      "phrase": "Gảy Chiến Phủ Cầm",
+      "count": 6,
+      "examples": [
+        "Gảy Chiến Phủ Cầm, tấu lên một đoạn nhạc Rock mạnh mẽ: Triệu hồi 3 tia sét giáng xuống ngẫu nhiên trong phạm vi 5m xung quanh bản thân, mỗi tia gây Sát Thương …",
+        "Gảy Chiến Phủ Cầm, tấu lên một đoạn nhạc Rock mạnh mẽ: Triệu hồi 5 tia sét giáng xuống ngẫu nhiên trong phạm vi 5m xung quanh bản thân, mỗi tia gây Sát Thương …"
+      ]
+    },
+    {
+      "phrase": "Hắc Nam Tước",
+      "count": 6,
+      "examples": [
+        "Thợ Mỏ Hắc Đao (Đợt 8, đơn vị Thợ Mỏ theo yêu cầu của người dùng, tương tự Thây Ma Thợ Mỏ trong Plants vs. Zombies; sử dụng mô hình Hắc Đao): Khi xuất hiện, đà…",
+        "Hắc Nam Tước",
+        "Cá Chó, Hắc Nam Tước, lính nhỏ áp sát"
+      ]
+    },
+    {
+      "phrase": "Hoang Dã Sinh Sôi",
+      "count": 6,
+      "examples": [
+        "Hoang Dã Sinh Sôi",
+        "Hoang Dã Sinh Sôi · Nhẫn",
+        "Hoang Dã Sinh Sôi · Săn"
+      ]
+    },
+    {
+      "phrase": "Lam Hỏa",
+      "count": 6,
+      "examples": [
+        "Q: Chúc mừng anh một lần nữa giành được giải thưởng Nam Diễn Viên Được Yêu Thích Nhất! Anh nghĩ đâu là yếu tố then chốt giúp mình đạt được giải thưởng này? Nhâ…",
+        "【Phòng Trò Chuyện Rôm Rả】 「Bot Dị Thường」: 1609, gửi bài. Khoảng 6 giờ chiều nay, hình như có người bay trên trời ở Công Viên Hadley? Có ai khác nhìn thấy khôn…"
+      ]
+    },
+    {
+      "phrase": "Lướt Nhanh Qua Lửa",
+      "count": 6,
+      "examples": [
+        "Lướt Nhanh Qua Lửa",
+        "Lướt Nhanh Qua Lửa · Ảnh",
+        "Lướt Nhanh Qua Lửa · Xích"
+      ]
+    },
+    {
+      "phrase": "Mở Pháo Đài Thùng Các",
+      "count": 6,
+      "examples": [
+        "Mở Pháo Đài Thùng Các-tông, giảm 15% sát thương mà toàn bộ đồng minh phải chịu trong 5s.",
+        "Mở Pháo Đài Thùng Các-tông, giảm 17% sát thương mà toàn bộ đồng minh phải chịu trong 5s.",
+        "Mở Pháo Đài Thùng Các-tông, giảm 22% sát thương mà toàn bộ đồng minh phải chịu trong 5s."
+      ]
+    },
+    {
+      "phrase": "Tỷ Lệ Bạo Kích",
+      "count": 6,
+      "examples": [
+        "Thông qua phát sóng toàn đội, tăng 20% Tấn Công và 15% Tỷ Lệ Bạo Kích cho toàn bộ đồng minh, duy trì 10s.",
+        "Thông qua phát sóng toàn đội, tăng 25% Tấn Công và 15% Tỷ Lệ Bạo Kích cho toàn bộ đồng minh, duy trì 10s.",
+        "Thông qua phát sóng toàn đội, tăng 25% Tấn Công và 15% Tỷ Lệ Bạo Kích cho toàn bộ đồng minh, duy trì 10s. Trong thời gian Tuyệt Kỹ, tăng thêm 30% Sát Thương Bạ…"
+      ]
+    },
+    {
+      "phrase": "Khiêu Khích",
+      "count": 5,
+      "examples": [
+        "Vung gậy bóng chày tấn công mục tiêu (ưu tiên tấn công kẻ địch đang bị Khiêu Khích), gây Sát Thương Vật Lý bằng 75% Tấn Công. CD: 1,5s.",
+        "Triệu hồi một chiếc mô tô bốc lửa lao thẳng về phía trước, gây Sát Thương Vật Lý bằng 250% Tấn Công lên tất cả kẻ địch trên đường di chuyển (rộng 3m, dài 10m),…",
+        "Triệu hồi một chiếc mô tô bốc lửa lao thẳng về phía trước, gây Sát Thương Vật Lý bằng 300% Tấn Công lên tất cả kẻ địch trên đường di chuyển (rộng 3m, dài 10m),…"
+      ]
+    },
+    {
+      "phrase": "Khúc Xương Sói",
+      "count": 5,
+      "examples": [
+        "Tụ lực trong 2s, trong thời gian này miễn nhiễm khống chế và không thể bị ngắt quãng. Sau đó, đập mạnh xuống đất, gây Sát Thương Vật Lý bằng 120% Phòng Ngự của…",
+        "Tụ lực trong 2s, trong thời gian này miễn nhiễm khống chế và không thể bị ngắt quãng. Sau đó, đập mạnh xuống đất, gây Sát Thương Vật Lý bằng 160% Phòng Ngự của…",
+        "Tụ lực trong 2s, trong thời gian này miễn nhiễm khống chế và không thể bị ngắt quãng. Sau đó, đập mạnh xuống đất, gây Sát Thương Vật Lý bằng 200% Phòng Ngự của…"
+      ]
+    },
+    {
+      "phrase": "Lính Khiên",
+      "count": 5,
+      "examples": [
+        "Kỵ Sĩ Khiên Ma Pháp (Đợt 8, ngoại hình = Kỵ Sĩ Ma Quái trong cốt truyện chính): Sở hữu Màng Chắn Ma Pháp. Các đòn cận chiến của thủy thủ đoàn (Ricochet, đòn ch…",
+        "Lính Khiên, Hắc Nam Tước, nhóm đông lính nhỏ (kẻ địch bước vào phạm vi sẽ cùng lúc hứng chịu 600 sát thương).",
+        "Nhóm lính nhỏ xuất hiện thành từng cụm (dùng để dụ đối phương tiêu hao Đòn Nện Mạnh), Lính Mũ Sắt, Lính Khiên / Cua Đỏ Viêm Diễm (HP cao)."
+      ]
+    },
+    {
+      "phrase": "Lính Quân Y",
+      "count": 5,
+      "examples": [
+        "Kỵ Sĩ Khiên Ma Pháp (Đợt 8, ngoại hình = Kỵ Sĩ Ma Quái trong cốt truyện chính): Sở hữu Màng Chắn Ma Pháp. Các đòn cận chiến của thủy thủ đoàn (Ricochet, đòn ch…",
+        "Lính Quân Y",
+        "Hài Ảnh Miêu, Cá Chó, Thỏ Lớn, Lính Quân Y (có thể nuốt chửng mục tiêu dưới 300 HP)"
+      ]
+    }
+  ],
+  "keyFamilies": [
+    {
+      "family": "UI",
+      "segments": 133,
+      "examples": [
+        {
+          "key": "UI.Equip.FourPiece",
+          "source": "四件",
+          "target": "4 Món"
+        },
+        {
+          "key": "UI.Equip.TwoPiece",
+          "source": "二件",
+          "target": "2 Món"
+        },
+        {
+          "key": "UI.Friend.NoSignature",
+          "source": "这个人很神秘，什么也没有留下",
+          "target": "Người này rất bí ẩn, không để lại bất cứ thông tin gì."
+        }
+      ]
+    },
+    {
+      "family": "CabinLine",
+      "segments": 100,
+      "examples": [
+        {
+          "key": "CabinLine.Text.1",
+          "source": "领航者？我就随便待会儿，你也歇一下吧。",
+          "target": "Người Dẫn Lối? Tôi chỉ ở đây một lát thôi, ngài cũng nghỉ ngơi một chút đi."
+        },
+        {
+          "key": "CabinLine.Text.10",
+          "source": "等我一下，这点活马上就做完了。",
+          "target": "Đợi tôi một chút, sắp xong việc này rồi."
+        },
+        {
+          "key": "CabinLine.Text.11",
+          "source": "你是来监工的吗？放心，我可认真了。",
+          "target": "Ngài đến kiểm tra công việc sao? Yên tâm, tôi đang làm rất nghiêm túc đây."
+        }
+      ]
+    },
+    {
+      "family": "EquipName",
+      "segments": 76,
+      "examples": [
+        {
+          "key": "EquipName.500001",
+          "source": "神殿制式树杖",
+          "target": "Trượng Gỗ Tiêu Chuẩn Thần Điện"
+        },
+        {
+          "key": "EquipName.500002",
+          "source": "神殿制式雷杖",
+          "target": "Trượng Sét Tiêu Chuẩn Thần Điện"
+        },
+        {
+          "key": "EquipName.500003",
+          "source": "扫地机器人「王座」",
+          "target": "Robot Hút Bụi \"Ngai Vàng\""
+        }
+      ]
+    },
+    {
+      "family": "HeroTalentName",
+      "segments": 67,
+      "examples": [
+        {
+          "key": "HeroTalentName.3001104",
+          "source": "仁心",
+          "target": "Lòng Nhân Ái"
+        },
+        {
+          "key": "HeroTalentName.3001115",
+          "source": "结果",
+          "target": "Kết Quả"
+        },
+        {
+          "key": "HeroTalentName.3001125",
+          "source": "多看一眼",
+          "target": "Nhìn Thêm Một Lần"
+        }
+      ]
+    },
+    {
+      "family": "MonsterSkillName",
+      "segments": 45,
+      "examples": [
+        {
+          "key": "MonsterSkillName.100101",
+          "source": "扑咬",
+          "target": "Vồ Cắn"
+        },
+        {
+          "key": "MonsterSkillName.100201",
+          "source": "喷溅",
+          "target": "Phun Bắn"
+        },
+        {
+          "key": "MonsterSkillName.100301",
+          "source": "蛰击",
+          "target": "Đánh Mạnh"
+        }
+      ]
+    },
+    {
+      "family": "BlueprintDes",
+      "segments": 39,
+      "examples": [
+        {
+          "key": "BlueprintDes.30001",
+          "source": "可制作装备：初级远航水手帽。蓝图可反复使用",
+          "target": "Có thể chế tạo trang bị: Mũ Thủy Thủ Viễn Dương Sơ Cấp. Bản vẽ có thể sử dụng nhiều lần"
+        },
+        {
+          "key": "BlueprintDes.30002",
+          "source": "可制作装备：初级远航夹克。蓝图可反复使用",
+          "target": "Có thể chế tạo trang bị: Áo Khoác Thủy Thủ Viễn Dương Sơ Cấp. Bản sẽ có thể tái sử dụng nhiều lần"
+        },
+        {
+          "key": "BlueprintDes.30003",
+          "source": "可制作装备：初级远航漫履。蓝图可反复使用",
+          "target": "Có thể chế tạo trang bị: Giày Dạo Biển Viễn Dương Sơ Cấp Bản vẽ có thể tái sử dụng nhiều lần"
+        }
+      ]
+    },
+    {
+      "family": "Blueprintname",
+      "segments": 39,
+      "examples": [
+        {
+          "key": "Blueprintname.30001",
+          "source": "初级远航水手帽蓝图",
+          "target": "Bản vẽ Mũ Thủy Thủ Viễn Dương Sơ Cấp"
+        },
+        {
+          "key": "Blueprintname.30002",
+          "source": "初级远航夹克蓝图",
+          "target": "Bản vẽ Áo Khoác Viễn Dương Sơ Cấp"
+        },
+        {
+          "key": "Blueprintname.30003",
+          "source": "初级远航漫履蓝图",
+          "target": "Bản vẽ Giày Viễn Dương Sơ Cấp"
+        }
+      ]
+    },
+    {
+      "family": "BreakSting",
+      "segments": 39,
+      "examples": [
+        {
+          "key": "BreakSting.dialog3001001",
+          "source": "诶？也就是说，我这段时间有帮上忙，对吗？太，太好了！谢谢您！",
+          "target": "Vậy tức là thời gian qua tôi đã giúp ích được phần nào, đúng không? T-Tốt quá! Cảm ơn ngài!"
+        },
+        {
+          "key": "BreakSting.dialog3002001",
+          "source": "权限提升了？那是不是意味着图书馆深处的那个小房间里的书我能借来看看了？啊？还不能啊？",
+          "target": "Quyền hạn được nâng lên rồi sao? Vậy có nghĩa là tôi có thể mượn sách trong căn phòng nhỏ nằm sâu bên trong thư viện để…"
+        },
+        {
+          "key": "BreakSting.dialog3003001",
+          "source": "喵？喵喵——喵！（开心的呼噜）",
+          "target": "Meo? Meo meo—meo! (Tiếng gọi vui vẻ)"
+        }
+      ]
+    },
+    {
+      "family": "Buildings",
+      "segments": 29,
+      "examples": [
+        {
+          "key": "Buildings.ArmorStore",
+          "source": "装配店",
+          "target": "Cửa Hàng Trang Bị"
+        },
+        {
+          "key": "Buildings.BuildingInfo",
+          "source": "建筑信息",
+          "target": "Thông Tin Công Trình"
+        },
+        {
+          "key": "Buildings.BuildingLevelInfo",
+          "source": "等级详情",
+          "target": "Chi Tiết Cấp Độ"
+        }
+      ]
+    },
+    {
+      "family": "Monstername",
+      "segments": 29,
+      "examples": [
+        {
+          "key": "Monstername.1001",
+          "source": "废异聚合",
+          "target": "Tụ Hợp Phế Giới"
+        },
+        {
+          "key": "Monstername.1002",
+          "source": "章鱼梢",
+          "target": "Rương Bạch Tuộc"
+        },
+        {
+          "key": "Monstername.1003",
+          "source": "凶爪水母",
+          "target": "Sứa Vuốt Hung"
+        }
+      ]
+    },
+    {
+      "family": "AvgSummary",
+      "segments": 26,
+      "examples": [
+        {
+          "key": "AvgSummary.1001ps",
+          "source": "领航者在齐零科技的实验室里醒来，却想不起自己是谁。在发小奥普雷的劝说和一个陌生又熟悉的声音的指引下，领航者决定瞒下失忆，在蝎的见证下签下名字，成为西西弗斯号的领航者。",
+          "target": "Người Dẫn Lối tỉnh dậy trong phòng thí nghiệm của Tập đoàn Công nghệ Zero-Alignment, nhưng lại không thể nhớ nổi bản th…"
+        },
+        {
+          "key": "AvgSummary.1002ab",
+          "source": "首战告捷，齐零科技安保科的弹痕前来传话，让二人去见蝎。与此同时，大楼的窗边，利齿正和一道黑影谈论着新任领航者的「失序能力」。",
+          "target": "Sau chiến thắng đầu tiên, Ricochet, thành viên Phòng An ninh của Tập đoàn Zero-Alignment, đến chuyển lời, yêu cầu hai n…"
+        },
+        {
+          "key": "AvgSummary.1002bb",
+          "source": "领航者趁机向奥普雷「补课」，了解齐零科技和蝎的来历。话音未落，灾祸竟突破赤晶防护袭击了齐零科技大楼，领航者在奥普雷的鼓励下迎来第一场实战。",
+          "target": "Người Dẫn Lối tranh thủ dịp này để nhờ Opray bổ sung kiến thức, tìm hiểu về Tập đoàn Zero-Alignment và lai lịch của Par…"
+        }
+      ]
+    },
+    {
+      "family": "AvgTitle",
+      "segments": 26,
+      "examples": [
+        {
+          "key": "AvgTitle.1001ps",
+          "source": "梦醒",
+          "target": "Tỉnh Mộng"
+        },
+        {
+          "key": "AvgTitle.1002ab",
+          "source": "实战演习",
+          "target": "Diễn Tập Thực Chiến"
+        },
+        {
+          "key": "AvgTitle.1002bb",
+          "source": "实战演习",
+          "target": "Diễn Tập Thực Chiến"
+        }
+      ]
+    },
+    {
+      "family": "Heroname",
+      "segments": 26,
+      "examples": [
+        {
+          "key": "Heroname.3001",
+          "source": "瑞冬",
+          "target": "Rydon"
+        },
+        {
+          "key": "Heroname.3002",
+          "source": "伊格那",
+          "target": "Igna"
+        },
+        {
+          "key": "Heroname.3003",
+          "source": "皮皮",
+          "target": "Piece"
+        }
+      ]
+    },
+    {
+      "family": "HeroTalentNameEn",
+      "segments": 22,
+      "examples": [
+        {
+          "key": "HeroTalentNameEn.3001104",
+          "source": "BENEVOLENCE",
+          "target": "BENEVOLENCE"
+        },
+        {
+          "key": "HeroTalentNameEn.3002104",
+          "source": "STUBBORN HEART",
+          "target": "STUBBORN HEART"
+        },
+        {
+          "key": "HeroTalentNameEn.3003104",
+          "source": "CAT PAW",
+          "target": "CAT PAW"
+        }
+      ]
+    },
+    {
+      "family": "CV",
+      "segments": 19,
+      "examples": [
+        {
+          "key": "CV.3001",
+          "source": "真理",
+          "target": "真理"
+        },
+        {
+          "key": "CV.3002",
+          "source": "微笑子",
+          "target": "微笑子"
+        },
+        {
+          "key": "CV.3003",
+          "source": "皮皮",
+          "target": "皮皮"
+        }
+      ]
+    },
+    {
+      "family": "0",
+      "segments": 16,
+      "examples": [
+        {
+          "key": "0.Comment",
+          "source": "爬塔·加攻:己方全体攻击+5%(整场)",
+          "target": "Leo tháp · Tăng sát thương: Tăng 5% sát thương cho toàn đội (toàn trận)"
+        },
+        {
+          "key": "0.Cond",
+          "source": "AbyssBuffCond.Passive",
+          "target": "AbyssBuffCond.Passive"
+        },
+        {
+          "key": "0.DataName",
+          "source": "90001_AbyssAtk_Buff",
+          "target": "90001_AbyssAtk_Buff"
+        }
+      ]
+    },
+    {
+      "family": "7",
+      "segments": 13,
+      "examples": [
+        {
+          "key": "7.Comment",
+          "source": "示例（UI2.0 boss buff 弹窗）：黑炽 破甲",
+          "target": "Ví dụ (cửa sổ thông báo buff trùm trong UI 2.0): Hắc Chí – Phá giáp"
+        },
+        {
+          "key": "7.DataName",
+          "source": "6012_BossRochett_DeBuff",
+          "target": "6012_BossRochett_DeBuff"
+        },
+        {
+          "key": "7.Des",
+          "source": "BuffDes.6012",
+          "target": "BuffDes.6012"
+        }
+      ]
+    },
+    {
+      "family": "3",
+      "segments": 12,
+      "examples": [
+        {
+          "key": "3.Comment",
+          "source": "爬塔·减防:敌方全体防御-5%(整场,怪物出场即生效)",
+          "target": "Leo tháp · Giảm Phòng Thủ : Giảm 5% Phòng Thủ của toàn phe địch (toàn trận, có hiệu lực ngay khi kẻ địch vừa xuất hiện)"
+        },
+        {
+          "key": "3.Cond",
+          "source": "AbyssBuffCond.Passive",
+          "target": "AbyssBuffCond.Passive"
+        },
+        {
+          "key": "3.DataName",
+          "source": "90004_AbyssDefDown_Buff",
+          "target": "90004_AbyssDefDown_Buff"
+        }
+      ]
+    },
+    {
+      "family": "4",
+      "segments": 12,
+      "examples": [
+        {
+          "key": "4.Comment",
+          "source": "爬塔·灼烧:战斗开始后10秒内敌方全体每秒受50点伤害,并获得物理易伤10%(易伤数值待定)",
+          "target": "Leo Tháp · Thiêu Đốt: Trong vòng 10 giây sau khi trận chiến bắt đầu, toàn bộ kẻ địch sẽ chịu 50 điểm sát thương mỗi giâ…"
+        },
+        {
+          "key": "4.Cond",
+          "source": "AbyssBuffCond.Passive",
+          "target": "AbyssBuffCond.Passive"
+        },
+        {
+          "key": "4.DataName",
+          "source": "90005_AbyssBurn_Buff",
+          "target": "90005_AbyssBurn_Buff"
+        }
+      ]
+    },
+    {
+      "family": "BuildingsDes",
+      "segments": 12,
+      "examples": [
+        {
+          "key": "BuildingsDes.ArmorStore",
+          "source": "可以制造{0}阶防具",
+          "target": "Có thể chế tạo trang bị phòng hộ bậc {0}."
+        },
+        {
+          "key": "BuildingsDes.BossSummon",
+          "source": "可在此召唤并挑战强大的BOSS",
+          "target": "Có thể triệu hồi và khiêu chiến Boss mạnh mẽ tại đây."
+        },
+        {
+          "key": "BuildingsDes.Cookbench",
+          "source": "制作食物，用以恢复伙伴饥饿度或赠予伙伴",
+          "target": "Chế biến thức ăn để giúp đồng đội hồi phục độ no hoặc dùng làm quà tặng cho đồng đội."
+        }
+      ]
+    },
+    {
+      "family": "5",
+      "segments": 11,
+      "examples": [
+        {
+          "key": "5.Comment",
+          "source": "爬塔·中毒:战斗开始后10秒内敌方全体每秒受50点伤害,并获得法术易伤10%(易伤数值待定)",
+          "target": "Leo Tháp · Ngộ độc: Trong vòng 10s sau khi trận chiến bắt đầu, toàn bộ kẻ địch sẽ chịu 50 điểm sát thương mỗi giây và g…"
+        },
+        {
+          "key": "5.Cond",
+          "source": "AbyssBuffCond.Passive",
+          "target": "AbyssBuffCond.Passive"
+        },
+        {
+          "key": "5.DataName",
+          "source": "90006_AbyssPoison_Buff",
+          "target": "90006_AbyssPoison_Buff"
+        }
+      ]
+    },
+    {
+      "family": "1",
+      "segments": 9,
+      "examples": [
+        {
+          "key": "1.Comment",
+          "source": "爬塔·护盾:开场己方每人获得自身最大生命10%护盾,耗尽消失",
+          "target": "Leo tháp · Khiên: Ngay đầu trận, mỗi thành viên trong đội sẽ nhận được Khiên bằng 10% HP tối đa của bản thân; Khiên tồn…"
+        },
+        {
+          "key": "1.Cond",
+          "source": "AbyssBuffCond.Passive",
+          "target": "AbyssBuffCond.Passive"
+        },
+        {
+          "key": "1.DataName",
+          "source": "90002_AbyssShield_Buff",
+          "target": "90002_AbyssShield_Buff"
+        }
+      ]
+    },
+    {
+      "family": "19",
+      "segments": 9,
+      "examples": [
+        {
+          "key": "19.Comment",
+          "source": "瑟瓦尔：伏击。放下 P1 毫秒后潜伏（不挡路、选不中、范围打不到；赤潮风波里 SdModeRule.ServalCloak=1 时灾祸完全看不见）；第一个走进他这一格的地面敌人触发闪身背刺：以他为中心半径 P3 千分之一格内所有敌人各 P…",
+          "target": "Serval: Phục Kích. Sau khi được đặt xuống, Serval sẽ tiến vào trạng thái ẩn nấp sau P1 mili giây (không cản đường, khôn…"
+        },
+        {
+          "key": "19.Comment",
+          "source": "AXE",
+          "target": "AXE"
+        },
+        {
+          "key": "19.DataName",
+          "source": "Axe_Data",
+          "target": "Axe_Data"
+        }
+      ]
+    },
+    {
+      "family": "2",
+      "segments": 9,
+      "examples": [
+        {
+          "key": "2.Comment",
+          "source": "爬塔·回复:战斗开始后10秒内己方全体每秒回复100点生命",
+          "target": "Leo Tháp · Trị liệu: Trong vòng 10s sau khi bắt đầu trận, toàn bộ đồng đội sẽ hồi phục 100 điểm HP mỗi giây"
+        },
+        {
+          "key": "2.Cond",
+          "source": "AbyssBuffCond.Passive",
+          "target": "AbyssBuffCond.Passive"
+        },
+        {
+          "key": "2.DataName",
+          "source": "90003_AbyssRegen_Buff",
+          "target": "90003_AbyssRegen_Buff"
+        }
+      ]
+    },
+    {
+      "family": "TouchLine",
+      "segments": 9,
+      "examples": [
+        {
+          "key": "TouchLine.Pending_Mikololo_21",
+          "source": "头上……也特意做了造型，怎、怎么样，应该没有很奇怪吧……",
+          "target": "Trên đầu… tôi cũng đã đặc biệt tạo kiểu tóc nữa. Th-thế nào, chắc không kỳ quặc lắm đâu nhỉ…"
+        },
+        {
+          "key": "TouchLine.Pending_Mikololo_22",
+          "source": "我……呜……本来领航者不问，是没关系的……但突然这么关心的话，眼泪好像有点止不住了呢……",
+          "target": "Tôi… ưm… Vốn dĩ nếu Người Dẫn Lối không hỏi thì cũng không sao đâu… Nhưng đột nhiên được quan tâm như vậy, hình như tôi…"
+        },
+        {
+          "key": "TouchLine.Pending_Mikololo_25",
+          "source": "尾巴怎么……领航者，别、别戳它了，好像……有点痒……",
+          "target": "Đuôi… sao lại… Người Dẫn Lối, đ-đừng chọc nữa… Hình như… hơi nhột thì phải…"
+        }
+      ]
+    },
+    {
+      "family": "18",
+      "segments": 8,
+      "examples": [
+        {
+          "key": "18.DescKey",
+          "source": "UI.SDeck.Desc.Liufeng",
+          "target": "UI.SDeck.Desc.Liufeng"
+        },
+        {
+          "key": "18.Kind",
+          "source": "Liufeng",
+          "target": "Liufeng"
+        },
+        {
+          "key": "18.EquipBuff.0",
+          "source": "5024_OpraySub1T_0",
+          "target": "5024_OpraySub1T_0"
+        }
+      ]
+    },
+    {
+      "family": "Backpack",
+      "segments": 8,
+      "examples": [
+        {
+          "key": "Backpack.Blueprint",
+          "source": "蓝图",
+          "target": "Bản vẽ"
+        },
+        {
+          "key": "Backpack.Furniture",
+          "source": "家具",
+          "target": "Nội thất"
+        },
+        {
+          "key": "Backpack.HomelandProduct",
+          "source": "制品",
+          "target": "Vật phẩm chế tạo"
+        }
+      ]
+    },
+    {
+      "family": "10",
+      "segments": 7,
+      "examples": [
+        {
+          "key": "10.DataName",
+          "source": "Laimont_Data",
+          "target": "Laimont_Data"
+        },
+        {
+          "key": "10.EquipBuff.0",
+          "source": "5026_LaimontSub1T_0",
+          "target": "5026_LaimontSub1T_0"
+        },
+        {
+          "key": "10.EquipBuff.1",
+          "source": "5026_LaimontSub1T_1",
+          "target": "5026_LaimontSub1T_1"
+        }
+      ]
+    },
+    {
+      "family": "11",
+      "segments": 7,
+      "examples": [
+        {
+          "key": "11.DataName",
+          "source": "Liufeng_Data",
+          "target": "Liufeng_Data"
+        },
+        {
+          "key": "11.EquipBuff.0",
+          "source": "5023_LiufengSub1T_0",
+          "target": "5023_LiufengSub1T_0"
+        },
+        {
+          "key": "11.EquipBuff.1",
+          "source": "5023_LiufengSub1T_1",
+          "target": "5023_LiufengSub1T_1"
+        }
+      ]
+    },
+    {
+      "family": "15",
+      "segments": 7,
+      "examples": [
+        {
+          "key": "15.DataName",
+          "source": "Fang_Data",
+          "target": "Fang_Data"
+        },
+        {
+          "key": "15.EquipBuff.0",
+          "source": "5020_FangSub1T_0",
+          "target": "5020_FangSub1T_0"
+        },
+        {
+          "key": "15.EquipBuff.1",
+          "source": "5020_FangSub1T_1",
+          "target": "5020_FangSub1T_1"
+        }
+      ]
+    },
+    {
+      "family": "16",
+      "segments": 7,
+      "examples": [
+        {
+          "key": "16.DataName",
+          "source": "Sacador_Data",
+          "target": "Sacador_Data"
+        },
+        {
+          "key": "16.EquipBuff.0",
+          "source": "5019_SacadorSub1T_0",
+          "target": "5019_SacadorSub1T_0"
+        },
+        {
+          "key": "16.EquipBuff.1",
+          "source": "5019_SacadorSub1T_1",
+          "target": "5019_SacadorSub1T_1"
+        }
+      ]
+    },
+    {
+      "family": "17",
+      "segments": 7,
+      "examples": [
+        {
+          "key": "17.DataName",
+          "source": "Severin_Data",
+          "target": "Severin_Data"
+        },
+        {
+          "key": "17.EquipBuff.0",
+          "source": "5038_SeverinSub1T_0",
+          "target": "5038_SeverinSub1T_0"
+        },
+        {
+          "key": "17.EquipBuff.1",
+          "source": "5038_SeverinSub1T_1",
+          "target": "5038_SeverinSub1T_1"
+        }
+      ]
+    },
+    {
+      "family": "6",
+      "segments": 7,
+      "examples": [
+        {
+          "key": "6.Comment",
+          "source": "示例（UI2.0 boss buff 弹窗）：零 大招定身",
+          "target": "Ví dụ (cửa sổ thông báo buff trùm trong UI 2.0): Tuyệt kỹ của \"Zero\" gây hiệu ứng làm choáng"
+        },
+        {
+          "key": "6.DataName",
+          "source": "3001_Zero_Buff_atk3_1",
+          "target": "3001_Zero_Buff_atk3_1"
+        },
+        {
+          "key": "6.Des",
+          "source": "BuffDes.3001",
+          "target": "BuffDes.3001"
+        }
+      ]
+    },
+    {
+      "family": "AbyssBuffDes",
+      "segments": 7,
+      "examples": [
+        {
+          "key": "AbyssBuffDes.90001",
+          "source": "本场战斗中，己方全体攻击力提升5%。",
+          "target": "Trong trận này, Tấn Công của toàn đội tăng 5%"
+        },
+        {
+          "key": "AbyssBuffDes.90002",
+          "source": "开场时，己方全体获得护盾，护盾值为自身最大生命的10%，护盾耗尽后消失。",
+          "target": "Khi bắt đầu trận, toàn đội nhận một lớp Khiên bằng 10% HP Tối Đa. Lớp Khiên này sẽ mất hiệu lực khi bị tiêu hao hết."
+        },
+        {
+          "key": "AbyssBuffDes.90003",
+          "source": "战斗开始后10秒内，己方全体每秒回复100点生命。",
+          "target": "Trong vòng 10s sau khi bắt đầu trận, toàn đội hồi phục 100 HP mỗi giây."
+        }
+      ]
+    },
+    {
+      "family": "AbyssBuffName",
+      "segments": 7,
+      "examples": [
+        {
+          "key": "AbyssBuffName.90001",
+          "source": "加攻",
+          "target": "Tăng Sát Thương"
+        },
+        {
+          "key": "AbyssBuffName.90002",
+          "source": "护盾",
+          "target": "Khiên"
+        },
+        {
+          "key": "AbyssBuffName.90003",
+          "source": "回复",
+          "target": "Hồi đáp"
+        }
+      ]
+    },
+    {
+      "family": "12",
+      "segments": 6,
+      "examples": [
+        {
+          "key": "12.EquipBuff.0",
+          "source": "5025_HemingSub1T_0",
+          "target": "5025_HemingSub1T_0"
+        },
+        {
+          "key": "12.EquipBuff.1",
+          "source": "5025_HemingSub1T_1",
+          "target": "5025_HemingSub1T_1"
+        },
+        {
+          "key": "12.EquipBuff.2",
+          "source": "5025_HemingSub1T_2",
+          "target": "5025_HemingSub1T_2"
+        }
+      ]
+    },
+    {
+      "family": "HeroStory",
+      "segments": 6,
+      "examples": [
+        {
+          "key": "HeroStory.5006",
+          "source": "Q：恭喜您再次夺得最受欢迎男演员这一奖项，您觉得自己获得这一奖项的关键是什么呢？ 也可以借此机会把成功的秘诀传授给我们未来的新人演员们~ AXE：成功的秘诀啊……虽然我并不觉得自己现在算是成功了，但是，勤加练习是永远不会错的！ 再有，就是…",
+          "target": "Q: Chúc mừng anh một lần nữa giành được giải thưởng Nam Diễn Viên Được Yêu Thích Nhất! Anh nghĩ đâu là yếu tố then chốt…"
+        },
+        {
+          "key": "HeroStory.5006_2",
+          "source": "Q：恭喜您再次夺得最受欢迎男演员这一奖项，您觉得自己获得这一奖项的关键是什么呢？ 也可以借此机会把成功的秘诀传授给我们未来的新人演员们~ AXE：成功的秘诀啊……虽然我并不觉得自己现在算是成功了，但是，勤加练习是永远不会错的！ 再有，就是…",
+          "target": "Q: Chúc mừng anh một lần nữa giành được giải thưởng Nam Diễn Viên Được Yêu Thích Nhất! Anh nghĩ đâu là yếu tố then chốt…"
+        },
+        {
+          "key": "HeroStory.5006_3",
+          "source": "【漫漫聊天室】 「异常bot」：1609，投稿，今天傍晚6点左右，哈德利公园好像有人在天上飞？有其他人看到吗？还是说只是我眼花了？ 「一般路过热心民众」：稿主眼花，鉴定完毕。 「重度蓝色控」：楼上有点对不起自己的ID啊，人心已经如此冷漠了…",
+          "target": "【Phòng Trò Chuyện Rôm Rả】 「Bot Dị Thường」: 1609, gửi bài. Khoảng 6 giờ chiều nay, hình như có người bay trên trời ở Côn…"
+        }
+      ]
+    },
+    {
+      "family": "Blueprint",
+      "segments": 4,
+      "examples": [
+        {
+          "key": "Blueprint.Cancel",
+          "source": "取消预订",
+          "target": "Hủy bản vẽ"
+        },
+        {
+          "key": "Blueprint.Exhaust",
+          "source": "蓝图",
+          "target": "Bản vẽ"
+        },
+        {
+          "key": "Blueprint.Fix",
+          "source": "配方",
+          "target": "Công thức"
+        }
+      ]
+    },
+    {
+      "family": "Building",
+      "segments": 4,
+      "examples": [
+        {
+          "key": "Building.AmounMax",
+          "source": "当前已到建造上限",
+          "target": "Đã đạt giới hạn xây dựng hiện tại."
+        },
+        {
+          "key": "Building.AmountFull",
+          "source": "当前已到建造上限，解锁更多建造数量需要提升城镇大厅到{0}级",
+          "target": "Đã đạt giới hạn xây dựng. Nâng cấp Đại Sảnh Thị Trấn lên cấp {0} để mở khóa thêm số lượng công trình có thể xây dựng."
+        },
+        {
+          "key": "Building.LevelMax",
+          "source": "该建筑升级已到满级",
+          "target": "Công trình này đã đạt cấp tối đa."
+        }
+      ]
+    },
+    {
+      "family": "23",
+      "segments": 3,
+      "examples": [
+        {
+          "key": "23.Comment",
+          "source": "AXE：开场重拍（v0.7 追加：骇影喵的第二个克星，和弹痕二选一）。近战，每 AtkMs 对前方 Range 内一名敌人 Atk；重拍每 SkillCdMs 充好一次（放下时就是充好的），充好后的下一刀造成 P1（骇影喵 150 血一刀…",
+          "target": "AXE: Đòn Nện Mạnh Khởi Đầu (v0.7 bổ sung: Khắc tinh thứ hai của Hài Ảnh Miêu, chọn một trong hai đơn vị này hoặc Đạn Ng…"
+        },
+        {
+          "key": "23.DescKey",
+          "source": "UI.SDeck.Desc.Axe",
+          "target": "UI.SDeck.Desc.Axe"
+        },
+        {
+          "key": "23.Kind",
+          "source": "Axe",
+          "target": "Axe"
+        }
+      ]
+    }
+  ]
+}
