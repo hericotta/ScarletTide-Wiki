@@ -155,3 +155,30 @@ data/crowdin/sync-status.json
 | Translation PR creation and merge | **PASS** |
 | Post-enable scheduled execution | **NOT TESTED** |
 | Production website translation delivery | **BLOCKED** |
+
+---
+
+## Localization v2 update (2026-12-09)
+
+This section supersedes the status rows above where they differ; the earlier text is kept as
+history.
+
+| Area | v2 status |
+| --- | --- |
+| Language list source | Crowdin API `targetLanguageIds`, written to `data/localization/languages.json` |
+| Hardcoded language arrays | Removed from `crowdin.yml`, file map, preflight, validator, workflow status and PR body |
+| Project languages observed | 11 targets (`fr, de, it, ja, ko, pt-PT, ru, en, vi, id, th`) + source `zh-CN` |
+| Languages with real translations | 2 (`en` 59%, `vi` 14%); the other 9 are 0% |
+| Readiness rule | A language is ready only when exported files contain actually translated strings |
+| Empty exports | Pruned only for not-ready languages with 0 usable strings (54 files); en/vi never touched |
+| Translation PR target | `main` |
+| Translation PRs merged | #18 `192028d`, #24 `1938dea` |
+| Termux watcher | Running, PID `26076`, 300 s interval |
+| Automatic deployment | Verified: `e3a6d5d`, `71a2224`, and `1938dea` each detected, built, health-checked and deployed |
+| Production public EN/VI DOM | **PASS** when the tunnel is reachable (`Ridon` vs `Rydon`, `html lang` en/vi) |
+| Public tunnel | Intermittent 502/timeouts from zrok/OpenZiti edge-router network; retries return 200 |
+| Post-enable scheduled execution | **STILL NOT OBSERVED** (GitHub scheduler has not fired the cron since 04:29Z) |
+| Live language removal/duplicate test | **NOT TESTED** (would require changing the real Crowdin project) |
+
+Evidence report: `docs/localization/production-translation-delivery-report.md`.
+
