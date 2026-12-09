@@ -270,3 +270,4 @@ Rules:
 | 2026-12-09 | Added Global Search shell dialog contract (`Ctrl/Cmd+K`, grouped results, `/api/search`) | UX-012 shell-level command search |
 | 2026-12-09 | Added semantic presentation contract (attribute/enum registries, permille→percent, locale birthdays) | UX-020 global presentation audit |
 | 2026-12-09 | Localization resolver never renders internal keys; ordinary copy must not name source tables/fields; raw browser explicitly labelled advanced inspection | UX-021 human-centered presentation pipeline |
+| 2026-12-10 | Sidebar footer shows localized data-updated timestamp from `meta.generatedAt` (hidden when invalid) | UX-013 data freshness |
