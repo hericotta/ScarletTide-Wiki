@@ -46,21 +46,57 @@ install_deps() {
   fi
 }
 
+candidate_asset_matches() {
+  local port=$1 relative expected actual
+  relative=$(cd "$DEPLOY_WT/build/client" && find _app/immutable -type f \( -name '*.css' -o -name '*.js' \) | sort | head -1)
+  [ -n "$relative" ] || { log "candidate build has no client asset to identify"; return 1; }
+  expected=$(sha256sum "$DEPLOY_WT/build/client/$relative" | awk '{print $1}')
+  actual=$(curl -fsS --max-time 5 "http://127.0.0.1:$port/$relative" 2>/dev/null | sha256sum | awk '{print $1}')
+  [ "$expected" = "$actual" ]
+}
+
 check_build() {
-  local tmp_pid=''
-  (cd "$DEPLOY_WT" && exec env PORT=3002 HOST=127.0.0.1 ORIGIN="$PUBLIC_URL" DATA_DIR="$ROOT/data/normalized" \
+  local port
+  port=$(node -e "const n=require('net');const s=n.createServer();s.listen(0,'127.0.0.1',()=>{console.log(s.address().port);s.close()})")
+  case "$port" in
+    '' | *[!0-9]*) log "could not allocate a candidate port"; return 1 ;;
+  esac
+
+  (cd "$DEPLOY_WT" && exec env PORT="$port" HOST=127.0.0.1 ORIGIN="$PUBLIC_URL" DATA_DIR="$ROOT/data/normalized" \
     node --env-file="$ROOT/.env" build) >>"$LOG" 2>&1 &
-  tmp_pid=$!
+  local tmp_pid=$!
+  log "candidate pid=$tmp_pid port=$port"
   local ok=false
   for _ in $(seq 1 20); do
-    if curl -fsS --max-time 2 http://127.0.0.1:3002/ >/dev/null 2>&1; then ok=true; break; fi
+    if ! kill -0 "$tmp_pid" 2>/dev/null; then
+      log "candidate exited before responding on port $port"
+      break
+    fi
+    if curl -fsS --max-time 2 "http://127.0.0.1:$port/" >/dev/null 2>&1; then ok=true; break; fi
     sleep 1
   done
+
+  if [ "$ok" = true ] && ! kill -0 "$tmp_pid" 2>/dev/null; then
+    log "candidate pid $tmp_pid died during health check"
+    ok=false
+  fi
+  if [ "$ok" = true ] && ! candidate_asset_matches "$port"; then
+    log "candidate asset identity does not match on port $port (pid=$tmp_pid)"
+    ok=false
+  fi
   if [ "$ok" = true ]; then
     for route in / /characters /admin/login; do
-      curl -fsS --max-time 5 "http://127.0.0.1:3002$route" >/dev/null || ok=false
+      if ! curl -fsS --max-time 5 "http://127.0.0.1:$port$route" >/dev/null; then
+        log "candidate route failed: $route (pid=$tmp_pid port=$port)"
+        ok=false
+        break
+      fi
     done
   fi
+  if [ "$ok" = false ]; then
+    log "candidate verification FAILED pid=$tmp_pid port=$port"
+  fi
+
   kill -TERM "$tmp_pid" 2>/dev/null || true
   wait "$tmp_pid" 2>/dev/null || true
   [ "$ok" = true ]
@@ -156,6 +192,10 @@ status() {
     --arg last "$(tail -n 1 "$LOG" 2>/dev/null || true)" \
     '{deployedSha:$deployed, originMainSha:$remote, watcherPid:$pid, lastLog:$last}'
 }
+
+if [ "${BASH_SOURCE[0]}" != "$0" ]; then
+  return 0
+fi
 
 case "${1:-}" in
   once) deploy_once ;;
