@@ -271,6 +271,26 @@ function buildRegistry(data, existing) {
   return registry;
 }
 
+export function registrySignature(registry) {
+  const project = registry?.project ?? {};
+  return JSON.stringify({
+    source: registry?.source ?? null,
+    sourceLanguage: project.sourceLanguage?.crowdinId ?? null,
+    targets: (project.targetLanguages ?? []).map((entry) => ({
+      id: entry.crowdinId,
+      locale: entry.crowdinLocale ?? null,
+      websiteLocale: entry.websiteLocale,
+      nativeName: entry.nativeName,
+      enabled: entry.enabled !== false,
+      ready: entry.translationReady === true,
+      filesPresent: entry.filesPresent,
+      filesExpected: entry.filesExpected
+    })),
+    duplicates: project.duplicates ?? [],
+    excluded: project.sourceLanguageExcludedFromTargets ?? 0
+  });
+}
+
 async function main() {
   const fileMap = readFileMap();
   const projectId = process.env.CROWDIN_PROJECT_ID || String(fileMap.projectId ?? 950551);
@@ -295,6 +315,19 @@ async function main() {
   }
 
   const registry = buildRegistry(data, existing);
+  const unchanged = existing && registrySignature(existing) === registrySignature(registry);
+  if (WRITE && unchanged) {
+    log('language registry is unchanged; not writing a timestamp-only change');
+    console.log(
+      JSON.stringify({
+        written: false,
+        changed: false,
+        source: registry.source,
+        configuredTargetLanguages: registry.project.counts.configuredTargetLanguages
+      })
+    );
+    return 0;
+  }
   if (WRITE) {
     fs.mkdirSync(path.dirname(METADATA_PATH), { recursive: true });
     const temporary = `${METADATA_PATH}.tmp`;

@@ -105,6 +105,32 @@ test('counts configured languages from the fixture and only marks downloaded one
   fs.rmSync(root, { recursive: true, force: true });
 });
 
+test('does not rewrite the registry when nothing language-relevant changed', () => {
+  const fixture = {
+    project: {
+      id: 950551,
+      identifier: 'sca-tid-zeroera',
+      sourceLanguageId: 'zh-CN',
+      targetLanguageIds: ['en', 'vi']
+    },
+    languages: [
+      { id: 'zh-CN', twoLettersCode: 'zh' },
+      { id: 'en', twoLettersCode: 'en' },
+      { id: 'vi', twoLettersCode: 'vi' }
+    ],
+    progress: []
+  };
+  const root = makeWorkspace(fixture);
+  const first = runSync(root, ['--fixture', 'fixture.json', '--write', '--now', '2026-12-09T00:00:00.000Z']);
+  assert.equal(first.status, 0, first.stderr);
+  const metadataPath = path.join(root, 'data/localization/languages.json');
+  const before = fs.readFileSync(metadataPath, 'utf8');
+  const second = runSync(root, ['--fixture', 'fixture.json', '--write', '--now', '2026-12-09T01:00:00.000Z']);
+  assert.equal(second.status, 0, second.stderr);
+  assert.equal(fs.readFileSync(metadataPath, 'utf8'), before);
+  fs.rmSync(root, { recursive: true, force: true });
+});
+
 test('keeps the last valid registry when the API is unavailable', () => {
   const root = makeWorkspace({});
   const metadataPath = path.join(root, 'data/localization/languages.json');
