@@ -33,15 +33,17 @@ const server = http.createServer((req, res) => {
     res.writeHead(200, { 'content-type': 'text/javascript' });
     if (mode === 'wrong') res.end('WRONG-BYTES');
     else if (mode === 'old') res.end('OLD-PROCESS-BYTES');
-    else res.end(goodBytes);
+    else if (mode === 'die' && !died) {
+      // Die deterministically right after the identity probe is served:
+      // every later probe (PID re-verify, route checks) must then fail,
+      // regardless of how fast the host machine is.
+      died = true;
+      res.end(goodBytes, () => process.exit(0));
+    } else res.end(goodBytes);
     return;
   }
   res.writeHead(200, { 'content-type': 'text/html' });
   res.end('<html>fake candidate</html>');
-  if (mode === 'die' && req.url === '/' && !died) {
-    died = true;
-    setTimeout(() => process.exit(0), 250);
-  }
 });
 server.on('error', (err) => { console.error(err.code || err.message); process.exit(1); });
 const bindPort = mode === 'eaddrinuse' ? Number(process.env.FAKE_BIND_PORT) : Number(process.env.PORT);
