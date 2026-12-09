@@ -110,6 +110,15 @@ test('child processes never inherit the deploy lock fd', () => {
   assert.match(watcher, /supervisor\.sh.*9>&-/);
 });
 
+test('boot script resolves supervisor by existence and pins production state', () => {
+  const boot = fs.readFileSync(path.join(ROOT, 'scripts/operations/termux-boot-zeroera.sh'), 'utf8');
+  // Repo scripts are mode 600; an -x test would silently skip boot recovery.
+  assert.doesNotMatch(boot, /\[ ! -x .*zeroera-supervisor/);
+  assert.match(boot, /\.zeroera-production-deploy/);
+  assert.match(boot, /ZEROERA_STATE_DIR=/);
+  assert.match(boot, /--preflight/);
+});
+
 test('status command never prints credential-like values', () => {
   const text = fs.readFileSync(path.join(ROOT, 'scripts/operations/ops-status.mjs'), 'utf8');
   assert.doesNotMatch(text, /CROWDIN_PERSONAL_TOKEN\s*=/);
