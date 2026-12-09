@@ -25,8 +25,8 @@ permissions:
 
 env:
   CROWDIN_PROJECT_ID: ${{ vars.CROWDIN_PROJECT_ID || '950551' }}
-  DEPLOYMENT_BRANCH: dev/zeroera-hosting
-  AUTOMATION_BRANCH: automation/crowdin-sync
+  DEPLOYMENT_BRANCH: main
+  AUTOMATION_BRANCH: automation/crowdin-main-sync
 
 jobs:
   sync:
