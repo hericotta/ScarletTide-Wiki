@@ -1,0 +1,15 @@
+{
+  "project": {
+    "id": 950551,
+    "identifier": "sca-tid-zeroera",
+    "name": "Thủy Triều Đỏ: ZeroERA",
+    "sourceLanguageId": "zh-CN",
+    "targetLanguageIds": ["en", "vi"]
+  },
+  "languages": [
+    { "id": "zh-CN", "name": "Chinese Simplified", "twoLettersCode": "zh", "threeLettersCode": "zho" },
+    { "id": "en", "name": "English", "twoLettersCode": "en", "threeLettersCode": "eng" },
+    { "id": "vi", "name": "Vietnamese", "twoLettersCode": "vi", "threeLettersCode": "vie" }
+  ],
+  "progress": []
+}

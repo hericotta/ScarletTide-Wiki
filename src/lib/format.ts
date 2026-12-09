@@ -7,6 +7,8 @@ export type Localized = {
   en?: string | null;
   viSource?: string | null;
   enSource?: string | null;
+  translations?: Record<string, string>;
+  translationSources?: Record<string, string>;
 };
 
 export function translationSourceLabel(locale: Locale, source: string | null | undefined): string {
@@ -28,19 +30,28 @@ export type DisplayValue = {
   fallback: boolean;
   missing: boolean;
   locale: Locale;
+  resolvedLocale: Locale | null;
 };
 
 export function display(value: Localized | null | undefined, locale: Locale): DisplayValue {
-  if (!value) return { text: null, fallback: false, missing: true, locale };
-  const direct = value[locale];
-  if (direct && direct.trim()) return { text: direct, fallback: false, missing: false, locale };
+  if (!value) return { text: null, fallback: false, missing: true, locale, resolvedLocale: null };
+  const generic = value.translations?.[locale];
+  if (generic && generic.trim()) {
+    return { text: generic, fallback: false, missing: false, locale, resolvedLocale: locale };
+  }
+  if (locale === 'vi' || locale === 'zh' || locale === 'en') {
+    const direct = value[locale];
+    if (direct && direct.trim()) {
+      return { text: direct, fallback: false, missing: false, locale, resolvedLocale: locale };
+    }
+  }
   const zh = value.zh && value.zh.trim() ? value.zh : null;
-  if (zh) return { text: zh, fallback: locale !== 'zh', missing: false, locale };
+  if (zh) return { text: zh, fallback: locale !== 'zh', missing: false, locale, resolvedLocale: 'zh' };
   const vi = value.vi && value.vi.trim() ? value.vi : null;
-  if (vi) return { text: vi, fallback: locale !== 'vi', missing: false, locale };
+  if (vi) return { text: vi, fallback: locale !== 'vi', missing: false, locale, resolvedLocale: 'vi' };
   const en = value.en && value.en.trim() ? value.en : null;
-  if (en) return { text: en, fallback: locale !== 'en', missing: false, locale };
-  return { text: null, fallback: false, missing: true, locale };
+  if (en) return { text: en, fallback: locale !== 'en', missing: false, locale, resolvedLocale: 'en' };
+  return { text: null, fallback: false, missing: true, locale, resolvedLocale: null };
 }
 
 export function displayName(entity: { name?: Localized | null } | null | undefined, locale: Locale): DisplayValue {

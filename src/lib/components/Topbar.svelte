@@ -1,15 +1,22 @@
 <script lang="ts">
   import { page } from '$app/state';
-  import { t, locales, type Locale } from '#lib/i18n';
+  import { t, type Locale } from '#lib/i18n';
+  import type { LanguageOption } from '#lib/languages';
   import Icon from './Icon.svelte';
+  import LanguageSelector from './LanguageSelector.svelte';
 
   let {
     locale,
+    languages = [],
     mobileOpen = false,
     onmenu = () => {}
-  }: { locale: Locale; mobileOpen?: boolean; onmenu?: () => void } = $props();
+  }: {
+    locale: Locale;
+    languages?: LanguageOption[];
+    mobileOpen?: boolean;
+    onmenu?: () => void;
+  } = $props();
 
-  let current = $derived(`${page.url.pathname}${page.url.search}`);
   let query = $derived(page.url.searchParams.get('q') ?? '');
 </script>
 
@@ -47,19 +54,7 @@
         <span class="h-1.5 w-1.5 rounded-full bg-jade-400"></span>
         {t(locale, 'common.verified')}
       </a>
-      <div class="flex items-center rounded-md border border-ink-700 bg-ink-900 p-0.5">
-        {#each locales as item}
-          <a
-            href={`/api/locale/${item.code}?redirect=${encodeURIComponent(current)}`}
-            class="rounded px-1.5 py-1 text-[10px] font-semibold tracking-wide transition {locale === item.code
-              ? 'bg-ember-500 text-white shadow-[0_0_14px_rgb(196_29_59/0.35)]'
-              : 'text-ink-400 hover:bg-ink-800 hover:text-white'}"
-            title={item.label}
-            aria-label={item.label}
-            aria-current={locale === item.code ? 'true' : undefined}
-          >{item.short}</a>
-        {/each}
-      </div>
+      <LanguageSelector {locale} {languages} />
     </div>
   </div>
 </header>
