@@ -14,12 +14,15 @@ Status labels: **PASS**, **PASS (SCOPED)**, **FAIL**, **BLOCKED**, **NOT TESTED*
 | PR #47 | [#47](https://github.com/hericotta/Sisyphus-Deck/pull/47) — merged 2026-12-09T21:33:02Z |
 | PR #47 merge commit | `8d29c3e74c20e06b72692808f5eec955254fd158` |
 | PR #48 | [#48](https://github.com/hericotta/Sisyphus-Deck/pull/48) — real approval-resource semantics |
-| PR #48 merge commit / current `main` | `963b1a5da3fe39c378b41f708f58080118548c0a` |
+| PR #48 merge commit | `963b1a5da3fe39c378b41f708f58080118548c0a` |
+| PR #49 | [#49](https://github.com/hericotta/Sisyphus-Deck/pull/49) — merged 2026-12-09T22:47:37Z |
+| PR #49 merge commit / current `main` | `7d6ddfc2d180343381e0521319dde5fe47b8e92e` |
 | Workflow id | `447548762` — `Crowdin Autonomous Translation Agent`, state `active` |
 | Workflow path | `.github/workflows/crowdin-autonomous.yml` on `main` |
 | Workflow URL | https://github.com/hericotta/Sisyphus-Deck/actions/workflows/crowdin-autonomous.yml |
 | CI run (PR #47) | `48409513196` — Node/Rust checks pass; Local staging QA `48409513081`; validate-pr `48409513103` |
 | CI run (PR #48) | `48414441785` — Node/Rust checks pass; Local staging QA `48414441781`; validate-pr `48414441596` |
+| CI run (PR #49) | `48423051882` — Node/Rust checks pass; Local staging QA `48423051809`; validate-pr `48423051871` |
 | Real read run (first repair) | `48411091519` — success |
 | Real read run (post approval-semantics fix) | `48415225710` — success; approval `1125` returns `approved: true` |
 
@@ -40,7 +43,7 @@ Status labels: **PASS**, **PASS (SCOPED)**, **FAIL**, **BLOCKED**, **NOT TESTED*
 | `CROWDIN_PRODUCTION_WRITES_ENABLED` | UNVERIFIABLE / OWNER ACTION REQUIRED | Repository variable value cannot be inspected with available tools. Not changed by this work. |
 | Existing human-approved translations preserved | PASS | No write was executed. All 13 audited defects remain untouched in Crowdin. |
 | CI runs agent and autonomous tests | PASS | 18 autonomous + 7 agent + 12 validation/translations/prune tests. New intelligence suite: 6/6. |
-| Localization intelligence layer | PASS (SCOPED) | XLIFF/API/repository reconciliation in `data/localization/intelligence/` and `docs/localization/intelligence/`. Snapshot-based, not a live full export. |
+| Localization intelligence layer | PASS (SCOPED) | PR #49 merged as `7d6ddfc`; XLIFF/API/repository reconciliation in `data/localization/intelligence/` and `docs/localization/intelligence/`. Snapshot-based, not a live full export. |
 | Approved-translation quality audit | FAIL | 13 live-confirmed defective translations are approved. See `docs/localization/retranslation/vi-retranslation-inventory.md`. |
 | Production pilot | FAIL / OWNER ACTION REQUIRED | No write run exists. String `953` is live-verified untranslated with no approval and is the preferred pilot. |
 
@@ -55,6 +58,7 @@ Executed in the repair/intelligence worktree on 2026-12-10:
 | `node --test tests/crowdin-agent-workflow.test.mjs` | 7 tests, 7 pass, 0 fail |
 | `node --test tests/crowdin-validation.test.mjs tests/crowdin-translations.test.mjs tests/crowdin-prune.test.mjs` | 12 tests, 12 pass, 0 fail |
 | Combined Crowdin command | 37 tests, 37 pass, 0 fail |
+| Combined six-file command (five Crowdin suites + intelligence) | 43 tests, 43 pass, 0 fail |
 | `node --check scripts/localization/build-intelligence.mjs` | exit 0 |
 | `node scripts/localization/build-intelligence.mjs --check` | `INTELLIGENCE_CHECK_PASS`; 1,370 segments, 4 placeholder mismatches, 200 candidates |
 | `node --test tests/localization-intelligence.test.mjs` | 6 tests, 6 pass, 0 fail |
