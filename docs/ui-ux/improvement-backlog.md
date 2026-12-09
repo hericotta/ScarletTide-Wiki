@@ -25,7 +25,7 @@ Status: `NEW`, `TRIAGED`, `IN PROGRESS`, `IMPLEMENTED`, `VERIFIED`, `BLOCKED`, `
 | UX-008 | Character listing | Cards need consistent rarity and portrait treatment; mobile must remain three columns. | Keep 3:4 portrait, 3-col mobile, rarity badge, consistent truncation. | **VERIFIED** (`CHAR-001/003`) |
 | UX-009 | Equipment performance | Public `/equipment` measured ~4.1s once; local server TTFB is 19–33ms. | Measure server vs browser; classify tunnel latency; add local performance budget; do not remove content. | **VERIFIED (APP) / MONITORING (TUNNEL)** (`PERF-001`) |
 | UX-010 | Visual QA | No screenshot baseline across representative viewports. | Add screenshot suite with 5 viewports and approved baselines; keep platform-specific baselines out of the default cross-platform suite. | **VERIFIED** (`qa/src/visual/visual.mjs`) |
-| UX-011 | Other public pages | Detail-page vocabulary and layout still vary between modules (buffs, drops, enemies, recipes, skills, stages, story). | Audit one module family per cycle; extract shared detail primitives. First primitive delivered: `DetailBreadcrumb` on buffs, drops, enemies, equipment, recipes, skills and stages; `DET-012` covers landmark/current-page semantics. | **IN PROGRESS** |
+| UX-011 | Other public pages | Detail-page vocabulary and layout still vary between modules (buffs, drops, enemies, recipes, skills, stages, story). | Audit one module family per cycle; extract shared detail primitives. Delivered: `DetailBreadcrumb` on seven detail routes (`DET-012`) and `DetailHeader` on buffs, drops, enemies, equipment, recipes, skills, stages, story and items (`DET-013`). Aside abstraction is deferred: only tide-scars and admin use asides, and they are structurally different. | **IN PROGRESS** |
 | UX-012 | Navigation | Global search is a route, not a shell-level command search (`Ctrl K`). | Add shell search affordance with focus management; reuse existing search API. | **TRIAGED** |
 
 ## P2
@@ -58,4 +58,4 @@ Status: `NEW`, `TRIAGED`, `IN PROGRESS`, `IMPLEMENTED`, `VERIFIED`, `BLOCKED`, `
 
 ## Next cycle selection rule
 
-Choose the highest-priority item that is not blocked and has reproducible evidence. **UX-005 is currently BLOCKED** by missing skill assets. The next candidate is to continue **UX-011** with a shared detail header/aside primitive, then **UX-012** (shell-level global search). Do not restyle accepted components without new evidence.
+Choose the highest-priority item that is not blocked and has reproducible evidence. **UX-005 is currently BLOCKED** by missing skill assets. The next candidate is **UX-012** (shell-level global search); continue **UX-011** only if a new repeated detail primitive is evidenced. Do not restyle accepted components without new evidence.

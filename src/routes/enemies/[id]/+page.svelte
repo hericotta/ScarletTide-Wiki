@@ -3,6 +3,7 @@
   import { display, displayName, formatNumber } from '#lib/format';
   import EmptyState from '#lib/components/EmptyState.svelte';
   import DetailBreadcrumb from '#lib/components/DetailBreadcrumb.svelte';
+  import DetailHeader from '#lib/components/DetailHeader.svelte';
   import RangeControl from '#lib/components/RangeControl.svelte';
   import StatChips from '#lib/components/StatChips.svelte';
 
@@ -23,12 +24,14 @@
 
 <div class="grid gap-4 lg:grid-cols-[minmax(0,1fr)_300px]">
   <section class="panel p-5">
-    <div class="flex flex-wrap items-center gap-2">
-      <h1 class="text-2xl font-semibold text-ink-100">{name.text ?? t(locale, 'enemies.title')}</h1>
-      {#if name.fallback}<span class="chip chip-missing">ZH</span>{/if}
-      <span class="chip chip-ember">Rating {enemy.rating ?? '—'}</span>
-      <span class="chip">Career {enemy.career ?? '—'}</span>
-    </div>
+    <DetailHeader
+      title={name.text ?? t(locale, 'enemies.title')}
+      fallback={name.fallback}
+      chips={[
+        { label: `Rating ${enemy.rating ?? '—'}`, tone: 'ember' },
+        { label: `Career ${enemy.career ?? '—'}` }
+      ]}
+    />
     <p class="mt-3 text-[13px] leading-5 text-ink-300">
       {#if description.text}{description.text}{#if description.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}{:else}<span class="text-ink-500">{t(locale, 'common.noData')}</span>{/if}
     </p>

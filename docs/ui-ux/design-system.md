@@ -137,6 +137,14 @@ Elevation is expressed by border + background + shadow, not by stacking many sha
 - Back links use the normal muted link treatment; separators are decorative chevrons.
 - Do not duplicate raw `<nav>` breadcrumb markup in a new detail route.
 
+### Detail header
+
+- `DetailHeader` owns the public detail identity block: one `h1`, optional ZH fallback chip, optional kicker, typed chips and optional description.
+- Chip tones: `default`, `ember`, `gold`, `jade`, `missing`; chips may carry a `title` for translation provenance.
+- Do not duplicate the H1 outside the header. Media-first heroes (characters, tidemarks) may keep their own hero composition.
+- The header is layout-neutral: the route supplies the panel/padding, not the component.
+- Story/equipment/skill/items are covered by `DET-013`.
+
 ### Filters
 
 - Search first, then the most useful facets, then sort.

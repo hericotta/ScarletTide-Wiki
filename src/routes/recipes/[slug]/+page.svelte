@@ -4,6 +4,7 @@
   import CandidateLinks from '#lib/components/CandidateLinks.svelte';
   import EmptyState from '#lib/components/EmptyState.svelte';
   import DetailBreadcrumb from '#lib/components/DetailBreadcrumb.svelte';
+  import DetailHeader from '#lib/components/DetailHeader.svelte';
 
   let { data }: { data: any } = $props();
   let locale: Locale = $derived(data.locale);
@@ -23,12 +24,12 @@
 <div class="grid gap-4 lg:grid-cols-[minmax(0,1fr)_300px]">
   <section class="space-y-4">
     <div class="panel p-5">
-      <div class="flex flex-wrap items-center gap-2">
-        <h1 class="text-2xl font-semibold text-ink-100">{name.text ?? recipe.comment ?? `Recipe #${recipe.id}`}</h1>
-        {#if name.fallback}<span class="chip chip-missing">ZH</span>{/if}
-        <span class="chip chip-gold">{recipeKindLabel(locale, recipe.kind)}</span>
-        {#if recipe.rareLevel !== null}<span class="chip">{recipe.rareLevel}★</span>{/if}
-      </div>
+      <DetailHeader
+        title={name.text ?? recipe.comment ?? t(locale, 'recipes.title')}
+        fallback={name.fallback}
+        kicker={recipeKindLabel(locale, recipe.kind)}
+        chips={recipe.rareLevel !== null ? [{ label: `${recipe.rareLevel}★` }] : []}
+      />
       <p class="mt-2 max-w-3xl text-[13px] leading-5 text-ink-300">
         {#if description.text}{description.text}{#if description.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}{:else}<span class="text-ink-500">{t(locale, 'common.noData')}</span>{/if}
       </p>

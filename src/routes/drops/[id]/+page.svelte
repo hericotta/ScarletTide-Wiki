@@ -4,6 +4,7 @@
   import CandidateLinks from '#lib/components/CandidateLinks.svelte';
   import EmptyState from '#lib/components/EmptyState.svelte';
   import DetailBreadcrumb from '#lib/components/DetailBreadcrumb.svelte';
+  import DetailHeader from '#lib/components/DetailHeader.svelte';
   import Icon from '#lib/components/Icon.svelte';
 
   let { data }: { data: any } = $props();
@@ -18,11 +19,13 @@
 <div class="space-y-4">
   <section class="space-y-4">
     <div class="panel p-5">
-      <div class="flex flex-wrap items-center gap-2">
-        <h1 class="text-2xl font-semibold text-ink-100">{drop.comment ?? t(locale, 'drops.title')}</h1>
-        <span class="chip">{drop.counts.pools} {t(locale, 'drops.pools')}</span>
-        <span class="chip chip-jade">{drop.counts.rewards} {t(locale, 'drops.rewards')}</span>
-      </div>
+      <DetailHeader
+        title={drop.comment ?? t(locale, 'drops.title')}
+        chips={[
+          { label: `${drop.counts.pools} ${t(locale, 'drops.pools')}` },
+          { label: `${drop.counts.rewards} ${t(locale, 'drops.rewards')}`, tone: 'jade' }
+        ]}
+      />
     </div>
 
     <section>
