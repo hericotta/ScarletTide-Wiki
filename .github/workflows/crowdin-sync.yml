@@ -114,19 +114,20 @@ jobs:
         id: changes
         if: steps.gate.outputs.enabled == 'true' && steps.gate.outputs.mode == 'sync'
         run: |
-          if [ -n "$(git status --porcelain -- data/crowdin)" ]; then
-            echo "changed=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "changed=false" >> "$GITHUB_OUTPUT"
-            echo "::notice::Crowdin returned no changed Vietnamese translation files."
-          fi
+          changed=false
+          existing=false
+          if [ -n "$(git status --porcelain -- data/crowdin)" ]; then changed=true; fi
+          if ! git diff --quiet "origin/$DEPLOYMENT_BRANCH...HEAD" -- data/crowdin; then existing=true; fi
+          echo "changed=$changed" >> "$GITHUB_OUTPUT"
+          echo "existing=$existing" >> "$GITHUB_OUTPUT"
+          echo "::notice::working-tree changes: $changed; existing branch changes: $existing"
 
       - name: Validate downloaded translations
-        if: steps.changes.outputs.changed == 'true'
+        if: steps.changes.outputs.changed == 'true' || steps.changes.outputs.existing == 'true'
         run: node scripts/crowdin/validate-translations.mjs --report "$RUNNER_TEMP/crowdin-validation.json"
 
       - name: Run Crowdin validation tests
-        if: steps.changes.outputs.changed == 'true'
+        if: steps.changes.outputs.changed == 'true' || steps.changes.outputs.existing == 'true'
         run: node --test tests/crowdin-validation.test.mjs
 
       - name: Write sync status
@@ -162,7 +163,7 @@ jobs:
 
       - name: Create or update translation pull request
         id: pr
-        if: steps.changes.outputs.changed == 'true'
+        if: steps.changes.outputs.changed == 'true' || steps.changes.outputs.existing == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
@@ -196,7 +197,7 @@ jobs:
           echo "number=$PR_NUMBER" >> "$GITHUB_OUTPUT"
 
       - name: Enable auto-merge
-        if: steps.changes.outputs.changed == 'true'
+        if: steps.changes.outputs.changed == 'true' || steps.changes.outputs.existing == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
