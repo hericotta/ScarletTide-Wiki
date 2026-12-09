@@ -4,7 +4,7 @@ import test from 'node:test';
 
 register('./ts-extension-hook.mjs', import.meta.url);
 
-const { formatBirthday, formatNumber, formatPermilleAsPercent, formatTypedValue } = await import(
+const { formatBirthday, formatNumber, formatPermilleAsPercent, formatTimestamp, formatTypedValue } = await import(
   '../src/lib/format.ts'
 );
 const { attributeForField, attributeForType, formatAttributeField, formatAttributeType } = await import(
@@ -106,6 +106,17 @@ test('skill and item type labels localize known tokens and fall back honestly', 
   assert.equal(itemTypeLabel('en', 'EquipName'), 'Equipment');
   assert.equal(itemTypeLabel('en', '2'), 'Unverified item type');
   assert.equal(itemTypeLabel('en', null), 'Unverified item type');
+});
+
+test('timestamps format per locale and invalid values hide (UX-013)', () => {
+  const en = formatTimestamp('2026-12-09T15:56:10.615Z', 'en');
+  assert.ok(en && en.includes('2026'));
+  const vi = formatTimestamp('2026-12-09T15:56:10.615Z', 'vi');
+  assert.ok(vi && vi.includes('2026'));
+  assert.notEqual(en, vi);
+  assert.equal(formatTimestamp(null, 'en'), null);
+  assert.equal(formatTimestamp('', 'en'), null);
+  assert.equal(formatTimestamp('not-a-date', 'en'), null);
 });
 
 test('missing translation keys never render the raw key (UX-021 F-01)', () => {
