@@ -140,6 +140,19 @@ export function formatBirthday(raw: string | number | null | undefined, locale: 
   }).format(date);
 }
 
+/**
+ * Format an ISO timestamp (e.g. meta.generatedAt) for display in the active
+ * locale. Returns null for missing/invalid values so callers can hide the
+ * row instead of rendering a broken date. Unlike birthdays, timestamps are
+ * instants, so the viewer's timezone conversion is applied intentionally.
+ */
+export function formatTimestamp(value: string | number | Date | null | undefined, locale: Locale): string | null {
+  if (value === null || value === undefined || value === '') return null;
+  const date = value instanceof Date ? value : new Date(value);
+  if (Number.isNaN(date.getTime())) return null;
+  return new Intl.DateTimeFormat(localeTag(locale), { dateStyle: 'medium', timeStyle: 'short' }).format(date);
+}
+
 export function formatBytes(bytes: number): string {
   if (!Number.isFinite(bytes) || bytes <= 0) return '0 B';
   const units = ['B', 'KB', 'MB', 'GB'];

@@ -1,7 +1,7 @@
 <script lang="ts">
   import { page } from '$app/state';
   import { t, type Locale } from '#lib/i18n';
-  import { formatNumber } from '#lib/format';
+  import { formatNumber, formatTimestamp } from '#lib/format';
   import { exploreNav as explore, referenceNav as reference, isActiveRoute } from '#lib/navigation';
   import Icon from './Icon.svelte';
 
@@ -11,6 +11,7 @@
     mobileOpen = false,
     tableCount = 0,
     recordCount = 0,
+    dataUpdatedAt = null,
     ontoggle = () => {},
     onclose = () => {}
   }: {
@@ -19,9 +20,12 @@
     mobileOpen?: boolean;
     tableCount?: number;
     recordCount?: number;
+    dataUpdatedAt?: string | null;
     ontoggle?: () => void;
     onclose?: () => void;
   } = $props();
+
+  const updatedLabel = $derived(formatTimestamp(dataUpdatedAt, locale));
 
   const active = (href: string) => isActiveRoute(page.url.pathname, href);
 </script>
@@ -129,6 +133,12 @@
           <Icon name="lock" size={11} />
           <span>{t(locale, 'common.verified')} · {t(locale, 'admin.readOnly')}</span>
         </div>
+        {#if updatedLabel}
+          <div class="mt-1.5 flex items-center gap-2 text-[10px] text-ink-500">
+            <Icon name="clock" size={11} />
+            <span>{t(locale, 'shell.dataUpdated')}: {updatedLabel}</span>
+          </div>
+        {/if}
       </div>
     {/if}
     <button
