@@ -3,7 +3,6 @@
   import { display, storyKindLabel, translationSourceLabel } from '#lib/format';
   import Breadcrumbs from '#lib/components/Breadcrumbs.svelte';
   import Icon from '#lib/components/Icon.svelte';
-  import JsonBlock from '#lib/components/JsonBlock.svelte';
 
   let { data }: { data: any } = $props();
   let locale: Locale = $derived(data.locale);
@@ -29,13 +28,11 @@
   ]}
 />
 
-<div class="grid gap-4 lg:grid-cols-[minmax(0,1fr)_300px]">
+<div class="space-y-4">
   <section class="space-y-4">
     <div class="panel p-5">
       <div class="flex flex-wrap items-center gap-2">
         <span class="chip chip-gold">{storyKindLabel(locale, entry.kind)}</span>
-        <span class="chip">ID {entry.id}</span>
-        {#if entry.subtitle}<span class="chip font-mono">{entry.subtitle}</span>{/if}
         {#if title.fallback}<span class="chip chip-missing">ZH</span>{/if}
       </div>
       <h1 class="mt-3 text-2xl font-semibold leading-8 text-ink-100">{title.text ?? `Story #${entry.id}`}</h1>
@@ -93,31 +90,11 @@
           {#each entry.heroes as hero}
             <a href={hero.path} class="panel-flat flex items-center gap-2 px-3 py-2 transition hover:border-gold-500/40">
               <Icon name="users" size={14} />
-              <span class="text-[12px] text-ink-100">{display(hero.name, locale).text ?? `Hero #${hero.id}`}</span>
-              <span class="font-mono text-[10px] text-ink-600">#{hero.id}</span>
+              <span class="text-[12px] text-ink-100">{display(hero.name, locale).text ?? t(locale, 'characters.title')}</span>
             </a>
           {/each}
         </div>
       </section>
     {/if}
   </section>
-
-  <aside class="space-y-3">
-
-    <section class="panel-flat p-3">
-      <h3 class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-ink-500">{t(locale, 'story.sourceComment')}</h3>
-      <p class="whitespace-pre-wrap text-[11px] leading-5 text-ink-400">{entry.comment ?? '—'}</p>
-    </section>
-    <section class="panel-flat p-3">
-      <JsonBlock value={entry.raw} {locale} />
-    </section>
-    <section class="panel-flat p-3">
-      <h3 class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-ink-500">{t(locale, 'common.notes')}</h3>
-      <ul class="space-y-2 text-[11px] leading-5 text-ink-400">
-        <li>{t(locale, 'story.localeNote')}</li>
-        <li>{t(locale, 'story.translationPriority')}</li>
-        <li>{t(locale, 'common.raw')}: <span class="font-mono">{entry.raw?.TitleKey ?? entry.raw?.TextKey ?? entry.raw?.Text ?? '—'}</span></li>
-      </ul>
-    </section>
-  </aside>
 </div>

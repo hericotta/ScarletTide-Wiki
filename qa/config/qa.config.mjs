@@ -47,7 +47,10 @@ export const config = {
     slowMo: envNumber('QA_SLOW_MO', 0),
     viewports: {
       desktop: { name: 'desktop', width: 1440, height: 900 },
-      mobile: { name: 'mobile', width: 390, height: 844, isMobile: true, hasTouch: true }
+      'desktop-1366': { name: 'desktop-1366', width: 1366, height: 768 },
+      tablet: { name: 'tablet', width: 768, height: 1024 },
+      mobile: { name: 'mobile', width: 390, height: 844, isMobile: true, hasTouch: true },
+      'mobile-360': { name: 'mobile-360', width: 360, height: 800, isMobile: true, hasTouch: true }
     }
   },
   locales: {

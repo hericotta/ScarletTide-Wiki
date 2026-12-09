@@ -8,5 +8,5 @@
   let name = $derived(displayName(data.item, locale));
 </script>
 
-<svelte:head><title>{name.text ?? data.item.id} · Items</title></svelte:head>
+<svelte:head><title>{name.text ?? 'Item'} · Items</title></svelte:head>
 <ItemDetailView item={data.item} {locale} kind="itemdb" />

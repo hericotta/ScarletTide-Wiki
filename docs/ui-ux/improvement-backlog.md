@@ -1,0 +1,61 @@
+# UI/UX Improvement Backlog
+
+Owner: continuous UI/UX pipeline · Last updated: 2026-12-09 · Base commit: `656a25a`.
+
+Priority: **P0** broken/unusable/inaccessible, **P1** significant hierarchy or usability, **P2** consistency/polish, **P3** minor aesthetic.
+
+Status: `NEW`, `TRIAGED`, `IN PROGRESS`, `IMPLEMENTED`, `VERIFIED`, `BLOCKED`, `REJECTED`.
+
+## P0
+
+| ID | Area | Problem / evidence | Action | Status |
+| --- | --- | --- | --- | --- |
+| UX-001 | Public detail pages | Equipment, story and stage pages exposed raw JSON; item pages exposed raw JSON, provenance, source table and internal IDs. | Remove technical panels from public detail pages; keep data in API/admin; add regression checks. | **VERIFIED** (`DET-002/003/005/007/010`) |
+| UX-002 | Public detail pages | Internal `ID ...` chips and source keys appeared across buffs, drops, enemies, equipment, recipes, skills, stages, story and items. | Remove ID/source-key chips from public entity detail; keep game-facing stats. | **VERIFIED** (`DET-010`) |
+| UX-003 | Public assets | Six oversized splash animations were Git-ignored, and several tracked splash files were incomplete/oversized, making clean-checkout tests fail. | Include complete validated assets; remove ignore exceptions; keep build reproducibility. | **VERIFIED** (`npm test`, `assets.test.mjs`) |
+
+## P1
+
+| ID | Area | Problem / evidence | Action | Status |
+| --- | --- | --- | --- | --- |
+| UX-004 | Character detail | The section bar is anchor-based (`AnchorTabs`), not a true Nanoka-style ARIA tab panel. Content is one long page. | Prototype a keyboard-accessible tab bar with panels or an accessible disclosure model; do not hide content from no-JS users. | **TRIAGED** (partial pattern P-001) |
+| UX-005 | Character detail | Skill icons are 44px slots but are placeholders; real skill asset mapping is not verified. | Verify skill icon assets; map per skill; keep 44×44 and alt/aria semantics. | **TRIAGED** |
+| UX-006 | Character detail | Level table and ascension/break table were separate; users had to switch mental models. | Unified progression table with type, level/break, HP/ATK/DEF, EXP, gold, cap. | **VERIFIED** (character detail) |
+| UX-007 | Character detail | Splash art mode was implicit; no user control when both animated and still exist. | Add explicit animated/still toggle with reduced-motion fallback. | **VERIFIED** (`SplashArt`, `DET-001`) |
+| UX-008 | Character listing | Cards need consistent rarity and portrait treatment; mobile must remain three columns. | Keep 3:4 portrait, 3-col mobile, rarity badge, consistent truncation. | **VERIFIED** (`CHAR-001/003`) |
+| UX-009 | Equipment performance | Public `/equipment` measured ~4.1s once; local server TTFB is 19–33ms. | Measure server vs browser; classify tunnel latency; add local performance budget; do not remove content. | **VERIFIED (APP) / MONITORING (TUNNEL)** (`PERF-001`) |
+| UX-010 | Visual QA | No screenshot baseline across representative viewports. | Add screenshot suite with 5 viewports and approved baselines; keep platform-specific baselines out of the default cross-platform suite. | **VERIFIED** (`qa/src/visual/visual.mjs`) |
+| UX-011 | Other public pages | Detail-page vocabulary and layout still vary between modules (buffs, drops, enemies, recipes, skills, stages, story). | Audit one module family per cycle; extract shared detail primitives. | **IN PROGRESS** |
+| UX-012 | Navigation | Global search is a route, not a shell-level command search (`Ctrl K`). | Add shell search affordance with focus management; reuse existing search API. | **TRIAGED** |
+
+## P2
+
+| ID | Area | Problem / evidence | Action | Status |
+| --- | --- | --- | --- | --- |
+| UX-013 | Data freshness | Data version and last update are not prominent on public pages. | Add compact version/update block to shell or home. | **NEW** |
+| UX-014 | Changelog | No public “what changed” view for data revisions. | Add changelog page from normalized data versions/diffs. | **NEW** |
+| UX-015 | Component consistency | Several detail pages duplicate header/breadcrumb/aside patterns. | Extract `EntityDetailHeader`, `DetailAside`, `SectionNav` primitives. | **NEW** |
+| UX-016 | Filtering | Filter bars vary by module; active-filter chips are inconsistent. | Standardise search → facets → sort → reset → active chips. | **NEW** |
+| UX-017 | Image loading | Lazy/eager policy is inconsistent outside character detail. | Apply the asset rules in the design system; verify broken-image fallbacks. | **NEW** |
+
+## P3
+
+| ID | Area | Problem / evidence | Action | Status |
+| --- | --- | --- | --- | --- |
+| UX-018 | Polish | Minor spacing and label inconsistencies across panels. | Batch with P2 work after evidence. | **NEW** |
+| UX-019 | Motion | No systematic motion tokens beyond reduced-motion fallback. | Define 150–250ms transitions; avoid decorative motion. | **NEW** |
+
+## Blocked / not tested
+
+| Area | Status | Reason |
+| --- | --- | --- |
+| Authenticated admin CRUD UX | **BLOCKED** | Requires an approved staging environment and dedicated test account. |
+| Production data editing UX | **NOT AUTHORIZED** | Production mutation is forbidden. |
+| HoYolab reference inspection | **BLOCKED** | Fetch returned no inspectable content; no bypass attempted. |
+| Cross-browser visual parity | **NOT TESTED** | Only Chromium is exercised. |
+| Pixel-perfect visual regression in CI | **NOT TESTED** | Baselines are renderer/platform specific; local Termux baselines are kept in `qa/baselines/visual/termux/`. |
+| Stress/load/soak UX testing | **NOT TESTED** | Requires a safe environment. |
+
+## Next cycle selection rule
+
+Choose the highest-priority item that is not blocked and has reproducible evidence. For the next cycle, the leading candidate is **UX-004** (true character tab semantics) followed by **UX-005** (real skill icon mapping). Do not restyle accepted components without new evidence.

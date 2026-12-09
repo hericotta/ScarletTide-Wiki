@@ -41,7 +41,7 @@
 
 <div class="rounded-lg border border-ink-700/70 bg-ink-900/40 p-3">
   <div class="flex flex-wrap items-center gap-2">
-    <span class="h-11 w-11 shrink-0 overflow-hidden rounded-md border border-ink-700/80 bg-ink-950/60">
+    <span data-skill-icon aria-hidden="true" class="grid h-11 w-11 shrink-0 place-items-center overflow-hidden rounded-md border border-ink-700/80 bg-ink-950/60">
       <EntityPlaceholder category="skill" compact className="h-full w-full rounded-none border-0" />
     </span>
     <span class="chip {tone}">{title}</span>

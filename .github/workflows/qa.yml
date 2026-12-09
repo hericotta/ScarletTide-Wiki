@@ -92,6 +92,11 @@ jobs:
           QA_HTTP_TIMEOUT_MS: '30000'
         run: node run-qa.mjs --suite=all --no-production
 
+      - name: Generate coding-agent handoff
+        if: always()
+        working-directory: qa
+        run: npm run qa:handoff || true
+
       - name: Controlled failure drill
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.run_failure_drill }}
         continue-on-error: true

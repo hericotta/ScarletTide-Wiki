@@ -1,4 +1,4 @@
-import { assert, assertAtLeast, assertEqual, assertIncludes, assertMatch } from '../lib/assert.mjs';
+import { assert, assertAtLeast, assertEqual, assertIncludes } from '../lib/assert.mjs';
 import { mainHeading, rangeChipText, setRange } from './helpers.mjs';
 
 async function rangeMax(page, selector) {
@@ -12,6 +12,26 @@ async function visibleRangeControl(page, selector) {
   assert(await control.count() === 1, `Expected exactly one range control for ${selector}`);
   assert(await control.isVisible(), `Range control ${selector} is not visible`);
   return control;
+}
+
+async function assertNoTechnicalExposure(page, label) {
+  const text = await page.locator('#main-content').innerText();
+  for (const pattern of [
+    /\braw JSON\b/i,
+    /\bprovenance\b/i,
+    /\bsource key\b/i,
+    /\bcomposite key\b/i,
+    /\bdataName\b/i,
+    /\bID\s+\d{3,}\b/
+  ]) {
+    assert(!pattern.test(text), `${label} exposes technical metadata matching ${pattern}`);
+  }
+  assertEqual(
+    await page.locator('main details pre').count(),
+    0,
+    `${label} exposes a raw JSON/pre block inside a details element`
+  );
+  return text;
 }
 
 export const detailTests = [
@@ -53,6 +73,21 @@ export const detailTests = [
       await ctx.page.waitForTimeout(200);
       assertAtLeast(await ctx.page.locator('main details table.data-table').count(), 1, 'Level table did not open');
 
+      const skillIcon = ctx.page.locator('[data-skill-icon]').first();
+      assertAtLeast(await ctx.page.locator('[data-skill-icon]').count(), 1, 'No standardized skill icon found');
+      const iconBox = await skillIcon.boundingBox();
+      assertEqual(Math.round(iconBox?.width ?? 0), 44, 'Skill icon width is not 44px');
+      assertEqual(Math.round(iconBox?.height ?? 0), 44, 'Skill icon height is not 44px');
+
+      const splashToggle = ctx.page.locator('[data-splash-toggle]').first();
+      if (await splashToggle.count()) {
+        const before = await splashToggle.getAttribute('aria-pressed');
+        await splashToggle.click();
+        await ctx.page.waitForTimeout(150);
+        const after = await splashToggle.getAttribute('aria-pressed');
+        assert(before !== after, 'Splash art mode toggle did not change state');
+      }
+
       const text = await ctx.page.locator('#main-content').innerText();
       assertIncludes(text, 'Lv', 'Character detail does not expose level data');
       ctx.setActual(`Character ${heading} rendered; level=${levelMax}, resonance=${resonanceMax}, level table opens.`);
@@ -60,7 +95,7 @@ export const detailTests = [
   },
   {
     id: 'DET-002',
-    name: 'Equipment detail renders identity, attributes, provenance and raw JSON',
+    name: 'Equipment detail renders game metadata without raw JSON or provenance',
     suite: 'details',
     tags: ['regression'],
     severity: 'P2',
@@ -68,51 +103,47 @@ export const detailTests = [
     steps: [
       'Open the first equipment detail page.',
       'Assert H1, position/max-level metadata and breadcrumb.',
-      'Assert raw JSON details and provenance/localization content.'
+      'Assert no raw JSON, provenance or source-key content is exposed.'
     ],
-    expected: 'Equipment detail exposes identity, raw fields, provenance and a working breadcrumb.',
+    expected: 'Equipment detail exposes useful game metadata and a working breadcrumb without technical source data.',
     async run(ctx) {
       const equipment = ctx.fixtures.equipment;
       assert(equipment, 'No equipment fixture available');
       await ctx.goto(equipment.path);
       const heading = await mainHeading(ctx.page);
       assert(heading.length > 0, 'Equipment detail H1 is empty');
-      const text = await ctx.page.locator('#main-content').innerText();
+      const text = await assertNoTechnicalExposure(ctx.page, 'Equipment detail');
       assertIncludes(text, 'Position', 'Equipment detail is missing position metadata');
       assertIncludes(text, 'Max Lv', 'Equipment detail is missing max level metadata');
-      assertMatch(text, /BaseExp/i, 'Equipment detail is missing raw fields');
-      assert(await ctx.page.locator('main details').count() >= 1, 'Equipment raw JSON details are missing');
       const breadcrumb = ctx.page.locator('main nav a[href="/equipment"]').first();
       assert(await breadcrumb.isVisible(), 'Equipment breadcrumb is missing');
-      ctx.setActual(`Equipment ${heading} rendered with metadata, raw fields, details and breadcrumb.`);
+      ctx.setActual(`Equipment ${heading} rendered with game metadata and breadcrumb; no raw JSON/provenance exposed.`);
     }
   },
   {
     id: 'DET-003',
-    name: 'Item detail renders source matches and raw JSON',
+    name: 'Item detail renders source matches without raw JSON or identity metadata',
     suite: 'details',
     tags: ['regression'],
     severity: 'P2',
     preconditions: 'An item detail fixture exists.',
     steps: [
       'Open the first item detail page.',
-      'Assert H1, type/ID chips and raw JSON.',
-      'Assert source matches table or an explicit no-source-match state.'
+      'Assert H1 and the public item presentation.',
+      'Assert source-match links or an explicit no-source-match state, with no raw JSON.'
     ],
-    expected: 'Item detail clearly shows its identity and either source matches or an explicit empty state.',
+    expected: 'Item detail clearly shows its identity and either source matches or an explicit empty state, without technical metadata.',
     async run(ctx) {
       const item = ctx.fixtures.item;
       assert(item, 'No item fixture available');
       await ctx.goto(item.path);
       const heading = await mainHeading(ctx.page);
       assert(heading.length > 0, 'Item detail H1 is empty');
-      const text = await ctx.page.locator('#main-content').innerText();
-      assertIncludes(text, 'ID', 'Item detail is missing its ID chip');
-      assert(await ctx.page.locator('main details').count() >= 1, 'Item raw JSON details are missing');
-      const sourceLinks = ctx.page.locator('main table.data-table a[href^="/source-items/"]');
-      const hasEmptyState = text.includes('No item-DB record') || text.includes('no source') || text.includes('No source');
+      const text = await assertNoTechnicalExposure(ctx.page, 'Item detail');
+      const sourceLinks = ctx.page.locator('main a[href^="/source-items/"]');
+      const hasEmptyState = /no item-DB record|no source|no source match/i.test(text);
       assert((await sourceLinks.count()) > 0 || hasEmptyState, 'Item detail has neither source matches nor an explicit empty state');
-      ctx.setActual(`Item ${heading} rendered with identity, raw JSON, and source-match/empty-state evidence.`);
+      ctx.setActual(`Item ${heading} rendered with source-match/empty-state evidence; no raw JSON or identity metadata exposed.`);
     }
   },
   {
@@ -147,29 +178,28 @@ export const detailTests = [
   },
   {
     id: 'DET-005',
-    name: 'Story detail renders narrative text, raw JSON and hero links where present',
+    name: 'Story detail renders narrative text and hero links without raw JSON',
     suite: 'details',
     tags: ['regression'],
     severity: 'P1',
     preconditions: 'A story detail fixture exists.',
     steps: [
       'Open the first story detail page.',
-      'Assert H1, narrative content and raw JSON.',
-      'Assert hero links or an explicit no-hero state.'
+      'Assert H1 and narrative content.',
+      'Assert no raw JSON or source metadata, and note hero links.'
     ],
-    expected: 'A story entry displays its narrative content, provenance and linked heroes without crashing.',
+    expected: 'A story entry displays its narrative content and linked heroes without technical metadata.',
     async run(ctx) {
       const entry = ctx.fixtures.story;
       assert(entry, 'No story fixture available');
       await ctx.goto(entry.path);
       const heading = await mainHeading(ctx.page);
       assert(heading.length > 0, 'Story detail H1 is empty');
-      const text = await ctx.page.locator('#main-content').innerText();
+      const text = await assertNoTechnicalExposure(ctx.page, 'Story detail');
       assert(text.trim().length > 100, 'Story detail content is unexpectedly short');
-      assert(await ctx.page.locator('main details').count() >= 1, 'Story raw JSON details are missing');
       const heroLinks = await ctx.page.locator('main a[href^="/characters/"]').count();
       ctx.note('Hero links', String(heroLinks));
-      ctx.setActual(`Story ${heading} rendered with narrative text and raw JSON; hero links=${heroLinks}.`);
+      ctx.setActual(`Story ${heading} rendered with narrative text; no raw JSON/source metadata exposed; hero links=${heroLinks}.`);
     }
   },
   {
@@ -204,67 +234,100 @@ export const detailTests = [
   },
   {
     id: 'DET-007',
-    name: 'Stage detail renders stage metadata and relationship sections',
+    name: 'Stage detail renders game metadata without raw data or technical identifiers',
     suite: 'details',
     tags: ['regression'],
     severity: 'P2',
     preconditions: 'A stage detail fixture exists.',
     steps: [
       'Open the first stage detail page.',
-      'Assert H1, stage metadata and raw data.',
-      'Assert monster/drop/stage relationship content is present or explicitly empty.'
+      'Assert H1 and stage stats.',
+      'Assert no raw data, prefab/icon or internal identifier blocks.'
     ],
-    expected: 'Stage detail renders the stage identity, stats and relationship sections.',
+    expected: 'Stage detail renders the stage identity, stats and relationship sections without technical metadata.',
     async run(ctx) {
       const stage = ctx.fixtures.stage;
       assert(stage, 'No stage fixture available');
       await ctx.goto(stage.path);
       const heading = await mainHeading(ctx.page);
       assert(heading.length > 0, 'Stage detail H1 is empty');
-      const text = await ctx.page.locator('#main-content').innerText();
-      assertMatch(text, /PlayerEXP/i, 'Stage detail is missing raw stage metadata');
-      assert(await ctx.page.locator('main details').count() >= 1, 'Stage raw data details are missing');
+      const text = await assertNoTechnicalExposure(ctx.page, 'Stage detail');
+      assert(/playerexp/i.test(text), 'Stage detail is missing the PlayerEXP stat');
+      assert(!/\bPrefab\b/i.test(text), 'Stage detail exposes prefab metadata');
       const relationLinks =
         (await ctx.page.locator('main a[href^="/enemies/"], main a[href^="/drops/"]').count()) +
         (await ctx.page.locator('main a[href^="/stages/"]').count());
       ctx.note('Relationship links', String(relationLinks));
-      ctx.setActual(`Stage ${heading} rendered metadata and raw data; relationship links=${relationLinks}.`);
+      ctx.setActual(`Stage ${heading} rendered game metadata; no raw data/technical identifiers exposed; relationship links=${relationLinks}.`);
     }
   },
   {
     id: 'DET-008',
-    name: 'Source item detail renders source table identity and linked item records',
+    name: 'Source item detail renders linked item records without source metadata',
     suite: 'details',
     tags: ['regression'],
     severity: 'P2',
     preconditions: 'A source item detail fixture exists.',
     steps: [
       'Open the first source item detail page.',
-      'Assert H1, source table/ID chips and raw JSON.',
+      'Assert H1 and the public presentation with no source table/ID or raw JSON.',
       'Open a linked item record when one is present.'
     ],
-    expected: 'Source item detail shows its source identity, links to matching item records and exposes raw JSON.',
+    expected: 'Source item detail links to matching item records without exposing technical source metadata.',
     async run(ctx) {
       const sourceItem = ctx.fixtures.sourceItem;
       assert(sourceItem, 'No source item fixture available');
       await ctx.goto(sourceItem.path);
       const heading = await mainHeading(ctx.page);
       assert(heading.length > 0, 'Source item detail H1 is empty');
-      const text = await ctx.page.locator('#main-content').innerText();
-      assertIncludes(text, sourceItem.sourceTable, 'Source item detail is missing its source table');
-      assertIncludes(text, String(sourceItem.sourceId), 'Source item detail is missing its source ID');
-      assert(await ctx.page.locator('main details').count() >= 1, 'Source item raw JSON details are missing');
-      const linked = ctx.page.locator('main table.data-table a[href^="/items/"]').first();
+      await assertNoTechnicalExposure(ctx.page, 'Source item detail');
+      const linked = ctx.page.locator('main a[href^="/items/"]').first();
       if (await linked.count()) {
         const href = await linked.getAttribute('href');
         await linked.click();
         await ctx.page.waitForURL(`**${href}`, { timeout: 15000 });
         const itemHeading = await mainHeading(ctx.page);
         assert(itemHeading.length > 0, 'Linked item detail H1 is empty');
-        ctx.setActual(`Source ${heading} rendered; linked item ${href} opened with H1 "${itemHeading}".`);
+        ctx.setActual(`Source ${heading} rendered; linked item opened with H1 "${itemHeading}".`);
       } else {
-        ctx.setActual(`Source ${heading} rendered with raw JSON; no linked item record was present.`);
+        ctx.setActual(`Source ${heading} rendered without technical metadata; no linked item record was present.`);
       }
+    }
+  },
+  {
+    id: 'DET-010',
+    name: 'Public entity detail pages do not expose raw JSON or technical source metadata',
+    suite: 'details',
+    tags: ['regression', 'security'],
+    severity: 'P1',
+    preconditions: 'Normalized data and detail fixtures exist.',
+    steps: [
+      'Open each representative public detail page.',
+      'Assert no raw JSON/pre block inside details.',
+      'Assert no provenance, source key, dataName, composite key or internal ID chip is visible.'
+    ],
+    expected: 'Public entity details stay user-facing while the API and admin keep access to underlying data.',
+    async run(ctx) {
+      const entities = [
+        ['character', ctx.fixtures.character],
+        ['equipment', ctx.fixtures.equipment],
+        ['item', ctx.fixtures.item],
+        ['enemy', ctx.fixtures.enemy],
+        ['story', ctx.fixtures.story],
+        ['tidemark', ctx.fixtures.tidemark],
+        ['stage', ctx.fixtures.stage],
+        ['source item', ctx.fixtures.sourceItem]
+      ];
+      const checked = [];
+      for (const [label, entity] of entities) {
+        if (!entity?.path) continue;
+        await ctx.goto(entity.path);
+        await mainHeading(ctx.page);
+        await assertNoTechnicalExposure(ctx.page, `${label} detail`);
+        checked.push(label);
+      }
+      assertAtLeast(checked.length, 6, `Expected at least 6 detail fixtures, checked ${checked.length}`);
+      ctx.setActual(`Checked ${checked.join(', ')} for raw JSON and technical metadata exposure.`);
     }
   },
   {

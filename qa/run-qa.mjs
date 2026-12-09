@@ -123,13 +123,13 @@ function blockedResultFor(test, reason, baseUrl) {
 
 async function runBrowserTests({ browser, selectedTests, paths, logger, baseUrl, fixtures }) {
   const runner = new TestRunner({ paths, logger, baseUrl, fixtures });
-  const groups = { desktop: [], mobile: [] };
+  const groups = Object.fromEntries(Object.keys(config.browser.viewports).map((name) => [name, []]));
   for (const test of selectedTests) {
-    const viewport = test.viewport === 'mobile' ? 'mobile' : 'desktop';
+    const viewport = test.viewport && groups[test.viewport] ? test.viewport : 'desktop';
     groups[viewport].push(test);
   }
 
-  for (const viewportName of ['desktop', 'mobile']) {
+  for (const viewportName of Object.keys(groups)) {
     const group = groups[viewportName];
     if (!group.length) continue;
     const viewport = config.browser.viewports[viewportName] ?? config.browser.viewports.desktop;

@@ -24,9 +24,8 @@
 <div class="rounded-lg border border-ink-700/70 bg-ink-900/40 p-3">
   <div class="flex flex-wrap items-center gap-2">
     <span class="chip {tone}">{nodeLabel}</span>
-    <p class="text-[12px] font-medium text-ink-100">{name.text ?? `${t(locale, 'characters.talents')} #${talent.ID}`}</p>
+    <p class="text-[12px] font-medium text-ink-100">{name.text ?? t(locale, 'characters.talents')}</p>
     {#if name.fallback}<span class="text-[9px] text-ink-500">ZH</span>{/if}
-    <span class="font-mono text-[9px] text-ink-600">ID {talent.ID} · Slot {talent.Slot ?? '—'}</span>
     {#if talent.MaxLevel}<span class="ml-auto text-[10px] text-ink-500">Max {talent.MaxLevel}</span>{/if}
   </div>
 
@@ -68,15 +67,4 @@
     </div>
   {/if}
 
-  <div class="mt-2 flex flex-wrap gap-1.5 text-[10px]">
-    {#if talent.UnlockList?.length}
-      <span class="chip chip-missing">{t(locale, 'characters.talentUnlock')}: {talent.UnlockList.map((item: any) => `${item.EventType ?? '?'}:${item.Num ?? '?'}`).join(', ')}</span>
-    {/if}
-    {#if talent.PreNodes?.length}
-      <span class="chip">{t(locale, 'characters.talentPre')}: {talent.PreNodes.join(', ')}</span>
-    {/if}
-    {#if talent.BuffName}
-      <span class="chip font-mono">{t(locale, 'characters.talentBuff')}: {talent.BuffName}</span>
-    {/if}
-  </div>
 </div>

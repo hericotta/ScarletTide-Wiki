@@ -6,6 +6,8 @@ import { responsiveTests } from './functional/responsive.mjs';
 import { localeTests } from './functional/locale.mjs';
 import { apiTests, adminTests } from './functional/api.mjs';
 import { accessibilityTests } from './functional/accessibility.mjs';
+import { performanceTests } from './functional/performance.mjs';
+import { visualTests } from './visual/visual.mjs';
 
 const withDefaults = (test) => ({
   viewport: 'desktop',
@@ -24,11 +26,13 @@ export const allTests = [
   ...localeTests,
   ...apiTests,
   ...adminTests,
-  ...accessibilityTests
+  ...accessibilityTests,
+  ...performanceTests,
+  ...visualTests
 ].map(withDefaults);
 
-export const SUITES = ['navigation', 'search', 'modules', 'details', 'responsive', 'i18n', 'api', 'admin', 'accessibility'];
-export const FUNCTIONAL_SUITES = ['navigation', 'search', 'modules', 'details', 'responsive', 'i18n', 'accessibility'];
+export const SUITES = ['navigation', 'search', 'modules', 'details', 'responsive', 'i18n', 'api', 'admin', 'accessibility', 'performance', 'visual'];
+export const FUNCTIONAL_SUITES = ['navigation', 'search', 'modules', 'details', 'responsive', 'i18n', 'accessibility', 'performance'];
 
 export function selectTests({ suite = 'all', ids = [], tags = [] } = {}) {
   let selected = [...allTests];
@@ -45,6 +49,11 @@ export function selectTests({ suite = 'all', ids = [], tags = [] } = {}) {
   if (tags.length) {
     const wanted = new Set(tags.map((tag) => tag.toLowerCase()));
     selected = selected.filter((test) => test.tags.some((tag) => wanted.has(tag.toLowerCase())));
+  }
+  // Visual baselines are renderer/platform specific. They run explicitly with
+  // --suite=visual instead of polluting the cross-platform "all" suite.
+  if (suite === 'all' && !ids.length && !tags.length) {
+    selected = selected.filter((test) => test.suite !== 'visual');
   }
   return selected;
 }

@@ -22,18 +22,16 @@
 <nav class="mb-3 flex items-center gap-1.5 text-[11px] text-ink-500">
   <a href="/enemies" class="hover:text-ink-200">{t(locale, 'enemies.title')}</a>
   <Icon name="chevron-right" size={11} />
-  <span class="text-ink-300">{name.text ?? enemy.id}</span>
+  <span class="text-ink-300">{name.text ?? t(locale, 'enemies.title')}</span>
 </nav>
 
 <div class="grid gap-4 lg:grid-cols-[minmax(0,1fr)_300px]">
   <section class="panel p-5">
     <div class="flex flex-wrap items-center gap-2">
-      <h1 class="text-2xl font-semibold text-ink-100">{name.text ?? `Monster #${enemy.id}`}</h1>
+      <h1 class="text-2xl font-semibold text-ink-100">{name.text ?? t(locale, 'enemies.title')}</h1>
       {#if name.fallback}<span class="chip chip-missing">ZH</span>{/if}
       <span class="chip chip-ember">Rating {enemy.rating ?? '—'}</span>
       <span class="chip">Career {enemy.career ?? '—'}</span>
-      <span class="chip">ID {enemy.id}</span>
-      {#if enemy.dataName}<span class="chip font-mono">{enemy.dataName}</span>{/if}
     </div>
     <p class="mt-3 text-[13px] leading-5 text-ink-300">
       {#if description.text}{description.text}{#if description.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}{:else}<span class="text-ink-500">{t(locale, 'common.noData')}</span>{/if}
@@ -43,7 +41,6 @@
       <div class="stat"><p class="stat-label">HpRate</p><p class="stat-value">{formatNumber(enemy.hpRate)}</p></div>
       <div class="stat"><p class="stat-label">AtkRate</p><p class="stat-value">{formatNumber(enemy.atkRate)}</p></div>
       <div class="stat"><p class="stat-label">DefRate</p><p class="stat-value">{formatNumber(enemy.defRate)}</p></div>
-      <div class="stat"><p class="stat-label">Unit ID</p><p class="stat-value">{enemy.unitId ?? '—'}</p></div>
     </div>
 
     <div class="mt-5">
@@ -52,8 +49,7 @@
       {#if enemy.unit}
         <div class="rounded-lg border border-ink-700/70 bg-ink-950/40 p-3">
           <div class="mb-2 flex flex-wrap items-center gap-2 text-[11px]">
-            <span class="chip chip-jade">{t(locale, 'enemies.unit')} #{enemy.unit.id}</span>
-            {#if enemy.unit.dataName}<span class="chip font-mono">{enemy.unit.dataName}</span>{/if}
+            <span class="chip chip-jade">{t(locale, 'enemies.unit')}</span>
             {#if enemy.unit.comment}<span class="text-[10px] text-ink-500">{enemy.unit.comment}</span>{/if}
           </div>
           <dl class="grid grid-cols-2 gap-2 text-[11px] sm:grid-cols-4">
@@ -80,19 +76,17 @@
       {#if enemy.combatSkills.length}
         <div class="table-wrap mt-2">
           <table class="data-table">
-            <thead><tr><th>ID</th><th>DataName</th><th>CD</th><th>InitCD</th><th>{t(locale, 'common.status')}</th></tr></thead>
+            <thead><tr><th>CD</th><th>InitCD</th><th>{t(locale, 'common.status')}</th></tr></thead>
             <tbody>
               {#each enemy.combatSkills as skill}
                 <tr>
-                  <td class="font-mono text-[11px] text-ink-500">{skill.id}</td>
-                  <td class="font-mono text-[10px] text-ink-300">{skill.dataName ?? '—'}</td>
                   <td>{skill.cd ?? '—'}</td>
                   <td>{skill.initCd ?? '—'}</td>
                   <td>
                     {#if skill.resolved}
-                      <a href={skill.path} class="chip chip-jade hover:border-jade-400">Skill #{skill.id}</a>
+                      <a href={skill.path} class="chip chip-jade hover:border-jade-400">{t(locale, 'skills.title')}</a>
                     {:else}
-                      <span class="chip chip-missing">{t(locale, 'enemies.unresolvedSkill')} #{skill.id}</span>
+                      <span class="chip chip-missing">{t(locale, 'enemies.unresolvedSkill')}</span>
                     {/if}
                   </td>
                 </tr>
@@ -108,16 +102,14 @@
       {#if enemy.skills.length}
         <div class="table-wrap">
           <table class="data-table">
-            <thead><tr><th>ID</th><th>{t(locale, 'common.name')}</th><th>{t(locale, 'common.description')}</th><th>Icon</th></tr></thead>
+            <thead><tr><th>{t(locale, 'common.name')}</th><th>{t(locale, 'common.description')}</th></tr></thead>
             <tbody>
               {#each enemy.skills as skill}
                 {@const skillName = display(skill.name, locale)}
                 {@const skillDesc = display(skill.description, locale)}
                 <tr>
-                  <td class="font-mono text-[11px] text-ink-500">{skill.id}</td>
                   <td>{skillName.text ?? '—'}{#if skillName.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}</td>
                   <td class="max-w-[520px] text-[11px] text-ink-400">{skillDesc.text ?? '—'}</td>
-                  <td class="font-mono text-[10px] text-ink-500">{skill.icon ?? '—'}</td>
                 </tr>
               {/each}
             </tbody>
@@ -158,19 +150,17 @@
         {#if enemy.drops.length}
           <div class="table-wrap">
             <table class="data-table">
-              <thead><tr><th>ID</th><th>{t(locale, 'drops.pools')}</th><th>Comment</th></tr></thead>
+              <thead><tr><th>{t(locale, 'drops.title')}</th><th>{t(locale, 'drops.pools')}</th></tr></thead>
               <tbody>
                 {#each enemy.drops as drop}
                   <tr>
-                    <td><a href={drop.path} class="link">#{drop.id}</a></td>
+                    <td><a href={drop.path} class="link">{drop.comment ?? t(locale, 'drops.title')}</a></td>
                     <td>{drop.pools}</td>
-                    <td class="text-[11px] text-ink-400">{drop.comment ?? '—'}</td>
                   </tr>
                 {/each}
               </tbody>
             </table>
           </div>
-          <p class="mt-1 text-[10px] text-ink-500">Derived from Stage.DropID for stages whose MonsterPreview references this monster ID.</p>
         {:else}
           <EmptyState icon="gift" />
         {/if}
@@ -182,7 +172,7 @@
       <p class="mb-2 text-[11px] text-ink-500">{t(locale, 'enemies.growthDesc')}</p>
       {#if enemy.growth.length}
         <div class="grid gap-2 sm:grid-cols-[240px_minmax(0,1fr)]">
-          <RangeControl id="enemy-growth" label={t(locale, 'common.level')} min={enemy.growthRange?.min ?? 1} max={enemy.growthRange?.max ?? maxGrowth} bind:value={growthLevel} hint={`Curve ${enemy.growthCurve}`} />
+          <RangeControl id="enemy-growth" label={t(locale, 'common.level')} min={enemy.growthRange?.min ?? 1} max={enemy.growthRange?.max ?? maxGrowth} bind:value={growthLevel} />
           <div class="rounded-lg border border-ink-700/70 bg-ink-900/50 p-2.5">
             <StatChips value={selectedGrowth} columns={3} />
           </div>
@@ -205,11 +195,11 @@
           <summary class="px-3 py-2 text-[11px] text-ink-300">{enemy.levels.length} levels</summary>
           <div class="max-h-[22rem] overflow-auto border-t border-ink-800/80">
             <table class="data-table">
-              <thead><tr><th>Lv</th><th>ID</th><th>AttrHp</th><th>Att</th><th>Def</th><th>DropCoin</th><th>DropGoods1</th></tr></thead>
+              <thead><tr><th>Lv</th><th>AttrHp</th><th>Att</th><th>Def</th><th>DropCoin</th><th>DropGoods1</th></tr></thead>
               <tbody>
                 {#each enemy.levels as level}
                   <tr>
-                    <td>{level.Level}</td><td class="font-mono text-[10px] text-ink-500">{level.ID}</td>
+                    <td>{level.Level}</td>
                     <td>{formatNumber(level.AttrTypeHp)}</td><td>{formatNumber(level.AttrTypeAtt)}</td><td>{formatNumber(level.AttrTypeDef)}</td>
                     <td>{formatNumber(level.DropCoin)}</td><td>{formatNumber(level.DropGoods1)}</td>
                   </tr>
@@ -223,19 +213,5 @@
       {/if}
     </div>
 
-    <div class="mt-5">
-
-    </div>
   </section>
-
-  <aside class="space-y-3">
-
-    {#if enemy.icon}
-      <section class="panel-flat p-3">
-        <h3 class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-ink-500">Icon reference</h3>
-        <p class="break-all font-mono text-[10px] text-ink-300">{enemy.icon}</p>
-        <p class="mt-1 text-[10px] text-ink-500">No verified asset file. Placeholder only.</p>
-      </section>
-    {/if}
-  </aside>
 </div>

@@ -31,9 +31,7 @@
         <h1 class="text-2xl font-semibold text-ink-100">{name.text ?? recipe.comment ?? `Recipe #${recipe.id}`}</h1>
         {#if name.fallback}<span class="chip chip-missing">ZH</span>{/if}
         <span class="chip chip-gold">{recipeKindLabel(locale, recipe.kind)}</span>
-        <span class="chip chip-ember">ID {recipe.id}</span>
         {#if recipe.rareLevel !== null}<span class="chip">{recipe.rareLevel}★</span>{/if}
-        {#if recipe.icon}<span class="chip font-mono">{recipe.icon}</span>{/if}
       </div>
       <p class="mt-2 max-w-3xl text-[13px] leading-5 text-ink-300">
         {#if description.text}{description.text}{#if description.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}{:else}<span class="text-ink-500">{t(locale, 'common.noData')}</span>{/if}
@@ -138,16 +136,4 @@
       {/if}
     </section>
   </section>
-
-  <aside class="space-y-3">
-
-    <section class="panel-flat p-3">
-      <h3 class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-ink-500">{t(locale, 'common.notes')}</h3>
-      <ul class="space-y-2 text-[11px] leading-5 text-ink-400">
-        <li>{t(locale, 'recipes.rewardList')}: {recipe.rewards.length} · {t(locale, 'recipes.deductList')}: {costs.length}</li>
-        <li>{t(locale, 'common.candidate')} links are ID/name matches, not confirmed material relationships.</li>
-        <li>{t(locale, 'common.originalKey')}: <span class="font-mono">{recipe.name?.key ?? '—'}</span></li>
-      </ul>
-    </section>
-  </aside>
 </div>
