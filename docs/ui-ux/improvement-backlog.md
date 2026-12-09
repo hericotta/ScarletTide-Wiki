@@ -34,7 +34,7 @@ Status: `NEW`, `TRIAGED`, `IN PROGRESS`, `IMPLEMENTED`, `VERIFIED`, `BLOCKED`, `
 
 | ID | Area | Problem / evidence | Action | Status |
 | --- | --- | --- | --- | --- |
-| UX-013 | Data freshness | Data version and last update are not prominent on public pages. | Add compact version/update block to shell or home. | **NEW** |
+| UX-013 | Data freshness | Data version and last update are not prominent on public pages. | Add compact version/update block to shell or home. Delivered: sidebar footer freshness row (`shell.dataUpdated` + `formatTimestamp(meta.generatedAt)`, locale-formatted, hidden when invalid) under the existing tables/records counts; no invented version field. | **VERIFIED** (`Sidebar.svelte`, `NAV-008`) |
 | UX-014 | Changelog | No public “what changed” view for data revisions. | Add changelog page from normalized data versions/diffs. | **NEW** |
 | UX-015 | Component consistency | Several detail pages duplicate header/breadcrumb/aside patterns. | Extract `EntityDetailHeader`, `DetailAside`, `SectionNav` primitives. | **NEW** |
 | UX-016 | Filtering | Filter bars vary by module; active-filter chips are inconsistent. | Standardise search → facets → sort → reset → active chips. | **NEW** |
