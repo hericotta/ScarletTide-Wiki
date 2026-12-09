@@ -20,6 +20,14 @@ scripts/production-auto-deploy.sh once      # one deploy cycle, no daemon
 The watcher is a `setsid` background process with a PID file, an advisory
 `flock`, and a stop file. `start` refuses to create a second instance while the
 recorded PID is alive. `status` reports a stale PID as `watcherRunning: false`.
+Every child the watcher spawns (npm builds, candidate server, application
+supervisor) closes the flock fd (`9>&-`): locks are tied to the open file
+description, so an inheriting long-lived child would keep the deployment lock
+held forever if the watcher died mid-deploy. Startup logs
+`event=watcher-start root=… head=…`, and `status` reports `watcherRoot` /
+`watcherHeadSha`, so a stale worktree script controlling deployment is visible
+immediately. Keep the executing checkout (`ZEROERA_WATCHER_ROOT` under the
+unified supervisor) at or beyond the production baseline.
 
 ## Safety properties
 
@@ -40,6 +48,7 @@ recorded PID is alive. `status` reports a stale PID as `watcherRunning: false`.
 | Field | Meaning |
 | --- | --- |
 | `watcherPid`, `watcherRunning` | Live watcher process, not just a stale PID file |
+| `watcherRoot`, `watcherHeadSha` | Checkout whose script is executing, and its short HEAD (or `unknown`) — misalignment diagnostic |
 | `intervalSeconds` | Poll interval (`ZEROERA_DEPLOY_INTERVAL`, default 300) |
 | `deployedSha`, `originMainSha`, `upToDate` | Deployed vs remote commit |
 | `localProductionHttp` | Local health response from port 3001 |

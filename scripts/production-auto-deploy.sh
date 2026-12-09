@@ -24,6 +24,10 @@ NORMALIZED_DATA=${ZEROERA_DATA_DIR:-"$DEPLOY_WT/data/normalized"}
 RAW_TABLES=${ZEROERA_TABLE_DIR:-"$DEPLOY_WT/data/source/game-tables/ScarletTide-ZeroEra-GameTables"}
 
 mkdir -p "$STATE"
+# Deployment flock on fd 9. Every long-lived or background child spawned by
+# this script must close fd 9 (`9>&-`): flock locks are tied to the open file
+# description, so an inheriting child (supervisor, candidate, lingering npm
+# grandchild) would keep the lock held forever if this process died mid-deploy.
 exec 9>"$LOCK"
 
 now() { date -u +%Y-%m-%dT%H:%M:%SZ; }
@@ -171,7 +175,7 @@ install_deps() {
   local lock_hash
   lock_hash=$(sha256sum "$DEPLOY_WT/package-lock.json" | awk '{print $1}')
   if [ ! -d "$DEPLOY_WT/node_modules" ] || [ "$(cat "$DEPS_HASH" 2>/dev/null || true)" != "$lock_hash" ]; then
-    (cd "$DEPLOY_WT" && npm ci) >>"$LOG" 2>&1
+    (cd "$DEPLOY_WT" && npm ci) >>"$LOG" 2>&1 9>&-
     printf '%s\n' "$lock_hash" >"$DEPS_HASH"
   fi
 }
@@ -210,7 +214,7 @@ check_build() {
   : >"$candidate_log"
   log "event=candidate-start port=$port"
   (cd "$DEPLOY_WT" && exec env PORT="$port" HOST=127.0.0.1 ORIGIN="$PUBLIC_URL" DATA_DIR="$NORMALIZED_DATA" TABLE_DIR="$RAW_TABLES" \
-    node --env-file="$ENV_FILE" build) >>"$candidate_log" 2>&1 &
+    node --env-file="$ENV_FILE" build) >>"$candidate_log" 2>&1 9>&- &
   tmp_pid=$!
   for _ in $(seq 1 30); do
     if ! kill -0 "$tmp_pid" 2>/dev/null; then
@@ -294,11 +298,11 @@ restart_production() {
   fi
 
   if [ -d "$STATE/build/data" ] && [ -d "$STATE/build/raw-tables" ]; then
-    DATA_DIR="$STATE/build/data" TABLE_DIR="$STATE/build/raw-tables" nohup setsid bash "$STATE/supervisor.sh" >/dev/null 2>&1 &
+    DATA_DIR="$STATE/build/data" TABLE_DIR="$STATE/build/raw-tables" nohup setsid bash "$STATE/supervisor.sh" >/dev/null 2>&1 9>&- &
   elif [ -d "$STATE/build/data" ]; then
-    DATA_DIR="$STATE/build/data" nohup setsid bash "$STATE/supervisor.sh" >/dev/null 2>&1 &
+    DATA_DIR="$STATE/build/data" nohup setsid bash "$STATE/supervisor.sh" >/dev/null 2>&1 9>&- &
   else
-    nohup setsid bash "$STATE/supervisor.sh" >/dev/null 2>&1 &
+    nohup setsid bash "$STATE/supervisor.sh" >/dev/null 2>&1 9>&- &
   fi
   for _ in $(seq 1 40); do
     curl -fsS --max-time 2 "http://127.0.0.1:$PRODUCTION_PORT/" >/dev/null 2>&1 && return 0
@@ -340,7 +344,7 @@ deploy_once() {
   # Data is built and validated from the target commit in the deploy worktree
   # before any application build or promotion. A failure here leaves the
   # running production build, its data, and the deployed SHA untouched.
-  if ! (cd "$DEPLOY_WT" && timeout --kill-after=30 "$BUILD_TIMEOUT" npm run data:build) >>"$LOG" 2>&1; then
+  if ! (cd "$DEPLOY_WT" && timeout --kill-after=30 "$BUILD_TIMEOUT" npm run data:build) >>"$LOG" 2>&1 9>&-; then
     log "data build failed; production untouched"
     set_state lastBuildResult failure
     set_state lastError "data build failed for $remote"
@@ -348,7 +352,7 @@ deploy_once() {
     flock -u 9
     return 1
   fi
-  if ! (cd "$DEPLOY_WT" && timeout --kill-after=30 "$BUILD_TIMEOUT" npm run data:validate) >>"$LOG" 2>&1; then
+  if ! (cd "$DEPLOY_WT" && timeout --kill-after=30 "$BUILD_TIMEOUT" npm run data:validate) >>"$LOG" 2>&1 9>&-; then
     log "data validation failed; production untouched"
     set_state lastBuildResult failure
     set_state lastError "data validation failed for $remote"
@@ -361,7 +365,7 @@ deploy_once() {
   # exported ZEROERA_DATA_DIR pointing at some checkout's older data.
   NORMALIZED_DATA="$DEPLOY_WT/data/normalized"
   RAW_TABLES="$DEPLOY_WT/data/source/game-tables/ScarletTide-ZeroEra-GameTables"
-  if ! (cd "$DEPLOY_WT" && timeout --kill-after=30 "$BUILD_TIMEOUT" npm run build) >>"$LOG" 2>&1; then
+  if ! (cd "$DEPLOY_WT" && timeout --kill-after=30 "$BUILD_TIMEOUT" npm run build) >>"$LOG" 2>&1 9>&-; then
     log "build failed; production untouched"
     set_state lastBuildResult failure
     set_state lastError "build failed for $remote"
@@ -421,6 +425,9 @@ watcher() {
   set_state watcherPid "$$"
   set_state watcherRunning true
   set_state watcherStartedAt "$(now)"
+  # Startup diagnostic: which checkout's script is actually running, so a
+  # stale worktree controlling deployment is visible in the log immediately.
+  log "event=watcher-start root=$ROOT head=$(git -C "$ROOT" rev-parse --short HEAD 2>/dev/null || printf unknown) deployWorktree=$DEPLOY_WT"
   trap 'touch "$STOP"; rm -f "$WATCH_PID"; set_state watcherRunning false; exit 0' TERM INT
   while [ ! -f "$STOP" ]; do
     deploy_once || log "deployment attempt failed; will retry after $INTERVAL seconds"
@@ -465,6 +472,8 @@ stop() {
 
 status() {
   local pid='' running=false deployed remote registry sync local_health state='{}'
+  local watcher_head
+  watcher_head=$(git -C "$ROOT" rev-parse --short HEAD 2>/dev/null || printf unknown)
   deployed=$(deployed_sha)
   remote=$(git -C "$ROOT" rev-parse origin/main 2>/dev/null || true)
   if watcher_running; then pid=$(cat "$WATCH_PID"); running=true; fi
@@ -482,11 +491,15 @@ status() {
     --arg registryUpdatedAt "$registry" \
     --arg translationSyncAt "$sync" \
     --arg publicUrl "$PUBLIC_URL" \
+    --arg watcherRoot "$ROOT" \
+    --arg watcherHeadSha "$watcher_head" \
     --arg lastLog "$(tail -n 1 "$LOG" 2>/dev/null || true)" \
     --argjson state "$state" \
     '{
       watcherPid: (if $pid == "" then null else $pid end),
       watcherRunning: $running,
+      watcherRoot: $watcherRoot,
+      watcherHeadSha: $watcherHeadSha,
       intervalSeconds: ($interval | tonumber),
       deployedSha: (if $deployed == "" then null else $deployed end),
       originMainSha: (if $remote == "" then null else $remote end),
