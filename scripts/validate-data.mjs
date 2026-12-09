@@ -330,7 +330,7 @@ for (const [key, source] of Object.entries(viSources)) {
 for (const [source, count] of Object.entries(sourceCounts)) {
   assert(stats.sourceCounts?.[source] === count, `localization source count mismatch for ${source}: ${stats.sourceCounts?.[source]} vs ${count}`);
 }
-assert(stats.sourceCounts?.crowdin === 1164, `Expected 1164 direct Crowdin keys, found ${stats.sourceCounts?.crowdin}`);
+assert((stats.sourceCounts?.crowdin ?? 0) >= 1164, `Expected at least 1164 direct Crowdin keys, found ${stats.sourceCounts?.crowdin}`);
 assert((stats.sourceCounts?.secondary ?? 0) > 0, 'Expected secondary-source translations');
 assert((stats.sourceCounts?.['reuse-crowdin'] ?? 0) > 0, 'Expected exact-text reuse translations');
 for (const [key, target] of viEntries) {

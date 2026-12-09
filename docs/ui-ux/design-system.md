@@ -112,7 +112,9 @@ Elevation is expressed by border + background + shadow, not by stacking many sha
 - Sticky under the topbar where used.
 - Active item uses the ember fill; inactive items are muted and hover to ink-200.
 - Minimum target 44px high.
-- Current implementation is an anchor-based section bar (`AnchorTabs`), Nanoka-inspired but not a full ARIA tab panel yet. See backlog `UX-004`.
+- `SectionTabs` implements `role="tablist"` / `role="tab"` / `role="tabpanel"`, `aria-selected`, `aria-controls`, roving `tabindex`, ArrowLeft/Right/Home/End keys and hash deep links.
+- Tabs are rendered after client mount. Without JavaScript all panels stay visible; with JavaScript inactive panels are hidden. This preserves content for no-JS readers while giving JS users the tab pattern.
+- `AnchorTabs` remains available for simple in-page section navigation where panels are not being switched.
 
 ### Splash art
 
@@ -126,6 +128,14 @@ Elevation is expressed by border + background + shadow, not by stacking many sha
 - Native `<details>/<summary>` where possible.
 - Summary has a visible label and chevron rotation.
 - Content is inside the same panel; no nested focus traps.
+
+### Detail breadcrumb
+
+- `DetailBreadcrumb` is the shared landmark: `nav[aria-label="Breadcrumb"]`.
+- Items are ordered; the last item is `aria-current="page"`.
+- Non-last items without an `href` remain plain text rather than falsely claiming current-page state.
+- Back links use the normal muted link treatment; separators are decorative chevrons.
+- Do not duplicate raw `<nav>` breadcrumb markup in a new detail route.
 
 ### Filters
 

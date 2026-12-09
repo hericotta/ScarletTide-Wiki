@@ -21,18 +21,21 @@ const map = JSON.parse(fs.readFileSync(FILE_MAP, 'utf8'));
 const config = fs.readFileSync(CROWDIN_CONFIG, 'utf8');
 const projectId = process.env.CROWDIN_PROJECT_ID || String(map.projectId);
 if (!/^\d+$/.test(projectId)) fail('CROWDIN_PROJECT_ID must be numeric');
-const expectedTargets = Array.isArray(map.targetLanguages) ? map.targetLanguages.map(String) : [];
-if (expectedTargets.length === 0) fail('file-map.json must list targetLanguages');
-if (new Set(expectedTargets).size !== expectedTargets.length) {
-  fail('file-map.json targetLanguages contains duplicates');
+
+const metadataFile = path.join(ROOT, 'data', 'localization', 'languages.json');
+const metadata = fs.existsSync(metadataFile)
+  ? JSON.parse(fs.readFileSync(metadataFile, 'utf8'))
+  : null;
+const registeredTargets = Array.isArray(metadata?.project?.targetLanguages)
+  ? metadata.project.targetLanguages.filter((entry) => entry.enabled !== false).map((entry) => String(entry.crowdinId))
+  : [];
+if (registeredTargets.some((id) => id === String(metadata?.project?.sourceLanguage?.crowdinId))) {
+  fail('the source language must not be registered as a target language');
 }
-const exportBlock = config.match(/export_languages:\s*\n((?:\s*-\s*\w+\s*\n?)+)/)?.[1] ?? '';
-const configuredExports = [...exportBlock.matchAll(/-\s*(\w+)/g)].map((match) => match[1]);
-for (const expected of expectedTargets) {
-  if (!configuredExports.includes(expected)) {
-    fail(`crowdin.yml export_languages does not include ${expected}`);
-  }
+if (new Set(registeredTargets).size !== registeredTargets.length) {
+  fail('language registry contains duplicate target language ids');
 }
+
 if (!config.includes('project_id_env: CROWDIN_PROJECT_ID')) {
   fail('crowdin.yml must read the project ID from CROWDIN_PROJECT_ID');
 }
@@ -41,6 +44,9 @@ if (!config.includes('api_token_env: CROWDIN_PERSONAL_TOKEN')) {
 }
 if (/^\s*api_token\s*:/m.test(config) || /^\s*project_id\s*:/m.test(config)) {
   fail('crowdin.yml must not contain literal credentials');
+}
+if (/export_languages\s*:/.test(config)) {
+  fail('crowdin.yml must not restrict exports to a hardcoded export_languages list');
 }
 
 const seen = new Set();
@@ -62,6 +68,8 @@ if (verifyApi && !token) {
 }
 
 let apiVerified = false;
+let apiTargetLanguages = [];
+let languageDiff = null;
 if (verifyApi) {
   const response = await fetch(`https://api.crowdin.com/api/v2/projects/${projectId}`, {
     headers: {
@@ -77,7 +85,7 @@ if (verifyApi) {
   const project = payload?.data ?? {};
   const identifier = String(project.identifier ?? project.name ?? '');
   const sourceLanguage = String(project.sourceLanguageId ?? '');
-  const targetLanguages = Array.isArray(project.targetLanguageIds)
+  apiTargetLanguages = Array.isArray(project.targetLanguageIds)
     ? project.targetLanguageIds.map(String)
     : [];
   if (identifier && identifier !== map.projectSlug) {
@@ -86,10 +94,14 @@ if (verifyApi) {
   if (sourceLanguage && sourceLanguage !== map.sourceLanguage) {
     fail(`project source language is ${sourceLanguage}, expected ${map.sourceLanguage}`);
   }
-  for (const expected of expectedTargets) {
-    if (targetLanguages.length > 0 && !targetLanguages.includes(expected)) {
-      fail(`project does not list target language ${expected}`);
-    }
+  if (sourceLanguage && apiTargetLanguages.includes(sourceLanguage)) {
+    fail(`Crowdin lists the source language ${sourceLanguage} as a target language`);
+  }
+  if (registeredTargets.length > 0) {
+    languageDiff = {
+      addedInCrowdin: apiTargetLanguages.filter((id) => !registeredTargets.includes(id)),
+      removedFromCrowdin: registeredTargets.filter((id) => !apiTargetLanguages.includes(id))
+    };
   }
   apiVerified = true;
 }
@@ -100,7 +112,9 @@ console.log(
       projectSlug: map.projectSlug,
       projectId,
       sourceLanguage: map.sourceLanguage,
-      targetLanguages: expectedTargets,
+      registeredTargetLanguages: registeredTargets,
+      apiTargetLanguages,
+      languageDiff,
       mappedFiles: map.files?.length ?? 0,
       tokenPresent: Boolean(token),
       apiVerified

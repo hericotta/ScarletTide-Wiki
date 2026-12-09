@@ -1,36 +1,38 @@
 {
   "projectSlug": "sca-tid-zeroera",
   "projectId": 950551,
-  "projectIdVerification": "Crowdin public project page exposes GLOBAL_CURRENT_PROJECT_ID=950551 for sca-tid-zeroera; the existing XLIFF export also records project-id=950551. The GitHub workflow rechecks the project identifier and languages through the Crowdin API before any upload.",
+  "projectIdVerification": "The Crowdin project id, source language, and enabled target languages are verified through the Crowdin API by scripts/crowdin/preflight.mjs and scripts/crowdin/sync-languages.mjs. The public language registry lives in data/localization/languages.json and is refreshed by the scheduled workflow, never from a hardcoded language array.",
   "sourceLanguage": "zh-CN",
-  "targetLanguages": [
-    "en",
-    "vi"
-  ],
   "translationRoot": "data/crowdin",
   "files": [
     {
       "source": "data/source/StringCn_zh-Hans.textmap.json",
+      "translationPath": "data/source/StringCn_zh-Hans.textmap.json",
       "crowdinPath": "/StringCn_zh-Hans.textmap.json"
     },
     {
       "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
       "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json"
     },
     {
       "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
       "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json"
     },
     {
       "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
       "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json"
     },
     {
       "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
       "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json"
     },
     {
       "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
       "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json"
     }
   ]

@@ -71,7 +71,7 @@
   />
 
   <div class="flex min-w-0 flex-col">
-    <Topbar locale={data.locale} {mobileOpen} onmenu={() => (mobileOpen = true)} />
+    <Topbar locale={data.locale} languages={data.languages} {mobileOpen} onmenu={() => (mobileOpen = true)} />
     <main id="main-content" tabindex="-1" class="mx-auto w-full min-w-0 max-w-[1600px] flex-1 px-4 py-5 outline-none sm:px-6 lg:px-8">
       {@render children()}
     </main>

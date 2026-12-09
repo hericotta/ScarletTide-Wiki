@@ -37,47 +37,52 @@ async function assertNoTechnicalExposure(page, label) {
 export const detailTests = [
   {
     id: 'DET-001',
-    name: 'Character detail renders content and level/resonance controls update values',
+    name: 'Character detail tabs expose level/resonance controls and update values',
     suite: 'details',
     tags: ['regression', 'smoke'],
     severity: 'P1',
     preconditions: 'A character detail fixture exists and has level/resonance data.',
     steps: [
-      'Open the first character detail page and assert H1 and raw data.',
-      'Move the level control to max and assert the displayed chip changes.',
-      'Move the resonance control to max and assert the displayed chip changes.',
-      'Open the level table details element and assert a table is exposed.'
+      'Open the first character detail page and assert H1.',
+      'Open the Skills tab, assert the 44px skill icon, and move resonance to max.',
+      'Open the progression tab, move level to max, and open the progression table.',
+      'Toggle splash art mode when both asset forms exist.'
     ],
-    expected: 'Character detail renders data and both range controls update the visible selected value.',
+    expected: 'Character detail tabs expose both range controls and the selected values update in place.',
     async run(ctx) {
       const character = ctx.fixtures.character;
       assert(character, 'No character fixture available');
       await ctx.goto(character.path);
       const heading = await mainHeading(ctx.page);
       assert(heading.length > 0, 'Character detail H1 is empty');
-      assertAtLeast(await ctx.page.locator('main details').count(), 1, 'Character detail exposes no raw-data details section');
+      await ctx.page.locator('[data-section-tabs]').waitFor({ state: 'visible', timeout: 15000 });
 
-      const levelControl = await visibleRangeControl(ctx.page, '#hero-level');
-      const levelMax = await rangeMax(ctx.page, '#hero-level');
-      await setRange(ctx.page, '#hero-level', levelMax);
-      assertEqual(await rangeChipText(ctx.page, '#hero-level'), levelMax, 'Level chip did not update to the selected max');
-      assert(await levelControl.inputValue() === levelMax, 'Level input value did not update');
-
-      const resonanceMax = await rangeMax(ctx.page, '#resonance-level');
-      await setRange(ctx.page, '#resonance-level', resonanceMax);
-      assertEqual(await rangeChipText(ctx.page, '#resonance-level'), resonanceMax, 'Resonance chip did not update to max');
-
-      const toggle = ctx.page.locator('main details summary[aria-label]').first();
-      assert(await toggle.isVisible(), 'Level table toggle is not visible');
-      await toggle.click();
-      await ctx.page.waitForTimeout(200);
-      assertAtLeast(await ctx.page.locator('main details table.data-table').count(), 1, 'Level table did not open');
+      await ctx.page.locator('#tab-skills').click();
+      await ctx.page.locator('#panel-skills').waitFor({ state: 'visible', timeout: 15000 });
 
       const skillIcon = ctx.page.locator('[data-skill-icon]').first();
       assertAtLeast(await ctx.page.locator('[data-skill-icon]').count(), 1, 'No standardized skill icon found');
       const iconBox = await skillIcon.boundingBox();
       assertEqual(Math.round(iconBox?.width ?? 0), 44, 'Skill icon width is not 44px');
       assertEqual(Math.round(iconBox?.height ?? 0), 44, 'Skill icon height is not 44px');
+
+      const resonanceMax = await rangeMax(ctx.page, '#resonance-level');
+      await setRange(ctx.page, '#resonance-level', resonanceMax);
+      assertEqual(await rangeChipText(ctx.page, '#resonance-level'), resonanceMax, 'Resonance chip did not update to max');
+
+      await ctx.page.locator('#tab-progression').click();
+      await ctx.page.locator('#panel-progression').waitFor({ state: 'visible', timeout: 15000 });
+      const levelControl = await visibleRangeControl(ctx.page, '#hero-level');
+      const levelMax = await rangeMax(ctx.page, '#hero-level');
+      await setRange(ctx.page, '#hero-level', levelMax);
+      assertEqual(await rangeChipText(ctx.page, '#hero-level'), levelMax, 'Level chip did not update to the selected max');
+      assert(await levelControl.inputValue() === levelMax, 'Level input value did not update');
+
+      const toggle = ctx.page.locator('#panel-progression details summary[aria-label]').first();
+      assert(await toggle.isVisible(), 'Level table toggle is not visible');
+      await toggle.click();
+      await ctx.page.waitForTimeout(200);
+      assertAtLeast(await ctx.page.locator('#panel-progression details table.data-table').count(), 1, 'Level table did not open');
 
       const splashToggle = ctx.page.locator('[data-splash-toggle]').first();
       if (await splashToggle.count()) {
@@ -89,8 +94,8 @@ export const detailTests = [
       }
 
       const text = await ctx.page.locator('#main-content').innerText();
-      assertIncludes(text, 'Lv', 'Character detail does not expose level data');
-      ctx.setActual(`Character ${heading} rendered; level=${levelMax}, resonance=${resonanceMax}, level table opens.`);
+      assert(/level|lv|cấp/i.test(text), 'Character detail does not expose level data');
+      ctx.setActual(`Character ${heading} rendered; level=${levelMax}, resonance=${resonanceMax}, progression table opens.`);
     }
   },
   {
@@ -328,6 +333,76 @@ export const detailTests = [
       }
       assertAtLeast(checked.length, 6, `Expected at least 6 detail fixtures, checked ${checked.length}`);
       ctx.setActual(`Checked ${checked.join(', ')} for raw JSON and technical metadata exposure.`);
+    }
+  },
+  {
+    id: 'DET-011',
+    name: 'Character detail tabs use ARIA tab semantics and keyboard navigation',
+    suite: 'details',
+    tags: ['regression', 'accessibility'],
+    severity: 'P1',
+    preconditions: 'A character detail fixture exists.',
+    steps: [
+      'Open the character detail page and locate the section tablist.',
+      'Assert exactly one selected tab and matching tabpanel.',
+      'Focus the selected tab, press ArrowRight, and assert selection and panel visibility move.'
+    ],
+    expected: 'The section bar behaves as an accessible horizontal tablist with roving selection.',
+    async run(ctx) {
+      const character = ctx.fixtures.character;
+      assert(character, 'No character fixture available');
+      await ctx.goto(character.path);
+      const tablist = ctx.page.locator('[data-section-tabs]');
+      await tablist.waitFor({ state: 'visible', timeout: 15000 });
+      assertEqual(await tablist.locator('[role="tab"]').count(), 5, 'Expected five character detail tabs');
+      assertEqual(await tablist.locator('[role="tab"][aria-selected="true"]').count(), 1, 'Expected exactly one selected tab');
+
+      const first = tablist.locator('[role="tab"]').first();
+      await first.focus();
+      await ctx.page.keyboard.press('ArrowRight');
+      await ctx.page.waitForTimeout(150);
+      const selected = tablist.locator('[role="tab"][aria-selected="true"]');
+      assertEqual(await selected.count(), 1, 'Keyboard navigation left zero or multiple selected tabs');
+      assert((await selected.getAttribute('id')) !== 'tab-overview', 'ArrowRight did not move tab selection');
+      const panelId = await selected.getAttribute('aria-controls');
+      assert(panelId, 'Selected tab has no aria-controls target');
+      assert(await ctx.page.locator(`#${panelId}`).isVisible(), 'Selected tab panel is not visible');
+      assert(!(await ctx.page.locator('#panel-overview').isVisible()), 'Inactive overview panel remains visible');
+      ctx.setActual(`Tablist moved to ${await selected.getAttribute('id')} with ${panelId} visible.`);
+    }
+  },
+  {
+    id: 'DET-012',
+    name: 'Entity detail breadcrumbs share one landmark and current-page semantics',
+    suite: 'details',
+    tags: ['regression', 'accessibility'],
+    severity: 'P2',
+    preconditions: 'Equipment and skill detail fixtures exist.',
+    steps: [
+      'Open each representative entity detail page.',
+      'Assert one breadcrumb landmark.',
+      'Assert exactly one aria-current page item and at least one back link.'
+    ],
+    expected: 'Detail pages use the shared breadcrumb primitive with consistent landmark and current-page semantics.',
+    async run(ctx) {
+      const entities = [
+        ['equipment', ctx.fixtures.equipment],
+        ['skill', ctx.fixtures.skill]
+      ];
+      for (const [label, entity] of entities) {
+        assert(entity, `No ${label} fixture available`);
+        await ctx.goto(entity.path);
+        const breadcrumb = ctx.page.locator('nav[aria-label="Breadcrumb"]');
+        assertEqual(await breadcrumb.count(), 1, `${label} detail has no single breadcrumb landmark`);
+        assert(await breadcrumb.first().isVisible(), `${label} breadcrumb is not visible`);
+        assertEqual(
+          await breadcrumb.locator('[aria-current="page"]').count(),
+          1,
+          `${label} breadcrumb does not expose exactly one current page`
+        );
+        assertAtLeast(await breadcrumb.locator('a[href]').count(), 1, `${label} breadcrumb has no back link`);
+      }
+      ctx.setActual('Equipment and skill detail breadcrumbs expose one landmark, one current page and a back link.');
     }
   },
   {

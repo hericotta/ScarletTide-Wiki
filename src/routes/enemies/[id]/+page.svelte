@@ -2,7 +2,7 @@
   import { t, type Locale } from '#lib/i18n';
   import { display, displayName, formatNumber } from '#lib/format';
   import EmptyState from '#lib/components/EmptyState.svelte';
-  import Icon from '#lib/components/Icon.svelte';
+  import DetailBreadcrumb from '#lib/components/DetailBreadcrumb.svelte';
   import RangeControl from '#lib/components/RangeControl.svelte';
   import StatChips from '#lib/components/StatChips.svelte';
 
@@ -19,11 +19,7 @@
 
 <svelte:head><title>{name.text ?? `Monster #${enemy.id}`} · {t(locale, 'enemies.title')}</title></svelte:head>
 
-<nav class="mb-3 flex items-center gap-1.5 text-[11px] text-ink-500">
-  <a href="/enemies" class="hover:text-ink-200">{t(locale, 'enemies.title')}</a>
-  <Icon name="chevron-right" size={11} />
-  <span class="text-ink-300">{name.text ?? t(locale, 'enemies.title')}</span>
-</nav>
+<DetailBreadcrumb items={[{ label: t(locale, 'enemies.title'), href: '/enemies' }, { label: name.text ?? t(locale, 'enemies.title') }]} />
 
 <div class="grid gap-4 lg:grid-cols-[minmax(0,1fr)_300px]">
   <section class="panel p-5">

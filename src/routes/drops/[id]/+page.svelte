@@ -3,6 +3,7 @@
   import { display, formatNumber } from '#lib/format';
   import CandidateLinks from '#lib/components/CandidateLinks.svelte';
   import EmptyState from '#lib/components/EmptyState.svelte';
+  import DetailBreadcrumb from '#lib/components/DetailBreadcrumb.svelte';
   import Icon from '#lib/components/Icon.svelte';
 
   let { data }: { data: any } = $props();
@@ -12,11 +13,7 @@
 
 <svelte:head><title>{drop.comment ?? t(locale, 'drops.title')} · {t(locale, 'drops.title')}</title></svelte:head>
 
-<nav class="mb-3 flex items-center gap-1.5 text-[11px] text-ink-500">
-  <a href="/drops" class="hover:text-ink-200">{t(locale, 'drops.title')}</a>
-  <Icon name="chevron-right" size={11} />
-  <span class="text-ink-300">{drop.comment ?? t(locale, 'drops.title')}</span>
-</nav>
+<DetailBreadcrumb items={[{ label: t(locale, 'drops.title'), href: '/drops' }, { label: drop.comment ?? t(locale, 'drops.title') }]} />
 
 <div class="space-y-4">
   <section class="space-y-4">
