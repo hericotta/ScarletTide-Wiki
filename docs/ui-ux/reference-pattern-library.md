@@ -28,6 +28,8 @@ A living catalogue. Each entry records the reference, the exact context, what wa
 4. Use HoYolab only when it is actually inspectable; it is currently BLOCKED.
 5. ZeroERA Official wins every brand conflict.
 
+| P-016 | ZeroERA app audit | Entity detail headers | Eight detail routes each hand-built the same H1 + fallback chip + metadata chip block with different wrappers | Typography and hierarchy drift between modules | Shared markup removes drift; over-generalising descriptions or page-specific media would hurt | `DetailHeader` with title, fallback, kicker, typed chips and optional description; applied to buffs, drops, enemies, equipment, recipes, skills, stages, story and items | Consistent detail hierarchy at every breakpoint | IMPLEMENTED | `DetailHeader.svelte`, `DET-013` |
+
 ## Maintenance
 
 Add one row per useful pattern. Never mark `IMPLEMENTED` without a file or QA test that proves it. If a pattern is rejected, keep the row and record why.
