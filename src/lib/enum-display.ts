@@ -63,6 +63,41 @@ export function itemTypeLabel(locale: Locale, type: string | null | undefined): 
   return key ? t(locale, key) : t(locale, 'itemType.unknown');
 }
 
+/**
+ * Presentation resolver for search-index subtitles (e.g.
+ * "SkillTypeAttack · Rydon_Attack_1"). Known enum-token segments are
+ * localized; all other segments pass through unchanged. Index/API data is
+ * never modified — this runs only where subtitles are displayed.
+ */
+export function localizeSearchSubtitle(locale: Locale, subtitle: string | null | undefined): string {
+  if (!subtitle) return '';
+  return subtitle
+    .split(' · ')
+    .map((segment) => {
+      if (SKILL_TYPES[segment]) return skillTypeLabel(locale, segment);
+      if (ITEM_TYPES[segment]) return itemTypeLabel(locale, segment);
+      return segment;
+    })
+    .join(' · ');
+}
+
+/**
+ * Replace known enum tokens anywhere in displayed prose (search excerpts
+ * embed the raw subtitle at the start of the index text). Unknown tokens
+ * pass through untouched; index/API data is never modified.
+ */
+export function localizeEnumTokens(locale: Locale, text: string | null | undefined): string {
+  if (!text) return '';
+  let result = text;
+  for (const token of Object.keys(SKILL_TYPES)) {
+    result = result.split(token).join(skillTypeLabel(locale, token));
+  }
+  for (const token of Object.keys(ITEM_TYPES)) {
+    result = result.split(token).join(itemTypeLabel(locale, token));
+  }
+  return result;
+}
+
 /** Element ids (1–5) have no verified id→name mapping in the repo yet. */
 export function enemyElementLabel(locale: Locale, _id: number | string | null | undefined): string {
   void _id;

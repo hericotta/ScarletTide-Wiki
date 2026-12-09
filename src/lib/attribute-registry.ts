@@ -19,14 +19,20 @@ import { formatTypedValue, type ValueUnit } from './format';
  */
 export type AttributeUnit = Extract<ValueUnit, 'flat' | 'permille'>;
 
+export type AttributeCategory = 'core' | 'rate';
+
 export type AttributeDef = {
   /** i18n key for the localized attribute name. */
   key: TranslationKey;
   unit: AttributeUnit;
+  /** Presentation grouping only (flat stats vs permille rates); not a game-data claim. */
+  category: AttributeCategory;
+  /** True only when a repo source (TextMap/AttrPower/BattlePoint) verifies this mapping. */
+  verified: true;
 };
 
-const flat = (key: TranslationKey): AttributeDef => ({ key, unit: 'flat' });
-const permille = (key: TranslationKey): AttributeDef => ({ key, unit: 'permille' });
+const flat = (key: TranslationKey): AttributeDef => ({ key, unit: 'flat', category: 'core', verified: true });
+const permille = (key: TranslationKey): AttributeDef => ({ key, unit: 'permille', category: 'rate', verified: true });
 
 /** By battle-table field name (character/tidemark levels, enemy growth). */
 export const ATTRIBUTE_FIELDS: Record<string, AttributeDef> = {
