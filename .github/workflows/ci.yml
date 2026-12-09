@@ -51,6 +51,7 @@ jobs:
             tests/admin-auth.test.mjs \
             tests/asset-pipeline.test.mjs \
             tests/crowdin-translations.test.mjs \
+            tests/crowdin-prune.test.mjs \
             tests/crowdin-validation.test.mjs \
             tests/entity-display.test.mjs \
             tests/hashes.test.mjs \

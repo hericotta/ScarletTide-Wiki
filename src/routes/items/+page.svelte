@@ -1,6 +1,7 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
   import { displayName } from '#lib/format';
+  import { itemTypeLabel } from '#lib/enum-display';
   import PageHeader from '#lib/components/PageHeader.svelte';
   import Pagination from '#lib/components/Pagination.svelte';
   import EmptyState from '#lib/components/EmptyState.svelte';
@@ -50,7 +51,7 @@
       <select class="select" name="type">
         <option value="">{t(locale, 'common.all')}</option>
         {#each data.facets.types as type}
-          <option value={type} selected={type === data.filters.type}>{type}</option>
+          <option value={type} selected={type === data.filters.type}>{itemTypeLabel(locale, type)}</option>
         {/each}
       </select>
     </label>
@@ -74,7 +75,7 @@
         <EntityCard
           href={item.path}
           title={item.name}
-          subtitle={item.itemType ?? t(locale, 'items.tab.source')}
+          subtitle={itemTypeLabel(locale, item.itemType ? String(item.itemType) : null)}
           category="item"
           compact
         />
@@ -83,7 +84,7 @@
         <EntityCard
           href={item.path}
           title={name.text ?? t(locale, 'items.title')}
-          subtitle={item.type ?? t(locale, 'items.title')}
+          subtitle={itemTypeLabel(locale, item.type)}
           category="item"
           compact
         />

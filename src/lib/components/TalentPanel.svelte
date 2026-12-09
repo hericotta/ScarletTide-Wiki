@@ -1,6 +1,6 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
-  import { display, formatNumber } from '#lib/format';
+  import { display, formatPermilleAsPercent } from '#lib/format';
   import RangeControl from './RangeControl.svelte';
   import StatChips from './StatChips.svelte';
 
@@ -37,7 +37,8 @@
     <div class="mt-2">
       <p class="mb-1 text-[9px] uppercase tracking-wider text-ink-500">{t(locale, 'characters.talentAttrs')}</p>
       <StatChips
-        value={talent.AttrList.reduce((acc: Record<string, unknown>, attr: any) => ({ ...acc, [`Attr ${attr.Type}`]: attr.Val }), {})}
+        value={talent.AttrList.reduce((acc: Record<string, unknown>, attr: any) => ({ ...acc, [`attrType:${attr.Type}`]: attr.Val }), {})}
+        {locale}
         columns={3}
       />
     </div>
@@ -51,15 +52,13 @@
           <div>
             <p class="text-[9px] uppercase tracking-wide text-ink-500">{t(locale, 'characters.mainRate')}</p>
             <p class="font-mono text-[12px] text-ink-200">
-              {selected?.skillRateMil === null || selected?.skillRateMil === undefined ? '—' : `${(selected.skillRateMil / 10).toFixed(1)}%`}
-              <span class="text-[9px] text-ink-600">({formatNumber(selected?.skillRateMil)}‰)</span>
+              {formatPermilleAsPercent(selected?.skillRateMil, locale)}
             </p>
           </div>
           <div>
             <p class="text-[9px] uppercase tracking-wide text-ink-500">{t(locale, 'characters.secondaryRate')}</p>
             <p class="font-mono text-[12px] text-ink-200">
-              {selected?.skillRate2Mil === null || selected?.skillRate2Mil === undefined ? '—' : `${(selected.skillRate2Mil / 10).toFixed(1)}%`}
-              <span class="text-[9px] text-ink-600">({formatNumber(selected?.skillRate2Mil)}‰)</span>
+              {formatPermilleAsPercent(selected?.skillRate2Mil, locale)}
             </p>
           </div>
         </div>

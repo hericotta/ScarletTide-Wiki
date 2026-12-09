@@ -2,7 +2,9 @@ name: Crowdin localization sync
 
 on:
   schedule:
-    - cron: '*/30 * * * *'
+    # Intentionally off the :00/:30 boundaries: GitHub's scheduler is least
+    # reliable at the top of the hour/half hour. This still runs every 30 min.
+    - cron: '7,37 * * * *'
   workflow_dispatch:
     inputs:
       mode:
@@ -21,6 +23,7 @@ on:
       - 'tests/crowdin-validation.test.mjs'
       - 'tests/language-registry.test.mjs'
       - 'tests/crowdin-translations.test.mjs'
+      - 'tests/crowdin-prune.test.mjs'
       - 'src/lib/languages.ts'
       - 'src/lib/components/LanguageSelector.svelte'
       - 'crowdin.yml'
@@ -39,8 +42,7 @@ jobs:
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    environment:
-      name: crowdin-sync
+
     concurrency:
       group: crowdin-sync
       cancel-in-progress: false
@@ -54,6 +56,7 @@ jobs:
           MODE: ${{ inputs.mode || 'sync' }}
           SYNC_ENABLED: ${{ vars.CROWDIN_SYNC_ENABLED }}
         run: |
+          echo "::notice::Crowdin sync trigger event: ${CROWDIN_TRIGGER_EVENT}"
           if [ "$MODE" = "sync" ] && [ "$SYNC_ENABLED" != "true" ]; then
             echo "enabled=false" >> "$GITHUB_OUTPUT"
             echo "::notice::Real Crowdin sync is disabled. Set repository variable CROWDIN_SYNC_ENABLED=true after reviewing a dry-run."
@@ -134,6 +137,10 @@ jobs:
           CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
         run: node scripts/crowdin/sync-languages.mjs --write --keep-on-failure
 
+      - name: Prune untranslated Crowdin exports
+        if: steps.gate.outputs.enabled == 'true' && steps.gate.outputs.mode == 'sync'
+        run: node scripts/crowdin/prune-untranslated.mjs
+
       - name: Detect translation and language changes
         id: changes
         if: steps.gate.outputs.enabled == 'true' && steps.gate.outputs.mode == 'sync'
@@ -152,7 +159,7 @@ jobs:
 
       - name: Run Crowdin and language registry tests
         if: steps.changes.outputs.changed == 'true' || steps.changes.outputs.existing == 'true'
-        run: node --test tests/crowdin-validation.test.mjs tests/language-registry.test.mjs tests/crowdin-translations.test.mjs
+        run: node --test tests/crowdin-validation.test.mjs tests/language-registry.test.mjs tests/crowdin-translations.test.mjs tests/crowdin-prune.test.mjs
 
       - name: Write sync status
         if: steps.changes.outputs.changed == 'true'
@@ -245,4 +252,4 @@ jobs:
         run: node scripts/crowdin/validate-translations.mjs
 
       - name: Run Crowdin and language registry tests
-        run: node --test tests/crowdin-validation.test.mjs tests/language-registry.test.mjs tests/crowdin-translations.test.mjs
+        run: node --test tests/crowdin-validation.test.mjs tests/language-registry.test.mjs tests/crowdin-translations.test.mjs tests/crowdin-prune.test.mjs

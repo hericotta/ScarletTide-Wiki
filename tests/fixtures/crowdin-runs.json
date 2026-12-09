@@ -1,0 +1,22 @@
+{
+  "runs": [
+    {
+      "databaseId": 48274500784,
+      "event": "workflow_dispatch",
+      "status": "completed",
+      "conclusion": "success",
+      "createdAt": "2026-12-09T09:48:09Z",
+      "updatedAt": "2026-12-09T09:48:53Z",
+      "headSha": "71a2224"
+    },
+    {
+      "databaseId": 48228898706,
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "createdAt": "2026-12-09T04:29:47Z",
+      "updatedAt": "2026-12-09T04:30:12Z",
+      "headSha": "437a185"
+    }
+  ]
+}

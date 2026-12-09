@@ -1,28 +1,46 @@
 {
-  "lastSyncAt": "2026-12-09T05:20:53.148Z",
-  "sourceCommit": "53134ecf5b47b5de83feab46b4824e2bb08b8b01",
-  "workflowRun": "https://github.com/hericotta/Sisyphus-Deck/actions/runs/48235244493",
+  "lastSyncAt": "2026-12-09T14:34:07.128Z",
+  "sourceCommit": "d51422cccc03f353ed94f7d44de4639847a55e86",
+  "workflowRun": "https://github.com/hericotta/Sisyphus-Deck/actions/runs/48325308997",
   "projectSlug": "sca-tid-zeroera",
   "projectId": 950551,
   "sourceLanguage": "zh-CN",
   "targetLanguages": [
+    "de",
     "en",
+    "fr",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "pt-PT",
+    "ru",
+    "th",
     "vi"
   ],
   "websiteLocales": [
+    "de",
     "en",
+    "fr",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "pt-PT",
+    "ru",
+    "th",
     "vi"
   ],
   "counts": {
-    "configuredTargetLanguages": 2,
+    "configuredTargetLanguages": 11,
     "translationReadyLanguages": 2,
     "selectableTargetLanguages": 2,
     "websiteLocales": 3
   },
   "registry": {
-    "generatedAt": "2026-12-09T05:20:51.492Z",
+    "generatedAt": "2026-12-09T14:34:04.975Z",
     "source": "crowdin-api",
-    "apiVerifiedAt": "2026-12-09T05:20:51.492Z"
+    "apiVerifiedAt": "2026-12-09T14:34:04.975Z"
   },
   "validation": "passed"
 }

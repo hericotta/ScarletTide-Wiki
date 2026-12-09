@@ -1,6 +1,7 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
   import { display, displayName } from '#lib/format';
+  import { skillTypeLabel } from '#lib/enum-display';
   import EmptyState from '#lib/components/EmptyState.svelte';
   import DetailBreadcrumb from '#lib/components/DetailBreadcrumb.svelte';
   import DetailHeader from '#lib/components/DetailHeader.svelte';
@@ -22,8 +23,8 @@
       title={name.text ?? t(locale, 'skills.title')}
       fallback={name.fallback}
       chips={[
-        ...(skill.isUltimate ? [{ label: 'ultimate', tone: 'ember' as const }] : []),
-        { label: skill.type ?? '—' },
+        ...(skill.isUltimate ? [{ label: t(locale, 'skills.ultimate'), tone: 'ember' as const }] : []),
+        { label: skillTypeLabel(locale, skill.type) },
         { label: `CD ${skill.cd ?? '—'}` }
       ]}
     />

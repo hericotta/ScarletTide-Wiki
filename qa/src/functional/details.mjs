@@ -119,7 +119,7 @@ export const detailTests = [
       assert(heading.length > 0, 'Equipment detail H1 is empty');
       const text = await assertNoTechnicalExposure(ctx.page, 'Equipment detail');
       assertIncludes(text, 'Position', 'Equipment detail is missing position metadata');
-      assertIncludes(text, 'Max Lv', 'Equipment detail is missing max level metadata');
+      assertIncludes(text, 'Max level', 'Equipment detail is missing max level metadata');
       const breadcrumb = ctx.page.locator('main nav a[href="/equipment"]').first();
       assert(await breadcrumb.isVisible(), 'Equipment breadcrumb is missing');
       ctx.setActual(`Equipment ${heading} rendered with game metadata and breadcrumb; no raw JSON/provenance exposed.`);
@@ -257,7 +257,7 @@ export const detailTests = [
       const heading = await mainHeading(ctx.page);
       assert(heading.length > 0, 'Stage detail H1 is empty');
       const text = await assertNoTechnicalExposure(ctx.page, 'Stage detail');
-      assert(/playerexp/i.test(text), 'Stage detail is missing the PlayerEXP stat');
+      assert(/player exp/i.test(text), 'Stage detail is missing the Player EXP stat');
       assert(!/\bPrefab\b/i.test(text), 'Stage detail exposes prefab metadata');
       const relationLinks =
         (await ctx.page.locator('main a[href^="/enemies/"], main a[href^="/drops/"]').count()) +

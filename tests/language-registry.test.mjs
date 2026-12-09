@@ -56,6 +56,29 @@ test('normalizes locale spelling without merging distinct scripts', () => {
   assert.equal(websiteLocaleFor('zh-Hans', 'zh-CN'), 'zh');
   assert.equal(websiteLocaleFor('zh-TW', 'zh-CN'), 'zh-TW');
   assert.equal(websiteLocaleFor('pt-BR', 'zh-CN'), 'pt-BR');
+  // Same Crowdin lang id, different locale spelling: stays one canonical entry.
+  assert.equal(languageFamilyKey('pt-PT'), languageFamilyKey('pt-pt'));
+  assert.equal(canonicalizeLocale('pt-pt'), 'pt-PT');
+  assert.equal(websiteLocaleFor('pt-PT', 'zh-CN'), 'pt-PT');
+  // en-GB and en-US share the en base, so both map to the same website locale.
+  assert.equal(languageFamilyKey('en-GB'), languageFamilyKey('en-US'));
+  assert.equal(websiteLocaleFor('en-GB', 'zh-CN'), 'en');
+});
+
+test('keeps Crowdin language ids while collapsing duplicate locales', () => {
+  const deduped = dedupeLanguageEntries([
+    { crowdinId: 'pt-PT', websiteLocale: 'pt-PT', translationReady: false, enabled: true },
+    { crowdinId: 'pt-pt', websiteLocale: 'pt-PT', translationReady: true, enabled: true },
+    { crowdinId: 'en', websiteLocale: 'en', translationReady: true, enabled: true },
+    { crowdinId: 'en-GB', websiteLocale: 'en', translationReady: false, enabled: true }
+  ]);
+  const byCrowdin = new Map(deduped.map((entry) => [entry.crowdinId, entry]));
+  assert.equal(deduped.length, 2);
+  assert.deepEqual(byCrowdin.get('pt-pt')?.mergedFrom, ['pt-PT']);
+  assert.deepEqual(byCrowdin.get('en')?.mergedFrom, ['en-GB']);
+  // No id is invented or dropped silently: winners keep mergedFrom.
+  const allIds = deduped.flatMap((entry) => [entry.crowdinId, ...(entry.mergedFrom ?? [])]).sort();
+  assert.deepEqual(allIds, ['en', 'en-GB', 'pt-PT', 'pt-pt']);
 });
 
 test('native language names come from Intl, not a hardcoded list', () => {
@@ -91,6 +114,11 @@ test('counts configured languages from the fixture and only marks downloaded one
     progress: []
   };
   const root = makeWorkspace(fixture);
+  fs.mkdirSync(path.join(root, 'data/crowdin/ja/data/source'), { recursive: true });
+  fs.writeFileSync(
+    path.join(root, 'data/crowdin/ja/data/source/source.json'),
+    JSON.stringify({ hello: 'Hello' })
+  );
   const result = runSync(root, ['--fixture', 'fixture.json', '--write', '--now', '2026-12-09T00:00:00.000Z']);
   assert.equal(result.status, 0, result.stderr);
   const registry = JSON.parse(fs.readFileSync(path.join(root, 'data/localization/languages.json'), 'utf8'));
@@ -99,6 +127,8 @@ test('counts configured languages from the fixture and only marks downloaded one
   assert.equal(registry.project.counts.selectableTargetLanguages, 2);
   assert.equal(registry.project.sourceLanguageExcludedFromTargets, 1);
   const japanese = registry.project.targetLanguages.find((entry) => entry.crowdinId === 'ja');
+  assert.equal(japanese.filesPresent, 1);
+  assert.equal(japanese.usableStrings, 0);
   assert.equal(japanese.translationReady, false);
   assert.equal(japanese.selectable, false);
   assert.ok(!registry.project.targetLanguages.some((entry) => entry.crowdinId === 'zh-CN'));

@@ -69,11 +69,75 @@ export function sourceLabel(entity: { provenance?: { sourceTable?: string; origi
   return `${table ?? 'source'} #${id ?? '—'}`;
 }
 
-export function formatNumber(value: number | string | null | undefined): string {
+export function localeTag(locale: Locale): string {
+  return locale === 'vi' ? 'vi-VN' : locale === 'zh' ? 'zh-CN' : 'en-US';
+}
+
+export function formatNumber(
+  value: number | string | null | undefined,
+  locale: Locale = 'en'
+): string {
   if (value === null || value === undefined || value === '') return '—';
   const numeric = typeof value === 'number' ? value : Number(value);
   if (!Number.isFinite(numeric)) return String(value);
-  return new Intl.NumberFormat('en-US').format(numeric);
+  return new Intl.NumberFormat(localeTag(locale)).format(numeric);
+}
+
+export type ValueUnit = 'flat' | 'percent' | 'permille' | 'ratio';
+
+/** Trim trailing zeros while keeping exact permille/ratio results (25‰ → 2.5, 100‰ → 10). */
+export function trimDecimal(value: number): string {
+  const rounded = Math.round(value * 100) / 100;
+  return Number.isInteger(rounded) ? String(rounded) : String(rounded).replace(/0+$/, '').replace(/\.$/, '');
+}
+
+/**
+ * Format a value whose unit semantics are known. Conversion happens exactly
+ * once here: permille (‰) divides by 10 to become percent, ratio multiplies
+ * by 100. Flat/count values are never converted.
+ */
+export function formatTypedValue(
+  value: number | string | null | undefined,
+  unit: ValueUnit,
+  locale: Locale = 'en'
+): string {
+  if (value === null || value === undefined || value === '') return '—';
+  const numeric = typeof value === 'number' ? value : Number(value);
+  if (!Number.isFinite(numeric)) return String(value);
+  if (unit === 'permille') return `${trimDecimal(numeric / 10)}%`;
+  if (unit === 'ratio') return `${trimDecimal(numeric * 100)}%`;
+  if (unit === 'percent') return `${trimDecimal(numeric)}%`;
+  return formatNumber(numeric, locale);
+}
+
+export function formatPermilleAsPercent(
+  value: number | string | null | undefined,
+  locale: Locale = 'en'
+): string {
+  return formatTypedValue(value, 'permille', locale);
+}
+
+/**
+ * Format a month/day birthday (raw "M.D" string preferred; numeric input is
+ * split on '.' and is ambiguous for values like 2.10, so callers should pass
+ * the raw string when available). No year is invented and no timezone shift
+ * can move the day.
+ */
+export function formatBirthday(raw: string | number | null | undefined, locale: Locale): string {
+  if (raw === null || raw === undefined || raw === '') return '—';
+  const parts = String(raw).split('.');
+  if (parts.length !== 2) return '—';
+  const month = Number(parts[0]);
+  const day = Number(parts[1]);
+  if (!Number.isInteger(month) || !Number.isInteger(day) || month < 1 || month > 12 || day < 1 || day > 31) {
+    return '—';
+  }
+  const date = new Date(Date.UTC(2000, month - 1, day));
+  return new Intl.DateTimeFormat(localeTag(locale), {
+    month: 'numeric',
+    day: 'numeric',
+    timeZone: 'UTC'
+  }).format(date);
 }
 
 export function formatBytes(bytes: number): string {

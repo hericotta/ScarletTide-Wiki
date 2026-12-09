@@ -155,6 +155,41 @@ export const apiTests = [
       assertAtLeast(response.bytes, 1000, `Splash asset body is only ${response.bytes} bytes`);
       ctx.setActual(`Splash asset served ${response.bytes} bytes as ${response.headers['content-type']}.`);
     }
+  },
+  {
+    id: 'API-007',
+    name: 'Global-search JSON API reuses the index, groups real types and rejects non-public paths',
+    suite: 'api',
+    tags: ['regression', 'api', 'shell'],
+    severity: 'P1',
+    preconditions: 'The search index is built and the app is reachable over HTTP.',
+    steps: [
+      'Request /api/search?q=Rydon.',
+      'Assert JSON groups contain the character result /characters/3001.',
+      'Assert every returned path is public (never /admin).',
+      'Request a whitespace-only query and assert an empty result set.'
+    ],
+    expected: 'The shell search endpoint wraps the existing index without exposing private routes or changing search semantics.',
+    async run(ctx) {
+      const response = await probe(`${ctx.baseUrl}/api/search?q=${encodeURIComponent('Rydon')}`);
+      assertEqual(response.status, 200, `Global search API returned ${response.status}`);
+      assertIncludes(response.headers['content-type'] ?? '', 'application/json', 'Global search API is not JSON');
+      assert(Array.isArray(response.json.groups), 'Global search API has no groups array');
+      const items = response.json.groups.flatMap((group) => group.items);
+      assertAtLeast(items.length, 1, 'Global search API returned no items for Rydon');
+      assert(
+        items.some((item) => item.path === '/characters/3001'),
+        'Global search API did not return /characters/3001 for Rydon'
+      );
+      const nonPublic = items.filter((item) => !String(item.path).startsWith('/') || String(item.path).startsWith('/admin'));
+      assertEqual(nonPublic.length, 0, `Global search API exposed non-public paths: ${nonPublic.map((item) => item.path).join(', ')}`);
+
+      const empty = await probe(`${ctx.baseUrl}/api/search?q=${encodeURIComponent('   ')}`);
+      assertEqual(empty.status, 200, 'Whitespace query did not return 200');
+      assertEqual(empty.json.groups.length, 0, 'Whitespace query returned groups');
+      assertEqual(empty.json.total, 0, 'Whitespace query returned a non-zero total');
+      ctx.setActual(`Rydon returned ${items.length} grouped items including /characters/3001; whitespace query returned an empty payload.`);
+    }
   }
 ];
 
@@ -248,6 +283,7 @@ export const adminTests = [
         redirect: 'manual',
         headers: {
           'content-type': 'application/x-www-form-urlencoded',
+          origin: ctx.baseUrl,
           accept: 'text/html,application/json;q=0.9,*/*;q=0.8'
         },
         body

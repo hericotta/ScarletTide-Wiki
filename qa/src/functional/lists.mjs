@@ -210,21 +210,29 @@ export const listTests = [
     steps: [
       'Open /items.',
       'Select the first non-empty item type and submit.',
-      'Assert matching card subtitles and open the first item detail page.'
+      'Assert matching card subtitles show the localized type label (never the raw token) and open the first item detail page.'
     ],
-    expected: 'The type filter returns only items of that type and the item detail route loads.',
+    expected: 'The type filter returns only items of that type, cards display the localized type label, and the item detail route loads.',
     async run(ctx) {
       await ctx.goto('/items');
       const form = ctx.page.locator('main form[method="GET"]').first();
       const type = await selectFirstNonEmpty(ctx.page, 'main select[name="type"]');
+      const typeLabel = (
+        await ctx.page.locator(`main select[name="type"] option[value="${type}"]`).textContent()
+      )?.trim();
+      assert(typeLabel && typeLabel.length > 0, 'Selected item type option has no visible label');
       await submitForm(ctx.page, form);
       assertEqual(new URL(ctx.page.url()).searchParams.get('type'), type, 'Item type missing from URL');
       const filtered = cards(ctx.page, '/items/');
       const count = await filtered.count();
       assertAtLeast(count, 1, `Item type ${type} returned no cards`);
       const texts = await filtered.evaluateAll((items) => items.map((item) => item.innerText));
-      const invalid = texts.filter((text) => !text.includes(type));
-      assertEqual(invalid.length, 0, `${invalid.length} item card(s) did not display type ${type}`);
+      const invalid = texts.filter((text) => !text.includes(typeLabel));
+      assertEqual(invalid.length, 0, `${invalid.length} item card(s) did not display localized type "${typeLabel}"`);
+      if (typeLabel !== type) {
+        const rawLeaks = texts.filter((text) => text.includes(type));
+        assertEqual(rawLeaks.length, 0, `${rawLeaks.length} item card(s) still display raw type token ${type}`);
+      }
       const href = await filtered.first().getAttribute('href');
       await filtered.first().click();
       await ctx.page.waitForURL(`**${href}`, { timeout: 15000 });

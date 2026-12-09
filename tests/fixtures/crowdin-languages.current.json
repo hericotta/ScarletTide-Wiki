@@ -1,0 +1,27 @@
+{
+  "project": {
+    "id": 950551,
+    "identifier": "sca-tid-zeroera",
+    "name": "Thủy Triều Đỏ: ZeroERA",
+    "sourceLanguageId": "zh-CN",
+    "targetLanguageIds": ["fr", "de", "it", "ja", "ko", "pt-PT", "ru", "en", "vi", "id", "th"]
+  },
+  "languages": [
+    { "id": "zh-CN", "twoLettersCode": "zh", "threeLettersCode": "zho", "locale": "zh-CN" },
+    { "id": "fr", "twoLettersCode": "fr", "threeLettersCode": "fra", "locale": "fr-FR" },
+    { "id": "de", "twoLettersCode": "de", "threeLettersCode": "deu", "locale": "de-DE" },
+    { "id": "it", "twoLettersCode": "it", "threeLettersCode": "ita", "locale": "it-IT" },
+    { "id": "ja", "twoLettersCode": "ja", "threeLettersCode": "jpn", "locale": "ja-JP" },
+    { "id": "ko", "twoLettersCode": "ko", "threeLettersCode": "kor", "locale": "ko-KR" },
+    { "id": "pt-PT", "twoLettersCode": "pt", "threeLettersCode": "por", "locale": "pt-PT" },
+    { "id": "ru", "twoLettersCode": "ru", "threeLettersCode": "rus", "locale": "ru-RU" },
+    { "id": "en", "twoLettersCode": "en", "threeLettersCode": "eng", "locale": "en-US" },
+    { "id": "vi", "twoLettersCode": "vi", "threeLettersCode": "vie", "locale": "vi-VN" },
+    { "id": "id", "twoLettersCode": "id", "threeLettersCode": "ind", "locale": "id-ID" },
+    { "id": "th", "twoLettersCode": "th", "threeLettersCode": "tha", "locale": "th-TH" }
+  ],
+  "progress": [
+    { "languageId": "en", "translationProgress": 59, "approvalProgress": 59 },
+    { "languageId": "vi", "translationProgress": 14, "approvalProgress": 14 }
+  ]
+}
