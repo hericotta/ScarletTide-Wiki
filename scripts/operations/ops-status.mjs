@@ -63,8 +63,10 @@ const services = {
   zrokShare: pidAlive(path.join(STATE_DIR, 'zrok-share.pid'), 'zrok share reserved')
 };
 
+const PUBLIC_URL = (process.env.PUBLIC_BASE_URL || 'https://sisyphus.share.zrok.io').replace(/\/+$/, '');
+
 const local = httpProbe('http://127.0.0.1:3001/');
-const publicProbe = httpProbe('https://sisyphus.share.zrok.io/', 20000);
+const publicProbe = httpProbe(`${PUBLIC_URL}/`, 20000);
 
 const watchdogRun = run(process.execPath, [
   path.join(ROOT, 'scripts/operations/crowdin-schedule-watchdog.mjs'),
@@ -98,7 +100,7 @@ const report = {
   services,
   health: {
     local: { http: local.code, ttfbSeconds: local.ttfbSeconds },
-    public: { http: publicProbe.code, ttfbSeconds: publicProbe.ttfbSeconds, url: 'https://sisyphus.share.zrok.io' }
+    public: { http: publicProbe.code, ttfbSeconds: publicProbe.ttfbSeconds, url: PUBLIC_URL }
   },
   crowdin: {
     registryUpdatedAt: registry.generatedAt ?? null,
