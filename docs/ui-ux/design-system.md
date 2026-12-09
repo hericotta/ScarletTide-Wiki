@@ -155,6 +155,14 @@ Elevation is expressed by border + background + shadow, not by stacking many sha
 - Data comes from `GET /api/search?q=…`, a thin wrapper over the existing server `search()` index (max 5 items per type, 40 items total, non-public paths filtered out). Search semantics, ranking and index are unchanged.
 - At mobile widths the trigger collapses to an icon button; the dialog is capped at `min(92vw, 760px)` and `82dvh` and must never overflow the viewport.
 
+### Semantic presentation
+
+- Internal data is never presentation: raw ids, enum tokens, TextMap keys, field names and internal comments must not reach public UI. Flow is Raw Data → Semantic Mapping → Localization → Formatting → UI.
+- Attribute names/units resolve through `src/lib/attribute-registry.ts` (`attributeForField`/`attributeForType`); coded values through `src/lib/enum-display.ts`. Components must not hand-format ids, permille values or enum tokens.
+- Units convert exactly once in `formatTypedValue`: permille (‰) ÷10 → `%` with trimmed zeros, ratio ×100 → `%`, flat values never convert. The `‰` symbol does not appear in the UI.
+- Numbers use locale-aware grouping (`formatNumber(value, locale)`); birthdays use `formatBirthday(raw, locale)` (month/day only, no invented year, no timezone shift).
+- Unverified mappings (no source-backed id→name binding) render an explicit localized fallback ("Unverified …") — never a guessed name. Registry evidence and blocked sets: `docs/localization/attribute-registry.md`, `docs/localization/enum-mapping-registry.md`.
+
 ### Filters
 
 - Search first, then the most useful facets, then sort.
@@ -259,3 +267,4 @@ Rules:
 | 2026-12-09 | Added 44px skill icon rule | Nanoka/reference consistency |
 | 2026-12-09 | Added responsive QA viewports | Visual QA requirements |
 | 2026-12-09 | Added Global Search shell dialog contract (`Ctrl/Cmd+K`, grouped results, `/api/search`) | UX-012 shell-level command search |
+| 2026-12-09 | Added semantic presentation contract (attribute/enum registries, permille→percent, locale birthdays) | UX-020 global presentation audit |
