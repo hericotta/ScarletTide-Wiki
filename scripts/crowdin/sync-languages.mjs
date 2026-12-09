@@ -61,6 +61,71 @@ function log(message) {
   console.error(`crowdin languages: ${message}`);
 }
 
+function collapse(value) {
+  return String(value ?? '').replace(/\s+/g, ' ').trim();
+}
+
+function commonIdField(rows) {
+  if (!Array.isArray(rows) || rows.length === 0) return null;
+  if (!rows.every((row) => row && typeof row === 'object' && !Array.isArray(row))) return null;
+  for (const candidate of ['ID', 'id', 'Key', 'key']) {
+    if (rows.every((row) => row[candidate] !== undefined && String(row[candidate]).trim() !== '')) {
+      return candidate;
+    }
+  }
+  return null;
+}
+
+/**
+ * Count strings that are actually translated (non-empty and different from the
+ * source). A file exported at 0% is present but must not make a language ready.
+ */
+export function countUsableStrings(source, target) {
+  if (typeof source === 'string') {
+    return typeof target === 'string' && target.trim() !== '' && collapse(target) !== collapse(source) ? 1 : 0;
+  }
+  if (Array.isArray(source) && Array.isArray(target)) {
+    const idField = commonIdField(source);
+    const targetIdsUsable =
+      idField &&
+      target.every((row) => row && row[idField] !== undefined && String(row[idField]).trim() !== '') &&
+      new Set(target.map((row) => String(row[idField]))).size === target.length;
+    const sourceById = targetIdsUsable
+      ? new Map(source.map((row) => [String(row[idField]), row]))
+      : null;
+    let count = 0;
+    const length = Math.min(source.length, target.length);
+    for (let index = 0; index < length; index += 1) {
+      const sourceRow = sourceById ? sourceById.get(String(target[index]?.[idField])) : source[index];
+      const targetRow = target[index];
+      if (!sourceRow || !targetRow || typeof sourceRow !== 'object' || typeof targetRow !== 'object') {
+        continue;
+      }
+      for (const [field, value] of Object.entries(targetRow)) {
+        if (!(field in sourceRow)) continue;
+        count += countUsableStrings(sourceRow[field], value);
+      }
+    }
+    return count;
+  }
+  if (
+    source &&
+    target &&
+    typeof source === 'object' &&
+    typeof target === 'object' &&
+    !Array.isArray(source) &&
+    !Array.isArray(target)
+  ) {
+    let count = 0;
+    for (const [key, value] of Object.entries(target)) {
+      if (!(key in source)) continue;
+      count += countUsableStrings(source[key], value);
+    }
+    return count;
+  }
+  return 0;
+}
+
 function readJson(file) {
   return JSON.parse(fs.readFileSync(file, 'utf8'));
 }
@@ -99,18 +164,30 @@ function inspectTranslationFiles(entry, directories, fileMap) {
   const files = [];
   for (const fileEntry of fileMap.files ?? []) {
     const relative = translationPathFor(fileEntry);
+    let sourceValue = null;
+    try {
+      sourceValue = readJson(path.resolve(ROOT, fileEntry.source));
+    } catch {
+      sourceValue = null;
+    }
     let found = null;
     for (const directory of directories) {
       const candidate = path.join(TRANSLATIONS_ROOT, directory, relative);
       if (!fs.existsSync(candidate)) continue;
       const stat = fs.statSync(candidate);
       if (!stat.isFile() || stat.size === 0) continue;
+      let targetValue;
       try {
-        JSON.parse(fs.readFileSync(candidate, 'utf8'));
+        targetValue = JSON.parse(fs.readFileSync(candidate, 'utf8'));
       } catch {
         continue;
       }
-      found = { directory, file: path.relative(ROOT, candidate), bytes: stat.size };
+      found = {
+        directory,
+        file: path.relative(ROOT, candidate),
+        bytes: stat.size,
+        usableStrings: sourceValue === null ? 0 : countUsableStrings(sourceValue, targetValue)
+      };
       break;
     }
     files.push({
@@ -193,8 +270,12 @@ function buildEntry(language, { sourceLanguage, availableDirectories, fileMap, p
   entry.filesExpected = files.length;
   entry.filesPresent = files.filter((file) => file.status === 'present').length;
   entry.filesMissing = files.filter((file) => file.status === 'missing').map((file) => file.translationPath);
-  entry.translationReady = entry.filesPresent > 0;
-  entry.translationComplete = entry.filesExpected > 0 && entry.filesPresent === entry.filesExpected;
+  entry.usableStrings = files.reduce((sum, file) => sum + (file.usableStrings ?? 0), 0);
+  entry.translationReady = entry.usableStrings > 0;
+  entry.translationComplete =
+    entry.filesExpected > 0 &&
+    entry.filesPresent === entry.filesExpected &&
+    files.every((file) => file.status === 'missing' || (file.usableStrings ?? 0) > 0);
   entry.uiMessages = UI_MESSAGE_LOCALES.includes(localeBase(websiteLocale));
   entry.selectable = entry.enabled && (entry.translationReady || entry.websiteLocale === 'zh');
   entry.translationFiles = files;
@@ -283,6 +364,7 @@ export function registrySignature(registry) {
       nativeName: entry.nativeName,
       enabled: entry.enabled !== false,
       ready: entry.translationReady === true,
+      usableStrings: entry.usableStrings ?? 0,
       filesPresent: entry.filesPresent,
       filesExpected: entry.filesExpected
     })),
@@ -355,7 +437,8 @@ async function main() {
       locale: entry.crowdinLocale,
       websiteLocale: entry.websiteLocale,
       ready: entry.translationReady,
-      files: `${entry.filesPresent}/${entry.filesExpected}`
+      files: `${entry.filesPresent}/${entry.filesExpected}`,
+      usableStrings: entry.usableStrings
     }))
   };
   console.log(JSON.stringify(summary, null, 2));
