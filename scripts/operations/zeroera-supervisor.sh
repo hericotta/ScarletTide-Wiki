@@ -171,7 +171,10 @@ write_state() {
     '{
       schemaVersion: 1,
       generatedAt: $generatedAt,
-      overall: $overall,
+      overall: (if $overall == "FAILED" or $overall == "RECOVERING" then $overall
+        elif $localHttp != "200" then "FAILED"
+        elif $appSupervisor and $appChild and $watcher and $zrokSupervisor and $zrokShare and $publicHttp == "200" then "HEALTHY"
+        else "DEGRADED" end),
       git: { deployedSha: (if $deployedSha == "" then null else $deployedSha end),
              originMainSha: (if $originMainSha == "" then null else $originMainSha end) },
       services: {
