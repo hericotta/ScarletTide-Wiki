@@ -78,7 +78,8 @@ start_app() {
     return 1
   fi
   log "starting application supervisor"
-  nohup setsid bash "$STATE/supervisor.sh" >/dev/null 2>&1 &
+  DATA_DIR="${ZEROERA_DATA_DIR:-$ROOT/data/normalized}" \
+    nohup setsid bash "$STATE/supervisor.sh" >/dev/null 2>&1 &
   for _ in $(seq 1 20); do
     app_ok && app_child_ok && return 0
     sleep 1
@@ -89,14 +90,15 @@ start_app() {
 
 start_watcher() {
   watcher_ok && return 0
-  if [ ! -x "$ROOT/scripts/production-auto-deploy.sh" ]; then
-    log "watcher script missing: $ROOT/scripts/production-auto-deploy.sh"
+  local watcher_root="${ZEROERA_WATCHER_ROOT:-$ROOT}"
+  if [ ! -f "$watcher_root/scripts/production-auto-deploy.sh" ]; then
+    log "watcher script missing: $watcher_root/scripts/production-auto-deploy.sh"
     return 1
   fi
-  log "starting deployment watcher"
-  ZEROERA_ENV_FILE="${ZEROERA_ENV_FILE:-$ROOT/.env}" \
-  ZEROERA_DATA_DIR="${ZEROERA_DATA_DIR:-$ROOT/data/normalized}" \
-    bash "$ROOT/scripts/production-auto-deploy.sh" start >/dev/null 2>&1 || true
+  log "starting deployment watcher (root=$watcher_root)"
+  ZEROERA_ENV_FILE="${ZEROERA_ENV_FILE:-$watcher_root/.env}" \
+  ZEROERA_DATA_DIR="${ZEROERA_DATA_DIR:-$watcher_root/data/normalized}" \
+    bash "$watcher_root/scripts/production-auto-deploy.sh" start >/dev/null 2>&1 || true
   for _ in $(seq 1 10); do
     watcher_ok && return 0
     sleep 1
