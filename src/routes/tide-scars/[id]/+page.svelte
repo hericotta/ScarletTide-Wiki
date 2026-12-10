@@ -1,7 +1,7 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
   import { display, formatNumber, formatPermilleAsPercent, rarityLabel } from '#lib/format';
-  import { activeBreak, breakBonusStats } from '#lib/ascension';
+  import { attributeForField } from '#lib/attribute-registry';
   import EmptyState from '#lib/components/EmptyState.svelte';
   import Breadcrumbs from '#lib/components/Breadcrumbs.svelte';
   import Icon from '#lib/components/Icon.svelte';
@@ -22,24 +22,32 @@
   let level = $state(1);
   let selectedLevel = $derived(card.levels.find((row: any) => row.Level === level) ?? card.levels[0] ?? null);
 
-  // Ascension milestone for the selected level (cap semantics, see ascension.ts).
-  // It is shown as a clearly separated bonus block - never as a base stat and
-  // without a separate ascension slider.
-  let activeBreakRow = $derived(activeBreak(card.breaks, level));
-  let breakStats = $derived(breakBonusStats(card.breaks, level, locale));
-
-  // Base stats at the selected level. HP% is a percentage modifier from the
-  // level row itself, so it is kept in its own labelled block, not mixed into
-  // HP/ATK/DEF. No final-stat formula exists in the data, so none is invented.
+  // Base stats at the selected level.
   let baseStats = $derived([
     { label: 'HP', value: formatNumber(selectedLevel?.AttrTypeHp, locale) },
     { label: 'ATK', value: formatNumber(selectedLevel?.AttrTypeAtt, locale) },
     { label: 'DEF', value: formatNumber(selectedLevel?.AttrTypeDef, locale) }
   ]);
-  let hpPercent = $derived(
-    selectedLevel?.AttrTypeHpPerMil === null || selectedLevel?.AttrTypeHpPerMil === undefined
-      ? null
-      : formatPermilleAsPercent(selectedLevel.AttrTypeHpPerMil, locale)
+
+  // Percentage attributes are discovered from the Tidemark's own level rows -
+  // never hardcoded to one attribute. Different Tidemarks carry HP%, ATK% or
+  // CRIT% (some carry none), so the columns/labels follow the source data.
+  function percentLabel(field: string): string {
+    const def = attributeForField(field);
+    return def ? t(locale, def.key) : t(locale, 'attr.unknown');
+  }
+  let percentFields = $derived(
+    card.levels.length
+      ? Object.keys(card.levels[0]).filter(
+          (field) => /^AttrType.*Mil$/.test(field) && card.levels.some((row: any) => Number(row[field]) !== 0)
+        )
+      : []
+  );
+  let levelPercentStats = $derived(
+    percentFields
+      .map((field) => ({ field, label: percentLabel(field), raw: Number(selectedLevel?.[field]) || 0 }))
+      .filter((entry) => entry.raw !== 0)
+      .map((entry) => ({ label: entry.label, value: formatPermilleAsPercent(entry.raw, locale) }))
   );
 
   let maxTier = $derived(Math.max(0, card.equipDesc.length - 1));
@@ -125,23 +133,12 @@
         <div class="grid gap-2 sm:grid-cols-[240px_minmax(0,1fr)]">
           <RangeControl id="tide-level" label={t(locale, 'common.level')} min={1} max={maxLevel} bind:value={level} />
           <div class="rounded-lg border border-ink-700/70 bg-ink-900/50 p-2.5" data-tide-stats>
-            <div class="flex items-center justify-between gap-2">
-              <p class="text-[10px] uppercase tracking-wider text-ink-500">{t(locale, 'common.level')} {level}</p>
-              {#if activeBreakRow}
-                <span class="chip chip-gold text-[9px]">{t(locale, 'characters.breakSection')} {activeBreakRow.BreakLevel}</span>
-              {/if}
-            </div>
+            <p class="text-[10px] uppercase tracking-wider text-ink-500">{t(locale, 'common.level')} {level}</p>
             <StatList items={baseStats} />
-            {#if hpPercent}
+            {#if levelPercentStats.length}
               <div class="mt-2 border-t border-ink-800/80 pt-2">
-                <p class="mb-1 text-[9px] uppercase tracking-wide text-ink-500">HP %</p>
-                <p class="font-mono text-[11px] text-ink-200">{hpPercent}</p>
-              </div>
-            {/if}
-            {#if breakStats.length}
-              <div class="mt-2 border-t border-ink-800/80 pt-2">
-                <p class="mb-1 text-[9px] uppercase tracking-wide text-ink-500">{t(locale, 'characters.breakSection')} {activeBreakRow.BreakLevel}</p>
-                <StatList items={breakStats.map((stat) => ({ ...stat, tone: 'accent' as const }))} />
+                <p class="mb-1 text-[9px] uppercase tracking-wide text-ink-500">{t(locale, 'tidemarks.percentStats')}</p>
+                <StatList items={levelPercentStats} />
               </div>
             {/if}
           </div>
@@ -150,7 +147,7 @@
           <summary class="px-3 py-2 text-[11px] text-ink-300">{t(locale, 'characters.levelTableToggle')} · {card.levels.length}</summary>
           <div class="max-h-[24rem] overflow-auto border-t border-ink-800/80">
             <table class="data-table">
-              <thead><tr><th>{t(locale, 'common.level')}</th><th>{t(locale, 'attr.hp')}</th><th>{t(locale, 'attr.atk')}</th><th>{t(locale, 'attr.def')}</th><th>{t(locale, 'attr.hp')}%</th></tr></thead>
+              <thead><tr><th>{t(locale, 'common.level')}</th><th>{t(locale, 'attr.hp')}</th><th>{t(locale, 'attr.atk')}</th><th>{t(locale, 'attr.def')}</th>{#each percentFields as field}<th>{percentLabel(field)}</th>{/each}</tr></thead>
               <tbody>
                 {#each card.levels as row}
                   <tr>
@@ -158,7 +155,7 @@
                     <td>{formatNumber(row.AttrTypeHp)}</td>
                     <td>{formatNumber(row.AttrTypeAtt)}</td>
                     <td>{formatNumber(row.AttrTypeDef)}</td>
-                    <td>{formatPermilleAsPercent(row.AttrTypeHpPerMil, locale)}</td>
+                    {#each percentFields as field}<td>{formatPermilleAsPercent(row[field], locale)}</td>{/each}
                   </tr>
                 {/each}
               </tbody>
