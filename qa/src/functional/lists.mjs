@@ -80,9 +80,10 @@ export const listTests = [
       const cardCount = await cards(ctx.page, '/characters/').count();
       assertAtLeast(cardCount, 1, `Rarity ${rarity} returned no characters`);
       const texts = await cards(ctx.page, '/characters/').evaluateAll((items) => items.map((item) => item.innerText));
-      const invalid = texts.filter((text) => !text.includes(`${rarity}★`));
-      assertEqual(invalid.length, 0, `${invalid.length} card(s) did not display the ${rarity}★ badge`);
-      ctx.setActual(`Rarity ${rarity} returned ${cardCount} cards, all with the ${rarity}★ badge.`);
+      const stars = '★'.repeat(Number(rarity));
+      const invalid = texts.filter((text) => !text.includes(stars) || text.includes(`${rarity}★`));
+      assertEqual(invalid.length, 0, `${invalid.length} card(s) did not display ${stars} (or still showed ${rarity}★)`);
+      ctx.setActual(`Rarity ${rarity} returned ${cardCount} cards, all with ${stars} and no numeric prefix.`);
     }
   },
   {
@@ -154,8 +155,9 @@ export const listTests = [
       const count = await filtered.count();
       assertAtLeast(count, 1, `Equipment rarity ${rare} returned no cards`);
       const texts = await filtered.evaluateAll((items) => items.map((item) => item.innerText));
-      const invalid = texts.filter((text) => !text.includes(`${rare}★`));
-      assertEqual(invalid.length, 0, `${invalid.length} equipment card(s) lacked the ${rare}★ badge`);
+      const stars = '★'.repeat(Number(rare));
+      const invalid = texts.filter((text) => !text.includes(stars) || text.includes(`${rare}★`));
+      assertEqual(invalid.length, 0, `${invalid.length} equipment card(s) lacked ${stars} (or still showed ${rare}★)`);
       const firstHref = await filtered.first().getAttribute('href');
       await filtered.first().click();
       await ctx.page.waitForURL(`**${firstHref}`, { timeout: 15000 });
