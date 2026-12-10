@@ -135,7 +135,7 @@
             <span class="min-w-0 flex-1">
               <span class="block truncate">{option.label}</span>
               <span class="block truncate text-[10px] text-ink-500">
-                {option.code}{option.kind === 'source' ? ` · ${t(locale, 'language.original')}` : ''}
+                {option.code}{option.kind === 'source' ? ` · ${t(locale, 'language.original')}` : ''}{option.kind === 'target' && option.partial ? ` · ${option.coveragePercent ?? 0}% · ${t(locale, 'language.updating')}` : ''}
               </span>
             </span>
             {#if isCurrent}

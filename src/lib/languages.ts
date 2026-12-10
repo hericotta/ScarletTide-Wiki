@@ -1,4 +1,7 @@
 import registry from '../../data/localization/languages.json';
+import { evaluateLanguageEligibility } from './language-availability';
+export { evaluateLanguageEligibility } from './language-availability';
+export type { Eligibility, EligibilityInput } from './language-availability';
 
 export type LanguageKind = 'source' | 'target';
 
@@ -16,6 +19,10 @@ export type LanguageOption = {
   selectable: boolean;
   filesPresent?: number;
   filesExpected?: number;
+  /** usableStrings / source phrase total, one decimal; null when unknown. */
+  coveragePercent: number | null;
+  /** Selectable but not fully translated (show an "updating" hint). */
+  partial: boolean;
 };
 
 type RegistryTarget = {
@@ -31,6 +38,7 @@ type RegistryTarget = {
   selectable?: boolean;
   filesPresent?: number;
   filesExpected?: number;
+  usableStrings?: number;
 };
 
 type Registry = {
@@ -62,23 +70,30 @@ function shortFor(code: string, explicit?: string): string {
   return code.split('-')[0].toUpperCase();
 }
 
+
 export function languageOptions(): LanguageOption[] {
   const source = data.project.sourceLanguage;
-  const options: LanguageOption[] = data.project.targetLanguages.map((entry) => ({
-    code: entry.websiteLocale,
-    crowdinId: entry.crowdinId,
-    crowdinLocale: entry.crowdinLocale ?? null,
-    label: entry.nativeName || entry.crowdinId,
-    englishName: entry.englishName || entry.crowdinId,
-    short: shortFor(entry.websiteLocale, entry.shortCode),
-    htmlLang: entry.htmlLang || entry.websiteLocale,
-    kind: 'target',
-    enabled: entry.enabled !== false,
-    ready: entry.translationReady === true,
-    selectable: entry.selectable === true,
-    filesPresent: entry.filesPresent,
-    filesExpected: entry.filesExpected
-  }));
+  const sourcePhraseTotal = sourcePhraseTotalFromRegistry();
+  const options: LanguageOption[] = data.project.targetLanguages.map((entry) => {
+    const eligibility = evaluateLanguageEligibility(entry, sourcePhraseTotal);
+    return {
+      code: entry.websiteLocale,
+      crowdinId: entry.crowdinId,
+      crowdinLocale: entry.crowdinLocale ?? null,
+      label: entry.nativeName || entry.crowdinId,
+      englishName: entry.englishName || entry.crowdinId,
+      short: shortFor(entry.websiteLocale, entry.shortCode),
+      htmlLang: entry.htmlLang || entry.websiteLocale,
+      kind: 'target',
+      enabled: entry.enabled !== false,
+      ready: entry.translationReady === true,
+      selectable: eligibility.selectable,
+      partial: eligibility.partial,
+      coveragePercent: eligibility.coveragePercent,
+      filesPresent: entry.filesPresent,
+      filesExpected: entry.filesExpected
+    };
+  });
   options.push({
     code: source.websiteLocale,
     crowdinId: source.crowdinId,
@@ -90,9 +105,17 @@ export function languageOptions(): LanguageOption[] {
     kind: 'source',
     enabled: true,
     ready: true,
-    selectable: true
+    selectable: true,
+    partial: false,
+    coveragePercent: null
   });
   return options;
+}
+
+
+function sourcePhraseTotalFromRegistry(): number | null {
+  const first = data.project.targetLanguages.find((entry) => typeof (entry as any).phrases?.total === 'number');
+  return first ? (first as any).phrases.total : null;
 }
 
 export function languageOption(code: string): LanguageOption | null {
