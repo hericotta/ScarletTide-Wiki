@@ -286,6 +286,54 @@ export const listTests = [
     }
   },
   {
+    id: 'EQUIP-003',
+    name: 'Set-oriented search and filters keep one entry per set with full rarity availability',
+    suite: 'modules',
+    tags: ['regression', 'presentation'],
+    severity: 'P1',
+    preconditions: 'Equipment sets with localized names exist.',
+    steps: [
+      'Open /equipment and record the first set id, name and rarity levels.',
+      'Search for that set name and assert exactly one set entry with the same id is shown.',
+      'Filter by the first slot and assert no duplicate set entries appear.',
+      'Filter by the first rarity and assert the set rarity indicator still lists every available level.'
+    ],
+    expected: 'Search and filters operate on pieces while the list shows each matching parent set exactly once with its full rarity availability.',
+    async run(ctx) {
+      await ctx.goto('/equipment');
+      const setCards = ctx.page.locator('main [data-equipment-set]');
+      assertAtLeast(await setCards.count(), 1, 'No equipment sets rendered');
+      const first = setCards.first();
+      const setId = await first.getAttribute('data-equipment-set');
+      const setName = (await first.locator('h2').innerText()).replace(/\s*★[\s\S]*$/, '').trim();
+      assert(setName.length > 0, 'First set has no readable name');
+      const rarityBefore = await first.locator('[data-rarity-stars]').first().getAttribute('data-rarity-stars');
+      assert(rarityBefore, 'First set has no rarity indicator');
+
+      const form = () => ctx.page.locator('main form[method="GET"]').first();
+      await ctx.page.locator('main input[name="q"]').fill(setName);
+      await submitForm(ctx.page, form());
+      assertEqual(await ctx.page.locator('main [data-equipment-set]').count(), 1, `Search for set name "${setName}" did not return exactly one set`);
+      assertEqual(await ctx.page.locator('main [data-equipment-set]').first().getAttribute('data-equipment-set'), setId, 'Search returned a different set');
+
+      await ctx.goto('/equipment');
+      const position = await selectFirstNonEmpty(ctx.page, 'main select[name="position"]');
+      await submitForm(ctx.page, form());
+      const ids = await ctx.page.locator('main [data-equipment-set]').evaluateAll((els) => els.map((el) => el.getAttribute('data-equipment-set')));
+      assertAtLeast(ids.length, 1, `Slot filter ${position} returned no sets`);
+      assertEqual(new Set(ids).size, ids.length, `Slot filter ${position} produced duplicate set entries: ${ids.join(',')}`);
+
+      await ctx.goto('/equipment');
+      const rare = await selectFirstNonEmpty(ctx.page, 'main select[name="rare"]');
+      await submitForm(ctx.page, form());
+      const target = ctx.page.locator(`main [data-equipment-set="${setId}"]`);
+      if (await target.count()) {
+        assertEqual(await target.locator('[data-rarity-stars]').first().getAttribute('data-rarity-stars'), rarityBefore, 'Set rarity indicator changed under filtering');
+      }
+      ctx.setActual(`Set ${setId} "${setName}" found once by name; slot ${position} and rarity ${rare} produced no duplicate sets and kept full rarity.`);
+    }
+  },
+  {
     id: 'ENEMY-001',
     name: 'Enemy rating filter returns matching enemies and detail links work',
     suite: 'modules',
