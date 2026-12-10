@@ -234,7 +234,20 @@ export const detailTests = [
       }
       assertEqual(await ctx.page.locator('#tide-break').count(), 0, 'Ascension slider still rendered');
       assertEqual(await ctx.page.locator('main input[type="range"]').count(), 2, 'Expected only equipment and level range controls');
-      ctx.setActual(`Tidemark ${heading} updated equip tier and level; ascension control absent.`);
+      const stats = ctx.page.locator('[data-tide-stats]');
+      assert(!/Đột phá|Breakthrough|Ascension/i.test(await stats.innerText()), 'Character breakthrough data still rendered in Tidemark stats');
+      await setRange(ctx.page, '#tide-level', 1);
+      const percentsAt1 = (await stats.innerText()).match(/[\d.,]+%/g) ?? [];
+      const max = await rangeMax(ctx.page, '#tide-level');
+      await setRange(ctx.page, '#tide-level', max);
+      const percentsAtMax = (await stats.innerText()).match(/[\d.,]+%/g) ?? [];
+      assert(percentsAt1.length > 0, 'Expected percentage stats at level 1 for this Tidemark');
+      assert(percentsAtMax.length > 0, 'Expected percentage stats at max level');
+      assert(
+        JSON.stringify(percentsAt1) !== JSON.stringify(percentsAtMax),
+        `Percentage stats did not update with level: ${percentsAt1.join(',')} vs ${percentsAtMax.join(',')}`
+      );
+      ctx.setActual(`Tidemark ${heading}: percent stats ${percentsAt1.join(',')} at L1 -> ${percentsAtMax.join(',')} at L${max}; no breakthrough data.`);
     }
   },
   {
@@ -270,6 +283,8 @@ export const detailTests = [
         assertEqual(await ctx.page.locator('[data-tide-profile]').count(), 1, `${href} lacks the profile section`);
         assertEqual(await ctx.page.locator('#tide-break').count(), 0, `${href} still renders the ascension slider`);
         assertEqual(await ctx.page.locator('main input[type="range"]').count(), 2, `${href} should keep exactly equip + level sliders`);
+        const statsText = await ctx.page.locator('[data-tide-stats]').innerText();
+        assert(!/Đột phá|Breakthrough|Ascension/i.test(statsText), `${href} still renders character breakthrough data`);
         const story = ctx.page.locator('[data-tide-story]');
         if (await story.count()) {
           storyCount += 1;
