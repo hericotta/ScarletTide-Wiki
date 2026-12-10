@@ -209,32 +209,77 @@ export const detailTests = [
   },
   {
     id: 'DET-006',
-    name: 'Tidemark detail renders all three tier/level/break controls with updated chips',
+    name: 'Tidemark detail keeps equipment and level controls and has no ascension control',
     suite: 'details',
     tags: ['regression'],
     severity: 'P1',
     preconditions: 'A tidemark detail fixture exists.',
     steps: [
       'Open the first tidemark detail page.',
-      'Set equipment tier, character level and break level to max.',
-      'Assert each chip updates to the selected max.'
+      'Set equipment tier and character level to max and assert their chips update.',
+      'Assert #tide-break does not exist and exactly two range controls remain.'
     ],
-    expected: 'Tidemark controls update equip tier, level and break values without errors.',
+    expected: 'Tidemark controls update equip tier and level, while the ascension slider is gone.',
     async run(ctx) {
       const tidemark = ctx.fixtures.tidemark;
       assert(tidemark, 'No tidemark fixture available');
       await ctx.goto(tidemark.path);
       const heading = await mainHeading(ctx.page);
       assert(heading.length > 0, 'Tidemark detail H1 is empty');
-      for (const selector of ['#equip-tier', '#tide-level', '#tide-break']) {
+      for (const selector of ['#equip-tier', '#tide-level']) {
         await visibleRangeControl(ctx.page, selector);
         const max = await rangeMax(ctx.page, selector);
         await setRange(ctx.page, selector, max);
         assertEqual(await rangeChipText(ctx.page, selector), max, `${selector} chip did not update to max ${max}`);
       }
-      const heroLinks = await ctx.page.locator('main a[href^="/characters/"]').count();
-      ctx.note('Hero links', String(heroLinks));
-      ctx.setActual(`Tidemark ${heading} updated equip tier, level and break to their max values.`);
+      assertEqual(await ctx.page.locator('#tide-break').count(), 0, 'Ascension slider still rendered');
+      assertEqual(await ctx.page.locator('main input[type="range"]').count(), 2, 'Expected only equipment and level range controls');
+      ctx.setActual(`Tidemark ${heading} updated equip tier and level; ascension control absent.`);
+    }
+  },
+  {
+    id: 'DET-014',
+    // Visits all 20 entries; the default 90s per-test budget is too small.
+    timeoutMs: 240000,
+    name: 'Every Tidemark detail page shares the refactored profile contract',
+    suite: 'details',
+    tags: ['regression', 'completeness'],
+    severity: 'P1',
+    preconditions: 'The tidemark list and all tidemark detail entries are available.',
+    steps: [
+      'Open /tide-scars and collect every tidemark detail link.',
+      'Visit each detail page.',
+      'Assert linked-character link, closed story accordion, unified stat panel and profile section.',
+      'Assert no talent/ascension sliders and no level/talent count badges.'
+    ],
+    expected: 'All Tidemark detail entries inherit the same shared layout with story collapsed by default.',
+    async run(ctx) {
+      await ctx.goto('/tide-scars');
+      const hrefs = await ctx.page
+        .locator('main a[href^="/tide-scars/"]')
+        .evaluateAll((links) => [...new Set(links.map((link) => link.getAttribute('href')))]);
+      const expected = ctx.fixtures.dataPresent.tidemarks;
+      assertEqual(hrefs.length, expected, `Expected ${expected} tidemark detail links, found ${hrefs.length}`);
+      let storyCount = 0;
+      for (const href of hrefs) {
+        await ctx.goto(href);
+        const heading = await mainHeading(ctx.page);
+        assert(heading.length > 0, `${href} has an empty H1`);
+        assertEqual(await ctx.page.locator('[data-tide-hero]').count(), 1, `${href} lost the linked-character link`);
+        assertEqual(await ctx.page.locator('[data-tide-stats]').count(), 1, `${href} lacks the unified stat panel`);
+        assertEqual(await ctx.page.locator('[data-tide-profile]').count(), 1, `${href} lacks the profile section`);
+        assertEqual(await ctx.page.locator('#tide-break').count(), 0, `${href} still renders the ascension slider`);
+        assertEqual(await ctx.page.locator('main input[type="range"]').count(), 2, `${href} should keep exactly equip + level sliders`);
+        const story = ctx.page.locator('[data-tide-story]');
+        if (await story.count()) {
+          storyCount += 1;
+          assertEqual(await story.getAttribute('open'), null, `${href} story is expanded by default`);
+        }
+        const headerText = await ctx.page.locator('section.panel > div').first().innerText();
+        assert(!/\d+\s+(levels|talents)/i.test(headerText), `${href} still shows level/talent count badges`);
+      }
+      assertEqual(storyCount, expected, `Expected story accordions on all ${expected} entries, found ${storyCount}`);
+      ctx.setActual(`Checked all ${hrefs.length} tidemark detail pages: shared layout, closed story, no talent/ascension UI.`);
     }
   },
   {
