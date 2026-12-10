@@ -176,6 +176,13 @@ export function rarityLabel(value: number | string | null | undefined): string {
   return '★'.repeat(stars);
 }
 
+export function rarityLevelsLabel(levels: Array<number | string | null | undefined>): string {
+  const unique = [...new Set(levels.filter((v) => v !== null && v !== undefined && v !== '').map(Number))]
+    .filter((v) => Number.isFinite(v))
+    .sort((a, b) => a - b);
+  return unique.map((level) => rarityLabel(level)).join(' · ');
+}
+
 export function prettyJson(value: unknown): string {
   return JSON.stringify(value, null, 2);
 }
