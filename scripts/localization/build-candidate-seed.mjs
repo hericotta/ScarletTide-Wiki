@@ -140,14 +140,19 @@ const SEED = [
 ];
 
 const PLACEHOLDER_RE = /\{[A-Za-z0-9_]+\}|%[sdif]|<[^>]+>/g;
+
+
+
 const HAN_RE = /[\u4e00-\u9fff]/;
 
 function placeholders(text) {
   return [...text.matchAll(PLACEHOLDER_RE)].map((m) => m[0]).sort();
 }
-function digits(text) {
+function digits(text, { normalizeDecimals = false } = {}) {
   const stripped = text.replace(PLACEHOLDER_RE, ' ');
-  return [...stripped.matchAll(/\d+(?:\.\d+)?/g)].map((m) => m[0]).sort();
+  // Vietnamese and other comma-decimal locales write 2,5 where the source has 2.5.
+  const normalized = normalizeDecimals ? stripped.replace(/(\d),(\d)/g, '$1.$2') : stripped;
+  return [...normalized.matchAll(/\d+(?:\.\d+)?/g)].map((m) => m[0]).sort();
 }
 
 function technicalChecks(source, target, locale = 'en') {
@@ -156,13 +161,75 @@ function technicalChecks(source, target, locale = 'en') {
   const tgtPh = placeholders(target);
   if (JSON.stringify(srcPh) !== JSON.stringify(tgtPh)) findings.push({ rule: 'TECH-001', severity: 'critical', detail: `placeholders ${JSON.stringify(srcPh)} vs ${JSON.stringify(tgtPh)}` });
   const srcDigits = digits(source);
-  const tgtDigits = digits(target);
+  const tgtDigits = digits(target, { normalizeDecimals: true });
   for (const d of srcDigits) if (!tgtDigits.includes(d)) findings.push({ rule: 'TECH-002', severity: 'critical', detail: `missing digit ${d}` });
   if (locale !== 'ja' && HAN_RE.test(target)) findings.push({ rule: 'TECH-003', severity: 'major', detail: 'Han characters in target' });
   if (target.trim() === '') findings.push({ rule: 'TECH-005', severity: 'critical', detail: 'empty target' });
   if (target.trim() === source.trim()) findings.push({ rule: 'TECH-004', severity: 'critical', detail: 'target equals source' });
   return findings;
 }
+
+const VI_CORRECTIONS = [
+  {
+    stringId: 833, sourceKey: 'CabinLine.Text.3004007', file: 'StringCn_zh-Hans.textmap.json',
+    source: '充电中……电量百分之六十三……领航者，晚安。',
+    existingTarget: 'Đang sạc... Dung lượng pin còn 62%... Người Dẫn Lối, chúc ngủ ngon.',
+    defect: 'Numeric error: source 63%, target 62%.',
+    candidate: 'Đang sạc…… Pin còn 63%…… Người Dẫn Lối, chúc ngủ ngon.'
+  },
+  {
+    stringId: 15575, sourceKey: 'UI.SDeck.Desc.Serval7', file: 'StringCn_zh-Hans.textmap.json',
+    source: '放下 {0} 秒后潜伏（半透明、不挡路、选不中、范围打不到）。第一个走进他这一格的敌人触发闪身背刺：周围 {1} 格内所有敌人各 {2}，然后现身变成普通近战。',
+    existingTarget: 'Sau khi được triển khai 0 giây, ... gây 2 sát thương ... phạm vi 1 ô ...',
+    defect: 'Placeholders {0},{1},{2} replaced by literal values; values swapped.',
+    candidate: 'Sau {0} giây kể từ khi được đặt xuống, Serval sẽ ẩn nấp (bán trong suốt, không cản đường, không thể bị chọn làm mục tiêu, không thể bị đánh trúng bởi đòn đánh diện rộng). Kẻ địch đầu tiên bước vào ô của Serval sẽ kích hoạt đòn đâm lén: gây {2} sát thương lên mọi kẻ địch trong {1} ô xung quanh, sau đó Serval hiện ra và trở thành cận chiến thường.'
+  },
+  {
+    stringId: 1345, sourceKey: 'CraftLevelUpgrade_Des', file: 'StringCn_zh-Hans.textmap.json',
+    source: '解锁{0}级<sprite name=icon_personalskills_4_2>制造配方',
+    existingTarget: 'Mở khóa công thức nấu ăn <sprite name=icon_personalskills_4_2> cấp 0',
+    defect: 'Placeholder {0} lost; says cooking recipe for a crafting recipe.',
+    candidate: 'Mở khóa công thức chế tạo cấp {0} <sprite name=icon_personalskills_4_2>'
+  },
+  {
+    stringId: 1535, sourceKey: 'CropLevelUpgrade_Des', file: 'StringCn_zh-Hans.textmap.json',
+    source: '解锁{0}级<sprite name=icon_personalskills_2_2>作物种',
+    existingTarget: 'Mở khóa giống cây trônf <sprite name=icon_personalskills_2_2> cấp 0',
+    defect: 'Placeholder {0} lost; spelling error trônf.',
+    candidate: 'Mở khóa giống cây trồng cấp {0} <sprite name=icon_personalskills_2_2>'
+  },
+  {
+    stringId: 1815, sourceKey: 'DesRydon_Ultimate_2', file: 'StringCn_zh-Hans.textmap.json',
+    source: '回想全体友方过去5秒受到的伤害，每人立即恢复其中的25%（至少恢复攻击力110%），之后5秒内每秒再恢复攻击力25%的生命',
+    existingTarget: '...trong 3 giây vừa qua...',
+    defect: 'Lookback duration 5s rendered as 3s.',
+    candidate: 'Ghi nhớ sát thương mà toàn bộ đồng minh đã nhận trong 5 giây qua, mỗi người lập tức hồi 25% lượng sát thương đó (tối thiểu bằng 110% Tấn Công), sau đó trong 5 giây tiếp theo mỗi giây hồi thêm HP bằng 25% Tấn Công.'
+  },
+  {
+    stringId: 1817, sourceKey: 'DesRydon_Ultimate_3', file: 'StringCn_zh-Hans.textmap.json',
+    source: '回想全体友方过去5秒受到的伤害，每人立即恢复其中的30%（至少恢复攻击力120%），之后5秒内每秒再恢复攻击力30%的生命',
+    existingTarget: '...trong 3 giây vừa qua...',
+    defect: 'Lookback duration 5s rendered as 3s.',
+    candidate: 'Ghi nhớ sát thương mà toàn bộ đồng minh đã nhận trong 5 giây qua, mỗi người lập tức hồi 30% lượng sát thương đó (tối thiểu bằng 120% Tấn Công), sau đó trong 5 giây tiếp theo mỗi giây hồi thêm HP bằng 30% Tấn Công.'
+  },
+  {
+    stringId: 1889, sourceKey: 'DesSeverin_Ultimate_4', file: 'StringCn_zh-Hans.textmap.json',
+    source: '倒流之沙发动，全场敌人定格2.5秒，定格期间敌人受到西维林的伤害提高20%；然后对每个敌人各炸一次血爆，造成攻击力150%的法术伤害；花掉全部血焰，每层再造成攻击力20%的法术伤害；血爆后点燃每个敌人，每秒造成攻击力20%的法术伤害，持续4秒',
+    existingTarget: '...gây Sát Thương Phép bằng 125% Tấn Công...',
+    defect: 'Damage error: source 150%, target 125%.',
+    candidate: 'Kích hoạt Dòng Cát Hồi Chuyển, đóng băng toàn bộ kẻ địch trên chiến trường trong 2,5 giây; trong thời gian đó sát thương Severin gây lên chúng tăng 20%. Sau đó, mỗi kẻ địch chịu một vụ nổ máu, gây Sát Thương Phép bằng 150% Tấn Công; tiêu hao toàn bộ Huyết Diễm, mỗi tầng gây thêm Sát Thương Phép bằng 20% Tấn Công; sau vụ nổ, thiêu đốt từng kẻ địch, gây Sát Thương Phép bằng 20% Tấn Công mỗi giây trong 4 giây.'
+  }
+].map((row) => {
+  const findings = technicalChecks(row.source, row.candidate, 'vi');
+  return {
+    ...row,
+    locale: 'vi',
+    kind: 'correction-of-approved-defect',
+    lqa: { findings, technical: findings.length ? 'FAIL' : 'PASS' },
+    reviewStatus: 'pending-human-review',
+    revisionHistory: [{ revision: 1, at: '2026-12-10T00:00:00.000Z', by: AGENT_VERSION, decision: 'created', reason: 'Batch-2 correction of a live-confirmed defect.' }]
+  };
+});
 
 const LOCALE_NAMES = Object.fromEntries((LANGUAGES.project?.targetLanguages || []).map((l) => [l.websiteLocale || l.crowdinId, l.name]));
 const files = new Map();
@@ -214,6 +281,7 @@ for (const locale of ENABLED) {
     };
   });
   const checksum = createHash('sha256').update(candidates.map((c) => `${c.stringId}:${c.sourceKey}`).join('\n')).digest('hex');
+  const corrections = locale === 'vi' ? VI_CORRECTIONS : undefined;
   files.set(`${locale}/candidates.json`, JSON.stringify({
     schemaVersion: 1,
     locale,
@@ -221,7 +289,8 @@ for (const locale of ENABLED) {
     sourceLanguage: 'zh-CN',
     description: 'Seeded candidate set produced by the ZeroERA localization skills. Not approved, not uploaded. Technical layers are computed; semantic/linguistic/terminology layers are agent self-assessment pending human/native review.',
     generatedBy: 'scripts/localization/build-candidate-seed.mjs',
-    candidates
+    candidates,
+    ...(corrections ? { corrections } : {})
   }, null, 2) + '\n');
   files.set(`${locale}/manifest.json`, JSON.stringify({
     schemaVersion: 1,
@@ -233,6 +302,8 @@ for (const locale of ENABLED) {
     candidateCount: candidates.length,
     bands: candidates.reduce((acc, c) => { acc[c.lqa.band] = (acc[c.lqa.band] || 0) + 1; return acc; }, {}),
     technicalFailures: candidates.filter((c) => c.lqa.findings.length).length,
+    correctionCount: corrections ? corrections.length : 0,
+    correctionTechnicalFailures: corrections ? corrections.filter((c) => c.lqa.findings.length).length : 0,
     completedAt: '2026-12-10T00:00:00.000Z'
   }, null, 2) + '\n');
 }

@@ -11,7 +11,21 @@ Changes proposed by the seed batch for strings that already have Vietnamese tran
 | 145 | `AvgSummary.3002bb` | `：` | Critical: truncated to a colon | replace | Full narrative translation (see manifest) |
 | 25381 | `Buff.json#0.Comment` | `…Tăng sát thương…` | Potential: source says ATK, target says damage | replace **after review** | `Leo tháp · Tăng công: toàn bộ đồng minh +5% Tấn Công (cả trận)` |
 
-Plus 7 remaining confirmed defects from the inventory (833, 15575, 1345, 1535, 1815, 1817, 1889) that are **not yet** in the seed batch → pending.
+## Batch 2 (added)
+
+The remaining seven confirmed defects are now covered as `corrections` in `data/localization/candidates/vi/candidates.json` (7/7 pass technical checks):
+
+| String id | Key | Defect | Candidate summary |
+| --- | --- | --- | --- |
+| 833 | `CabinLine.Text.3004007` | 63% rendered as 62% | `…Pin còn 63%…` |
+| 15575 | `UI.SDeck.Desc.Serval7` | placeholders {0},{1},{2} replaced by literals | placeholders restored, tile/damage order corrected |
+| 1345 | `CraftLevelUpgrade_Des` | `{0}` lost; cooking vs crafting | `Mở khóa công thức chế tạo cấp {0} …` |
+| 1535 | `CropLevelUpgrade_Des` | `{0}` lost; typo `trônf` | `Mở khóa giống cây trồng cấp {0} …` |
+| 1815 | `DesRydon_Ultimate_2` | 5s lookback rendered 3s | 5 giây restored |
+| 1817 | `DesRydon_Ultimate_3` | 5s lookback rendered 3s | 5 giây restored |
+| 1889 | `DesSeverin_Ultimate_4` | 150% damage rendered 125% | 150% restored |
+
+All 13 confirmed defects now have a proposed correction; none has been imported or approved.
 
 ## Why these changes
 
