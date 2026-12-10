@@ -1,11 +1,12 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
-  import { display, displayName, rarityLabel } from '#lib/format';
+  import { display, displayName, formatNumber, rarityLabel } from '#lib/format';
   import { equipmentPositionLabel } from '#lib/enum-display';
   import { suitEffects } from '#lib/equipment-display';
   import PageHeader from '#lib/components/PageHeader.svelte';
   import Pagination from '#lib/components/Pagination.svelte';
   import EmptyState from '#lib/components/EmptyState.svelte';
+  import EntityPlaceholder from '#lib/components/EntityPlaceholder.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import RarityStars from '#lib/components/RarityStars.svelte';
 
@@ -15,7 +16,12 @@
 
 <svelte:head><title>{t(locale, 'equipment.title')} · {t(locale, 'site.subtitle')}</title></svelte:head>
 
-<PageHeader eyebrow={t(locale, 'module.equipment')} title={t(locale, 'equipment.title')} description={t(locale, 'equipment.desc')} count={data.totalAll} countLabel={t(locale, 'common.records')} />
+<PageHeader eyebrow={t(locale, 'module.equipment')} title={t(locale, 'equipment.title')} description={t(locale, 'equipment.desc')} count={data.totalSets} countLabel={t(locale, 'equipment.sets')}>
+  <span class="chip">{formatNumber(data.totalAll)} {t(locale, 'equipment.pieces')}</span>
+  {#if data.filters.q || data.filters.position || data.filters.rare}
+    <span class="chip chip-gold">{formatNumber(data.matchedPieces)} {t(locale, 'common.records')}</span>
+  {/if}
+</PageHeader>
 
 <form method="GET" class="mb-4 flex flex-wrap items-end gap-2 rounded-lg border border-ink-700/70 bg-ink-900/50 p-2.5">
   <label class="min-w-[200px] flex-1">
@@ -58,9 +64,7 @@
       {@const effects = suitEffects(set.suit, locale)}
       <article class="panel p-4" data-equipment-set={set.id}>
         <div class="flex flex-wrap items-start gap-3">
-          <span class="grid h-12 w-12 shrink-0 place-items-center rounded-lg border border-jade-500/40 bg-jade-500/10 text-jade-400">
-            <Icon name="settings" size={20} />
-          </span>
+          <EntityPlaceholder category="equipment" compact className="h-12 w-12 shrink-0" />
           <div class="min-w-0 flex-1">
             <h2 class="flex min-w-0 flex-wrap items-center gap-2 text-[15px] font-semibold text-ink-100">
               <span class="min-w-0 break-words">{display(set.name, locale).text ?? t(locale, 'equipment.suit')}</span>

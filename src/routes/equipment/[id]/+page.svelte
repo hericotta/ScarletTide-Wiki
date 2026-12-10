@@ -5,7 +5,7 @@
   import { equipmentPositionLabel } from '#lib/enum-display';
   import { rarityLevels, suitEffects, suitName } from '#lib/equipment-display';
   import DetailBreadcrumb from '#lib/components/DetailBreadcrumb.svelte';
-  import Icon from '#lib/components/Icon.svelte';
+  import EntityPlaceholder from '#lib/components/EntityPlaceholder.svelte';
   import RarityStars from '#lib/components/RarityStars.svelte';
 
   let { data }: { data: any } = $props();
@@ -38,9 +38,7 @@
 
 <section class="panel p-4 sm:p-5" data-equipment-set-detail={suit?.id ?? ''}>
   <div class="flex items-start gap-3 border-b border-ink-700/60 pb-4">
-    <span class="grid h-14 w-14 shrink-0 place-items-center rounded-xl border border-jade-500/40 bg-jade-500/10 text-jade-400">
-      <Icon name="settings" size={24} />
-    </span>
+    <EntityPlaceholder category="equipment" compact className="h-14 w-14 shrink-0" />
     <DetailHeader
       className="min-w-0 flex-1"
       title={setName}
@@ -81,19 +79,23 @@
           role="option"
           aria-selected={piece.id === selectedId}
           data-equip-part={piece.id}
-          class="min-h-11 min-w-[112px] shrink-0 rounded-lg border p-2 text-left transition {piece.id === selectedId
+          class="flex min-h-11 min-w-[112px] shrink-0 items-center gap-1.5 rounded-lg border p-2 text-left transition {piece.id === selectedId
             ? 'border-ember-400 bg-ember-500/10'
             : 'border-ink-700/70 bg-ink-950/40 hover:border-ink-500'}"
           onclick={() => select(piece)}
         >
+          <EntityPlaceholder category="equipment" compact className="h-7 w-7 shrink-0" />
+          <span class="min-w-0">
           <span class="block text-[9px] text-ink-500">{equipmentPositionLabel(locale, piece.position)}</span>
           <span class="mt-0.5 block truncate text-[11px] text-ink-200">{pieceName.text ?? t(locale, 'equipment.title')}</span>
           <RarityStars levels={[piece.rare]} />
+          </span>
         </button>
       {/each}
     </div>
 
     <div class="mt-3 rounded-lg border border-ink-700/70 bg-ink-950/40 p-3" data-equip-selected>
+      <EntityPlaceholder category="equipment" className="mb-2 h-16 w-16" />
       <div class="flex flex-wrap items-center gap-2">
         <h3 class="min-w-0 break-words text-[13px] font-medium text-ink-100">{name.text ?? t(locale, 'equipment.title')}</h3>
         {#if name.fallback}<span class="chip chip-missing">ZH</span>{/if}
