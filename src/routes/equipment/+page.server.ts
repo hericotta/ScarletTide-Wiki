@@ -22,24 +22,54 @@ export const load: PageServerLoad = ({ url }) => {
     (a, b) => Number(b) - Number(a)
   ) as number[];
 
-  let filtered = all.filter((item) => {
+  const filtered = all.filter((item) => {
     if (q && !haystack(item).includes(q.toLowerCase())) return false;
     if (position && String(item.position) !== position) return false;
     if (rare && String(item.rare) !== rare) return false;
     return true;
   });
 
-  filtered = filtered.slice().sort((a, b) => {
+  // Group matching pieces by equipment set. Filtering stays piece-level (same
+  // URL parameters and semantics), but the list is presented per set.
+  const groups = new Map<number, { id: number; suit: any; pieces: any[] }>();
+  for (const item of filtered) {
+    const suitId = Number(item.suit?.id ?? 0);
+    if (!groups.has(suitId)) groups.set(suitId, { id: suitId, suit: item.suit ?? null, pieces: [] });
+    groups.get(suitId)!.pieces.push(item);
+  }
+
+  const pieceOrder = (a: any, b: any) => (a.position ?? 0) - (b.position ?? 0) || (b.rare ?? 0) - (a.rare ?? 0);
+  let sets = [...groups.values()].map((group) => {
+    const allPieces = all.filter((item) => Number(item.suit?.id ?? 0) === group.id);
+    return {
+      id: group.id,
+      suit: group.suit,
+      name: group.suit?.name ?? null,
+      path: [...group.pieces].sort(pieceOrder)[0]?.path ?? '/equipment',
+      pieces: [...group.pieces].sort(pieceOrder),
+      allPieceCount: allPieces.length,
+      rarityLevels: [
+        ...new Set(allPieces.map((item: any) => item.rare).filter((value: any) => value !== null && value !== undefined))
+      ].sort((a: any, b: any) => Number(a) - Number(b))
+    };
+  });
+
+  sets = sets.sort((a, b) => {
     if (sort === 'name') return String(a.name?.zh ?? '').localeCompare(String(b.name?.zh ?? ''), 'zh-Hans');
-    if (sort === 'rare') return (b.rare ?? 0) - (a.rare ?? 0) || a.id - b.id;
+    if (sort === 'rare') {
+      const max = (set: any) => Math.max(0, ...set.rarityLevels.map(Number));
+      return max(b) - max(a) || a.id - b.id;
+    }
     return a.id - b.id;
   });
 
   return {
-    ...paginate(filtered, url.searchParams.get('page'), 24),
+    ...paginate(sets, url.searchParams.get('page'), 12),
     baseUrl: `${url.pathname}${url.search}`,
     filters: { q, position, rare, sort },
     facets: { positions, rares },
-    totalAll: all.length
+    totalAll: all.length,
+    totalSets: sets.length,
+    matchedPieces: filtered.length
   };
 };
