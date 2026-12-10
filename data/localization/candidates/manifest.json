@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "description": "Index of per-locale candidate sets. enabledLocales is read from the Crowdin-backed registry, never hardcoded.",
+  "sourceLanguage": "zh-CN",
+  "enabledLocales": [
+    "de",
+    "en",
+    "fr",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "pt-PT",
+    "ru",
+    "th",
+    "vi"
+  ],
+  "localesWithSeed": [
+    "de",
+    "en",
+    "fr",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "pt-PT",
+    "ru",
+    "th",
+    "vi"
+  ],
+  "totalSeedCandidates": 66,
+  "fullRetranslationStatus": "in-progress",
+  "notes": "Seed batch only (6 representative strings per locale). Full 10,396-key retranslation requires continued batch execution; see docs/localization/retranslation/progress-report.md."
+}

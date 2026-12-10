@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "description": "Parallel source→target pairs from committed Crowdin exports/XLIFF. Observation only; no pair is approved terminology.",
+  "sourceLanguage": "zh-CN",
+  "inputs": {
+    "data/source/StringCn_zh-Hans.textmap.json": "917b8a021a8de696d8d601b337ca663364df331b4c9f2debca015db96fecd0a2",
+    "data/crowdin/en/data/source/StringCn_zh-Hans.textmap.json": "56fc9181917d1978b67b777729b031a740442ea473a89e4ea6375cc78569dd8c",
+    "data/crowdin/vi/data/source/StringCn_zh-Hans.textmap.json": "bd1699a3eae6adc88513484633affa6ce03880c3083a7f5ef1ea810b8519b5e7",
+    "data/localization/intelligence/vi-corpus.json": "2ffd744255672979d54d2a400209de448a0d2814d29b0df62e9b9135db7bcc21"
+  },
+  "counts": {
+    "en": 9923,
+    "vi": 2542,
+    "viTextmap": 1172,
+    "viGameTables": 1370
+  }
+}

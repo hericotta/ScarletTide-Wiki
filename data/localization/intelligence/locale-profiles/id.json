@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "locale": "id",
+  "origin": "authored-style-rules",
+  "verified": false,
+  "note": "Authored linguistic guidance, not data-derived statistics. Native-speaker review required before production approval.",
+  "languageName": "Indonesian",
+  "script": "Latin",
+  "sentenceOrder": "SVO",
+  "capitalization": "Sentence case.",
+  "punctuation": "Standard Latin punctuation.",
+  "numerals": "Dot thousands separator, comma decimal (1.234,5); % no space.",
+  "mechanicsStyle": "Use base/active verbs consistently: \"Menyebabkan\", \"Memulihkan\", \"Meningkatkan\"; avoid overly literal Chinese compounds.",
+  "register": "Neutral formal \"Anda\" for UI; informal only for voice.",
+  "placeholders": "Preserve; one plural category.",
+  "commonPitfalls": [
+    "Malay vs Indonesian vocabulary",
+    "Inconsistent Anda/kamu"
+  ],
+  "terminologyPolicy": "Peluang KRIT, DMG KRIT, Pengisian Energi."
+}
