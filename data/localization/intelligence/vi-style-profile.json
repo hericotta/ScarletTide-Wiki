@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "description": "Machine-readable Vietnamese style profile for ZeroERA. Rules are derived from the committed corpus metrics or marked authored; nothing here is an approval.",
+  "evidence": {
+    "corpus": "data/localization/intelligence/vi-corpus.json",
+    "metrics": "data/localization/intelligence/vi-style-metrics.json",
+    "terminologyObservations": "data/localization/intelligence/vi-terminology-observations.json",
+    "humanStyleDoc": "docs/localization/intelligence/vietnamese-style-profile.md"
+  },
+  "observed": {
+    "corpusSegments": 1370,
+    "lengthRatio": 3.596,
+    "proseLengthRatio": 3.782,
+    "addressTermsMixed": true
+  },
+  "rules": [
+    {
+      "id": "VI-R01",
+      "rule": "Do not reuse any of the 13 live-confirmed defective approved strings (docs/localization/retranslation/vi-retranslation-inventory.md).",
+      "origin": "evidence",
+      "priority": "critical"
+    },
+    {
+      "id": "VI-R02",
+      "rule": "Keep game terms consistent with the verified corpus terminology; prefer the established VI rendering over a new calque.",
+      "origin": "evidence",
+      "priority": "high"
+    },
+    {
+      "id": "VI-R03",
+      "rule": "Choose address terms per speaker/relationship; the corpus mixes cậu/anh/bạn/mình and cannot assign pronouns automatically.",
+      "origin": "evidence",
+      "priority": "high"
+    },
+    {
+      "id": "VI-R04",
+      "rule": "Target length is typically 3.6–3.8x source for prose; treat that as layout risk signal, not a rule.",
+      "origin": "evidence",
+      "priority": "medium"
+    },
+    {
+      "id": "VI-R05",
+      "rule": "Prefer native Vietnamese syntax (SVO, modifiers after nouns) over Chinese word order.",
+      "origin": "authored",
+      "priority": "high"
+    },
+    {
+      "id": "VI-R06",
+      "rule": "Keep placeholders and digits identical to source; 13 approved strings already violate this.",
+      "origin": "evidence",
+      "priority": "critical"
+    },
+    {
+      "id": "VI-R07",
+      "rule": "Use Sino-Vietnamese terms only when they are established game terms; otherwise natural Vietnamese.",
+      "origin": "authored",
+      "priority": "medium"
+    }
+  ]
+}

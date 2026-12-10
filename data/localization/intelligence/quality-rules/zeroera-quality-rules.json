@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "description": "Machine-checkable rules for the ZeroERA three-layer QA (semantic, linguistic, technical).",
+  "sourceLanguage": "zh-CN",
+  "criticalFailuresOverrideScore": true,
+  "scoring": {
+    "weights": {
+      "semanticAccuracy": 30,
+      "mechanicalAccuracy": 25,
+      "linguisticNaturalness": 20,
+      "terminologyConsistency": 15,
+      "technicalIntegrity": 10
+    },
+    "bands": {
+      "rejectBelow": 80,
+      "revisionBelow": 90,
+      "reviewBelow": 95,
+      "highQualityFrom": 95
+    }
+  },
+  "technicalRules": [
+    {
+      "id": "TECH-001",
+      "rule": "placeholder-set-equal",
+      "severity": "critical",
+      "detail": "Set of {n}, %s, %d, <tag> tokens must equal the source set."
+    },
+    {
+      "id": "TECH-002",
+      "rule": "digit-sequence-preserved",
+      "severity": "critical",
+      "detail": "Every numeric literal (incl. percentages) must appear in the target unless the source is a placeholder."
+    },
+    {
+      "id": "TECH-003",
+      "rule": "no-han-in-non-zh-target",
+      "severity": "major",
+      "exemptLocales": [
+        "ja"
+      ],
+      "detail": "Targets of locales that do not use Han in their script must not contain Han characters (ja is exempt: kanji is expected). Proper nouns require review."
+    },
+    {
+      "id": "TECH-004",
+      "rule": "target-not-source-echo",
+      "severity": "critical",
+      "detail": "Target must not equal the source unless the source is a proper noun or symbol."
+    },
+    {
+      "id": "TECH-005",
+      "rule": "target-not-empty",
+      "severity": "critical",
+      "detail": "Empty target is untranslated, never complete."
+    },
+    {
+      "id": "TECH-006",
+      "rule": "markup-balanced",
+      "severity": "critical",
+      "detail": "HTML/rich-text tags must be balanced and identical to source tag set."
+    },
+    {
+      "id": "TECH-007",
+      "rule": "json-valid-and-utf8",
+      "severity": "critical",
+      "detail": "Candidate files must be valid JSON and valid UTF-8 without replacement chars."
+    },
+    {
+      "id": "TECH-008",
+      "rule": "key-preserved",
+      "severity": "critical",
+      "detail": "Source key/string id must be preserved exactly; no renumbering."
+    },
+    {
+      "id": "TECH-009",
+      "rule": "plural-categories",
+      "severity": "major",
+      "detail": "Plural forms must use the categories declared by the project API for the locale."
+    }
+  ],
+  "linguisticRules": [
+    {
+      "id": "LING-001",
+      "rule": "native-word-order",
+      "severity": "major"
+    },
+    {
+      "id": "LING-002",
+      "rule": "consistent-register",
+      "severity": "major"
+    },
+    {
+      "id": "LING-003",
+      "rule": "glossary-consistency",
+      "severity": "major"
+    },
+    {
+      "id": "LING-004",
+      "rule": "no-awkward-literal-copy",
+      "severity": "minor"
+    }
+  ],
+  "semanticRules": [
+    {
+      "id": "SEM-001",
+      "rule": "effect-direction-preserved",
+      "severity": "critical"
+    },
+    {
+      "id": "SEM-002",
+      "rule": "condition-preserved",
+      "severity": "critical"
+    },
+    {
+      "id": "SEM-003",
+      "rule": "target-and-duration-preserved",
+      "severity": "critical"
+    },
+    {
+      "id": "SEM-004",
+      "rule": "no-invented-mechanics",
+      "severity": "critical"
+    },
+    {
+      "id": "SEM-005",
+      "rule": "character-identity-preserved",
+      "severity": "critical"
+    }
+  ],
+  "placeholderPatterns": [
+    "\\{[A-Za-z0-9_]+\\}",
+    "%[sdif]",
+    "<[^>]+>"
+  ],
+  "pluralCategories": {
+    "de": [
+      "one",
+      "other"
+    ],
+    "en": [
+      "one",
+      "other"
+    ],
+    "fr": [
+      "many",
+      "one",
+      "other"
+    ],
+    "id": [
+      "other"
+    ],
+    "it": [
+      "many",
+      "one",
+      "other"
+    ],
+    "ja": [
+      "other"
+    ],
+    "ko": [
+      "other"
+    ],
+    "pt-PT": [
+      "many",
+      "one",
+      "other"
+    ],
+    "ru": [
+      "few",
+      "many",
+      "one",
+      "other"
+    ],
+    "th": [
+      "other"
+    ],
+    "vi": [
+      "one",
+      "other"
+    ],
+    "zh": [
+      "other"
+    ]
+  },
+  "pluralCategoriesSource": "CLDR via Intl.PluralRules (offline, dynamic per locale). Cross-checked 2026-12-10 against the Crowdin API project read (ru = one/few/many/other, ja/ko/th/id/vi = other, en/fr/de/it/pt-PT = one/other)."
+}

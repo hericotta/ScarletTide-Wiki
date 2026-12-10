@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "locale": "pt-PT",
+  "origin": "authored-style-rules",
+  "verified": false,
+  "note": "Authored linguistic guidance, not data-derived statistics. Native-speaker review required before production approval.",
+  "languageName": "Portuguese (Portugal)",
+  "script": "Latin",
+  "sentenceOrder": "SVO; adjectives after nouns.",
+  "capitalization": "Sentence case; lowercase months.",
+  "punctuation": "Use « » or “ ”; no space before punctuation.",
+  "numerals": "Space or dot thousands separator, comma decimal per pt-PT norm; % with no space.",
+  "mechanicsStyle": "Infinitive or third person consistently; \"Causa\", \"Recupera\", \"Aumenta\".",
+  "register": "Third-person formal by default; avoid Brazilian gerund constructions.",
+  "placeholders": "Preserve; plural one/other.",
+  "commonPitfalls": [
+    "Brazilian vs European vocabulary (you must use pt-PT: \"utilizador\", not \"usuário\")",
+    "gerund \"carregando\" instead of \"a carregar\""
+  ],
+  "terminologyPolicy": "Taxa CRÍT, Dano CRÍT, Recarga de energia."
+}

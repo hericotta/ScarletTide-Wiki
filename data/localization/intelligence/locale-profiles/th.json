@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "origin": "authored-style-rules",
+  "verified": false,
+  "note": "Authored linguistic guidance, not data-derived statistics. Native-speaker review required before production approval.",
+  "languageName": "Thai",
+  "script": "Thai",
+  "sentenceOrder": "SVO",
+  "capitalization": "Not applicable.",
+  "punctuation": "No spaces between words; a space marks clause breaks; use Thai numerals only if source does.",
+  "numerals": "Arabic numerals with comma thousands separator; % no space.",
+  "mechanicsStyle": "Keep it compact for UI; use ให้/ได้รับ/เพิ่มขึ้น consistently; avoid literal Chinese compounds.",
+  "register": "Neutral polite; particles ครับ/ค่ะ only where voice allows.",
+  "placeholders": "Preserve; one plural category.",
+  "commonPitfalls": [
+    "Over-spacing",
+    "Mixing Thai and English mechanic verbs randomly"
+  ],
+  "terminologyPolicy": "อัตราคริติคอล, ดาเมจคริติคอล, การฟื้นฟูพลังงาน."
+}

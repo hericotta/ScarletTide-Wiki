@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "locale": "vi",
+  "origin": "authored-style-rules",
+  "verified": false,
+  "note": "Authored linguistic guidance, not data-derived statistics. Native-speaker review required before production approval.",
+  "languageName": "Vietnamese",
+  "script": "Latin (diacritics)",
+  "sentenceOrder": "SVO; modifiers follow the noun.",
+  "capitalization": "Capitalize the first word; game terms follow the observed VI corpus style profile (see vi-style-profile.json).",
+  "punctuation": "Space after punctuation; keep Chinese full-width punctuation out of targets; use Vietnamese quotes when needed.",
+  "numerals": "Dot thousands separator, comma decimal (1.234,5); % without space.",
+  "mechanicsStyle": "Short verb-led clauses; use \"gây\", \"hồi\", \"tăng\", \"giảm\" consistently; keep condition before effect when the source does.",
+  "register": "Mixed address system observed in corpus (cậu/anh/bạn/mình) — decide per character voice, not by frequency.",
+  "placeholders": "Preserve {0}, %s, HTML tags; digits must match source exactly.",
+  "commonPitfalls": [
+    "Sino-Vietnamese calques for skill names",
+    "Losing placeholder {0}",
+    "Mixing cooking/crafting vocabulary (13 live-confirmed defects exist)"
+  ],
+  "terminologyPolicy": "Follow verified corpus decisions; never reuse one of the 13 confirmed-defective approved strings."
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "locale": "ja",
+  "origin": "authored-style-rules",
+  "verified": false,
+  "note": "Authored linguistic guidance, not data-derived statistics. Native-speaker review required before production approval.",
+  "languageName": "Japanese",
+  "script": "Japanese (Han/Kana)",
+  "sentenceOrder": "SOV with particles",
+  "capitalization": "Not applicable.",
+  "punctuation": "Full-width 。、 for prose; keep UI punctuation consistent with source.",
+  "numerals": "No thousands separator by default; keep Arabic numerals; ％ or % per source.",
+  "mechanicsStyle": "Use 〜する/〜するたびに consistently; avoid over-literal Chinese 四字熟語.",
+  "register": "Polite UI (です・ます) for descriptions; character voice per persona.",
+  "placeholders": "Preserve {0}, %s, tags; one plural category.",
+  "commonPitfalls": [
+    "Chinese-style vocabulary leaking (e.g., 攻击力 → 攻撃力 is correct, but keep game terms)"
+  ],
+  "terminologyPolicy": "会心率, 会心ダメージ, 元素熟知, 元素チャージ効率 (HoYoverse-style terms)."
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "locale": "de",
+  "origin": "authored-style-rules",
+  "verified": false,
+  "note": "Authored linguistic guidance, not data-derived statistics. Native-speaker review required before production approval.",
+  "languageName": "German",
+  "script": "Latin",
+  "sentenceOrder": "Verb-second main clauses; verb-final subordinates.",
+  "capitalization": "All nouns capitalized (mandatory).",
+  "punctuation": "Straight quotes or „German“ quotes; comma before subordinate clauses.",
+  "numerals": "Dot thousands separator, comma decimal (1.234,5); % with no space.",
+  "mechanicsStyle": "Nominal style is common in games (\"Verursacht ... Schaden\") but keep sentences short; gender must agree with the buff/effect noun.",
+  "register": "Siezen default; duzen only if the product voice explicitly uses informal address.",
+  "placeholders": "Preserve; plural categories one/other.",
+  "commonPitfalls": [
+    "Overlong compounds blocking UI",
+    "Dropping articles in conditionals"
+  ],
+  "terminologyPolicy": "Use established terms: Kritische Trefferchance, Kritischer Schaden, Energieaufladung."
+}

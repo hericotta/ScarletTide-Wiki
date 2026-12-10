@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh",
+  "origin": "authored-style-rules",
+  "verified": false,
+  "note": "Authored linguistic guidance, not data-derived statistics. Native-speaker review required before production approval.",
+  "languageName": "Chinese Simplified",
+  "script": "Han",
+  "sentenceOrder": "SVO with topic-comment tolerance.",
+  "capitalization": "Not applicable.",
+  "punctuation": "Full-width punctuation.",
+  "numerals": "Arabic numerals with Chinese units as in source.",
+  "mechanicsStyle": "Source style is authoritative.",
+  "register": "Source language — never modify.",
+  "placeholders": "Preserve.",
+  "commonPitfalls": [],
+  "terminologyPolicy": "Source of truth; do not alter."
+}
