@@ -71,6 +71,18 @@ test('candidate manifests preserve ids and no candidate is approved', () => {
   const replaced = vi.candidates.filter((c) => c.existing?.decision === 'replace');
   assert.ok(replaced.length >= 5, 'VI candidates should explicitly decide on defective existing strings');
   assert.ok(replaced.every((c) => c.existing.reason.length > 10), 'replacement decisions need a reason');
+  assert.equal(vi.corrections.length, 7, 'batch 2 must cover the seven remaining confirmed defects');
+  for (const c of vi.corrections) {
+    assert.equal(c.locale, 'vi');
+    assert.equal(c.kind, 'correction-of-approved-defect');
+    assert.equal(c.lqa.findings.length, 0, `${c.sourceKey} fails technical checks`);
+    assert.ok(c.defect.length > 5 && c.candidate.length > 5);
+    assert.notEqual(c.reviewStatus, 'approved');
+  }
+  const ph = (text) => [...text.matchAll(/\{[A-Za-z0-9_]+\}|%[sdif]|<[^>]+>/g)].map((m) => m[0]).sort();
+  for (const c of vi.corrections) {
+    assert.deepEqual(ph(c.candidate), ph(c.source), `${c.sourceKey} placeholder set changed`);
+  }
 });
 
 test('VI style profile is machine-readable with evidence-linked rules', () => {

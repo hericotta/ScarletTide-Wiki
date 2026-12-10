@@ -18,7 +18,7 @@ Generated 2026-12-10. This is a checkpoint, not a completion claim.
 | id | 0 | 6 | NOT STARTED | `seed-<checksum>` | in-progress |
 | th | 0 | 6 | NOT STARTED | `seed-<checksum>` | in-progress |
 
-Total seed candidates: **66** (6 representative strings × 11 locales, including 6 live-confirmed defective VI strings). The batch id and source-key checksum are recorded in each `data/localization/candidates/<locale>/manifest.json`.
+Total seed candidates: **66** (6 representative strings × 11 locales, including 6 live-confirmed defective VI strings) plus **7 VI corrections** (batch 2, all 13 confirmed defects covered). The batch id and source-key checksum are recorded in each `data/localization/candidates/<locale>/manifest.json`.
 
 ## Infrastructure completed
 

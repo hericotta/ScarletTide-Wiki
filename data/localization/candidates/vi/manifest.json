@@ -17,5 +17,7 @@
     "high-quality": 6
   },
   "technicalFailures": 0,
+  "correctionCount": 7,
+  "correctionTechnicalFailures": 0,
   "completedAt": "2026-12-10T00:00:00.000Z"
 }
