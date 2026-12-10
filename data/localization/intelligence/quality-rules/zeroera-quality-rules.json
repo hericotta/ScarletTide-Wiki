@@ -132,6 +132,52 @@
     "<[^>]+>"
   ],
   "pluralCategories": {
+    "fr": [
+      "one",
+      "other"
+    ],
+    "de": [
+      "one",
+      "other"
+    ],
+    "it": [
+      "one",
+      "other"
+    ],
+    "ja": [
+      "other"
+    ],
+    "ko": [
+      "other"
+    ],
+    "pt-PT": [
+      "one",
+      "other"
+    ],
+    "ru": [
+      "few",
+      "many",
+      "one",
+      "other"
+    ],
+    "en": [
+      "one",
+      "other"
+    ],
+    "vi": [
+      "other"
+    ],
+    "id": [
+      "other"
+    ],
+    "th": [
+      "other"
+    ],
+    "zh-CN": [
+      "other"
+    ]
+  },
+  "pluralCategoriesCldr": {
     "de": [
       "one",
       "other"
@@ -177,9 +223,9 @@
       "one",
       "other"
     ],
-    "zh": [
+    "zh-CN": [
       "other"
     ]
   },
-  "pluralCategoriesSource": "CLDR via Intl.PluralRules (offline, dynamic per locale). Cross-checked 2026-12-10 against the Crowdin API project read (ru = one/few/many/other, ja/ko/th/id/vi = other, en/fr/de/it/pt-PT = one/other)."
+  "pluralCategoriesSource": "crowdinApi is authoritative for Crowdin-bound plural handling (read 2026-12-10 from project 950551). cldrIntl is recorded from Intl.PluralRules for comparison; it can contain extra categories (fr/it/pt-PT many, vi one) that Crowdin does not expose. Committed for deterministic builds across ICU versions."
 }

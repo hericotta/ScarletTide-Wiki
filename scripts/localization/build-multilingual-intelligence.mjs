@@ -39,6 +39,7 @@ const en = readJson(EN_EXPORT);
 const vi = readJson(VI_EXPORT);
 const languages = readJson(LANGUAGES);
 const viCorpus = readJson(VI_CORPUS);
+const pluralSnapshot = readJson('data/localization/intelligence/quality-rules/plural-categories.json');
 
 const enabledLocales = (languages.project?.targetLanguages || []).map(
   (lang) => lang.websiteLocale || lang.crowdinLocale || lang.crowdinId
@@ -241,14 +242,9 @@ emit('quality-rules/zeroera-quality-rules.json', {
     { id: 'SEM-005', rule: 'character-identity-preserved', severity: 'critical' }
   ],
   placeholderPatterns: ['\\{[A-Za-z0-9_]+\\}', '%[sdif]', '<[^>]+>'],
-  pluralCategories: Object.fromEntries(
-    (languages.project?.targetLanguages || []).map((lang) => [
-      lang.websiteLocale || lang.crowdinId,
-      [...new Intl.PluralRules(lang.htmlLang || lang.crowdinLocale || lang.crowdinId).resolvedOptions().pluralCategories].sort()
-    ]).concat([[languages.project?.sourceLanguage?.websiteLocale || 'zh-CN', ['other']]])
-  ),
-  pluralCategoriesSource:
-    'CLDR via Intl.PluralRules (offline, dynamic per locale). Cross-checked 2026-12-10 against the Crowdin API project read (ru = one/few/many/other, ja/ko/th/id/vi = other, en/fr/de/it/pt-PT = one/other).'
+  pluralCategories: pluralSnapshot.crowdinApi,
+  pluralCategoriesCldr: pluralSnapshot.cldrIntl,
+  pluralCategoriesSource: pluralSnapshot.source
 });
 
 // ---------------------------------------------------------------------------

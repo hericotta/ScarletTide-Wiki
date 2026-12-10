@@ -1,0 +1,99 @@
+{
+  "source": "crowdinApi is authoritative for Crowdin-bound plural handling (read 2026-12-10 from project 950551). cldrIntl is recorded from Intl.PluralRules for comparison; it can contain extra categories (fr/it/pt-PT many, vi one) that Crowdin does not expose. Committed for deterministic builds across ICU versions.",
+  "crowdinApi": {
+    "fr": [
+      "one",
+      "other"
+    ],
+    "de": [
+      "one",
+      "other"
+    ],
+    "it": [
+      "one",
+      "other"
+    ],
+    "ja": [
+      "other"
+    ],
+    "ko": [
+      "other"
+    ],
+    "pt-PT": [
+      "one",
+      "other"
+    ],
+    "ru": [
+      "few",
+      "many",
+      "one",
+      "other"
+    ],
+    "en": [
+      "one",
+      "other"
+    ],
+    "vi": [
+      "other"
+    ],
+    "id": [
+      "other"
+    ],
+    "th": [
+      "other"
+    ],
+    "zh-CN": [
+      "other"
+    ]
+  },
+  "cldrIntl": {
+    "de": [
+      "one",
+      "other"
+    ],
+    "en": [
+      "one",
+      "other"
+    ],
+    "fr": [
+      "many",
+      "one",
+      "other"
+    ],
+    "id": [
+      "other"
+    ],
+    "it": [
+      "many",
+      "one",
+      "other"
+    ],
+    "ja": [
+      "other"
+    ],
+    "ko": [
+      "other"
+    ],
+    "pt-PT": [
+      "many",
+      "one",
+      "other"
+    ],
+    "ru": [
+      "few",
+      "many",
+      "one",
+      "other"
+    ],
+    "th": [
+      "other"
+    ],
+    "vi": [
+      "one",
+      "other"
+    ],
+    "zh-CN": [
+      "other"
+    ]
+  }
+}
