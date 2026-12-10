@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 1,
+  "locale": "ko",
+  "languageName": "ko",
+  "sourceLanguage": "zh-CN",
+  "description": "Seeded candidate set produced by the ZeroERA localization skills. Not approved, not uploaded. Technical layers are computed; semantic/linguistic/terminology layers are agent self-assessment pending human/native review.",
+  "generatedBy": "scripts/localization/build-candidate-seed.mjs",
+  "candidates": [
+    {
+      "stringId": 15117,
+      "sourceKey": "UI.SDeck.AxeLine",
+      "file": "StringCn_zh-Hans.textmap.json",
+      "category": "UI",
+      "source": "感受战栗吧！",
+      "locale": "ko",
+      "candidate": "두려움에 떨어라!",
+      "contextRefs": [
+        "data/localization/intelligence/source-context/index.json",
+        "data/localization/intelligence/translation-memory/vi.jsonl"
+      ],
+      "tmMatches": [],
+      "terminologyDecisions": [],
+      "modelVersion": "zeroera-localization-agent/seed-2026-12-10",
+      "skillVersions": {
+        "zeroera-translation-intelligence": "1",
+        "zeroera-vietnamese-localization": "1",
+        "zeroera-game-mechanics-writing": "1",
+        "zeroera-multilingual-localization": "1",
+        "zeroera-terminology-governance": "1",
+        "zeroera-localization-lqa": "1",
+        "zeroera-translation-review": "1"
+      },
+      "lqa": {
+        "layers": {
+          "semantic": {
+            "status": "SELF-ASSESSED",
+            "score": 26
+          },
+          "linguistic": {
+            "status": "SELF-ASSESSED",
+            "score": 15
+          },
+          "terminology": {
+            "status": "SELF-ASSESSED",
+            "score": 12
+          },
+          "mechanical": {
+            "status": "PASS",
+            "score": 25
+          },
+          "technical": {
+            "status": "PASS",
+            "score": 10
+          }
+        },
+        "findings": [],
+        "total": 88,
+        "band": "revision"
+      },
+      "confidence": "medium",
+      "reviewStatus": "pending-human-review",
+      "revisionHistory": [
+        {
+          "revision": 1,
+          "at": "2026-12-10T00:00:00.000Z",
+          "by": "zeroera-localization-agent/seed-2026-12-10",
+          "decision": "created",
+          "reason": "Seed candidate batch."
+        }
+      ],
+      "existing": null
+    },
+    {
+      "stringId": 299,
+      "sourceKey": "BlueprintDes.30023",
+      "file": "StringCn_zh-Hans.textmap.json",
+      "category": "Items",
+      "source": "可制作装备：高级雾霭假面。蓝图可反复使用",
+      "locale": "ko",
+      "candidate": "제작 가능 장비: 고급 안개 가면. 설계도는 재사용할 수 있습니다.",
+      "contextRefs": [
+        "data/localization/intelligence/source-context/index.json",
+        "data/localization/intelligence/translation-memory/vi.jsonl"
+      ],
+      "tmMatches": [],
+      "terminologyDecisions": [],
+      "modelVersion": "zeroera-localization-agent/seed-2026-12-10",
+      "skillVersions": {
+        "zeroera-translation-intelligence": "1",
+        "zeroera-vietnamese-localization": "1",
+        "zeroera-game-mechanics-writing": "1",
+        "zeroera-multilingual-localization": "1",
+        "zeroera-terminology-governance": "1",
+        "zeroera-localization-lqa": "1",
+        "zeroera-translation-review": "1"
+      },
+      "lqa": {
+        "layers": {
+          "semantic": {
+            "status": "SELF-ASSESSED",
+            "score": 26
+          },
+          "linguistic": {
+            "status": "SELF-ASSESSED",
+            "score": 15
+          },
+          "terminology": {
+            "status": "SELF-ASSESSED",
+            "score": 12
+          },
+          "mechanical": {
+            "status": "PASS",
+            "score": 25
+          },
+          "technical": {
+            "status": "PASS",
+            "score": 10
+          }
+        },
+        "findings": [],
+        "total": 88,
+        "band": "revision"
+      },
+      "confidence": "medium",
+      "reviewStatus": "pending-human-review",
+      "revisionHistory": [
+        {
+          "revision": 1,
+          "at": "2026-12-10T00:00:00.000Z",
+          "by": "zeroera-localization-agent/seed-2026-12-10",
+          "decision": "created",
+          "reason": "Seed candidate batch."
+        }
+      ],
+      "existing": null
+    },
+    {
+      "stringId": 1775,
+      "sourceKey": "DesRTW-5_Attack_1",
+      "file": "StringCn_zh-Hans.textmap.json",
+      "category": "Skills",
+      "source": "射出一枚扫描针，攻击11码内最近的敌人，造成攻击力50%的物理伤害，冷却2秒",
+      "locale": "ko",
+      "candidate": "스캔 바늘을 발사해 11m 내 가장 가까운 적을 공격하고, 공격력 50%의 물리 피해를 입힌다. 재사용 대기시간 2초.",
+      "contextRefs": [
+        "data/localization/intelligence/source-context/index.json",
+        "data/localization/intelligence/translation-memory/vi.jsonl"
+      ],
+      "tmMatches": [],
+      "terminologyDecisions": [],
+      "modelVersion": "zeroera-localization-agent/seed-2026-12-10",
+      "skillVersions": {
+        "zeroera-translation-intelligence": "1",
+        "zeroera-vietnamese-localization": "1",
+        "zeroera-game-mechanics-writing": "1",
+        "zeroera-multilingual-localization": "1",
+        "zeroera-terminology-governance": "1",
+        "zeroera-localization-lqa": "1",
+        "zeroera-translation-review": "1"
+      },
+      "lqa": {
+        "layers": {
+          "semantic": {
+            "status": "SELF-ASSESSED",
+            "score": 26
+          },
+          "linguistic": {
+            "status": "SELF-ASSESSED",
+            "score": 15
+          },
+          "terminology": {
+            "status": "SELF-ASSESSED",
+            "score": 12
+          },
+          "mechanical": {
+            "status": "PASS",
+            "score": 25
+          },
+          "technical": {
+            "status": "PASS",
+            "score": 10
+          }
+        },
+        "findings": [],
+        "total": 88,
+        "band": "revision"
+      },
+      "confidence": "medium",
+      "reviewStatus": "pending-human-review",
+      "revisionHistory": [
+        {
+          "revision": 1,
+          "at": "2026-12-10T00:00:00.000Z",
+          "by": "zeroera-localization-agent/seed-2026-12-10",
+          "decision": "created",
+          "reason": "Seed candidate batch."
+        }
+      ],
+      "existing": null
+    },
+    {
+      "stringId": 1123,
+      "sourceKey": "CookLevelUpgrade_Des",
+      "file": "StringCn_zh-Hans.textmap.json",
+      "category": "System",
+      "source": "解锁{0}级<sprite name=icon_personalskills_3_2>烹饪配方",
+      "locale": "ko",
+      "candidate": "{0}레벨 <sprite name=icon_personalskills_3_2> 요리 레시피 해금",
+      "contextRefs": [
+        "data/localization/intelligence/source-context/index.json",
+        "data/localization/intelligence/translation-memory/vi.jsonl"
+      ],
+      "tmMatches": [],
+      "terminologyDecisions": [],
+      "modelVersion": "zeroera-localization-agent/seed-2026-12-10",
+      "skillVersions": {
+        "zeroera-translation-intelligence": "1",
+        "zeroera-vietnamese-localization": "1",
+        "zeroera-game-mechanics-writing": "1",
+        "zeroera-multilingual-localization": "1",
+        "zeroera-terminology-governance": "1",
+        "zeroera-localization-lqa": "1",
+        "zeroera-translation-review": "1"
+      },
+      "lqa": {
+        "layers": {
+          "semantic": {
+            "status": "SELF-ASSESSED",
+            "score": 26
+          },
+          "linguistic": {
+            "status": "SELF-ASSESSED",
+            "score": 15
+          },
+          "terminology": {
+            "status": "SELF-ASSESSED",
+            "score": 12
+          },
+          "mechanical": {
+            "status": "PASS",
+            "score": 25
+          },
+          "technical": {
+            "status": "PASS",
+            "score": 10
+          }
+        },
+        "findings": [],
+        "total": 88,
+        "band": "revision"
+      },
+      "confidence": "medium",
+      "reviewStatus": "pending-human-review",
+      "revisionHistory": [
+        {
+          "revision": 1,
+          "at": "2026-12-10T00:00:00.000Z",
+          "by": "zeroera-localization-agent/seed-2026-12-10",
+          "decision": "created",
+          "reason": "Seed candidate batch."
+        }
+      ],
+      "existing": null
+    },
+    {
+      "stringId": 25381,
+      "sourceKey": "Buff.json#0.Comment",
+      "file": "ScarletTide-ZeroEra-GameTables/Buff.json",
+      "category": "Buffs",
+      "source": "爬塔·加攻:己方全体攻击+5%(整场)",
+      "locale": "ko",
+      "candidate": "탑 등반 · 공격력 증가: 아군 전체 공격력 +5% (전투 전체)",
+      "contextRefs": [
+        "data/localization/intelligence/source-context/index.json",
+        "data/localization/intelligence/translation-memory/vi.jsonl"
+      ],
+      "tmMatches": [],
+      "terminologyDecisions": [],
+      "modelVersion": "zeroera-localization-agent/seed-2026-12-10",
+      "skillVersions": {
+        "zeroera-translation-intelligence": "1",
+        "zeroera-vietnamese-localization": "1",
+        "zeroera-game-mechanics-writing": "1",
+        "zeroera-multilingual-localization": "1",
+        "zeroera-terminology-governance": "1",
+        "zeroera-localization-lqa": "1",
+        "zeroera-translation-review": "1"
+      },
+      "lqa": {
+        "layers": {
+          "semantic": {
+            "status": "SELF-ASSESSED",
+            "score": 26
+          },
+          "linguistic": {
+            "status": "SELF-ASSESSED",
+            "score": 15
+          },
+          "terminology": {
+            "status": "SELF-ASSESSED",
+            "score": 12
+          },
+          "mechanical": {
+            "status": "PASS",
+            "score": 25
+          },
+          "technical": {
+            "status": "PASS",
+            "score": 10
+          }
+        },
+        "findings": [],
+        "total": 88,
+        "band": "revision"
+      },
+      "confidence": "medium",
+      "reviewStatus": "pending-human-review",
+      "revisionHistory": [
+        {
+          "revision": 1,
+          "at": "2026-12-10T00:00:00.000Z",
+          "by": "zeroera-localization-agent/seed-2026-12-10",
+          "decision": "created",
+          "reason": "Seed candidate batch."
+        }
+      ],
+      "existing": null
+    },
+    {
+      "stringId": 145,
+      "sourceKey": "AvgSummary.3002bb",
+      "file": "StringCn_zh-Hans.textmap.json",
+      "category": "Story",
+      "source": "靠港前，奥普雷和医疗5号向大家介绍维多利亚：这是诺瓦帝国的盟友，也是历任领航者上任后的第一站。防卫3号刚讲完四个城区和宫宴的安排，雷达就发出了灾祸预警。",
+      "locale": "ko",
+      "candidate": "정박 전, 오프레이와 RTW-5가 모두에게 빅토리아를 소개했다. 노바 제국의 동맹이자 역대 내비게이터가 취임 후 처음 들르는 곳이다. KPW-3가 네 구역과 궁정 연회 일정을 막 설명을 마쳤을 때, 레이더가 재앙 경보를 울렸다.",
+      "contextRefs": [
+        "data/localization/intelligence/source-context/index.json",
+        "data/localization/intelligence/translation-memory/vi.jsonl"
+      ],
+      "tmMatches": [],
+      "terminologyDecisions": [],
+      "modelVersion": "zeroera-localization-agent/seed-2026-12-10",
+      "skillVersions": {
+        "zeroera-translation-intelligence": "1",
+        "zeroera-vietnamese-localization": "1",
+        "zeroera-game-mechanics-writing": "1",
+        "zeroera-multilingual-localization": "1",
+        "zeroera-terminology-governance": "1",
+        "zeroera-localization-lqa": "1",
+        "zeroera-translation-review": "1"
+      },
+      "lqa": {
+        "layers": {
+          "semantic": {
+            "status": "SELF-ASSESSED",
+            "score": 26
+          },
+          "linguistic": {
+            "status": "SELF-ASSESSED",
+            "score": 15
+          },
+          "terminology": {
+            "status": "SELF-ASSESSED",
+            "score": 12
+          },
+          "mechanical": {
+            "status": "PASS",
+            "score": 25
+          },
+          "technical": {
+            "status": "PASS",
+            "score": 10
+          }
+        },
+        "findings": [],
+        "total": 88,
+        "band": "revision"
+      },
+      "confidence": "medium",
+      "reviewStatus": "pending-human-review",
+      "revisionHistory": [
+        {
+          "revision": 1,
+          "at": "2026-12-10T00:00:00.000Z",
+          "by": "zeroera-localization-agent/seed-2026-12-10",
+          "decision": "created",
+          "reason": "Seed candidate batch."
+        }
+      ],
+      "existing": null
+    }
+  ]
+}
