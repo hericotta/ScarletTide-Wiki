@@ -146,14 +146,16 @@ export const listTests = [
     expected: 'Equipment filtering yields matching cards and card clicks open the correct detail page.',
     async run(ctx) {
       await ctx.goto('/equipment');
-      assertAtLeast(await cards(ctx.page, '/equipment/').count(), 1, 'Equipment list rendered no cards');
+      assertAtLeast(await ctx.page.locator('main [data-equip-piece]').count(), 1, 'Equipment list rendered no pieces');
+      assertAtLeast(await ctx.page.locator('main [data-equipment-set]').count(), 1, 'Equipment list rendered no set entries');
+      assertAtLeast(await ctx.page.locator('main [data-equipment-set] [data-rarity-stars]').count(), 1, 'Equipment set entries show no rarity stars');
       const form = ctx.page.locator('main form[method="GET"]').first();
       const rare = await selectFirstNonEmpty(ctx.page, 'main select[name="rare"]');
       await submitForm(ctx.page, form);
       assertEqual(new URL(ctx.page.url()).searchParams.get('rare'), rare, 'Equipment rarity missing from URL');
-      const filtered = cards(ctx.page, '/equipment/');
+      const filtered = ctx.page.locator('main [data-equip-piece]');
       const count = await filtered.count();
-      assertAtLeast(count, 1, `Equipment rarity ${rare} returned no cards`);
+      assertAtLeast(count, 1, `Equipment rarity ${rare} returned no pieces`);
       const texts = await filtered.evaluateAll((items) => items.map((item) => item.innerText));
       const stars = '★'.repeat(Number(rare));
       const invalid = texts.filter((text) => !text.includes(stars) || text.includes(`${rare}★`));
@@ -241,6 +243,46 @@ export const listTests = [
       const heading = await mainHeading(ctx.page);
       assert(heading.length > 0, 'Item detail H1 is empty');
       ctx.setActual(`Type ${type} returned ${count} cards; ${href} opened with H1 "${heading}".`);
+    }
+  },
+  {
+    id: 'EQUIP-002',
+    name: 'Equipment Parts selector updates the selected piece without losing the set context',
+    suite: 'modules',
+    tags: ['regression', 'presentation'],
+    severity: 'P1',
+    preconditions: 'An equipment detail fixture with a multi-piece set exists.',
+    steps: [
+      'Open the equipment detail page.',
+      'Assert the set effects and at least two Parts are rendered.',
+      'Select another Part and assert the selected panel and URL update while set effects remain.'
+    ],
+    expected: 'Selecting a Part updates the piece information and shareable URL, keeping the set header/effects.',
+    async run(ctx) {
+      const equipment = ctx.fixtures.equipment;
+      assert(equipment, 'No equipment fixture available');
+      await ctx.goto(equipment.path);
+      const parts = ctx.page.locator('main [data-equip-part]');
+      const partCount = await parts.count();
+      assertAtLeast(partCount, 2, 'Equipment detail shows fewer than two Parts');
+      const setHeader = await ctx.page.locator('main [data-equipment-set-detail] [data-detail-header]').innerText();
+      assert(setHeader.includes('★'), 'Set header does not show rarity stars');
+      const firstPart = parts.first();
+      const firstSelected = await ctx.page.locator('main [data-equip-selected]').innerText();
+      const target = parts.nth(1);
+      const targetId = await target.getAttribute('data-equip-part');
+      await target.click();
+      await ctx.page.waitForTimeout(250);
+      const secondSelected = await ctx.page.locator('main [data-equip-selected]').innerText();
+      assert(secondSelected !== firstSelected, 'Selected piece panel did not change');
+      assertEqual(await firstPart.getAttribute('aria-selected'), 'false', 'Previous Part is still aria-selected');
+      assert(
+        new URL(ctx.page.url()).pathname === `/equipment/${targetId}`,
+        `URL was not updated to the selected piece: ${ctx.page.url()}`
+      );
+      assertEqual(await target.getAttribute('aria-selected'), 'true', 'Selected Part is not marked aria-selected');
+      assert((await ctx.page.locator('main [data-equipment-set-detail] [data-detail-header]').innerText()) === setHeader, 'Set header changed after selecting a Part');
+      ctx.setActual(`Parts ${partCount}; selected ${firstSelected} -> ${secondSelected}; URL ${new URL(ctx.page.url()).pathname}.`);
     }
   },
   {

@@ -9,6 +9,7 @@ const VIEWPORTS = ['mobile-360', 'mobile', 'tablet', 'desktop-1366', 'desktop'];
 const PAGES = [
   { id: 'home', path: '/' },
   { id: 'characters', path: '/characters' },
+  { id: 'equipment-list', path: '/equipment' },
   { id: 'equipment-detail', path: '/equipment/601016' },
   { id: 'story-detail', path: '/story/avg-1' },
   { id: 'tidemark-detail', path: '/tide-scars/300101' }
