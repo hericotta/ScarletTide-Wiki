@@ -1,6 +1,6 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
-  import { display, displayName, recipeKindLabel } from '#lib/format';
+  import { display, displayName, rarityLabel, recipeKindLabel } from '#lib/format';
   import PageHeader from '#lib/components/PageHeader.svelte';
   import Pagination from '#lib/components/Pagination.svelte';
   import EmptyState from '#lib/components/EmptyState.svelte';
@@ -41,7 +41,7 @@
       <select class="select" name="rare">
         <option value="">{t(locale, 'common.all')}</option>
         {#each data.facets.rareLevels as rare}
-          <option value={rare} selected={String(rare) === data.filters.rare}>{rare}★</option>
+          <option value={rare} selected={String(rare) === data.filters.rare}>{rarityLabel(rare)}</option>
         {/each}
       </select>
     </label>
@@ -85,7 +85,7 @@
               {#if name.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}
             </td>
             <td><span class:chip-ember={recipe.kind === 'recipe'} class:chip-gold={recipe.kind === 'compose'} class="chip">{recipeKindLabel(locale, recipe.kind)}</span></td>
-            <td>{recipe.rareLevel !== null ? `${recipe.rareLevel}★` : '—'}</td>
+            <td>{rarityLabel(recipe.rareLevel)}</td>
             <td class="tabular-nums">{recipe.rewards.length}</td>
             <td class="tabular-nums">{recipe.costs?.length ?? recipe.deduct?.length ?? 0}</td>
             <td class="font-mono text-[10px] text-ink-500">{recipe.icon ?? recipe.itemId ?? '—'}</td>

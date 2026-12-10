@@ -4,9 +4,10 @@ import test from 'node:test';
 
 register('./ts-extension-hook.mjs', import.meta.url);
 
-const { formatBirthday, formatNumber, formatPermilleAsPercent, formatTimestamp, formatTypedValue } = await import(
+const { formatBirthday, formatNumber, formatPermilleAsPercent, formatTimestamp, formatTypedValue, rarityLabel } = await import(
   '../src/lib/format.ts'
 );
+const { activeBreak, breakBonusStats } = await import('../src/lib/ascension.ts');
 const { attributeForField, attributeForType, formatAttributeField, formatAttributeType } = await import(
   '../src/lib/attribute-registry.ts'
 );
@@ -42,10 +43,10 @@ test('numbers respect the display locale grouping', () => {
 });
 
 test('birthdays format month/day per locale without inventing a year', () => {
-  assert.equal(formatBirthday('12.7', 'en'), '12/7');
-  assert.equal(formatBirthday('12.7', 'vi'), '7/12');
-  assert.equal(formatBirthday('2.10', 'en'), '2/10');
-  assert.equal(formatBirthday('2.10', 'vi'), '10/2');
+  assert.equal(formatBirthday('12.7', 'en'), 'December 7');
+  assert.equal(formatBirthday('12.7', 'vi'), '7 tháng 12');
+  assert.equal(formatBirthday('2.10', 'en'), 'February 10');
+  assert.equal(formatBirthday('2.10', 'vi'), '10 tháng 2');
   assert.equal(formatBirthday('13.40', 'en'), '—');
   assert.equal(formatBirthday(null, 'en'), '—');
   assert.equal(formatBirthday('2', 'en'), '—');
@@ -145,4 +146,30 @@ test('enum token replacement localizes prose excerpts without touching other tex
 test('unverified enemy elements never invent a name', () => {
   assert.equal(enemyElementLabel('en', 1), 'Unverified element');
   assert.equal(enemyElementLabel('vi', 3), 'Nguyên tố chưa xác minh');
+});
+
+test('rarity renders repeated stars without a numeric prefix (global rule)', () => {
+  assert.equal(rarityLabel(1), '★');
+  assert.equal(rarityLabel(3), '★★★');
+  assert.equal(rarityLabel(5), '★★★★★');
+  assert.equal(rarityLabel(6), '★★★★★★');
+  assert.equal(rarityLabel(null), '—');
+});
+
+test('ascension bonuses follow the active break milestone without interpolation', () => {
+  const breaks = [
+    { BreakLevel: 1, HeroLevelUpLimit: 30, AttrTypeHp: 0, AttrTypeAtt: 0 },
+    { BreakLevel: 2, HeroLevelUpLimit: 40, AttrTypeHp: 262, AttrTypeAtt: 17 },
+    { BreakLevel: 3, HeroLevelUpLimit: 50, AttrTypeHp: 524, AttrTypeAtt: 34 }
+  ];
+  assert.equal(activeBreak(breaks, 25)?.BreakLevel, 1);
+  assert.equal(activeBreak(breaks, 31)?.BreakLevel, 2);
+  assert.equal(activeBreak(breaks, 45)?.BreakLevel, 3);
+  assert.equal(activeBreak(breaks, 50)?.BreakLevel, 3);
+  assert.equal(activeBreak(breaks, 99)?.BreakLevel, 3);
+  assert.deepEqual(breakBonusStats(breaks, 25, 'en'), []);
+  const at31 = breakBonusStats(breaks, 31, 'en');
+  assert.ok(at31.some((s) => s.label === 'HP' && s.value === '+262'));
+  assert.ok(at31.some((s) => s.label === 'ATK' && s.value === '+17'));
+  assert.deepEqual(breakBonusStats(breaks, 39, 'en'), at31, 'no interpolation between milestones');
 });

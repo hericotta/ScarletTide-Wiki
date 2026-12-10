@@ -101,10 +101,10 @@ export const presentationTests = [
     async run(ctx) {
       await ctx.goto('/characters/3001');
       const en = await birthdayText(ctx.page);
-      assertEqual(en, '12/7', `English birthday should be 12/7, got "${en}"`);
+      assertEqual(en, 'December 7', `English birthday should be December 7, got "${en}"`);
       await ctx.goto('/api/locale/vi?redirect=/characters/3001');
       const vi = await birthdayText(ctx.page);
-      assertEqual(vi, '7/12', `Vietnamese birthday should be 7/12, got "${vi}"`);
+      assertEqual(vi, '7 tháng 12', `Vietnamese birthday should be 7 tháng 12, got "${vi}"`);
       ctx.setActual(`Birthday rendered as ${en} (en) and ${vi} (vi) from raw 12.7.`);
     }
   },

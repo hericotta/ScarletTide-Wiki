@@ -354,7 +354,7 @@ export const detailTests = [
       await ctx.goto(character.path);
       const tablist = ctx.page.locator('[data-section-tabs]');
       await tablist.waitFor({ state: 'visible', timeout: 15000 });
-      assertEqual(await tablist.locator('[role="tab"]').count(), 5, 'Expected five character detail tabs');
+      assertEqual(await tablist.locator('[role="tab"]').count(), 3, 'Expected three character detail tabs');
       assertEqual(await tablist.locator('[role="tab"][aria-selected="true"]').count(), 1, 'Expected exactly one selected tab');
 
       const first = tablist.locator('[role="tab"]').first();
@@ -363,11 +363,11 @@ export const detailTests = [
       await ctx.page.waitForTimeout(150);
       const selected = tablist.locator('[role="tab"][aria-selected="true"]');
       assertEqual(await selected.count(), 1, 'Keyboard navigation left zero or multiple selected tabs');
-      assert((await selected.getAttribute('id')) !== 'tab-overview', 'ArrowRight did not move tab selection');
+      assert((await selected.getAttribute('id')) !== 'tab-skills', 'ArrowRight did not move tab selection');
       const panelId = await selected.getAttribute('aria-controls');
       assert(panelId, 'Selected tab has no aria-controls target');
       assert(await ctx.page.locator(`#${panelId}`).isVisible(), 'Selected tab panel is not visible');
-      assert(!(await ctx.page.locator('#panel-overview').isVisible()), 'Inactive overview panel remains visible');
+      assert(!(await ctx.page.locator('#panel-skills').isVisible()), 'Inactive skills panel remains visible');
       ctx.setActual(`Tablist moved to ${await selected.getAttribute('id')} with ${panelId} visible.`);
     }
   },

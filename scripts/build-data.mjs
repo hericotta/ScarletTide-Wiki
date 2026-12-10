@@ -3,6 +3,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 
 import { loadCrowdinTranslations } from './localization/crowdin-translations.mjs';
+import { pinyin } from 'pinyin-pro';
 
 const ROOT = process.cwd();
 const SOURCE_DIR = path.join(ROOT, 'data', 'source');
@@ -258,6 +259,23 @@ function genericTranslations(sourceText, zhMap, key) {
     }
   }
   return { translations, translationSources };
+}
+
+
+/**
+ * Latin display name for a voice actor: Chinese names become toneless pinyin
+ * with capitalized syllables ("真理" -> "Zhen Li"), Latin names are returned
+ * unchanged. Derived from the original Chinese, never from a Han-Vietnamese
+ * rendering. Returns null when the source is empty or already Latin (the UI
+ * then keeps the original Latin name).
+ */
+function cvPinyin(rawKey, zhMap) {
+  const zh = rawKey ? zhMap.get(rawKey) : null;
+  if (!zh || !/[\u4e00-\u9fff]/.test(zh)) return null;
+  const syllables = pinyin(zh, { toneType: 'none', type: 'array' });
+  return syllables
+    .map((syllable) => (/^[a-z]/.test(syllable) ? syllable.charAt(0).toUpperCase() + syllable.slice(1) : syllable))
+    .join(' ');
 }
 
 function localized(key, zhMap, viMap, enMap = new Map()) {
@@ -868,6 +886,7 @@ function main() {
     const story = localized(hero.Cstory, zhMap, viMap, enMap);
     const baseinfo = localized(hero.Baseinfo, zhMap, viMap, enMap);
     const cv = localized(hero.CV, zhMap, viMap, enMap);
+    const cvLatin = cvPinyin(hero.CV, zhMap);
     const stars = heroStarRows
       .filter((row) => row.HeroID === hero.ID)
       .sort((a, b) => a.StarLevel - b.StarLevel);
@@ -998,6 +1017,7 @@ function main() {
       story,
       baseinfo,
       cv,
+      cvPinyin: cvLatin,
       birthday: hero.Birthday || null,
       dataName: hero.DataName || null,
       rareLevel: hero.RareLevel ?? null,

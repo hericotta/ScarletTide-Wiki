@@ -1,6 +1,7 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
   import { display, formatNumber, formatPermilleAsPercent, rarityLabel } from '#lib/format';
+  import { breakBonusStats } from '#lib/ascension';
   import EmptyState from '#lib/components/EmptyState.svelte';
   import Breadcrumbs from '#lib/components/Breadcrumbs.svelte';
   import SplashArt from '#lib/components/SplashArt.svelte';
@@ -101,6 +102,13 @@
             <RangeControl id="tide-level" label={t(locale, 'common.level')} min={1} max={maxLevel} bind:value={level} />
             <div class="rounded-lg border border-ink-700/70 bg-ink-900/50 p-2.5">
               <StatChips value={selectedLevel} {locale} columns={3} />
+              {#if breakBonusStats(card.breaks, level, locale).length}
+                <div class="mt-2 flex flex-wrap gap-1.5 border-t border-ink-800/80 pt-2">
+                  {#each breakBonusStats(card.breaks, level, locale) as bonus}
+                    <span class="chip chip-gold text-[10px]">{bonus.label}: {bonus.value}</span>
+                  {/each}
+                </div>
+              {/if}
             </div>
           </div>
           <details class="mt-2 rounded-lg border border-ink-700/70 bg-ink-950/40">

@@ -34,7 +34,7 @@
     <select class="select" name="rare">
       <option value="">{t(locale, 'common.all')}</option>
       {#each data.facets.rares as rare}
-        <option value={rare} selected={String(rare) === data.filters.rare}>{rare}★</option>
+        <option value={rare} selected={String(rare) === data.filters.rare}>{rarityLabel(rare)}</option>
       {/each}
     </select>
   </label>
@@ -61,7 +61,7 @@
         summary={suitName?.text ?? ''}
         imageAlt={name.text ?? ''}
         category="equipment"
-        badge={equip.rare ? `${equip.rare}★` : ''}
+        badge={rarityLabel(equip.rare)}
         compact
       />
     {/each}

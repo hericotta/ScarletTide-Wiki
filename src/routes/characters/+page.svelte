@@ -1,7 +1,7 @@
 <script lang="ts">
   import { page } from '$app/state';
   import { t, type Locale } from '#lib/i18n';
-  import { display, displayName } from '#lib/format';
+  import { display, displayName, rarityLabel } from '#lib/format';
   import { buildQuery } from '#lib/pagination';
   import PageHeader from '#lib/components/PageHeader.svelte';
   import Pagination from '#lib/components/Pagination.svelte';
@@ -25,7 +25,7 @@
         ? { label: t(locale, 'common.search'), value: data.filters.q, href: `${page.url.pathname}${buildQuery(page.url, { q: null, page: null })}` }
         : null,
       data.filters.rarity
-        ? { label: t(locale, 'characters.rarity'), value: `${data.filters.rarity}★`, href: `${page.url.pathname}${buildQuery(page.url, { rarity: null, page: null })}` }
+        ? { label: t(locale, 'characters.rarity'), value: rarityLabel(data.filters.rarity), href: `${page.url.pathname}${buildQuery(page.url, { rarity: null, page: null })}` }
         : null,
       data.filters.sort !== 'id'
         ? { label: t(locale, 'common.sort'), value: sortLabels[data.filters.sort] ?? data.filters.sort, href: `${page.url.pathname}${buildQuery(page.url, { sort: null, page: null })}` }
@@ -56,7 +56,7 @@
     <select class="select" name="rarity">
       <option value="">{t(locale, 'common.all')}</option>
       {#each data.facets.rarities as rarity}
-        <option value={rarity} selected={String(rarity) === data.filters.rarity}>{rarity}★</option>
+        <option value={rarity} selected={String(rarity) === data.filters.rarity}>{rarityLabel(rarity)}</option>
       {/each}
     </select>
   </label>
@@ -88,7 +88,7 @@
         imagePosition="top"
         mediaAspect="portrait"
         category="character"
-        badge={character.rareLevel ? `${character.rareLevel}★` : ''}
+        badge={rarityLabel(character.rareLevel)}
         compact
       />
     {/each}
