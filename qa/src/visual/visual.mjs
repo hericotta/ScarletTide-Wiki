@@ -45,17 +45,22 @@ function comparePng(baselineBuffer, currentBuffer, label) {
 async function settle(page) {
   await page.evaluate(async () => {
     if (document.fonts?.ready) await document.fonts.ready;
-    await Promise.all(
-      [...document.images]
-        .filter((image) => !image.complete)
-        .map(
-          (image) =>
-            new Promise((resolve) => {
-              image.addEventListener('load', resolve, { once: true });
-              image.addEventListener('error', resolve, { once: true });
-            })
-        )
-    );
+    // Off-screen lazy images may never load; bound the wait so screenshots
+    // are not blocked forever by a legitimate pending state.
+    await Promise.race([
+      Promise.all(
+        [...document.images]
+          .filter((image) => !image.complete)
+          .map(
+            (image) =>
+              new Promise((resolve) => {
+                image.addEventListener('load', resolve, { once: true });
+                image.addEventListener('error', resolve, { once: true });
+              })
+          )
+      ),
+      new Promise((resolve) => setTimeout(resolve, 15000))
+    ]);
   });
   await page.waitForTimeout(250);
 }

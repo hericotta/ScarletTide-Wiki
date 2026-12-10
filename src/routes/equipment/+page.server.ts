@@ -2,8 +2,20 @@ import type { PageServerLoad } from './$types';
 import { getEquipment } from '#lib/server/data';
 import { paginate } from '#lib/pagination';
 
+// Search covers individual equipment IDs/names/icons and the parent set
+// (ID + every localized name), so a set can be found by its own identity.
 function haystack(item: any): string {
-  return [item.id, item.name?.zh, item.name?.vi, item.name?.en, item.icon, item.suit?.name?.zh]
+  return [
+    item.id,
+    item.name?.zh,
+    item.name?.vi,
+    item.name?.en,
+    item.icon,
+    item.suit?.id,
+    item.suit?.name?.zh,
+    item.suit?.name?.vi,
+    item.suit?.name?.en
+  ]
     .filter(Boolean)
     .join(' ')
     .toLowerCase();
@@ -48,19 +60,25 @@ export const load: PageServerLoad = ({ url }) => {
       path: [...group.pieces].sort(pieceOrder)[0]?.path ?? '/equipment',
       pieces: [...group.pieces].sort(pieceOrder),
       allPieceCount: allPieces.length,
+      // Deterministic representative: the smallest child equipment id.
+      minPieceId: Math.min(...allPieces.map((item: any) => item.id)),
       rarityLevels: [
         ...new Set(allPieces.map((item: any) => item.rare).filter((value: any) => value !== null && value !== undefined))
       ].sort((a: any, b: any) => Number(a) - Number(b))
     };
   });
 
+  // Deterministic set-level sort rules:
+  //   id   -> smallest child equipment id (stable under filters)
+  //   name -> source set name (zh collation), tie-break by set id
+  //   rare -> highest available rarity desc, tie-break by set id
   sets = sets.sort((a, b) => {
-    if (sort === 'name') return String(a.name?.zh ?? '').localeCompare(String(b.name?.zh ?? ''), 'zh-Hans');
+    if (sort === 'name') return String(a.name?.zh ?? '').localeCompare(String(b.name?.zh ?? ''), 'zh-Hans') || a.id - b.id;
     if (sort === 'rare') {
       const max = (set: any) => Math.max(0, ...set.rarityLevels.map(Number));
       return max(b) - max(a) || a.id - b.id;
     }
-    return a.id - b.id;
+    return a.minPieceId - b.minPieceId;
   });
 
   return {
