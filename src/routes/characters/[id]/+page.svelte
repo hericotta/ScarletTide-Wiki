@@ -2,6 +2,7 @@
   import { onMount } from 'svelte';
   import { t, type Locale } from '#lib/i18n';
   import { display, displayName, formatBirthday, formatNumber, rarityLabel } from '#lib/format';
+  import { breakBonusStats } from '#lib/ascension';
   import EmptyState from '#lib/components/EmptyState.svelte';
   import Breadcrumbs from '#lib/components/Breadcrumbs.svelte';
   import Icon from '#lib/components/Icon.svelte';
@@ -19,11 +20,14 @@
   let description = $derived(display(character.description, locale));
   let story = $derived(display(character.story, locale));
   let baseinfo = $derived(display(character.baseinfo, locale));
-  let cv = $derived(display(character.cv, locale));
+  // CV: pinyin for Chinese names (from the original Chinese), Latin names kept.
+  let cvText = $derived(
+    character.cvPinyin ?? character.cv?.zh ?? display(character.cv, locale).text ?? '—'
+  );
 
-  const TAB_IDS = ['overview', 'skills', 'progression', 'tidemarks', 'story'];
+  const TAB_IDS = ['skills', 'progression', 'tidemarks'];
   let tabsReady = $state(false);
-  let activeTab = $state('overview');
+  let activeTab = $state('skills');
 
   onMount(() => {
     tabsReady = true;
@@ -40,23 +44,13 @@
   let maxLevel = $derived(Math.max(1, character.levels.length));
   let level = $state(1);
   let selectedLevel = $derived(character.levels.find((row: any) => row.Level === level) ?? character.levels[0] ?? null);
+  // Base stats at the selected level + ascension bonuses of the active break
+  // milestone only (no interpolation, no locked-milestone stats).
   let levelStats = $derived([
-    { label: 'HP', value: formatNumber(selectedLevel?.AttrTypeHp) },
-    { label: 'ATK', value: formatNumber(selectedLevel?.AttrTypeAtt) },
-    { label: 'DEF', value: formatNumber(selectedLevel?.AttrTypeDef) },
-    { label: 'EXP', value: formatNumber(selectedLevel?.RequireExp) },
-    { label: t(locale, 'characters.gold'), value: formatNumber(selectedLevel?.RequireGold, locale), tone: 'accent' as const }
-  ]);
-
-  let overviewStats = $derived([
-    { label: t(locale, 'characters.rarity'), value: rarityLabel(character.rareLevel) },
-    { label: t(locale, 'characters.birthday'), value: formatBirthday(character.raw?.Birthday ?? character.birthday, locale) },
-    { label: t(locale, 'characters.cv'), value: cv.text ?? '—' },
-    { label: t(locale, 'characters.power'), value: character.power ?? '—' },
-    { label: t(locale, 'characters.skills'), value: character.skills.length },
-    { label: t(locale, 'characters.talents'), value: character.talents.length },
-    { label: t(locale, 'characters.tidemarkSection'), value: character.subcards.length },
-    { label: t(locale, 'characters.voicesProfile'), value: character.voices.length }
+    { label: 'HP', value: formatNumber(selectedLevel?.AttrTypeHp, locale) },
+    { label: 'ATK', value: formatNumber(selectedLevel?.AttrTypeAtt, locale) },
+    { label: 'DEF', value: formatNumber(selectedLevel?.AttrTypeDef, locale) },
+    ...breakBonusStats(character.breaks, level, locale).map((stat) => ({ ...stat, tone: 'accent' as const }))
   ]);
 
   let progressionRows = $derived([
@@ -66,8 +60,6 @@
       hp: row.AttrTypeHp,
       atk: row.AttrTypeAtt,
       def: row.AttrTypeDef,
-      exp: row.RequireExp,
-      gold: row.RequireGold,
       cap: null
     })),
     ...character.breaks.map((row: any) => ({
@@ -76,8 +68,6 @@
       hp: row.AttrTypeHp,
       atk: row.AttrTypeAtt,
       def: row.AttrTypeDef,
-      exp: null,
-      gold: null,
       cap: row.HeroLevelUpLimit
     }))
   ]);
@@ -121,12 +111,68 @@
       <p class="mt-2 max-w-3xl text-[13px] leading-5 text-ink-300">
         {#if description.text}{description.text}{#if description.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}{:else}<span class="text-ink-500">{t(locale, 'common.noData')}</span>{/if}
       </p>
-      <dl class="mt-3 grid grid-cols-2 gap-x-4 gap-y-2 text-[11px] sm:grid-cols-4">
+      <dl class="mt-3 grid grid-cols-2 gap-x-4 gap-y-2 text-[11px] sm:grid-cols-3">
         <div><dt class="text-ink-500">{t(locale, 'characters.birthday')}</dt><dd class="mt-0.5 text-ink-200">{formatBirthday(character.raw?.Birthday ?? character.birthday, locale)}</dd></div>
-        <div><dt class="text-ink-500">{t(locale, 'characters.cv')}</dt><dd class="mt-0.5 text-ink-200">{cv.text ?? '—'}</dd></div>
+        <div><dt class="text-ink-500">{t(locale, 'characters.cv')}</dt><dd class="mt-0.5 text-ink-200">{cvText}</dd></div>
         <div><dt class="text-ink-500">{t(locale, 'characters.power')}</dt><dd class="mt-0.5 text-ink-200">{character.power ?? '—'}</dd></div>
-        <div><dt class="text-ink-500">{t(locale, 'characters.subcards')}</dt><dd class="mt-0.5 text-ink-200">{character.subcards.length}</dd></div>
       </dl>
+
+      <div class="mt-4 space-y-2">
+        {#if story.text}
+          <details class="group panel-flat p-3">
+            <summary class="flex list-none items-center justify-between gap-2 text-[11px] font-medium uppercase tracking-wider text-ink-300 [&::-webkit-details-marker]:hidden">
+              <span>{t(locale, 'characters.storySection')}</span>
+              <Icon name="chevron-down" size={14} className="shrink-0 transition group-open:rotate-180" />
+            </summary>
+            <div class="prose-data mt-2 max-h-[30rem] overflow-y-auto overscroll-contain whitespace-pre-wrap break-words text-[12px] leading-5 text-ink-300">{story.text}</div>
+          </details>
+        {/if}
+
+        {#if baseinfo.text}
+          <details class="group panel-flat p-3">
+            <summary class="flex list-none items-center justify-between gap-2 text-[11px] font-medium uppercase tracking-wider text-ink-300 [&::-webkit-details-marker]:hidden">
+              <span>{t(locale, 'characters.profile')}</span>
+              <Icon name="chevron-down" size={14} className="shrink-0 transition group-open:rotate-180" />
+            </summary>
+            <div class="mt-2 max-h-[24rem] overflow-y-auto overscroll-contain whitespace-pre-wrap break-words text-[11px] leading-5 text-ink-400">{baseinfo.text}</div>
+          </details>
+        {/if}
+
+        {#if character.topics.length}
+          <details class="group panel-flat p-3">
+            <summary class="flex list-none items-center justify-between gap-2 text-[11px] font-medium uppercase tracking-wider text-ink-300 [&::-webkit-details-marker]:hidden">
+              <span>{t(locale, 'characters.crewTopics')}</span>
+              <Icon name="chevron-down" size={14} className="shrink-0 transition group-open:rotate-180" />
+            </summary>
+            <ul class="mt-2 space-y-1.5">
+              {#each character.topics as topic}
+                {@const topicName = display(topic.title, locale)}
+                <li><a href={`/story/crew-topic-${topic.id}`} class="link text-[12px]">{topicName.text ?? t(locale, 'story.kind.crew-topic')}</a></li>
+              {/each}
+            </ul>
+          </details>
+        {/if}
+
+        {#if character.voices.length}
+          <details class="group panel-flat p-3">
+            <summary class="flex list-none items-center justify-between gap-2 text-[11px] font-medium uppercase tracking-wider text-ink-300 [&::-webkit-details-marker]:hidden">
+              <span>{t(locale, 'characters.voicesProfile')} · {character.voices.length}</span>
+              <Icon name="chevron-down" size={14} className="shrink-0 transition group-open:rotate-180" />
+            </summary>
+            <p class="mb-2 mt-2 text-[10px] leading-4 text-ink-600">{t(locale, 'characters.skillVoiceNote')}</p>
+            <div class="max-h-80 space-y-1 overflow-y-auto overscroll-contain">
+              {#each character.voices as voice}
+                {@const voiceName = display(voice.name, locale)}
+                {@const voiceDes = display(voice.description, locale)}
+                <div class="border-b border-ink-800/60 py-1 text-[10px]">
+                  <span class="block break-words text-ink-300">{voiceName.text ?? t(locale, 'characters.voicesProfile')}</span>
+                  {#if voiceDes.text}<p class="mt-0.5 whitespace-pre-wrap break-words text-ink-500">{voiceDes.text}</p>{/if}
+                </div>
+              {/each}
+            </div>
+          </details>
+        {/if}
+      </div>
     </div>
   </div>
 
@@ -136,35 +182,12 @@
         label={t(locale, 'characters.title')}
         bind:active={activeTab}
         items={[
-          { id: 'overview', label: t(locale, 'characters.overview') },
           { id: 'skills', label: t(locale, 'characters.skills') },
           { id: 'progression', label: t(locale, 'characters.levelTable') },
-          { id: 'tidemarks', label: t(locale, 'characters.tidemarkSection') },
-          { id: 'story', label: t(locale, 'characters.storySection') }
+          { id: 'tidemarks', label: t(locale, 'characters.tidemarkSection') }
         ]}
       />
     {/if}
-
-    <div
-      id="panel-overview"
-      role={tabsReady ? 'tabpanel' : undefined}
-      aria-labelledby={tabsReady ? 'tab-overview' : undefined}
-      hidden={tabsReady && activeTab !== 'overview'}
-      class="space-y-4"
-    >
-      <StatList items={overviewStats} />
-      {#if character.topics.length}
-        <section class="panel-flat p-3">
-          <h2 class="mb-2 text-[11px] font-medium uppercase tracking-wider text-ink-400">{t(locale, 'characters.crewTopics')}</h2>
-          <ul class="space-y-1.5">
-            {#each character.topics as topic}
-              {@const topicName = display(topic.title, locale)}
-              <li><a href={`/story/crew-topic-${topic.id}`} class="link text-[12px]">{topicName.text ?? t(locale, 'story.kind.crew-topic')}</a></li>
-            {/each}
-          </ul>
-        </section>
-      {/if}
-    </div>
 
     <div
       id="panel-skills"
@@ -228,11 +251,11 @@
       <section>
         <div class="mb-2 flex items-center justify-between gap-2">
           <h2 class="section-title">{t(locale, 'characters.talents')}</h2>
-          <span class="chip">{character.talents.length}</span>
+          <span class="chip">{character.talents.filter((talent: any) => talent.NodeType === 3 || talent.NodeType === 2).length}</span>
         </div>
         {#if character.talents.length}
           <div class="space-y-2">
-            {#each [{ type: 1, label: 'characters.talentCore', open: true }, { type: 3, label: 'characters.talentMajor', open: true }, { type: 2, label: 'characters.talentMinor', open: false }] as group}
+            {#each [{ type: 3, label: 'characters.talentMajor', open: true }, { type: 2, label: 'characters.talentMinor', open: false }] as group}
               {@const groupTalents = character.talents.filter((talent: any) => talent.NodeType === group.type)}
               {#if groupTalents.length}
                 <details class="rounded-lg border border-ink-700/70 bg-ink-950/40" open={group.open}>
@@ -279,17 +302,15 @@
             </summary>
             <div class="max-h-[28rem] overflow-auto border-t border-ink-800/80">
               <table class="data-table">
-                <thead><tr><th>{t(locale, 'common.type')}</th><th>{t(locale, 'common.level')}</th><th>HP</th><th>ATK</th><th>DEF</th><th>EXP</th><th>Gold</th><th>Cap</th></tr></thead>
+                <thead><tr><th>{t(locale, 'common.type')}</th><th>{t(locale, 'common.level')}</th><th>HP</th><th>ATK</th><th>DEF</th><th>Cap</th></tr></thead>
                 <tbody>
                   {#each progressionRows as row}
                     <tr class={row.type === t(locale, 'characters.levelTable') && row.key === level ? 'bg-gold-500/10' : ''}>
                       <td class="whitespace-nowrap text-[10px] text-ink-400">{row.type}</td>
                       <td>{row.key}</td>
-                      <td>{formatNumber(row.hp)}</td>
-                      <td>{formatNumber(row.atk)}</td>
-                      <td>{formatNumber(row.def)}</td>
-                      <td>{formatNumber(row.exp)}</td>
-                      <td>{formatNumber(row.gold)}</td>
+                      <td>{formatNumber(row.hp, locale)}</td>
+                      <td>{formatNumber(row.atk, locale)}</td>
+                      <td>{formatNumber(row.def, locale)}</td>
                       <td>{row.cap ?? '—'}</td>
                     </tr>
                   {/each}
@@ -321,8 +342,7 @@
                 <span class="grid h-11 w-11 shrink-0 place-items-center rounded-md border border-ink-600 bg-ink-800 text-gold-300"><Icon name="layers" size={15} /></span>
               {/if}
               <div class="min-w-0">
-                <p class="truncate text-[13px] text-ink-100">{cardName.text ?? t(locale, 'tidemarks.title')}</p>
-                <p class="text-[10px] text-ink-500">{card.rareLevel ?? '—'}★ · Lv {card.levelRange?.min ?? '—'}–{card.levelRange?.max ?? '—'}</p>
+                <p class="break-words text-[13px] text-ink-100">{cardName.text ?? t(locale, 'tidemarks.title')} <span class="text-[10px] text-gold-300">{rarityLabel(card.rareLevel)}</span></p>
               </div>
               <Icon name="arrow-right" size={13} className="ml-auto text-ink-600" />
             </a>
@@ -330,54 +350,6 @@
         </div>
       {:else}
         <EmptyState icon="layers" />
-      {/if}
-    </div>
-
-    <div
-      id="panel-story"
-      role={tabsReady ? 'tabpanel' : undefined}
-      aria-labelledby={tabsReady ? 'tab-story' : undefined}
-      hidden={tabsReady && activeTab !== 'story'}
-      class="grid gap-3 lg:grid-cols-2"
-    >
-      {#if story.text}
-        <details class="group panel-flat p-3 lg:col-span-2" open>
-          <summary class="flex list-none items-center justify-between gap-2 text-[11px] font-medium uppercase tracking-wider text-ink-300 [&::-webkit-details-marker]:hidden">
-            <span>{t(locale, 'characters.storySection')}</span>
-            <Icon name="chevron-down" size={14} className="shrink-0 transition group-open:rotate-180" />
-          </summary>
-          <div class="prose-data mt-2 max-h-[30rem] overflow-auto whitespace-pre-wrap text-[12px] leading-5 text-ink-300">{story.text}</div>
-        </details>
-      {/if}
-
-      {#if baseinfo.text}
-        <details class="group panel-flat p-3">
-          <summary class="flex list-none items-center justify-between gap-2 text-[11px] font-medium uppercase tracking-wider text-ink-300 [&::-webkit-details-marker]:hidden">
-            <span>{t(locale, 'characters.profile')}</span>
-            <Icon name="chevron-down" size={14} className="shrink-0 transition group-open:rotate-180" />
-          </summary>
-          <p class="mt-2 whitespace-pre-wrap text-[11px] leading-5 text-ink-400">{baseinfo.text}</p>
-        </details>
-      {/if}
-
-      {#if character.voices.length}
-        <details class="group panel-flat p-3 lg:col-span-2">
-          <summary class="flex list-none items-center justify-between gap-2 text-[11px] font-medium uppercase tracking-wider text-ink-300 [&::-webkit-details-marker]:hidden">
-            <span>{t(locale, 'characters.voicesProfile')} · {character.voices.length}</span>
-            <Icon name="chevron-down" size={14} className="shrink-0 transition group-open:rotate-180" />
-          </summary>
-          <p class="mb-2 mt-2 text-[10px] leading-4 text-ink-600">{t(locale, 'characters.skillVoiceNote')}</p>
-          <div class="max-h-80 space-y-1 overflow-auto">
-            {#each character.voices as voice}
-              {@const voiceName = display(voice.name, locale)}
-              {@const voiceDes = display(voice.description, locale)}
-              <div class="border-b border-ink-800/60 py-1 text-[10px]">
-                <span class="block truncate text-ink-300">{voiceName.text ?? t(locale, 'characters.voicesProfile')}</span>
-                {#if voiceDes.text}<p class="mt-0.5 line-clamp-2 text-ink-500">{voiceDes.text}</p>{/if}
-              </div>
-            {/each}
-          </div>
-        </details>
       {/if}
     </div>
   </div>
