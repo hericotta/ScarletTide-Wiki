@@ -233,4 +233,4 @@ Latest local checks:
 | production smoke test | all major routes returned 200; unknown route returned 404 |
 | admin dry-run smoke test | JSON inspect and ZIP inspect returned 200; ZIP traversal path flagged, no writes |
 
-See `PROGRESS.md` for the phase log, `docs/ASSET_AUDIT_AND_REPAIR.md` for the asset inventory and repair report, and `docs/` for the source audit.
+See `PROGRESS.md` for the phase log, `docs/ASSET_R2_PIPELINE.md` for the asset inventory and R2 pipeline report, and `docs/` for the source audit.

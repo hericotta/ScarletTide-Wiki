@@ -57,7 +57,7 @@ cargo run --manifest-path tools/zeroera/Cargo.toml -- source validate --root .
 cargo run --manifest-path tools/zeroera/Cargo.toml -- normalize tables --root .
 cargo run --manifest-path tools/zeroera/Cargo.toml -- normalize tables --root . --out /data/data/com.termux/files/usr/tmp/opencode/zeroera-normalized
 cargo run --manifest-path tools/zeroera/Cargo.toml -- version diff --base . --target .
-cargo run --manifest-path tools/zeroera/Cargo.toml -- assets inventory --manifest docs/asset-manifest.json
+cargo run --manifest-path tools/zeroera/Cargo.toml -- assets inventory --manifest static/data/assets/asset-manifest.json
 cargo run --manifest-path tools/zeroera/Cargo.toml -- localization audit
 ```
 

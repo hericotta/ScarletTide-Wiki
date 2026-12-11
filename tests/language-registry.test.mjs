@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 
 import {
   canonicalizeLocale,
+  countUsableStrings,
   dedupeLanguageEntries,
   languageFamilyKey,
   nativeLanguageName,
@@ -174,4 +175,18 @@ test('keeps the last valid registry when the API is unavailable', () => {
   assert.equal(failure.status, 1);
   assert.equal(fs.readFileSync(metadataPath, 'utf8'), previous);
   fs.rmSync(root, { recursive: true, force: true });
+});
+
+test('countUsableStrings counts only non-empty targets that differ from the source', () => {
+  assert.equal(countUsableStrings('衣服', 'Trang phục'), 1);
+  assert.equal(countUsableStrings('衣服', ''), 0);
+  assert.equal(countUsableStrings('衣服', '   '), 0);
+  assert.equal(countUsableStrings('衣服', '衣服'), 0);
+  assert.equal(countUsableStrings('a  b', ' a b '), 0);
+  assert.equal(
+    countUsableStrings({ ID: 1, Name: '甲', Desc: '乙' }, { ID: 1, Name: 'Alpha', Desc: '' }),
+    1
+  );
+  assert.equal(countUsableStrings([{ ID: 1, Name: '甲' }], [{ ID: 1, Name: 'Alpha' }]), 1);
+  assert.equal(countUsableStrings([{ ID: 1, Name: '甲' }], [{ ID: 2, Name: 'Alpha' }]), 0);
 });

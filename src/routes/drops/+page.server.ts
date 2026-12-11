@@ -1,18 +1,16 @@
 import type { PageServerLoad } from './$types';
 import { getDrops } from '#lib/server/data';
 import { paginate } from '#lib/pagination';
+import { searchText } from '#lib/search-text';
 
 function haystack(drop: any): string {
-  return [
+  return searchText([
     drop.id,
     drop.comment,
     drop.provenance?.sourceTable,
     ...drop.pools.flatMap((pool: any) => [pool.id, pool.comment, pool.dropRate]),
     ...drop.stages.flatMap((stage: any) => [stage.id, stage.stageIndex, stage.name?.zh, stage.name?.vi])
-  ]
-    .filter(Boolean)
-    .join(' ')
-    .toLowerCase();
+  ]);
 }
 
 export const load: PageServerLoad = ({ url }) => {

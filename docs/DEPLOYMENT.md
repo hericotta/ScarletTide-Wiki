@@ -344,7 +344,7 @@ npm run assets:optimize -- --source "/path/to/Zeroera Asset" --apply
 ```
 
 The `.asset-cache/` temporary output is not a deployment input.
-See `docs/ASSET_AUDIT_AND_REPAIR.md` for the complete inventory and mapping.
+See `docs/ASSET_R2_PIPELINE.md` for the complete inventory and mapping.
 
 ## Updating content
 

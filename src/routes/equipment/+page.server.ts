@@ -1,11 +1,12 @@
 import type { PageServerLoad } from './$types';
 import { getEquipment } from '#lib/server/data';
 import { paginate } from '#lib/pagination';
+import { searchText } from '#lib/search-text';
 
 // Search covers individual equipment IDs/names/icons and the parent set
 // (ID + every localized name), so a set can be found by its own identity.
 function haystack(item: any): string {
-  return [
+  return searchText([
     item.id,
     item.name?.zh,
     item.name?.vi,
@@ -15,10 +16,7 @@ function haystack(item: any): string {
     item.suit?.name?.zh,
     item.suit?.name?.vi,
     item.suit?.name?.en
-  ]
-    .filter(Boolean)
-    .join(' ')
-    .toLowerCase();
+  ]);
 }
 
 export const load: PageServerLoad = ({ url }) => {
