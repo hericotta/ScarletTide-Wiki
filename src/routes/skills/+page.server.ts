@@ -1,12 +1,10 @@
 import type { PageServerLoad } from './$types';
 import { getSkills } from '#lib/server/data';
 import { paginate } from '#lib/pagination';
+import { searchText } from '#lib/search-text';
 
 function haystack(item: any): string {
-  return [item.id, item.dataName, item.type, item.name?.zh, item.name?.vi, item.name?.en, item.description?.zh, item.description?.vi]
-    .filter(Boolean)
-    .join(' ')
-    .toLowerCase();
+  return searchText([item.id, item.dataName, item.type, item.name?.zh, item.name?.vi, item.name?.en, item.description?.zh, item.description?.vi]);
 }
 
 export const load: PageServerLoad = ({ url }) => {

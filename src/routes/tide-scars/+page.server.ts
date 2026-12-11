@@ -1,9 +1,10 @@
 import type { PageServerLoad } from './$types';
 import { getTidemarks } from '#lib/server/data';
 import { paginate } from '#lib/pagination';
+import { searchText } from '#lib/search-text';
 
 function haystack(card: any): string {
-  return [
+  return searchText([
     card.id,
     card.dataName,
     card.name?.zh,
@@ -17,10 +18,7 @@ function haystack(card: any): string {
     card.hero?.name?.zh,
     card.hero?.name?.vi,
     card.hero?.name?.en
-  ]
-    .filter(Boolean)
-    .join(' ')
-    .toLowerCase();
+  ]);
 }
 
 export const load: PageServerLoad = ({ url }) => {
