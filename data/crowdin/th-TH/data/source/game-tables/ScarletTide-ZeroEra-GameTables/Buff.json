@@ -1,0 +1,82 @@
+[
+	{
+		"Comment": "爬塔·加攻:己方全体攻击+5%(整场)",
+		"Cond": "AbyssBuffCond.Passive",
+		"DataName": "90001_AbyssAtk_Buff",
+		"Des": "AbyssBuffDes.90001",
+		"Effect": "AbyssBuffEffect.Output",
+		"ID": 90001,
+		"Icon": "AbyssBuff_90001",
+		"Name": "AbyssBuffName.90001",
+		"RereLevel": 1
+	},
+	{
+		"Comment": "爬塔·护盾:开场己方每人获得自身最大生命10%护盾,耗尽消失",
+		"Cond": "AbyssBuffCond.Passive",
+		"DataName": "90002_AbyssShield_Buff",
+		"Des": "AbyssBuffDes.90002",
+		"Effect": "AbyssBuffEffect.Survive",
+		"ID": 90002,
+		"Icon": "AbyssBuff_90002",
+		"Name": "AbyssBuffName.90002",
+		"RereLevel": 1
+	},
+	{
+		"Comment": "爬塔·回复:战斗开始后10秒内己方全体每秒回复100点生命",
+		"Cond": "AbyssBuffCond.Passive",
+		"DataName": "90003_AbyssRegen_Buff",
+		"Des": "AbyssBuffDes.90003",
+		"Effect": "AbyssBuffEffect.Survive",
+		"ID": 90003,
+		"Icon": "AbyssBuff_90003",
+		"Name": "AbyssBuffName.90003",
+		"RereLevel": 1
+	},
+	{
+		"Comment": "爬塔·减防:敌方全体防御-5%(整场,怪物出场即生效)",
+		"Cond": "AbyssBuffCond.Passive",
+		"DataName": "90004_AbyssDefDown_Buff",
+		"Des": "AbyssBuffDes.90004",
+		"Effect": "AbyssBuffEffect.Output",
+		"ID": 90004,
+		"Icon": "AbyssBuff_90004",
+		"Name": "AbyssBuffName.90004",
+		"RereLevel": 1
+	},
+	{
+		"Comment": "爬塔·灼烧:战斗开始后10秒内敌方全体每秒受50点伤害,并获得物理易伤10%(易伤数值待定)",
+		"Cond": "AbyssBuffCond.Passive",
+		"DataName": "90005_AbyssBurn_Buff",
+		"Des": "AbyssBuffDes.90005",
+		"Effect": "AbyssBuffEffect.Output",
+		"ID": 90005,
+		"Icon": "AbyssBuff_90005",
+		"Name": "AbyssBuffName.90005",
+		"RereLevel": 1
+	},
+	{
+		"Comment": "爬塔·中毒:战斗开始后10秒内敌方全体每秒受50点伤害,并获得法术易伤10%(易伤数值待定)",
+		"Cond": "AbyssBuffCond.Passive",
+		"DataName": "90006_AbyssPoison_Buff",
+		"Des": "AbyssBuffDes.90006",
+		"Effect": "AbyssBuffEffect.Output",
+		"ID": 90006,
+		"Icon": "AbyssBuff_90006",
+		"Name": "AbyssBuffName.90006",
+		"RereLevel": 1
+	},
+	{
+		"Comment": "示例（UI2.0 boss buff 弹窗）：零 大招定身",
+		"DataName": "3001_Zero_Buff_atk3_1",
+		"Des": "BuffDes.3001",
+		"ID": 3001,
+		"Name": "BuffName.3001"
+	},
+	{
+		"Comment": "示例（UI2.0 boss buff 弹窗）：黑炽 破甲",
+		"DataName": "6012_BossRochett_DeBuff",
+		"Des": "BuffDes.6012",
+		"ID": 6012,
+		"Name": "BuffName.6012"
+	}
+]
