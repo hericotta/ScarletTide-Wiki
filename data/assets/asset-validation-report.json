@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T07:10:01.556Z",
+  "status": "PASS",
+  "stagingRoot": "~/.zeroera-worktrees/r2-import-pr62/.runtime/r2-import-staging",
+  "registries": {
+    "splash": "data/assets/splash-registry.json",
+    "skillIcons": "data/assets/skill-icon-registry.json"
+  },
+  "integrity": {
+    "splashEntries": 39,
+    "skillIcons": 33,
+    "animatedWebpVerified": 18,
+    "pngVerified": 54,
+    "stagingOriginalsChecked": 69
+  },
+  "brokenStaticReferences": [],
+  "deletion": {
+    "candidates": 11,
+    "deleted": 11,
+    "pending": 0,
+    "retained": 24,
+    "inconsistencies": 0
+  },
+  "commands": {
+    "check": "pass",
+    "test": "pass",
+    "build": "pass",
+    "qa": "pass"
+  },
+  "errors": [],
+  "warnings": []
+}
