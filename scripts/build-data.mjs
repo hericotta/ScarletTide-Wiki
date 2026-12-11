@@ -47,6 +47,16 @@ const VI_CORRECTIONS = [
 ];
 const viCorrectionCounts = new Map();
 
+/**
+ * The same non-canonical hero readings can appear in English secondary-source
+ * text (e.g. "Yongzhou's Journal"). The canonical English name is Hero.NameEng,
+ * so the EN display text uses the same replacement without touching Crowdin.
+ */
+function correctEn(value) {
+  if (value === null || value === undefined) return value;
+  return String(value).split('Yongzhou').join('Oday');
+}
+
 function correctVi(value) {
   if (value === null || value === undefined) return value;
   let text = String(value);
@@ -256,13 +266,15 @@ function genericTranslations(sourceText, zhMap, key) {
       direct.trim() !== '' &&
       collapse(direct) !== collapse(zhText ?? '');
     if (directIsRealTranslation) {
-      translations[locale] = direct;
+      // The canonical-name corrections apply to every VI projection, not only
+      // to the direct vi map.
+      translations[locale] = locale === 'vi' ? correctVi(direct) : direct;
       translationSources[locale] = 'crowdin';
       continue;
     }
     const reused = zhText ? entry.byText.get(collapse(zhText)) : null;
     if (reused) {
-      translations[locale] = reused;
+      translations[locale] = locale === 'vi' ? correctVi(reused) : reused;
       translationSources[locale] = 'reuse-crowdin';
     }
   }
@@ -839,7 +851,7 @@ function main() {
     const directSecondaryName = correctVi(String(secondaryVi?.name_vi ?? '').trim());
     const nameVi = crowdinName || (directSecondaryName && directSecondaryName !== row.name ? directSecondaryName : null);
     const nameViSource = crowdinName ? 'crowdin' : nameVi ? 'secondary' : null;
-    const secondaryNameEn = String(secondaryEn?.name_en ?? '').trim();
+    const secondaryNameEn = correctEn(String(secondaryEn?.name_en ?? '').trim());
     const nameEn = secondaryNameEn && secondaryNameEn !== row.name ? secondaryNameEn : null;
     const crowdinDescription = pickTextTranslation(row.description, crowdinViText.byText);
     const secondaryDescription = correctVi(String(secondaryVi?.description_vi ?? '').trim());
@@ -851,10 +863,10 @@ function main() {
       : descriptionVi
         ? 'secondary'
         : null;
-    const secondaryDescriptionEn = String(secondaryEn?.description_en ?? '').trim();
+    const secondaryDescriptionEn = correctEn(String(secondaryEn?.description_en ?? '').trim());
     const descriptionEn = secondaryDescriptionEn && secondaryDescriptionEn !== row.description
       ? secondaryDescriptionEn
-      : pickTextTranslation(row.description, secondaryEnText.byText);
+      : correctEn(pickTextTranslation(row.description, secondaryEnText.byText));
     return {
       key: `itemdb:${id}:${row.type}`,
       slug: itemSlug,
