@@ -8,8 +8,6 @@
   let { locale, languages }: { locale: Locale; languages: LanguageOption[] } = $props();
 
   let open = $state(false);
-  let loading = $state(false);
-  let error: string | null = null;
   let root: HTMLDivElement | undefined = $state();
   let trigger: HTMLButtonElement | undefined = $state();
 
@@ -26,16 +24,6 @@
     const b = short.charCodeAt(1) - 65;
     if (a < 0 || a > 25 || b < 0 || b > 25) return '🏳';
     return String.fromCodePoint(base + a, base + b);
-  }
-
-  function progressBarHtml(progress: number | null): string {
-    if (progress === null) return '<span class="text-ink-500">—</span>';
-    const pct = Math.min(100, Math.max(0, progress));
-    const filled = Math.round(pct / 100 * 16);
-    const empty = 16 - filled;
-    const bar = '█'.repeat(filled) + '░'.repeat(empty);
-    const colorClass = pct >= 100 ? 'text-ember-400' : pct >= 80 ? 'text-jade-400' : pct >= 50 ? 'text-amber-400' : pct >= 1 ? 'text-rose-400' : 'text-ink-500';
-    return `<span class="font-mono text-[10px] ${colorClass}">${bar}</span> <span class="text-[10px] text-ink-500">${pct.toFixed(1)}%</span>`;
   }
 
   function hrefFor(option: LanguageOption): string {

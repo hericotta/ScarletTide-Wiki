@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T09:04:19.660Z",
+  "generatedAt": "2026-12-11T10:05:19.379Z",
   "source": {
     "code": "zh",
     "crowdinId": "zh-CN",
@@ -21,7 +21,7 @@
     "outdatedStrings": 0,
     "websiteSyncProgress": 100,
     "websiteTranslatedStrings": 10870,
-    "lastSyncedAt": "2026-12-11T09:04:19.660Z",
+    "lastSyncedAt": "2026-12-11T10:05:19.379Z",
     "syncStatus": "source",
     "statusBand": "Complete",
     "filesPresent": 6,
