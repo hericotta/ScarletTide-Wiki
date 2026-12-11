@@ -247,12 +247,19 @@ function genericTranslations(sourceText, zhMap, key) {
   for (const [locale, entry] of localeSources) {
     if (locale === 'zh') continue;
     const direct = key ? entry.byKey.get(key) : null;
-    if (direct) {
+    // Crowdin exports the source text for untranslated entries. An echo of the
+    // Chinese source is not a translation and must fall back with a badge
+    // instead of being labelled as the target language.
+    const zhText = key ? zhMap.get(key) : sourceText;
+    const directIsRealTranslation =
+      typeof direct === 'string' &&
+      direct.trim() !== '' &&
+      collapse(direct) !== collapse(zhText ?? '');
+    if (directIsRealTranslation) {
       translations[locale] = direct;
       translationSources[locale] = 'crowdin';
       continue;
     }
-    const zhText = key ? zhMap.get(key) : sourceText;
     const reused = zhText ? entry.byText.get(collapse(zhText)) : null;
     if (reused) {
       translations[locale] = reused;

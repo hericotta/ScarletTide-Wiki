@@ -23,6 +23,22 @@ function collapse(value) {
   return String(value ?? '').replace(/\s+/g, ' ').trim();
 }
 
+/**
+ * Punctuation/whitespace-insensitive form used to recognise source echoes.
+ * Crowdin exports untranslated entries as the source text, sometimes with
+ * normalized punctuation (":" vs "："), so exact equality is not enough.
+ */
+function echoKey(value) {
+  return String(value ?? '')
+    .replace(/[\s\p{P}\p{S}]/gu, '')
+    .toLowerCase();
+}
+
+function isSourceEcho(source, target) {
+  const sourceKey = echoKey(source);
+  return sourceKey !== '' && sourceKey === echoKey(target);
+}
+
 function readJson(file) {
   return JSON.parse(fs.readFileSync(file, 'utf8'));
 }
@@ -66,7 +82,7 @@ function mergeObjectTranslation({ source, target, byKey, textIndex, stats }) {
       stats.emptyValues += 1;
       continue;
     }
-    if (collapse(value) === collapse(source[key])) {
+    if (collapse(value) === collapse(source[key]) || isSourceEcho(source[key], value)) {
       stats.untranslatedValues += 1;
       continue;
     }
@@ -102,7 +118,7 @@ function mergeArrayTranslation({ source, target, byKey, textIndex, stats, label 
       if (!(field in matched)) continue;
       if (typeof value !== 'string' || !value.trim()) continue;
       if (typeof matched[field] === 'string') {
-        if (collapse(value) === collapse(matched[field])) continue;
+        if (collapse(value) === collapse(matched[field]) || isSourceEcho(matched[field], value)) continue;
         addText(textIndex, matched[field], value);
       }
       byKey.set(`${label}:${matched[idField] ?? index}:${field}`, value);
