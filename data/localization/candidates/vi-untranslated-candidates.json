@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T12:57:33.342Z",
+  "generatedAt": "2026-12-11T19:27:42.137Z",
   "targetLanguage": "vi",
   "description": "Snapshot candidates whose XLIFF target state is needs-translation. Candidate status must be verified against the live API before translation or upload.",
   "caveat": "These are snapshot-derived suggestions, not approved work and not a claim that the string is still untranslated. Some strings may have been translated or approved after the export. The untranslated XLIFF target echoes Chinese source text, so state, not target emptiness, is used here.",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T12:57:38.077Z",
+  "generatedAt": "2026-12-11T19:27:48.135Z",
   "source": "crowdin-api-registry + local exports (offline dry-run)",
   "project": {
     "id": 950551,
@@ -16,12 +16,12 @@
     "languages": 11,
     "translationReady": 11,
     "selectable": 11,
-    "totalStringsCrowdin": 13229,
-    "translatedStringsCrowdin": 29454,
-    "approvedStringsCrowdin": 17233,
-    "untranslatedStringsCrowdin": 116065,
-    "needsReviewCrowdin": 12221,
-    "websiteUsableStrings": 22527,
+    "totalStringsCrowdin": 13228,
+    "translatedStringsCrowdin": 32188,
+    "approvedStringsCrowdin": 22774,
+    "untranslatedStringsCrowdin": 113320,
+    "needsReviewCrowdin": 9414,
+    "websiteUsableStrings": 26475,
     "filesSynced": 11,
     "filesPartial": 0,
     "filesNotSynced": 0
@@ -40,16 +40,16 @@
         "kind": "target"
       },
       "crowdin": {
-        "totalStrings": 13229,
+        "totalStrings": 13228,
         "translatedStrings": 720,
         "approvedStrings": 719,
-        "untranslatedStrings": 12509,
+        "untranslatedStrings": 12508,
         "needsReviewStrings": 1,
         "outdatedStrings": 0,
-        "translationProgress": 22,
-        "approvalProgress": 22,
+        "translationProgress": 23,
+        "approvalProgress": 23,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 49376,
           "preTranslateAppliedTo": 0,
           "approved": 49372
@@ -79,7 +79,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-11T12:56:21.498Z"
+        "lastSyncedAt": "2026-12-11T19:19:40.670Z"
       },
       "fileDetails": [
         {
@@ -155,7 +155,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-11T12:56:21.498Z",
+      "lastSynchronized": "2026-12-11T19:19:40.670Z",
       "syncStatus": "synced"
     },
     {
@@ -171,19 +171,19 @@
         "kind": "target"
       },
       "crowdin": {
-        "totalStrings": 13229,
-        "translatedStrings": 13229,
-        "approvedStrings": 1013,
+        "totalStrings": 13228,
+        "translatedStrings": 13228,
+        "approvedStrings": 3819,
         "untranslatedStrings": 0,
-        "needsReviewStrings": 12216,
+        "needsReviewStrings": 9409,
         "outdatedStrings": 0,
         "translationProgress": 100,
-        "approvalProgress": 48,
+        "approvalProgress": 67,
         "words": {
-          "total": 217388,
-          "translated": 217388,
+          "total": 214407,
+          "translated": 214407,
           "preTranslateAppliedTo": 130293,
-          "approved": 105194
+          "approved": 144978
         }
       },
       "website": {
@@ -210,7 +210,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-11T12:56:21.498Z"
+        "lastSyncedAt": "2026-12-11T19:19:40.670Z"
       },
       "fileDetails": [
         {
@@ -286,7 +286,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-11T12:56:21.498Z",
+      "lastSynchronized": "2026-12-11T19:19:40.670Z",
       "syncStatus": "synced"
     },
     {
@@ -302,16 +302,16 @@
         "kind": "target"
       },
       "crowdin": {
-        "totalStrings": 13229,
+        "totalStrings": 13228,
         "translatedStrings": 743,
         "approvedStrings": 743,
-        "untranslatedStrings": 12486,
+        "untranslatedStrings": 12485,
         "needsReviewStrings": 0,
         "outdatedStrings": 0,
-        "translationProgress": 22,
-        "approvalProgress": 22,
+        "translationProgress": 23,
+        "approvalProgress": 23,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 49461,
           "preTranslateAppliedTo": 0,
           "approved": 49461
@@ -341,7 +341,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-11T12:56:21.498Z"
+        "lastSyncedAt": "2026-12-11T19:19:40.670Z"
       },
       "fileDetails": [
         {
@@ -417,7 +417,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-11T12:56:21.498Z",
+      "lastSynchronized": "2026-12-11T19:19:40.670Z",
       "syncStatus": "synced"
     },
     {
@@ -433,16 +433,16 @@
         "kind": "target"
       },
       "crowdin": {
-        "totalStrings": 13229,
+        "totalStrings": 13228,
         "translatedStrings": 732,
         "approvedStrings": 731,
-        "untranslatedStrings": 12497,
+        "untranslatedStrings": 12496,
         "needsReviewStrings": 1,
         "outdatedStrings": 0,
         "translationProgress": 22,
         "approvalProgress": 22,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 48672,
           "preTranslateAppliedTo": 0,
           "approved": 48665
@@ -472,7 +472,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-11T12:56:21.498Z"
+        "lastSyncedAt": "2026-12-11T19:19:40.670Z"
       },
       "fileDetails": [
         {
@@ -548,7 +548,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-11T12:56:21.498Z",
+      "lastSynchronized": "2026-12-11T19:19:40.670Z",
       "syncStatus": "synced"
     },
     {
@@ -564,16 +564,16 @@
         "kind": "target"
       },
       "crowdin": {
-        "totalStrings": 13229,
+        "totalStrings": 13228,
         "translatedStrings": 742,
         "approvedStrings": 742,
-        "untranslatedStrings": 12487,
+        "untranslatedStrings": 12486,
         "needsReviewStrings": 0,
         "outdatedStrings": 0,
-        "translationProgress": 22,
-        "approvalProgress": 22,
+        "translationProgress": 23,
+        "approvalProgress": 23,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 49472,
           "preTranslateAppliedTo": 0,
           "approved": 49472
@@ -603,7 +603,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-11T12:56:21.498Z"
+        "lastSyncedAt": "2026-12-11T19:19:40.670Z"
       },
       "fileDetails": [
         {
@@ -679,7 +679,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-11T12:56:21.498Z",
+      "lastSynchronized": "2026-12-11T19:19:40.670Z",
       "syncStatus": "synced"
     },
     {
@@ -695,16 +695,16 @@
         "kind": "target"
       },
       "crowdin": {
-        "totalStrings": 13229,
+        "totalStrings": 13228,
         "translatedStrings": 730,
         "approvedStrings": 729,
-        "untranslatedStrings": 12499,
+        "untranslatedStrings": 12498,
         "needsReviewStrings": 1,
         "outdatedStrings": 0,
         "translationProgress": 22,
         "approvalProgress": 22,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 48665,
           "preTranslateAppliedTo": 0,
           "approved": 48663
@@ -734,7 +734,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-11T12:56:21.498Z"
+        "lastSyncedAt": "2026-12-11T19:19:40.670Z"
       },
       "fileDetails": [
         {
@@ -810,7 +810,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-11T12:56:21.498Z",
+      "lastSynchronized": "2026-12-11T19:19:40.670Z",
       "syncStatus": "synced"
     },
     {
@@ -826,16 +826,16 @@
         "kind": "target"
       },
       "crowdin": {
-        "totalStrings": 13229,
+        "totalStrings": 13228,
         "translatedStrings": 730,
         "approvedStrings": 730,
-        "untranslatedStrings": 12499,
+        "untranslatedStrings": 12498,
         "needsReviewStrings": 0,
         "outdatedStrings": 0,
         "translationProgress": 22,
         "approvalProgress": 22,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 48665,
           "preTranslateAppliedTo": 0,
           "approved": 48665
@@ -865,7 +865,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-11T12:56:21.498Z"
+        "lastSyncedAt": "2026-12-11T19:19:40.670Z"
       },
       "fileDetails": [
         {
@@ -941,7 +941,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-11T12:56:21.498Z",
+      "lastSynchronized": "2026-12-11T19:19:40.670Z",
       "syncStatus": "synced"
     },
     {
@@ -957,16 +957,16 @@
         "kind": "target"
       },
       "crowdin": {
-        "totalStrings": 13229,
+        "totalStrings": 13228,
         "translatedStrings": 732,
         "approvedStrings": 731,
-        "untranslatedStrings": 12497,
+        "untranslatedStrings": 12496,
         "needsReviewStrings": 1,
         "outdatedStrings": 0,
         "translationProgress": 22,
         "approvalProgress": 22,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 48672,
           "preTranslateAppliedTo": 0,
           "approved": 48665
@@ -996,7 +996,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-11T12:56:21.498Z"
+        "lastSyncedAt": "2026-12-11T19:19:40.670Z"
       },
       "fileDetails": [
         {
@@ -1072,7 +1072,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-11T12:56:21.498Z",
+      "lastSynchronized": "2026-12-11T19:19:40.670Z",
       "syncStatus": "synced"
     },
     {
@@ -1088,16 +1088,16 @@
         "kind": "target"
       },
       "crowdin": {
-        "totalStrings": 13229,
+        "totalStrings": 13228,
         "translatedStrings": 303,
         "approvedStrings": 303,
-        "untranslatedStrings": 12926,
+        "untranslatedStrings": 12925,
         "needsReviewStrings": 0,
         "outdatedStrings": 0,
         "translationProgress": 1,
         "approvalProgress": 1,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 2910,
           "preTranslateAppliedTo": 0,
           "approved": 2910
@@ -1127,7 +1127,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-11T12:56:21.498Z"
+        "lastSyncedAt": "2026-12-11T19:19:40.670Z"
       },
       "fileDetails": [
         {
@@ -1203,7 +1203,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-11T12:56:21.498Z",
+      "lastSynchronized": "2026-12-11T19:19:40.670Z",
       "syncStatus": "synced"
     },
     {
@@ -1219,16 +1219,16 @@
         "kind": "target"
       },
       "crowdin": {
-        "totalStrings": 13229,
+        "totalStrings": 13228,
         "translatedStrings": 300,
         "approvedStrings": 299,
-        "untranslatedStrings": 12929,
+        "untranslatedStrings": 12928,
         "needsReviewStrings": 1,
         "outdatedStrings": 0,
         "translationProgress": 1,
         "approvalProgress": 1,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 2889,
           "preTranslateAppliedTo": 0,
           "approved": 2887
@@ -1258,7 +1258,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-11T12:56:21.498Z"
+        "lastSyncedAt": "2026-12-11T19:19:40.670Z"
       },
       "fileDetails": [
         {
@@ -1334,7 +1334,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-11T12:56:21.498Z",
+      "lastSynchronized": "2026-12-11T19:19:40.670Z",
       "syncStatus": "synced"
     },
     {
@@ -1350,26 +1350,26 @@
         "kind": "target"
       },
       "crowdin": {
-        "totalStrings": 13229,
-        "translatedStrings": 10493,
-        "approvedStrings": 10493,
-        "untranslatedStrings": 2736,
+        "totalStrings": 13228,
+        "translatedStrings": 13228,
+        "approvedStrings": 13228,
+        "untranslatedStrings": 0,
         "needsReviewStrings": 0,
         "outdatedStrings": 0,
-        "translationProgress": 85,
-        "approvalProgress": 85,
+        "translationProgress": 100,
+        "approvalProgress": 100,
         "words": {
-          "total": 217388,
-          "translated": 186664,
+          "total": 214407,
+          "translated": 214407,
           "preTranslateAppliedTo": 0,
-          "approved": 186664
+          "approved": 214407
         }
       },
       "website": {
         "totalStrings": 10870,
-        "translatedStrings": 6411,
+        "translatedStrings": 10359,
         "approvedStrings": null,
-        "untranslatedStrings": 4459,
+        "untranslatedStrings": 511,
         "needsReviewStrings": null,
         "outdatedStrings": null,
         "filesPresent": 6,
@@ -1377,7 +1377,7 @@
         "filesMissing": 0,
         "translationReady": true,
         "selectable": true,
-        "usableStrings": 6411
+        "usableStrings": 10359
       },
       "comparison": {
         "missingOnWeb": null,
@@ -1389,15 +1389,15 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-11T12:56:21.498Z"
+        "lastSyncedAt": "2026-12-11T19:19:40.670Z"
       },
       "fileDetails": [
         {
           "crowdinPath": "/StringCn_zh-Hans.textmap.json",
           "relative": "data/source/StringCn_zh-Hans.textmap.json",
           "status": "present",
-          "bytes": 1373221,
-          "usableStrings": 6276,
+          "bytes": 1454433,
+          "usableStrings": 10219,
           "missingKeys": 0,
           "unknownKeys": 0,
           "emptyTranslations": 0,
@@ -1408,8 +1408,8 @@
           "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
           "relative": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
           "status": "present",
-          "bytes": 76171,
-          "usableStrings": 48,
+          "bytes": 79070,
+          "usableStrings": 46,
           "missingKeys": 0,
           "unknownKeys": 0,
           "emptyTranslations": 0,
@@ -1420,8 +1420,8 @@
           "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
           "relative": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
           "status": "present",
-          "bytes": 17347,
-          "usableStrings": 18,
+          "bytes": 17371,
+          "usableStrings": 19,
           "missingKeys": 0,
           "unknownKeys": 0,
           "emptyTranslations": 0,
@@ -1444,8 +1444,8 @@
           "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
           "relative": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
           "status": "present",
-          "bytes": 8526,
-          "usableStrings": 41,
+          "bytes": 8670,
+          "usableStrings": 47,
           "missingKeys": 0,
           "unknownKeys": 0,
           "emptyTranslations": 0,
@@ -1465,7 +1465,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-11T12:56:21.498Z",
+      "lastSynchronized": "2026-12-11T19:19:40.670Z",
       "syncStatus": "synced"
     }
   ]

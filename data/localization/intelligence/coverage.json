@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T12:57:33.342Z",
+  "generatedAt": "2026-12-11T19:27:42.137Z",
   "description": "Coverage evidence from the API registry, the committed XLIFF export and the pruned repository locale exports. Exports are not a live API read.",
   "inputs": {
     "languages": "data/localization/languages.json",
-    "languagesSha256": "95f25dd172b2d768f14734eaa1d73a1b5c4c08431e9aa82ebf56abbcc7102b20",
+    "languagesSha256": "4b4a2d9d980eda4c43ba3b82e396a7eced5678cfed2b765ae782e2a66982337f",
     "xliff": "data/source/Thủy Triều Đỏ_ ZeroERA_vi.xliff",
     "xliffSha256": "0c8d9e0258869423e3d026616f33a20d6e6feb92a320319bb47e773c496a3aef",
     "textmap": "data/source/StringCn_zh-Hans.textmap.json",
@@ -13,22 +13,22 @@
   "api": {
     "projectId": 950551,
     "slug": "sca-tid-zeroera",
-    "apiVerifiedAt": "2026-12-11T12:56:21.498Z",
+    "apiVerifiedAt": "2026-12-11T19:19:40.670Z",
     "targetLanguages": [
       {
         "id": "de",
         "englishName": "German",
         "nativeName": "Deutsch",
-        "translationProgress": 22,
-        "approvalProgress": 22,
+        "translationProgress": 23,
+        "approvalProgress": 23,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 49376,
           "preTranslateAppliedTo": 0,
           "approved": 49372
         },
         "phrases": {
-          "total": 13229,
+          "total": 13228,
           "translated": 720,
           "preTranslateAppliedTo": 0,
           "approved": 719
@@ -41,18 +41,18 @@
         "englishName": "English",
         "nativeName": "English",
         "translationProgress": 100,
-        "approvalProgress": 48,
+        "approvalProgress": 67,
         "words": {
-          "total": 217388,
-          "translated": 217388,
+          "total": 214407,
+          "translated": 214407,
           "preTranslateAppliedTo": 130293,
-          "approved": 105194
+          "approved": 144978
         },
         "phrases": {
-          "total": 13229,
-          "translated": 13229,
+          "total": 13228,
+          "translated": 13228,
           "preTranslateAppliedTo": 12916,
-          "approved": 1013
+          "approved": 3819
         },
         "translationReady": true,
         "translationComplete": true
@@ -61,16 +61,16 @@
         "id": "fr",
         "englishName": "French",
         "nativeName": "français",
-        "translationProgress": 22,
-        "approvalProgress": 22,
+        "translationProgress": 23,
+        "approvalProgress": 23,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 49461,
           "preTranslateAppliedTo": 0,
           "approved": 49461
         },
         "phrases": {
-          "total": 13229,
+          "total": 13228,
           "translated": 743,
           "preTranslateAppliedTo": 0,
           "approved": 743
@@ -85,13 +85,13 @@
         "translationProgress": 22,
         "approvalProgress": 22,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 48672,
           "preTranslateAppliedTo": 0,
           "approved": 48665
         },
         "phrases": {
-          "total": 13229,
+          "total": 13228,
           "translated": 732,
           "preTranslateAppliedTo": 0,
           "approved": 731
@@ -103,16 +103,16 @@
         "id": "it",
         "englishName": "Italian",
         "nativeName": "italiano",
-        "translationProgress": 22,
-        "approvalProgress": 22,
+        "translationProgress": 23,
+        "approvalProgress": 23,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 49472,
           "preTranslateAppliedTo": 0,
           "approved": 49472
         },
         "phrases": {
-          "total": 13229,
+          "total": 13228,
           "translated": 742,
           "preTranslateAppliedTo": 0,
           "approved": 742
@@ -127,13 +127,13 @@
         "translationProgress": 22,
         "approvalProgress": 22,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 48665,
           "preTranslateAppliedTo": 0,
           "approved": 48663
         },
         "phrases": {
-          "total": 13229,
+          "total": 13228,
           "translated": 730,
           "preTranslateAppliedTo": 0,
           "approved": 729
@@ -148,13 +148,13 @@
         "translationProgress": 22,
         "approvalProgress": 22,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 48665,
           "preTranslateAppliedTo": 0,
           "approved": 48665
         },
         "phrases": {
-          "total": 13229,
+          "total": 13228,
           "translated": 730,
           "preTranslateAppliedTo": 0,
           "approved": 730
@@ -169,13 +169,13 @@
         "translationProgress": 22,
         "approvalProgress": 22,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 48672,
           "preTranslateAppliedTo": 0,
           "approved": 48665
         },
         "phrases": {
-          "total": 13229,
+          "total": 13228,
           "translated": 732,
           "preTranslateAppliedTo": 0,
           "approved": 731
@@ -190,13 +190,13 @@
         "translationProgress": 1,
         "approvalProgress": 1,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 2910,
           "preTranslateAppliedTo": 0,
           "approved": 2910
         },
         "phrases": {
-          "total": 13229,
+          "total": 13228,
           "translated": 303,
           "preTranslateAppliedTo": 0,
           "approved": 303
@@ -211,13 +211,13 @@
         "translationProgress": 1,
         "approvalProgress": 1,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 2889,
           "preTranslateAppliedTo": 0,
           "approved": 2887
         },
         "phrases": {
-          "total": 13229,
+          "total": 13228,
           "translated": 300,
           "preTranslateAppliedTo": 0,
           "approved": 299
@@ -229,19 +229,19 @@
         "id": "vi",
         "englishName": "Vietnamese",
         "nativeName": "Tiếng Việt",
-        "translationProgress": 85,
-        "approvalProgress": 85,
+        "translationProgress": 100,
+        "approvalProgress": 100,
         "words": {
-          "total": 217388,
-          "translated": 186664,
+          "total": 214407,
+          "translated": 214407,
           "preTranslateAppliedTo": 0,
-          "approved": 186664
+          "approved": 214407
         },
         "phrases": {
-          "total": 13229,
-          "translated": 10493,
+          "total": 13228,
+          "translated": 13228,
           "preTranslateAppliedTo": 0,
-          "approved": 10493
+          "approved": 13228
         },
         "translationReady": true,
         "translationComplete": true
@@ -401,7 +401,7 @@
       "textmap": {
         "keys": 10396,
         "nonEmpty": 10396,
-        "sha256": "87a04c41ee9a273e2382458300c4256652bbd1d2dd711d3d5479ba1957cf8019"
+        "sha256": "cd54df8e07d43b983d89e3fc6c3e19bc9f5bf0c17150a6f7b8940d18a1e5e96b"
       },
       "gameTables": {
         "files": [
@@ -441,7 +441,7 @@
       "textmap": {
         "keys": 10396,
         "nonEmpty": 10396,
-        "sha256": "87a04c41ee9a273e2382458300c4256652bbd1d2dd711d3d5479ba1957cf8019"
+        "sha256": "cd54df8e07d43b983d89e3fc6c3e19bc9f5bf0c17150a6f7b8940d18a1e5e96b"
       },
       "gameTables": {
         "files": [
@@ -487,7 +487,7 @@
     {
       "check": "XLIFF vi total translated segments equal API translated phrase count",
       "expected": 1370,
-      "observed": 10493,
+      "observed": 13228,
       "status": "MISMATCH"
     },
     {

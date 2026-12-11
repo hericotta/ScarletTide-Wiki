@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T12:57:38.077Z",
+  "generatedAt": "2026-12-11T19:27:48.135Z",
   "project": {
     "id": 950551,
     "slug": "sca-tid-zeroera"
@@ -8,16 +8,16 @@
   "source": "registry + local state (offline dry-run)",
   "entries": [
     {
-      "at": "2026-12-11T12:56:21.498Z",
+      "at": "2026-12-11T19:19:40.670Z",
       "event": "language-registry-refresh",
       "source": "crowdin-api",
-      "apiVerifiedAt": "2026-12-11T12:56:21.498Z",
+      "apiVerifiedAt": "2026-12-11T19:19:40.670Z",
       "targetLanguages": 11,
       "translationReady": 11,
       "selectable": 11
     },
     {
-      "at": "2026-12-11T12:57:38.077Z",
+      "at": "2026-12-11T19:27:48.135Z",
       "event": "offline-audit-dry-run",
       "source": "local-exports",
       "targetLanguages": 11,
@@ -26,5 +26,5 @@
       "note": "No Crowdin write token available; no production write performed."
     }
   ],
-  "lastSuccessfulSync": "2026-12-11T12:56:21.498Z"
+  "lastSuccessfulSync": "2026-12-11T19:19:40.670Z"
 }
