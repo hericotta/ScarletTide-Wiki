@@ -49,3 +49,89 @@ test('missing credentials are reported by name only and never required for parsi
   assert.deepEqual(missingCredentials({}), ['R2_ACCESS_KEY_ID', 'R2_SECRET_ACCESS_KEY', 'R2_ENDPOINT', 'R2_BUCKET', 'R2_REGION']);
   assert.deepEqual(missingCredentials({ R2_ACCESS_KEY_ID: 'x', R2_SECRET_ACCESS_KEY: 'x', R2_ENDPOINT: 'x', R2_BUCKET: 'x', R2_REGION: 'x' }), []);
 });
+
+// --- SigV4 -----------------------------------------------------------------
+import crypto from 'node:crypto';
+import { signRequest } from '../scripts/assets/r2-sync.mjs';
+
+const EMPTY_SHA = 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855';
+const hex = (value) => crypto.createHash('sha256').update(value).digest('hex');
+const hmac = (key, value) => crypto.createHmac('sha256', key).update(value).digest();
+
+/** Independent AWS-documented SigV4 derivation used as the reference. */
+function referenceSignature(canonicalRequest, amzDate, region, service, secret) {
+  const dateStamp = amzDate.slice(0, 8);
+  const scope = `${dateStamp}/${region}/${service}/aws4_request`;
+  const stringToSign = ['AWS4-HMAC-SHA256', amzDate, scope, hex(canonicalRequest)].join('\n');
+  const kDate = hmac(`AWS4${secret}`, dateStamp);
+  const kRegion = hmac(kDate, region);
+  const kService = hmac(kRegion, service);
+  const kSigning = hmac(kService, 'aws4_request');
+  return { stringToSign, signature: hmac(kSigning, stringToSign).toString('hex') };
+}
+
+test('reference implementation matches the published AWS SigV4 get-vanilla vector', () => {
+  const canonicalRequest = [
+    'GET', '/', '',
+    'host:example.amazonaws.com', 'x-amz-date:20150830T123600Z', '',
+    'host;x-amz-date', EMPTY_SHA
+  ].join('\n');
+  const { signature } = referenceSignature(
+    canonicalRequest, '20150830T123600Z', 'us-east-1', 'service',
+    'wJalrXUtnFEMI/K7MDENG+bPxRfiCYEXAMPLEKEY'
+  );
+  assert.equal(signature, '5fa00fa31553b73ebf1942676e86291e8372ff2a2260956d9b8aae1d763fbf31');
+});
+
+test('signRequest canonicalizes ListObjectsV2 and produces a verifiable signature', () => {
+  const signed = signRequest({
+    method: 'GET',
+    url: 'https://examplebucket.s3.amazonaws.com/?list-type=2&prefix=a%2Fb&continuation-token=tok%20en',
+    headers: {},
+    payloadHash: EMPTY_SHA,
+    accessKeyId: 'AKIDEXAMPLE',
+    secretAccessKey: 'secret',
+    regionName: 'auto',
+    serviceName: 's3',
+    now: new Date('2026-12-11T01:02:03Z')
+  });
+  assert.equal(signed.amzDate, '20261211T010203Z');
+  const lines = signed.canonicalRequest.split('\n');
+  const [method, uri, query] = lines;
+  const headerLines = lines.slice(3).filter((line) => line.includes(':') && !line.startsWith('AWS4'));
+  const signedHeaders = lines[lines.length - 2];
+  const payload = lines[lines.length - 1];
+  assert.equal(method, 'GET');
+  assert.equal(uri, '/');
+  assert.equal(query, 'continuation-token=tok%20en&list-type=2&prefix=a%2Fb');
+  assert.ok(headerLines.includes('host:examplebucket.s3.amazonaws.com'), headerLines.join('|'));
+  assert.ok(headerLines.some((line) => line.startsWith('x-amz-content-sha256:')), headerLines.join('|'));
+  assert.ok(headerLines.includes('x-amz-date:20261211T010203Z'), headerLines.join('|'));
+  assert.equal(signedHeaders, 'host;x-amz-content-sha256;x-amz-date');
+  assert.equal(payload, EMPTY_SHA);
+
+  const reference = referenceSignature(signed.canonicalRequest, signed.amzDate, 'auto', 's3', 'secret');
+  assert.equal(signed.stringToSign, reference.stringToSign);
+  assert.equal(signed.authorization, `AWS4-HMAC-SHA256 Credential=AKIDEXAMPLE/20261211/auto/s3/aws4_request, SignedHeaders=${signedHeaders}, Signature=${reference.signature}`);
+});
+
+test('signRequest returns only single-line header values (regression for Headers.append)', () => {
+  const signed = signRequest({
+    method: 'GET',
+    url: 'https://examplebucket.s3.amazonaws.com/?list-type=2&max-keys=1000',
+    headers: {},
+    payloadHash: EMPTY_SHA,
+    accessKeyId: 'AKIDEXAMPLE',
+    secretAccessKey: 'secret',
+    regionName: 'auto',
+    serviceName: 's3',
+    now: new Date('2026-12-11T01:02:03Z')
+  });
+  for (const [name, value] of Object.entries(signed.headers)) {
+    assert.equal(typeof value, 'string', `${name} must be a string`);
+    assert.doesNotMatch(value, /[\r\n]/, `${name} must not contain newlines`);
+  }
+  assert.match(signed.authorization, /^AWS4-HMAC-SHA256 Credential=AKIDEXAMPLE\/\d{8}\/auto\/s3\/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=[0-9a-f]{64}$/);
+  assert.doesNotMatch(signed.authorization, /[\r\n]/);
+  assert.equal(signed.canonicalRequest.includes('\n'), true, 'canonical request is multiline by design');
+});
