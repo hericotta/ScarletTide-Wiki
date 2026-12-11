@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T08:56:10.153Z",
+  "generatedAt": "2026-12-11T09:04:19.660Z",
   "source": "crowdin-api-registry + local exports (offline dry-run)",
   "project": {
     "id": 950551,
@@ -17,10 +17,10 @@
     "translationReady": 2,
     "selectable": 2,
     "totalStringsCrowdin": 13229,
-    "translatedStringsCrowdin": 14286,
-    "approvedStringsCrowdin": 14286,
-    "untranslatedStringsCrowdin": 131233,
-    "needsReviewCrowdin": 0,
+    "translatedStringsCrowdin": 28058,
+    "approvedStringsCrowdin": 15813,
+    "untranslatedStringsCrowdin": 117461,
+    "needsReviewCrowdin": 12245,
     "websiteUsableStrings": 11285,
     "filesSynced": 2,
     "filesPartial": 0,
@@ -41,18 +41,18 @@
       },
       "crowdin": {
         "totalStrings": 13229,
-        "translatedStrings": 0,
-        "approvedStrings": 0,
-        "untranslatedStrings": 13229,
-        "needsReviewStrings": 0,
+        "translatedStrings": 720,
+        "approvedStrings": 719,
+        "untranslatedStrings": 12509,
+        "needsReviewStrings": 1,
         "outdatedStrings": 0,
-        "translationProgress": 0,
-        "approvalProgress": 0,
+        "translationProgress": 22,
+        "approvalProgress": 22,
         "words": {
           "total": 217388,
-          "translated": 0,
+          "translated": 49376,
           "preTranslateAppliedTo": 0,
-          "approved": 0
+          "approved": 49372
         }
       },
       "website": {
@@ -89,7 +89,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-09T14:34:04.975Z"
+        "lastSyncedAt": "2026-12-11T09:03:49.008Z"
       },
       "fileDetails": [
         {
@@ -165,7 +165,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-09T14:34:04.975Z",
+      "lastSynchronized": "2026-12-11T09:03:49.008Z",
       "syncStatus": "not-synced"
     },
     {
@@ -182,18 +182,18 @@
       },
       "crowdin": {
         "totalStrings": 13229,
-        "translatedStrings": 12916,
-        "approvedStrings": 12916,
-        "untranslatedStrings": 313,
-        "needsReviewStrings": 0,
+        "translatedStrings": 13229,
+        "approvedStrings": 1013,
+        "untranslatedStrings": 0,
+        "needsReviewStrings": 12216,
         "outdatedStrings": 0,
-        "translationProgress": 59,
-        "approvalProgress": 59,
+        "translationProgress": 100,
+        "approvalProgress": 48,
         "words": {
           "total": 217388,
-          "translated": 130293,
+          "translated": 217388,
           "preTranslateAppliedTo": 130293,
-          "approved": 130293
+          "approved": 105194
         }
       },
       "website": {
@@ -220,7 +220,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-09T14:34:04.975Z"
+        "lastSyncedAt": "2026-12-11T09:03:49.008Z"
       },
       "fileDetails": [
         {
@@ -296,7 +296,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-09T14:34:04.975Z",
+      "lastSynchronized": "2026-12-11T09:03:49.008Z",
       "syncStatus": "synced"
     },
     {
@@ -313,18 +313,18 @@
       },
       "crowdin": {
         "totalStrings": 13229,
-        "translatedStrings": 0,
-        "approvedStrings": 0,
-        "untranslatedStrings": 13229,
+        "translatedStrings": 743,
+        "approvedStrings": 743,
+        "untranslatedStrings": 12486,
         "needsReviewStrings": 0,
         "outdatedStrings": 0,
-        "translationProgress": 0,
-        "approvalProgress": 0,
+        "translationProgress": 22,
+        "approvalProgress": 22,
         "words": {
           "total": 217388,
-          "translated": 0,
+          "translated": 49461,
           "preTranslateAppliedTo": 0,
-          "approved": 0
+          "approved": 49461
         }
       },
       "website": {
@@ -361,7 +361,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-09T14:34:04.975Z"
+        "lastSyncedAt": "2026-12-11T09:03:49.008Z"
       },
       "fileDetails": [
         {
@@ -437,7 +437,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-09T14:34:04.975Z",
+      "lastSynchronized": "2026-12-11T09:03:49.008Z",
       "syncStatus": "not-synced"
     },
     {
@@ -454,18 +454,18 @@
       },
       "crowdin": {
         "totalStrings": 13229,
-        "translatedStrings": 0,
-        "approvedStrings": 0,
-        "untranslatedStrings": 13229,
-        "needsReviewStrings": 0,
+        "translatedStrings": 732,
+        "approvedStrings": 731,
+        "untranslatedStrings": 12497,
+        "needsReviewStrings": 1,
         "outdatedStrings": 0,
-        "translationProgress": 0,
-        "approvalProgress": 0,
+        "translationProgress": 22,
+        "approvalProgress": 22,
         "words": {
           "total": 217388,
-          "translated": 0,
+          "translated": 48672,
           "preTranslateAppliedTo": 0,
-          "approved": 0
+          "approved": 48665
         }
       },
       "website": {
@@ -502,7 +502,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-09T14:34:04.975Z"
+        "lastSyncedAt": "2026-12-11T09:03:49.008Z"
       },
       "fileDetails": [
         {
@@ -578,7 +578,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-09T14:34:04.975Z",
+      "lastSynchronized": "2026-12-11T09:03:49.008Z",
       "syncStatus": "not-synced"
     },
     {
@@ -595,18 +595,18 @@
       },
       "crowdin": {
         "totalStrings": 13229,
-        "translatedStrings": 0,
-        "approvedStrings": 0,
-        "untranslatedStrings": 13229,
+        "translatedStrings": 742,
+        "approvedStrings": 742,
+        "untranslatedStrings": 12487,
         "needsReviewStrings": 0,
         "outdatedStrings": 0,
-        "translationProgress": 0,
-        "approvalProgress": 0,
+        "translationProgress": 22,
+        "approvalProgress": 22,
         "words": {
           "total": 217388,
-          "translated": 0,
+          "translated": 49472,
           "preTranslateAppliedTo": 0,
-          "approved": 0
+          "approved": 49472
         }
       },
       "website": {
@@ -643,7 +643,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-09T14:34:04.975Z"
+        "lastSyncedAt": "2026-12-11T09:03:49.008Z"
       },
       "fileDetails": [
         {
@@ -719,7 +719,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-09T14:34:04.975Z",
+      "lastSynchronized": "2026-12-11T09:03:49.008Z",
       "syncStatus": "not-synced"
     },
     {
@@ -736,18 +736,18 @@
       },
       "crowdin": {
         "totalStrings": 13229,
-        "translatedStrings": 0,
-        "approvedStrings": 0,
-        "untranslatedStrings": 13229,
-        "needsReviewStrings": 0,
+        "translatedStrings": 730,
+        "approvedStrings": 729,
+        "untranslatedStrings": 12499,
+        "needsReviewStrings": 1,
         "outdatedStrings": 0,
-        "translationProgress": 0,
-        "approvalProgress": 0,
+        "translationProgress": 22,
+        "approvalProgress": 22,
         "words": {
           "total": 217388,
-          "translated": 0,
+          "translated": 48665,
           "preTranslateAppliedTo": 0,
-          "approved": 0
+          "approved": 48663
         }
       },
       "website": {
@@ -784,7 +784,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-09T14:34:04.975Z"
+        "lastSyncedAt": "2026-12-11T09:03:49.008Z"
       },
       "fileDetails": [
         {
@@ -860,7 +860,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-09T14:34:04.975Z",
+      "lastSynchronized": "2026-12-11T09:03:49.008Z",
       "syncStatus": "not-synced"
     },
     {
@@ -877,18 +877,18 @@
       },
       "crowdin": {
         "totalStrings": 13229,
-        "translatedStrings": 0,
-        "approvedStrings": 0,
-        "untranslatedStrings": 13229,
+        "translatedStrings": 730,
+        "approvedStrings": 730,
+        "untranslatedStrings": 12499,
         "needsReviewStrings": 0,
         "outdatedStrings": 0,
-        "translationProgress": 0,
-        "approvalProgress": 0,
+        "translationProgress": 22,
+        "approvalProgress": 22,
         "words": {
           "total": 217388,
-          "translated": 0,
+          "translated": 48665,
           "preTranslateAppliedTo": 0,
-          "approved": 0
+          "approved": 48665
         }
       },
       "website": {
@@ -925,7 +925,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-09T14:34:04.975Z"
+        "lastSyncedAt": "2026-12-11T09:03:49.008Z"
       },
       "fileDetails": [
         {
@@ -1001,7 +1001,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-09T14:34:04.975Z",
+      "lastSynchronized": "2026-12-11T09:03:49.008Z",
       "syncStatus": "not-synced"
     },
     {
@@ -1018,18 +1018,18 @@
       },
       "crowdin": {
         "totalStrings": 13229,
-        "translatedStrings": 0,
-        "approvedStrings": 0,
-        "untranslatedStrings": 13229,
-        "needsReviewStrings": 0,
+        "translatedStrings": 732,
+        "approvedStrings": 731,
+        "untranslatedStrings": 12497,
+        "needsReviewStrings": 1,
         "outdatedStrings": 0,
-        "translationProgress": 0,
-        "approvalProgress": 0,
+        "translationProgress": 22,
+        "approvalProgress": 22,
         "words": {
           "total": 217388,
-          "translated": 0,
+          "translated": 48672,
           "preTranslateAppliedTo": 0,
-          "approved": 0
+          "approved": 48665
         }
       },
       "website": {
@@ -1066,7 +1066,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-09T14:34:04.975Z"
+        "lastSyncedAt": "2026-12-11T09:03:49.008Z"
       },
       "fileDetails": [
         {
@@ -1142,7 +1142,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-09T14:34:04.975Z",
+      "lastSynchronized": "2026-12-11T09:03:49.008Z",
       "syncStatus": "not-synced"
     },
     {
@@ -1159,18 +1159,18 @@
       },
       "crowdin": {
         "totalStrings": 13229,
-        "translatedStrings": 0,
-        "approvedStrings": 0,
-        "untranslatedStrings": 13229,
+        "translatedStrings": 303,
+        "approvedStrings": 303,
+        "untranslatedStrings": 12926,
         "needsReviewStrings": 0,
         "outdatedStrings": 0,
-        "translationProgress": 0,
-        "approvalProgress": 0,
+        "translationProgress": 1,
+        "approvalProgress": 1,
         "words": {
           "total": 217388,
-          "translated": 0,
+          "translated": 2910,
           "preTranslateAppliedTo": 0,
-          "approved": 0
+          "approved": 2910
         }
       },
       "website": {
@@ -1207,7 +1207,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-09T14:34:04.975Z"
+        "lastSyncedAt": "2026-12-11T09:03:49.008Z"
       },
       "fileDetails": [
         {
@@ -1283,7 +1283,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-09T14:34:04.975Z",
+      "lastSynchronized": "2026-12-11T09:03:49.008Z",
       "syncStatus": "not-synced"
     },
     {
@@ -1300,18 +1300,18 @@
       },
       "crowdin": {
         "totalStrings": 13229,
-        "translatedStrings": 0,
-        "approvedStrings": 0,
-        "untranslatedStrings": 13229,
-        "needsReviewStrings": 0,
+        "translatedStrings": 300,
+        "approvedStrings": 299,
+        "untranslatedStrings": 12929,
+        "needsReviewStrings": 1,
         "outdatedStrings": 0,
-        "translationProgress": 0,
-        "approvalProgress": 0,
+        "translationProgress": 1,
+        "approvalProgress": 1,
         "words": {
           "total": 217388,
-          "translated": 0,
+          "translated": 2889,
           "preTranslateAppliedTo": 0,
-          "approved": 0
+          "approved": 2887
         }
       },
       "website": {
@@ -1348,7 +1348,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-09T14:34:04.975Z"
+        "lastSyncedAt": "2026-12-11T09:03:49.008Z"
       },
       "fileDetails": [
         {
@@ -1424,7 +1424,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-09T14:34:04.975Z",
+      "lastSynchronized": "2026-12-11T09:03:49.008Z",
       "syncStatus": "not-synced"
     },
     {
@@ -1441,18 +1441,18 @@
       },
       "crowdin": {
         "totalStrings": 13229,
-        "translatedStrings": 1370,
-        "approvedStrings": 1370,
-        "untranslatedStrings": 11859,
-        "needsReviewStrings": 0,
+        "translatedStrings": 9097,
+        "approvedStrings": 9073,
+        "untranslatedStrings": 4132,
+        "needsReviewStrings": 24,
         "outdatedStrings": 0,
-        "translationProgress": 14,
-        "approvalProgress": 14,
+        "translationProgress": 82,
+        "approvalProgress": 82,
         "words": {
           "total": 217388,
-          "translated": 30887,
+          "translated": 180099,
           "preTranslateAppliedTo": 0,
-          "approved": 30887
+          "approved": 180065
         }
       },
       "website": {
@@ -1479,7 +1479,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-09T14:34:04.975Z"
+        "lastSyncedAt": "2026-12-11T09:03:49.008Z"
       },
       "fileDetails": [
         {
@@ -1555,7 +1555,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-09T14:34:04.975Z",
+      "lastSynchronized": "2026-12-11T09:03:49.008Z",
       "syncStatus": "synced"
     }
   ]

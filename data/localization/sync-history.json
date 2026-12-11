@@ -1,30 +1,31 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T08:56:10.153Z",
+  "generatedAt": "2026-12-11T09:04:19.660Z",
   "project": {
     "id": 950551,
     "slug": "sca-tid-zeroera"
   },
-  "source": "registry + local state (offline dry-run)",
+  "source": "crowdin-api (read-only PAT) + local state (dry-run audit)",
   "entries": [
     {
-      "at": "2026-12-09T14:34:04.975Z",
+      "at": "2026-12-11T09:03:49.008Z",
       "event": "language-registry-refresh",
       "source": "crowdin-api",
-      "apiVerifiedAt": "2026-12-09T14:34:04.975Z",
-      "targetLanguages": 11,
-      "translationReady": 2,
-      "selectable": 2
-    },
-    {
-      "at": "2026-12-11T08:56:10.153Z",
-      "event": "offline-audit-dry-run",
-      "source": "local-exports",
+      "apiVerifiedAt": "2026-12-11T09:03:49.008Z",
       "targetLanguages": 11,
       "translationReady": 2,
       "selectable": 2,
-      "note": "No Crowdin write token available; no production write performed."
+      "note": "PAT used for read-only API verification and language registry refresh only; no Crowdin write/delete/approve performed."
+    },
+    {
+      "at": "2026-12-11T09:04:19.660Z",
+      "event": "live-audit-read-only",
+      "source": "crowdin-api + local-exports",
+      "targetLanguages": 11,
+      "translationReady": 2,
+      "selectable": 2,
+      "note": "Read-only audit with live Crowdin token; no production write performed."
     }
   ],
-  "lastSuccessfulSync": "2026-12-09T14:34:04.975Z"
+  "lastSuccessfulSync": "2026-12-11T09:03:49.008Z"
 }
