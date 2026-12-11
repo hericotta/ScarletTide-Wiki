@@ -1,0 +1,82 @@
+[
+	{
+		"Comment": "Leo tháp · Tăng công: toàn bộ đồng minh +5% Tấn Công (cả trận)",
+		"Cond": "AbyssBuffCond.Passive",
+		"DataName": "90001_AbyssAtk_Buff",
+		"Des": "AbyssBuffDes.90001",
+		"Effect": "AbyssBuffEffect.Output",
+		"ID": 90001,
+		"Icon": "AbyssBuff_90001",
+		"Name": "AbyssBuffName.90001",
+		"RereLevel": 1
+	},
+	{
+		"Comment": "Leo tháp · Khiên: Ngay đầu trận, mỗi thành viên trong đội sẽ nhận được Khiên bằng 10% HP tối đa của bản thân; Khiên tồn tại cho đến khi bị phá hủy.",
+		"Cond": "AbyssBuffCond.Passive",
+		"DataName": "90002_AbyssShield_Buff",
+		"Des": "AbyssBuffDes.90002",
+		"Effect": "AbyssBuffEffect.Survive",
+		"ID": 90002,
+		"Icon": "AbyssBuff_90002",
+		"Name": "AbyssBuffName.90002",
+		"RereLevel": 1
+	},
+	{
+		"Comment": "Leo Tháp · Trị liệu: Trong vòng 10s sau khi bắt đầu trận, toàn bộ đồng đội sẽ hồi phục 100 điểm HP mỗi giây",
+		"Cond": "AbyssBuffCond.Passive",
+		"DataName": "90003_AbyssRegen_Buff",
+		"Des": "AbyssBuffDes.90003",
+		"Effect": "AbyssBuffEffect.Survive",
+		"ID": 90003,
+		"Icon": "AbyssBuff_90003",
+		"Name": "AbyssBuffName.90003",
+		"RereLevel": 1
+	},
+	{
+		"Comment": "Leo tháp · Giảm Phòng Thủ : Giảm 5% Phòng Thủ của toàn phe địch (toàn trận, có hiệu lực ngay khi kẻ địch vừa xuất hiện)",
+		"Cond": "AbyssBuffCond.Passive",
+		"DataName": "90004_AbyssDefDown_Buff",
+		"Des": "AbyssBuffDes.90004",
+		"Effect": "AbyssBuffEffect.Output",
+		"ID": 90004,
+		"Icon": "AbyssBuff_90004",
+		"Name": "AbyssBuffName.90004",
+		"RereLevel": 1
+	},
+	{
+		"Comment": "Leo Tháp · Thiêu Đốt: Trong vòng 10 giây sau khi trận chiến bắt đầu, toàn bộ kẻ địch sẽ chịu 50 điểm sát thương mỗi giây và giảm Kháng Vật Lý 10% (giá trị giảm kháng sẽ được xác định sau)",
+		"Cond": "AbyssBuffCond.Passive",
+		"DataName": "90005_AbyssBurn_Buff",
+		"Des": "AbyssBuffDes.90005",
+		"Effect": "AbyssBuffEffect.Output",
+		"ID": 90005,
+		"Icon": "AbyssBuff_90005",
+		"Name": "AbyssBuffName.90005",
+		"RereLevel": 1
+	},
+	{
+		"Comment": "Leo Tháp · Ngộ độc: Trong vòng 10s sau khi trận chiến bắt đầu, toàn bộ kẻ địch sẽ chịu 50 điểm sát thương mỗi giây và giảm Kháng Phép 10% (giá trị giảm Kháng Phép chưa được xác định)",
+		"Cond": "AbyssBuffCond.Passive",
+		"DataName": "90006_AbyssPoison_Buff",
+		"Des": "AbyssBuffDes.90006",
+		"Effect": "AbyssBuffEffect.Output",
+		"ID": 90006,
+		"Icon": "AbyssBuff_90006",
+		"Name": "AbyssBuffName.90006",
+		"RereLevel": 1
+	},
+	{
+		"Comment": "Ví dụ (cửa sổ thông báo buff trùm trong UI 2.0): Tuyệt kỹ của \"Zero\" gây hiệu ứng làm choáng",
+		"DataName": "3001_Zero_Buff_atk3_1",
+		"Des": "BuffDes.3001",
+		"ID": 3001,
+		"Name": "BuffName.3001"
+	},
+	{
+		"Comment": "Ví dụ (cửa sổ thông báo buff trùm trong UI 2.0): Hắc Chí – Phá giáp",
+		"DataName": "6012_BossRochett_DeBuff",
+		"Des": "BuffDes.6012",
+		"ID": 6012,
+		"Name": "BuffName.6012"
+	}
+]

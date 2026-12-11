@@ -1,0 +1,491 @@
+[
+	{
+		"CabinId": 1,
+		"Comment": "Ngay trước bàn điều khiển trung tâm, vị trí cầm lái",
+		"Face": 0,
+		"ID": 101,
+		"Scale": 10000,
+		"Tag": "console",
+		"U": 5000,
+		"V": 8650
+	},
+	{
+		"CabinId": 1,
+		"Comment": "Trước trái bàn điều khiển trung tâm",
+		"Face": 1,
+		"ID": 102,
+		"Scale": 9800,
+		"Tag": "console",
+		"U": 3850,
+		"V": 8600
+	},
+	{
+		"CabinId": 1,
+		"Comment": "Trước phải bàn điều khiển trung tâm",
+		"Face": -1,
+		"ID": 103,
+		"Scale": 9800,
+		"Tag": "console",
+		"U": 6150,
+		"V": 8600
+	},
+	{
+		"CabinId": 1,
+		"Comment": "Trước ghế lái bên trái",
+		"Face": 1,
+		"ID": 104,
+		"Scale": 10000,
+		"Tag": "stand",
+		"U": 2850,
+		"V": 8650
+	},
+	{
+		"CabinId": 1,
+		"Comment": "Trước ghế lái bên phải",
+		"Face": -1,
+		"ID": 105,
+		"Scale": 10000,
+		"Tag": "stand",
+		"U": 7150,
+		"V": 8650
+	},
+	{
+		"Acts": "0,3,6",
+		"CabinId": 1,
+		"Comment": "Bên cạnh cửa sổ mạn thuyền phía trái (màn rộng mới thấy được)",
+		"Face": 1,
+		"ID": 106,
+		"Scale": 9600,
+		"Tag": "window",
+		"U": 750,
+		"V": 8650
+	},
+	{
+		"Acts": "0,3,6",
+		"CabinId": 1,
+		"Comment": "Bên cạnh cửa sổ mạn thuyền phía phải (màn rộng mới thấy được)",
+		"Face": -1,
+		"ID": 107,
+		"Scale": 9600,
+		"Tag": "window",
+		"U": 9250,
+		"V": 8650
+	},
+	{
+		"CabinId": 2,
+		"Comment": "前景沙滩正中，背后是海",
+		"Face": 0,
+		"ID": 201,
+		"Scale": 10000,
+		"Tag": "stand",
+		"U": 5850,
+		"V": 8650
+	},
+	{
+		"CabinId": 2,
+		"Comment": "前景沙滩偏左",
+		"Face": 1,
+		"ID": 202,
+		"Scale": 9500,
+		"Tag": "stand",
+		"U": 4500,
+		"V": 8450
+	},
+	{
+		"CabinId": 2,
+		"Comment": "Bên phải ô che nắng",
+		"Face": 1,
+		"ID": 203,
+		"Scale": 8200,
+		"Tag": "stand",
+		"U": 3550,
+		"V": 7750
+	},
+	{
+		"Acts": "0,3,4",
+		"CabinId": 2,
+		"Comment": "Dưới ô che nắng, bên cạnh ghế dài",
+		"Face": 1,
+		"ID": 204,
+		"Scale": 7600,
+		"Tag": "seat",
+		"U": 2350,
+		"V": 7450
+	},
+	{
+		"CabinId": 2,
+		"Comment": "浪花边，远处是灯塔",
+		"Face": -1,
+		"ID": 205,
+		"Scale": 7600,
+		"Tag": "window",
+		"U": 5300,
+		"V": 7450
+	},
+	{
+		"Acts": "0,3,4",
+		"CabinId": 2,
+		"Comment": "浅滩边，看海 / 看日落 / 钓鱼",
+		"Face": -1,
+		"ID": 206,
+		"Scale": 9800,
+		"Tag": "window",
+		"U": 7000,
+		"V": 8550
+	},
+	{
+		"Acts": "0,3,4",
+		"CabinId": 2,
+		"Comment": "右前景礁石旁",
+		"Face": -1,
+		"ID": 207,
+		"Scale": 9800,
+		"Tag": "window",
+		"U": 8000,
+		"V": 8650
+	},
+	{
+		"CabinId": 2,
+		"Comment": "左侧椰树下（16:9 在边上，宽屏完整）",
+		"Face": 1,
+		"ID": 208,
+		"Scale": 9800,
+		"Tag": "stand",
+		"U": 1350,
+		"V": 8650
+	},
+	{
+		"CabinId": 3,
+		"Comment": "Phía trước sàn gỗ, trước sofa trái",
+		"Face": 1,
+		"ID": 301,
+		"Scale": 10000,
+		"Tag": "stand",
+		"U": 2350,
+		"V": 8650
+	},
+	{
+		"CabinId": 3,
+		"Comment": "Trước sofa trái",
+		"Face": 1,
+		"ID": 302,
+		"Scale": 9200,
+		"Tag": "seat",
+		"U": 3450,
+		"V": 8150
+	},
+	{
+		"CabinId": 3,
+		"Comment": "Giữa phía trước, trước bàn trà",
+		"Face": 0,
+		"ID": 303,
+		"Scale": 10000,
+		"Tag": "stand",
+		"U": 4550,
+		"V": 8650
+	},
+	{
+		"Acts": "0,3",
+		"CabinId": 3,
+		"Comment": "Sau bàn trà, dựa cửa sổ kính lớn",
+		"Face": 0,
+		"ID": 304,
+		"Scale": 6400,
+		"Tag": "window",
+		"U": 5200,
+		"V": 6050
+	},
+	{
+		"CabinId": 3,
+		"Comment": "Trước sofa phải",
+		"Face": -1,
+		"ID": 305,
+		"Scale": 7200,
+		"Tag": "seat",
+		"U": 6450,
+		"V": 6750
+	},
+	{
+		"Acts": "0,3",
+		"CabinId": 3,
+		"Comment": "Bên cửa sổ phía phải",
+		"Face": -1,
+		"ID": 306,
+		"Scale": 6800,
+		"Tag": "window",
+		"U": 7650,
+		"V": 6400
+	},
+	{
+		"Acts": "0,3",
+		"CabinId": 3,
+		"Comment": "Bên cửa sổ lớn phía trái (16:9 ở bên cạnh, màn rộng đầy đủ)",
+		"Face": 1,
+		"ID": 307,
+		"Scale": 9800,
+		"Tag": "window",
+		"U": 1250,
+		"V": 8700
+	},
+	{
+		"CabinId": 3,
+		"Comment": "Phía trước bên phải (màn rộng mới thấy được)",
+		"Face": -1,
+		"ID": 308,
+		"Scale": 9800,
+		"Tag": "stand",
+		"U": 9200,
+		"V": 8650
+	},
+	{
+		"CabinId": 4,
+		"Comment": "Phía trước bên trái, bên cạnh bàn nhỏ bên trái",
+		"Face": 1,
+		"ID": 401,
+		"Scale": 10000,
+		"Tag": "stand",
+		"U": 4700,
+		"V": 8600
+	},
+	{
+		"CabinId": 4,
+		"Comment": "Giữa phía trước",
+		"Face": 0,
+		"ID": 402,
+		"Scale": 10000,
+		"Tag": "stand",
+		"U": 6000,
+		"V": 8550
+	},
+	{
+		"CabinId": 4,
+		"Comment": "Phía trước bên phải, trước bàn ghế bên phải",
+		"Face": -1,
+		"ID": 403,
+		"Scale": 10000,
+		"Tag": "stand",
+		"U": 7400,
+		"V": 8700
+	},
+	{
+		"CabinId": 4,
+		"Comment": "Giữa sàn gạch ô",
+		"Face": 1,
+		"ID": 404,
+		"Scale": 8400,
+		"Tag": "stand",
+		"U": 5450,
+		"V": 7400
+	},
+	{
+		"Acts": "2",
+		"CabinId": 4,
+		"Comment": "Bên cạnh ghế ăn bên phải",
+		"Face": -1,
+		"ID": 405,
+		"Scale": 8400,
+		"Tag": "seat",
+		"U": 6550,
+		"V": 7450
+	},
+	{
+		"Acts": "2",
+		"CabinId": 4,
+		"Comment": "Sâu trong lối đi, bên cạnh bàn ăn ở xa",
+		"Face": -1,
+		"ID": 406,
+		"Scale": 7000,
+		"Tag": "seat",
+		"U": 6000,
+		"V": 6400
+	},
+	{
+		"Acts": "1,2",
+		"CabinId": 4,
+		"Comment": "Trước quầy bar, gần bếp sau",
+		"Face": 0,
+		"ID": 407,
+		"Scale": 6200,
+		"Tag": "counter",
+		"U": 5350,
+		"V": 5850
+	},
+	{
+		"CabinId": 5,
+		"Comment": "Trước phải bàn bi-a",
+		"Face": 0,
+		"ID": 501,
+		"Scale": 10000,
+		"Tag": "stand",
+		"U": 5550,
+		"V": 8650
+	},
+	{
+		"Acts": "4",
+		"CabinId": 5,
+		"Comment": "Trước bàn bóng đá trên bàn",
+		"Face": -1,
+		"ID": 502,
+		"Scale": 10000,
+		"Tag": "stand",
+		"U": 6450,
+		"V": 8700
+	},
+	{
+		"Acts": "4",
+		"CabinId": 5,
+		"Comment": "Bên phải bàn bi-a (chơi bi-a)",
+		"Face": -1,
+		"ID": 503,
+		"Scale": 8200,
+		"Tag": "stand",
+		"U": 6000,
+		"V": 7350
+	},
+	{
+		"Acts": "4",
+		"CabinId": 5,
+		"Comment": "Trước máy arcade",
+		"Face": 0,
+		"ID": 504,
+		"Scale": 8000,
+		"Tag": "console",
+		"U": 7000,
+		"V": 7200
+	},
+	{
+		"CabinId": 5,
+		"Comment": "Phía trước bên trái, bên cạnh ghế tựa tay",
+		"Face": 1,
+		"ID": 505,
+		"Scale": 10000,
+		"Tag": "stand",
+		"U": 1850,
+		"V": 8650
+	},
+	{
+		"CabinId": 5,
+		"Comment": "Phía trước bên phải, bên trái chậu cây cảnh",
+		"Face": -1,
+		"ID": 506,
+		"Scale": 10000,
+		"Tag": "stand",
+		"U": 7600,
+		"V": 8650
+	},
+	{
+		"Acts": "4",
+		"CabinId": 5,
+		"Comment": "Bên cạnh máy arcade phía phải (màn rộng mới thấy được)",
+		"Face": -1,
+		"ID": 507,
+		"Scale": 9800,
+		"Tag": "console",
+		"U": 9400,
+		"V": 8650
+	},
+	{
+		"CabinId": 6,
+		"Comment": "Trước trái bàn mổ",
+		"Face": 1,
+		"ID": 601,
+		"Scale": 10000,
+		"Tag": "stand",
+		"U": 3600,
+		"V": 8650
+	},
+	{
+		"Acts": "1",
+		"CabinId": 6,
+		"Comment": "Bên trái bàn mổ",
+		"Face": 1,
+		"ID": 602,
+		"Scale": 8800,
+		"Tag": "stand",
+		"U": 4300,
+		"V": 7800
+	},
+	{
+		"Acts": "1",
+		"CabinId": 6,
+		"Comment": "Bên cạnh dụng cụ phía trái",
+		"Face": 1,
+		"ID": 603,
+		"Scale": 7800,
+		"Tag": "console",
+		"U": 3950,
+		"V": 7150
+	},
+	{
+		"CabinId": 6,
+		"Comment": "Trước phải bàn mổ",
+		"Face": -1,
+		"ID": 604,
+		"Scale": 10000,
+		"Tag": "stand",
+		"U": 6900,
+		"V": 8650
+	},
+	{
+		"Acts": "1",
+		"CabinId": 6,
+		"Comment": "Bên phải bàn mổ",
+		"Face": -1,
+		"ID": 605,
+		"Scale": 8800,
+		"Tag": "stand",
+		"U": 6450,
+		"V": 7900
+	},
+	{
+		"Acts": "1",
+		"CabinId": 6,
+		"Comment": "Bên cạnh ghế đôn tròn, trước bàn máy tính bên phải",
+		"Face": -1,
+		"ID": 606,
+		"Scale": 8000,
+		"Tag": "console",
+		"U": 7000,
+		"V": 7300
+	},
+	{
+		"CabinId": 7,
+		"Comment": "Trước giường tầng (từ giai đoạn một Home không dùng nữa: khu ký túc trực tiếp vào 3D ký túc xá)",
+		"Face": 1,
+		"ID": 701,
+		"Scale": 8000,
+		"Tag": "bed",
+		"U": 3550,
+		"V": 7050
+	},
+	{
+		"CabinId": 7,
+		"Comment": "Trước bàn trà (từ giai đoạn một Home không dùng nữa: khu ký túc trực tiếp vào 3D ký túc xá)",
+		"Face": 0,
+		"ID": 702,
+		"Scale": 9200,
+		"Tag": "stand",
+		"U": 5000,
+		"V": 8000
+	},
+	{
+		"CabinId": 7,
+		"Comment": "Bên cạnh cột (từ giai đoạn một Home không dùng nữa: khu ký túc trực tiếp vào 3D ký túc xá)",
+		"Face": -1,
+		"ID": 703,
+		"Scale": 8400,
+		"Tag": "stand",
+		"U": 6900,
+		"V": 7350
+	},
+	{
+		"CabinId": 7,
+		"Comment": "Thảm trước bàn học (từ giai đoạn một Home không dùng nữa: khu ký túc trực tiếp vào 3D ký túc xá)",
+		"Face": -1,
+		"ID": 704,
+		"Scale": 7400,
+		"Tag": "stand",
+		"U": 7800,
+		"V": 6650
+	}
+]
