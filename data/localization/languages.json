@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T12:56:21.498Z",
+  "generatedAt": "2026-12-11T19:19:40.670Z",
   "generator": "scripts/crowdin/sync-languages.mjs",
   "source": "crowdin-api",
-  "apiVerifiedAt": "2026-12-11T12:56:21.498Z",
+  "apiVerifiedAt": "2026-12-11T19:19:40.670Z",
   "project": {
     "id": 950551,
     "slug": "sca-tid-zeroera",
@@ -30,16 +30,16 @@
         "shortCode": "DE",
         "enabled": true,
         "sourceLanguage": false,
-        "translationProgress": 22,
-        "approvalProgress": 22,
+        "translationProgress": 23,
+        "approvalProgress": 23,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 49376,
           "preTranslateAppliedTo": 0,
           "approved": 49372
         },
         "phrases": {
-          "total": 13229,
+          "total": 13228,
           "translated": 720,
           "preTranslateAppliedTo": 0,
           "approved": 719
@@ -127,18 +127,18 @@
         "enabled": true,
         "sourceLanguage": false,
         "translationProgress": 100,
-        "approvalProgress": 48,
+        "approvalProgress": 67,
         "words": {
-          "total": 217388,
-          "translated": 217388,
+          "total": 214407,
+          "translated": 214407,
           "preTranslateAppliedTo": 130293,
-          "approved": 105194
+          "approved": 144978
         },
         "phrases": {
-          "total": 13229,
-          "translated": 13229,
+          "total": 13228,
+          "translated": 13228,
           "preTranslateAppliedTo": 12916,
-          "approved": 1013
+          "approved": 3819
         },
         "translationDirectories": [
           "en-US",
@@ -222,16 +222,16 @@
         "shortCode": "FR",
         "enabled": true,
         "sourceLanguage": false,
-        "translationProgress": 22,
-        "approvalProgress": 22,
+        "translationProgress": 23,
+        "approvalProgress": 23,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 49461,
           "preTranslateAppliedTo": 0,
           "approved": 49461
         },
         "phrases": {
-          "total": 13229,
+          "total": 13228,
           "translated": 743,
           "preTranslateAppliedTo": 0,
           "approved": 743
@@ -321,13 +321,13 @@
         "translationProgress": 22,
         "approvalProgress": 22,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 48672,
           "preTranslateAppliedTo": 0,
           "approved": 48665
         },
         "phrases": {
-          "total": 13229,
+          "total": 13228,
           "translated": 732,
           "preTranslateAppliedTo": 0,
           "approved": 731
@@ -414,16 +414,16 @@
         "shortCode": "IT",
         "enabled": true,
         "sourceLanguage": false,
-        "translationProgress": 22,
-        "approvalProgress": 22,
+        "translationProgress": 23,
+        "approvalProgress": 23,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 49472,
           "preTranslateAppliedTo": 0,
           "approved": 49472
         },
         "phrases": {
-          "total": 13229,
+          "total": 13228,
           "translated": 742,
           "preTranslateAppliedTo": 0,
           "approved": 742
@@ -513,13 +513,13 @@
         "translationProgress": 22,
         "approvalProgress": 22,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 48665,
           "preTranslateAppliedTo": 0,
           "approved": 48663
         },
         "phrases": {
-          "total": 13229,
+          "total": 13228,
           "translated": 730,
           "preTranslateAppliedTo": 0,
           "approved": 729
@@ -609,13 +609,13 @@
         "translationProgress": 22,
         "approvalProgress": 22,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 48665,
           "preTranslateAppliedTo": 0,
           "approved": 48665
         },
         "phrases": {
-          "total": 13229,
+          "total": 13228,
           "translated": 730,
           "preTranslateAppliedTo": 0,
           "approved": 730
@@ -705,13 +705,13 @@
         "translationProgress": 22,
         "approvalProgress": 22,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 48672,
           "preTranslateAppliedTo": 0,
           "approved": 48665
         },
         "phrases": {
-          "total": 13229,
+          "total": 13228,
           "translated": 732,
           "preTranslateAppliedTo": 0,
           "approved": 731
@@ -801,13 +801,13 @@
         "translationProgress": 1,
         "approvalProgress": 1,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 2910,
           "preTranslateAppliedTo": 0,
           "approved": 2910
         },
         "phrases": {
-          "total": 13229,
+          "total": 13228,
           "translated": 303,
           "preTranslateAppliedTo": 0,
           "approved": 303
@@ -897,13 +897,13 @@
         "translationProgress": 1,
         "approvalProgress": 1,
         "words": {
-          "total": 217388,
+          "total": 214407,
           "translated": 2889,
           "preTranslateAppliedTo": 0,
           "approved": 2887
         },
         "phrases": {
-          "total": 13229,
+          "total": 13228,
           "translated": 300,
           "preTranslateAppliedTo": 0,
           "approved": 299
@@ -990,19 +990,19 @@
         "shortCode": "VI",
         "enabled": true,
         "sourceLanguage": false,
-        "translationProgress": 85,
-        "approvalProgress": 85,
+        "translationProgress": 100,
+        "approvalProgress": 100,
         "words": {
-          "total": 217388,
-          "translated": 186664,
+          "total": 214407,
+          "translated": 214407,
           "preTranslateAppliedTo": 0,
-          "approved": 186664
+          "approved": 214407
         },
         "phrases": {
-          "total": 13229,
-          "translated": 10493,
+          "total": 13228,
+          "translated": 13228,
           "preTranslateAppliedTo": 0,
-          "approved": 10493
+          "approved": 13228
         },
         "translationDirectories": [
           "vi-VN",
@@ -1011,7 +1011,7 @@
         "filesExpected": 6,
         "filesPresent": 6,
         "filesMissing": [],
-        "usableStrings": 6411,
+        "usableStrings": 10359,
         "translationReady": true,
         "translationComplete": true,
         "uiMessages": true,
@@ -1023,8 +1023,8 @@
             "status": "present",
             "directory": "vi-VN",
             "file": "data/crowdin/vi-VN/data/source/StringCn_zh-Hans.textmap.json",
-            "bytes": 1373221,
-            "usableStrings": 6276
+            "bytes": 1454433,
+            "usableStrings": 10219
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
@@ -1032,8 +1032,8 @@
             "status": "present",
             "directory": "vi-VN",
             "file": "data/crowdin/vi-VN/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
-            "bytes": 76171,
-            "usableStrings": 48
+            "bytes": 79070,
+            "usableStrings": 46
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
@@ -1041,8 +1041,8 @@
             "status": "present",
             "directory": "vi-VN",
             "file": "data/crowdin/vi-VN/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
-            "bytes": 17347,
-            "usableStrings": 18
+            "bytes": 17371,
+            "usableStrings": 19
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json",
@@ -1059,8 +1059,8 @@
             "status": "present",
             "directory": "vi-VN",
             "file": "data/crowdin/vi-VN/data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
-            "bytes": 8526,
-            "usableStrings": 41
+            "bytes": 8670,
+            "usableStrings": 47
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",

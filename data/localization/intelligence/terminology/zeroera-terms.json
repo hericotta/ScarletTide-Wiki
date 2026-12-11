@@ -465,7 +465,8 @@
       "sourceKey": "Enum.CommonIdEquipExpToCoin",
       "observed": {
         "zh-CN": "装备强化1点经验对应多少贝里",
-        "en": "How many bricks will be equipped with 1 point of experience"
+        "en": "How many bricks will be equipped with 1 point of experience",
+        "vi": "1 điểm kinh nghiệm cường hóa trang bị đổi được bao nhiêu Berry"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -695,7 +696,8 @@
       "sourceKey": "Enum.EquipPositionAccessory",
       "observed": {
         "zh-CN": "饰品",
-        "en": "Cosmetics"
+        "en": "Cosmetics",
+        "vi": "Trang sức"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -705,7 +707,8 @@
       "sourceKey": "Enum.EquipPositionAccessory2",
       "observed": {
         "zh-CN": "饰品2",
-        "en": "Decoration 2"
+        "en": "Decoration 2",
+        "vi": "Trang sức 2"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -715,7 +718,8 @@
       "sourceKey": "Enum.EquipPositionChest",
       "observed": {
         "zh-CN": "胸",
-        "en": "chest"
+        "en": "chest",
+        "vi": "Ngực"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -725,7 +729,8 @@
       "sourceKey": "Enum.EquipPositionHead",
       "observed": {
         "zh-CN": "头",
-        "en": "Header"
+        "en": "Header",
+        "vi": "Đầu"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -735,7 +740,8 @@
       "sourceKey": "Enum.EquipPositionLeg",
       "observed": {
         "zh-CN": "腿",
-        "en": "Leggings"
+        "en": "Leggings",
+        "vi": "Chân"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -745,7 +751,8 @@
       "sourceKey": "Enum.EquipPositionNil",
       "observed": {
         "zh-CN": "装备部位枚举",
-        "en": "Equip part enum"
+        "en": "Equip part enum",
+        "vi": "Mục vị trí trang bị"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -755,7 +762,8 @@
       "sourceKey": "Enum.EquipPositionRing",
       "observed": {
         "zh-CN": "专用戒指2",
-        "en": "Dedicated finger 2"
+        "en": "Dedicated finger 2",
+        "vi": "Nhẫn chuyên dụng 2"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -765,7 +773,8 @@
       "sourceKey": "Enum.EquipPositionWeapon",
       "observed": {
         "zh-CN": "武器",
-        "en": "Weapons"
+        "en": "Weapons",
+        "vi": "Vũ khí"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -775,7 +784,8 @@
       "sourceKey": "Enum.EventTypeBuildingLevel",
       "observed": {
         "zh-CN": "建筑{0}等级达到{1}级",
-        "en": "Building level{0}reaches level{1}"
+        "en": "Building level{0}reaches level{1}",
+        "vi": "Cấp kiến trúc {0} đạt cấp {1}"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -785,7 +795,8 @@
       "sourceKey": "Enum.EventTypeHeroLikability",
       "observed": {
         "zh-CN": "伙伴{0}的好感度达到{1}级",
-        "en": "Partner{0}has a good sense of being at level{1}"
+        "en": "Partner{0}has a good sense of being at level{1}",
+        "vi": "Độ hảo cảm của đồng đội {0} đạt cấp {1}"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1125,7 +1136,8 @@
       "sourceKey": "Enum.RewardGoodsEquipEXP",
       "observed": {
         "zh-CN": "装备经验道具 ",
-        "en": "Equipment Experience Items "
+        "en": "Equipment Experience Items ",
+        "vi": "Đạo cụ kinh nghiệm trang bị"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1146,7 +1158,8 @@
       "sourceKey": "Enum.RewardGoodsHeroEXP",
       "observed": {
         "zh-CN": "人物经验道具",
-        "en": "Personal experience tools"
+        "en": "Personal experience tools",
+        "vi": "Đạo cụ kinh nghiệm nhân vật"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1156,7 +1169,8 @@
       "sourceKey": "Enum.RewardGoodsMaterial",
       "observed": {
         "zh-CN": "普通材料道具",
-        "en": "Generic Material Items"
+        "en": "Generic Material Items",
+        "vi": "Đạo cụ vật liệu thường"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
