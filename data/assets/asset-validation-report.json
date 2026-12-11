@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T05:21:23.614Z",
+  "brokenStaticReferences": [],
+  "duplicateLegacyContentGroups": 0,
+  "build": "NOT RUN in this audit step",
+  "automatedTests": "NOT RUN in this audit step",
+  "uiVerification": "NOT TESTED"
+}
