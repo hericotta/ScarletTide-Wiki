@@ -57,17 +57,33 @@ function correctEn(value) {
   return String(value).split('Yongzhou').join('Oday');
 }
 
-function correctVi(value) {
+function applyNameCorrections(value, counts) {
   if (value === null || value === undefined) return value;
   let text = String(value);
   for (const correction of VI_CORRECTIONS) {
     if (!text.includes(correction.from)) continue;
     const occurrences = text.split(correction.from).length - 1;
     text = text.split(correction.from).join(correction.to);
-    const label = `${correction.from} → ${correction.to}`;
-    viCorrectionCounts.set(label, (viCorrectionCounts.get(label) ?? 0) + occurrences);
+    if (counts) {
+      const label = `${correction.from} → ${correction.to}`;
+      counts.set(label, (counts.get(label) ?? 0) + occurrences);
+    }
   }
   return text;
+}
+
+function correctVi(value) {
+  return applyNameCorrections(value, viCorrectionCounts);
+}
+
+/** Same correction for lookup indexes: applied silently, never double-counted. */
+function correctViSilent(value) {
+  return applyNameCorrections(value, null);
+}
+
+function correctViTextIndex(index) {
+  for (const [source, target] of index.byText) index.byText.set(source, correctViSilent(target));
+  return index;
 }
 
 function fail(message) {
@@ -476,10 +492,10 @@ function main() {
   if (!Array.isArray(secondaryViRows) || !Array.isArray(secondaryEnRows)) {
     fail('Secondary item translation files must have array roots');
   }
-  const secondaryViText = collectTextTranslations(secondaryViRows, [
+  const secondaryViText = correctViTextIndex(collectTextTranslations(secondaryViRows, [
     ['name', 'name_vi'],
     ['description', 'description_vi']
-  ]);
+  ]));
   const secondaryEnText = collectTextTranslations(secondaryEnRows, [
     ['name', 'name_en'],
     ['description', 'description_en']
@@ -488,9 +504,10 @@ function main() {
   for (const [source, target] of downloadedVi?.byText ?? []) {
     if (!crowdinViText.byText.has(source)) crowdinViText.byText.set(source, target);
   }
+  correctViTextIndex(crowdinViText);
   const legacyViRows = readJson(legacyViFile);
   const legacyVi = new Map(Object.entries(legacyViRows));
-  const legacyViText = collectCrowdinByText(legacyVi, zhMap);
+  const legacyViText = correctViTextIndex(collectCrowdinByText(legacyVi, zhMap));
   for (const [source, target] of legacyViText.byText) {
     if (source === collapse(target)) legacyViText.byText.delete(source);
   }
