@@ -8680,8 +8680,69 @@
   },
   "verification": {
     "productionUrl": "https://sisyphus.share.zrok.io",
-    "deployedSha": null,
-    "verifiedAt": null,
-    "note": "Filled after the production deployment and the post-deploy read-only check."
+    "deployedSha": "e82b443b54b218a6478ffc17e382355a6579988c",
+    "verifiedAt": "2026-12-11T14:28:33.387Z",
+    "method": "Playwright browser automation against the public production URL after deployment, plus comparison of the production-served normalized data with the fresh Crowdin export.",
+    "checks": [
+      {
+        "id": "EN-NEW",
+        "result": "PASS",
+        "detail": "new Crowdin EN text rendered (/buffs/90001)"
+      },
+      {
+        "id": "EN-OLD-GONE",
+        "result": "PASS",
+        "detail": "old EN text no longer rendered"
+      },
+      {
+        "id": "VI-NEW",
+        "result": "PASS",
+        "detail": "new Crowdin VI text rendered"
+      },
+      {
+        "id": "DE-FALLBACK",
+        "result": "PASS",
+        "detail": "Chinese fallback is marked, not labelled German"
+      },
+      {
+        "id": "JA-FALLBACK",
+        "result": "PASS",
+        "detail": "Chinese fallback is marked, not labelled Japanese"
+      },
+      {
+        "id": "MOBILE-VI/EN/ZH",
+        "result": "PASS",
+        "detail": "/characters 200, no horizontal overflow"
+      },
+      {
+        "id": "SELECTOR-12",
+        "result": "PASS",
+        "detail": "12 options (11 Crowdin + zh source)"
+      },
+      {
+        "id": "SELECTOR-ENABLED",
+        "result": "PASS",
+        "detail": "no option disabled"
+      },
+      {
+        "id": "SELECTOR-PROGRESS",
+        "result": "PASS",
+        "detail": "every option shows a translation percentage"
+      }
+    ],
+    "dataLevelMatch": {
+      "vi": {
+        "crowdinUsableKeys": 6276,
+        "matched": 6274,
+        "differing": 2,
+        "note": "HeadString_25 and Heroname.3007: documented Yongzhou -> Oday name correction"
+      },
+      "en": {
+        "crowdinUsableKeys": 10221,
+        "matched": 10221,
+        "differing": 0
+      }
+    },
+    "verdict": "PASS"
   }
 }
