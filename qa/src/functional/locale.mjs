@@ -133,15 +133,15 @@ export const localeTests = [
     severity: 'P2',
     preconditions: 'The app is reachable over HTTP.',
     steps: [
-      'Request /api/locale/fr without following redirects.',
+      'Request /api/locale/xx without following redirects.',
       'Assert HTTP 400 and the unsupported-locale response.'
     ],
     expected: 'Unsupported locale codes are rejected with HTTP 400.',
     async run(ctx) {
-      const response = await probe(`${ctx.baseUrl}/api/locale/fr`);
+      const response = await probe(`${ctx.baseUrl}/api/locale/xx`);
       assertEqual(response.status, 400, `Expected HTTP 400 for unsupported locale, got ${response.status}`);
       assertIncludes(response.text, 'Unsupported locale', 'Unsupported locale response body is not explicit');
-      ctx.setActual('Unsupported locale fr returned HTTP 400 with "Unsupported locale".');
+      ctx.setActual('Unsupported locale xx returned HTTP 400 with "Unsupported locale".');
     }
   },
   {
