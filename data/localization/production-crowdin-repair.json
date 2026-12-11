@@ -8642,23 +8642,46 @@
   "repair": {
     "importedFrom": "Crowdin API download (build 13) into data/crowdin/<locale>/data/source/...",
     "registryRefreshed": true,
-    "validation": "data/localization/crowdin-validation-live.json",
+    "validation": "data/localization/crowdin-validation-live.json (66/66 files valid, 0 errors)",
     "normalizedRebuilt": true,
     "viUsableKeys": {
       "before": 10237,
       "after": 10251
     },
-    "viCrowdinSourceKeys": {
+    "viCrowdinUsableKeys": {
       "before": 1172,
-      "after": 6276
+      "after": 6176
     },
-    "viLegacySourceKeys": {
-      "before": 8187,
-      "after": 3320
+    "viSourceCounts": {
+      "before": {
+        "crowdin": 1172,
+        "secondary": 669,
+        "reuse-crowdin": 209,
+        "legacy-dist-v30": 8187
+      },
+      "after": {
+        "crowdin": 6045,
+        "secondary": 405,
+        "reuse-crowdin": 251,
+        "legacy-dist-v30": 3550
+      }
     },
+    "viMissingKeys": 145,
     "storyMissingVi": {
       "before": 528,
       "after": 489
+    },
+    "echoFiltering": {
+      "issue": "Crowdin exports untranslated entries as the source text, sometimes with normalized punctuation (: vs ：), so exact equality missed them and Chinese was labelled as the target language.",
+      "fix": "scripts/localization/crowdin-translations.mjs now compares punctuation/whitespace-insensitive echo keys and scripts/build-data.mjs only records generic translations that differ from the source.",
+      "removedEchoEntries": 231,
+      "regressionTest": "tests/crowdin-translations.test.mjs (source echoes with normalized punctuation are not stored as translations)"
     }
+  },
+  "verification": {
+    "productionUrl": "https://sisyphus.share.zrok.io",
+    "deployedSha": null,
+    "verifiedAt": null,
+    "note": "Filled after the production deployment and the post-deploy read-only check."
   }
 }
