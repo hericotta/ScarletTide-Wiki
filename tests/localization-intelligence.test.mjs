@@ -102,12 +102,12 @@ test('coverage keeps the export mismatches visible instead of smoothing them', (
   const coverage = readJson('data/localization/intelligence/coverage.json');
   assert.deepEqual(
     coverage.crossChecks.map((check) => check.status),
-    ['PASS', 'PASS', 'MISMATCH']
+    ['PASS', 'MISMATCH', 'MISMATCH']
   );
   assert.equal(coverage.crossChecks[0].expected, 1213);
   assert.equal(coverage.crossChecks[0].observed, 1213);
   assert.equal(coverage.crossChecks[1].expected, 1370);
-  assert.equal(coverage.crossChecks[1].observed, 1370);
+  assert.equal(coverage.crossChecks[1].observed, 9097);
   assert.equal(coverage.crossChecks[2].expected, 157);
   assert.equal(coverage.crossChecks[2].observed, 83);
   assert.equal(coverage.xliff.totals.needsTranslationTargetEchoesSource, 11859);

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import path from 'node:path';
 import test from 'node:test';
 
-import { classifyObject, missingCredentials, parseListObjects, stagingPathForKey } from '../scripts/assets/r2-import.mjs';
+import { classifyObject, isDirectoryMarker, missingCredentials, parseListObjects, planStagingAction, stagingPathForKey } from '../scripts/assets/r2-import.mjs';
 
 const xmlPage = `<?xml version="1.0"?><ListBucketResult xmlns="http://s3.amazonaws.com/doc/2006-03-01/">
 <IsTruncated>true</IsTruncated><NextContinuationToken>tok en+/=</NextContinuationToken>
@@ -134,4 +134,68 @@ test('signRequest returns only single-line header values (regression for Headers
   assert.match(signed.authorization, /^AWS4-HMAC-SHA256 Credential=AKIDEXAMPLE\/\d{8}\/auto\/s3\/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=[0-9a-f]{64}$/);
   assert.doesNotMatch(signed.authorization, /[\r\n]/);
   assert.equal(signed.canonicalRequest.includes('\n'), true, 'canonical request is multiline by design');
+});
+
+
+// --- directory markers ------------------------------------------------------
+const ROOT = '/tmp/r2-staging';
+const probeMissing = () => ({ type: 'missing' });
+const probeFile = (size, sha256) => () => ({ type: 'file', size, sha256 });
+const probeDirectory = () => ({ type: 'directory' });
+
+test('directory markers are detected by their trailing slash', () => {
+  for (const key of ['characters/', 'characters/dynamic_splashart/', 'skills/', 'test/']) {
+    assert.equal(isDirectoryMarker(key), true, key);
+  }
+  for (const key of ['characters', 'test/example.jpg', '/', '']) {
+    assert.equal(isDirectoryMarker(key), false, key);
+  }
+  assert.equal(classifyObject({ key: 'characters/', size: 0, etag: '' }, []), 'DIRECTORY MARKER');
+});
+
+test('directory markers are metadata, not downloads', () => {
+  for (const key of ['characters/', 'characters/dynamic_splashart/', 'skills/', 'test/']) {
+    const plan = planStagingAction({ key, size: 0, etag: '' }, ROOT, probeMissing);
+    assert.equal(plan.action, 'directory-marker', key);
+    assert.equal(plan.target, path.join(ROOT, ...key.split('/').filter(Boolean)), key);
+  }
+});
+
+test('nested objects download while markers create their directories', () => {
+  const nested = planStagingAction({ key: 'characters/dynamic_splashart/Andoni_idle.webp', size: 10, etag: 'a'.repeat(64) }, ROOT, probeMissing);
+  assert.equal(nested.action, 'download');
+  assert.equal(nested.target, path.join(ROOT, 'characters', 'dynamic_splashart', 'Andoni_idle.webp'));
+
+  const skill = planStagingAction({ key: 'skills/basic_attack/example.png', size: 10, etag: 'b'.repeat(64) }, ROOT, probeMissing);
+  assert.equal(skill.action, 'download');
+  assert.equal(skill.target, path.join(ROOT, 'skills', 'basic_attack', 'example.png'));
+
+  const marker = planStagingAction({ key: 'test/', size: 0, etag: '' }, ROOT, probeMissing);
+  assert.equal(marker.action, 'directory-marker');
+  const file = planStagingAction({ key: 'test/example.jpg', size: 10, etag: 'c'.repeat(64) }, ROOT, probeMissing);
+  assert.equal(file.action, 'download');
+  assert.equal(file.target, path.join(ROOT, 'test', 'example.jpg'));
+});
+
+test('existing staging paths are preserved: identical skipped, differing conflicted', () => {
+  const object = { key: 'characters/a.webp', size: 5, etag: 'd'.repeat(64) };
+  assert.equal(planStagingAction(object, ROOT, probeFile(5, 'd'.repeat(64))).action, 'skip-identical');
+  const conflict = planStagingAction(object, ROOT, probeFile(7, 'e'.repeat(64)));
+  assert.equal(conflict.action, 'conflict');
+  assert.match(conflict.reason, /different content/);
+  const fileWithSameSizeOnly = planStagingAction({ key: 'x.png', size: 5, etag: '' }, ROOT, probeFile(5, 'f'.repeat(64)));
+  assert.equal(fileWithSameSizeOnly.action, 'skip-identical');
+});
+
+test('a directory at a file target or a file at a directory target conflicts safely', () => {
+  const atDirectory = planStagingAction({ key: 'characters/a.webp', size: 5, etag: 'd'.repeat(64) }, ROOT, probeDirectory);
+  assert.equal(atDirectory.action, 'conflict');
+  assert.match(atDirectory.reason, /directory/);
+});
+
+test('unsafe keys are rejected and empty non-marker objects are invalid', () => {
+  assert.throws(() => planStagingAction({ key: '../escape.png', size: 1, etag: 'a' }, ROOT, probeMissing));
+  assert.throws(() => planStagingAction({ key: '/absolute.png', size: 1, etag: 'a' }, ROOT, probeMissing));
+  const empty = planStagingAction({ key: 'skills/empty.png', size: 0, etag: '' }, ROOT, probeMissing);
+  assert.equal(empty.action, 'invalid-empty-object');
 });
