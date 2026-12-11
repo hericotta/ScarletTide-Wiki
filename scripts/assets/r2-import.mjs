@@ -126,12 +126,19 @@ async function r2Request(method, url, { body = null } = {}) {
   const payloadHash = body ? crypto.createHash('sha256').update(body).digest('hex') : EMPTY_SHA;
   for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt += 1) {
     try {
-      const headers = signRequest({
+      // signRequest returns { authorization, headers, amzDate, canonicalRequest, stringToSign }.
+      // Only the flat header map plus the Authorization header may reach fetch:
+      // the canonical request / string to sign are diagnostics, never header values.
+      const signed = signRequest({
         method, url, headers: {}, payloadHash,
         accessKeyId: process.env.R2_ACCESS_KEY_ID,
         secretAccessKey: process.env.R2_SECRET_ACCESS_KEY,
         regionName: process.env.R2_REGION, serviceName: 's3'
       });
+      const headers = { ...signed.headers, authorization: signed.authorization };
+      for (const [name, value] of Object.entries(headers)) {
+        if (/[\r\n]/.test(String(value))) throw new Error(`multiline SigV4 header rejected: ${name}`);
+      }
       const response = await fetch(url, { method, headers, body, signal: AbortSignal.timeout(60000) });
       if (response.status >= 500 || response.status === 429) throw new Error(`HTTP ${response.status}`);
       if (!response.ok) throw new Error(`HTTP ${response.status}: ${(await response.text()).slice(0, 200)}`);
