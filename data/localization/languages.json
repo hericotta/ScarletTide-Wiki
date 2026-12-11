@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T09:03:49.008Z",
+  "generatedAt": "2026-12-11T12:56:21.498Z",
   "generator": "scripts/crowdin/sync-languages.mjs",
   "source": "crowdin-api",
-  "apiVerifiedAt": "2026-12-11T09:03:49.008Z",
+  "apiVerifiedAt": "2026-12-11T12:56:21.498Z",
   "project": {
     "id": 950551,
     "slug": "sca-tid-zeroera",
@@ -49,50 +49,67 @@
           "de"
         ],
         "filesExpected": 6,
-        "filesPresent": 0,
-        "filesMissing": [
-          "data/source/StringCn_zh-Hans.textmap.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json"
-        ],
-        "usableStrings": 0,
-        "translationReady": false,
+        "filesPresent": 6,
+        "filesMissing": [],
+        "usableStrings": 720,
+        "translationReady": true,
         "translationComplete": false,
         "uiMessages": false,
-        "selectable": false,
+        "selectable": true,
         "translationFiles": [
           {
             "crowdinPath": "/StringCn_zh-Hans.textmap.json",
             "translationPath": "data/source/StringCn_zh-Hans.textmap.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "de-DE",
+            "file": "data/crowdin/de-DE/data/source/StringCn_zh-Hans.textmap.json",
+            "bytes": 1022090,
+            "usableStrings": 659
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "de-DE",
+            "file": "data/crowdin/de-DE/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+            "bytes": 57837,
+            "usableStrings": 47
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "de-DE",
+            "file": "data/crowdin/de-DE/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+            "bytes": 17336,
+            "usableStrings": 0
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "de-DE",
+            "file": "data/crowdin/de-DE/data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+            "bytes": 2423,
+            "usableStrings": 2
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "de-DE",
+            "file": "data/crowdin/de-DE/data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+            "bytes": 7580,
+            "usableStrings": 4
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "de-DE",
+            "file": "data/crowdin/de-DE/data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+            "bytes": 5459,
+            "usableStrings": 8
           }
         ],
         "mergedFrom": []
@@ -130,7 +147,7 @@
         "filesExpected": 6,
         "filesPresent": 6,
         "filesMissing": [],
-        "usableStrings": 10098,
+        "usableStrings": 10411,
         "translationReady": true,
         "translationComplete": true,
         "uiMessages": true,
@@ -142,8 +159,8 @@
             "status": "present",
             "directory": "en-US",
             "file": "data/crowdin/en-US/data/source/StringCn_zh-Hans.textmap.json",
-            "bytes": 731001,
-            "usableStrings": 9923
+            "bytes": 1079151,
+            "usableStrings": 10221
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
@@ -151,8 +168,8 @@
             "status": "present",
             "directory": "en-US",
             "file": "data/crowdin/en-US/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
-            "bytes": 46522,
-            "usableStrings": 47
+            "bytes": 57485,
+            "usableStrings": 57
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
@@ -169,8 +186,8 @@
             "status": "present",
             "directory": "en-US",
             "file": "data/crowdin/en-US/data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
-            "bytes": 2115,
-            "usableStrings": 26
+            "bytes": 2475,
+            "usableStrings": 29
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
@@ -187,8 +204,8 @@
             "status": "present",
             "directory": "en-US",
             "file": "data/crowdin/en-US/data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
-            "bytes": 4721,
-            "usableStrings": 20
+            "bytes": 5404,
+            "usableStrings": 22
           }
         ],
         "mergedFrom": []
@@ -224,50 +241,67 @@
           "fr"
         ],
         "filesExpected": 6,
-        "filesPresent": 0,
-        "filesMissing": [
-          "data/source/StringCn_zh-Hans.textmap.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json"
-        ],
-        "usableStrings": 0,
-        "translationReady": false,
+        "filesPresent": 6,
+        "filesMissing": [],
+        "usableStrings": 743,
+        "translationReady": true,
         "translationComplete": false,
         "uiMessages": false,
-        "selectable": false,
+        "selectable": true,
         "translationFiles": [
           {
             "crowdinPath": "/StringCn_zh-Hans.textmap.json",
             "translationPath": "data/source/StringCn_zh-Hans.textmap.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "fr-FR",
+            "file": "data/crowdin/fr-FR/data/source/StringCn_zh-Hans.textmap.json",
+            "bytes": 1022317,
+            "usableStrings": 682
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "fr-FR",
+            "file": "data/crowdin/fr-FR/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+            "bytes": 57837,
+            "usableStrings": 47
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "fr-FR",
+            "file": "data/crowdin/fr-FR/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+            "bytes": 17336,
+            "usableStrings": 0
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "fr-FR",
+            "file": "data/crowdin/fr-FR/data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+            "bytes": 2423,
+            "usableStrings": 2
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "fr-FR",
+            "file": "data/crowdin/fr-FR/data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+            "bytes": 7580,
+            "usableStrings": 4
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "fr-FR",
+            "file": "data/crowdin/fr-FR/data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+            "bytes": 5459,
+            "usableStrings": 8
           }
         ],
         "mergedFrom": []
@@ -303,50 +337,67 @@
           "id"
         ],
         "filesExpected": 6,
-        "filesPresent": 0,
-        "filesMissing": [
-          "data/source/StringCn_zh-Hans.textmap.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json"
-        ],
-        "usableStrings": 0,
-        "translationReady": false,
+        "filesPresent": 6,
+        "filesMissing": [],
+        "usableStrings": 729,
+        "translationReady": true,
         "translationComplete": false,
         "uiMessages": false,
-        "selectable": false,
+        "selectable": true,
         "translationFiles": [
           {
             "crowdinPath": "/StringCn_zh-Hans.textmap.json",
             "translationPath": "data/source/StringCn_zh-Hans.textmap.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "id-ID",
+            "file": "data/crowdin/id-ID/data/source/StringCn_zh-Hans.textmap.json",
+            "bytes": 1022016,
+            "usableStrings": 668
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "id-ID",
+            "file": "data/crowdin/id-ID/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+            "bytes": 57837,
+            "usableStrings": 47
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "id-ID",
+            "file": "data/crowdin/id-ID/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+            "bytes": 17336,
+            "usableStrings": 0
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "id-ID",
+            "file": "data/crowdin/id-ID/data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+            "bytes": 2423,
+            "usableStrings": 2
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "id-ID",
+            "file": "data/crowdin/id-ID/data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+            "bytes": 7580,
+            "usableStrings": 4
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "id-ID",
+            "file": "data/crowdin/id-ID/data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+            "bytes": 5459,
+            "usableStrings": 8
           }
         ],
         "mergedFrom": []
@@ -382,50 +433,67 @@
           "it"
         ],
         "filesExpected": 6,
-        "filesPresent": 0,
-        "filesMissing": [
-          "data/source/StringCn_zh-Hans.textmap.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json"
-        ],
-        "usableStrings": 0,
-        "translationReady": false,
+        "filesPresent": 6,
+        "filesMissing": [],
+        "usableStrings": 742,
+        "translationReady": true,
         "translationComplete": false,
         "uiMessages": false,
-        "selectable": false,
+        "selectable": true,
         "translationFiles": [
           {
             "crowdinPath": "/StringCn_zh-Hans.textmap.json",
             "translationPath": "data/source/StringCn_zh-Hans.textmap.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "it-IT",
+            "file": "data/crowdin/it-IT/data/source/StringCn_zh-Hans.textmap.json",
+            "bytes": 1022259,
+            "usableStrings": 681
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "it-IT",
+            "file": "data/crowdin/it-IT/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+            "bytes": 57837,
+            "usableStrings": 47
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "it-IT",
+            "file": "data/crowdin/it-IT/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+            "bytes": 17336,
+            "usableStrings": 0
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "it-IT",
+            "file": "data/crowdin/it-IT/data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+            "bytes": 2423,
+            "usableStrings": 2
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "it-IT",
+            "file": "data/crowdin/it-IT/data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+            "bytes": 7580,
+            "usableStrings": 4
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "it-IT",
+            "file": "data/crowdin/it-IT/data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+            "bytes": 5459,
+            "usableStrings": 8
           }
         ],
         "mergedFrom": []
@@ -461,50 +529,67 @@
           "ja"
         ],
         "filesExpected": 6,
-        "filesPresent": 0,
-        "filesMissing": [
-          "data/source/StringCn_zh-Hans.textmap.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json"
-        ],
-        "usableStrings": 0,
-        "translationReady": false,
+        "filesPresent": 6,
+        "filesMissing": [],
+        "usableStrings": 709,
+        "translationReady": true,
         "translationComplete": false,
         "uiMessages": false,
-        "selectable": false,
+        "selectable": true,
         "translationFiles": [
           {
             "crowdinPath": "/StringCn_zh-Hans.textmap.json",
             "translationPath": "data/source/StringCn_zh-Hans.textmap.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "ja-JP",
+            "file": "data/crowdin/ja-JP/data/source/StringCn_zh-Hans.textmap.json",
+            "bytes": 1022174,
+            "usableStrings": 648
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "ja-JP",
+            "file": "data/crowdin/ja-JP/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+            "bytes": 57837,
+            "usableStrings": 47
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "ja-JP",
+            "file": "data/crowdin/ja-JP/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+            "bytes": 17336,
+            "usableStrings": 0
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "ja-JP",
+            "file": "data/crowdin/ja-JP/data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+            "bytes": 2423,
+            "usableStrings": 2
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "ja-JP",
+            "file": "data/crowdin/ja-JP/data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+            "bytes": 7580,
+            "usableStrings": 4
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "ja-JP",
+            "file": "data/crowdin/ja-JP/data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+            "bytes": 5459,
+            "usableStrings": 8
           }
         ],
         "mergedFrom": []
@@ -540,50 +625,67 @@
           "ko"
         ],
         "filesExpected": 6,
-        "filesPresent": 0,
-        "filesMissing": [
-          "data/source/StringCn_zh-Hans.textmap.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json"
-        ],
-        "usableStrings": 0,
-        "translationReady": false,
+        "filesPresent": 6,
+        "filesMissing": [],
+        "usableStrings": 727,
+        "translationReady": true,
         "translationComplete": false,
         "uiMessages": false,
-        "selectable": false,
+        "selectable": true,
         "translationFiles": [
           {
             "crowdinPath": "/StringCn_zh-Hans.textmap.json",
             "translationPath": "data/source/StringCn_zh-Hans.textmap.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "ko-KR",
+            "file": "data/crowdin/ko-KR/data/source/StringCn_zh-Hans.textmap.json",
+            "bytes": 1021911,
+            "usableStrings": 666
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "ko-KR",
+            "file": "data/crowdin/ko-KR/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+            "bytes": 57837,
+            "usableStrings": 47
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "ko-KR",
+            "file": "data/crowdin/ko-KR/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+            "bytes": 17336,
+            "usableStrings": 0
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "ko-KR",
+            "file": "data/crowdin/ko-KR/data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+            "bytes": 2423,
+            "usableStrings": 2
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "ko-KR",
+            "file": "data/crowdin/ko-KR/data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+            "bytes": 7580,
+            "usableStrings": 4
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "ko-KR",
+            "file": "data/crowdin/ko-KR/data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+            "bytes": 5459,
+            "usableStrings": 8
           }
         ],
         "mergedFrom": []
@@ -619,50 +721,67 @@
           "pt"
         ],
         "filesExpected": 6,
-        "filesPresent": 0,
-        "filesMissing": [
-          "data/source/StringCn_zh-Hans.textmap.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json"
-        ],
-        "usableStrings": 0,
-        "translationReady": false,
+        "filesPresent": 6,
+        "filesMissing": [],
+        "usableStrings": 732,
+        "translationReady": true,
         "translationComplete": false,
         "uiMessages": false,
-        "selectable": false,
+        "selectable": true,
         "translationFiles": [
           {
             "crowdinPath": "/StringCn_zh-Hans.textmap.json",
             "translationPath": "data/source/StringCn_zh-Hans.textmap.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "pt-PT",
+            "file": "data/crowdin/pt-PT/data/source/StringCn_zh-Hans.textmap.json",
+            "bytes": 1021987,
+            "usableStrings": 671
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "pt-PT",
+            "file": "data/crowdin/pt-PT/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+            "bytes": 57837,
+            "usableStrings": 47
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "pt-PT",
+            "file": "data/crowdin/pt-PT/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+            "bytes": 17336,
+            "usableStrings": 0
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "pt-PT",
+            "file": "data/crowdin/pt-PT/data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+            "bytes": 2423,
+            "usableStrings": 2
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "pt-PT",
+            "file": "data/crowdin/pt-PT/data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+            "bytes": 7580,
+            "usableStrings": 4
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "pt-PT",
+            "file": "data/crowdin/pt-PT/data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+            "bytes": 5459,
+            "usableStrings": 8
           }
         ],
         "mergedFrom": []
@@ -698,50 +817,67 @@
           "ru"
         ],
         "filesExpected": 6,
-        "filesPresent": 0,
-        "filesMissing": [
-          "data/source/StringCn_zh-Hans.textmap.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json"
-        ],
-        "usableStrings": 0,
-        "translationReady": false,
+        "filesPresent": 6,
+        "filesMissing": [],
+        "usableStrings": 303,
+        "translationReady": true,
         "translationComplete": false,
         "uiMessages": false,
-        "selectable": false,
+        "selectable": true,
         "translationFiles": [
           {
             "crowdinPath": "/StringCn_zh-Hans.textmap.json",
             "translationPath": "data/source/StringCn_zh-Hans.textmap.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "ru-RU",
+            "file": "data/crowdin/ru-RU/data/source/StringCn_zh-Hans.textmap.json",
+            "bytes": 1023709,
+            "usableStrings": 303
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "ru-RU",
+            "file": "data/crowdin/ru-RU/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+            "bytes": 57995,
+            "usableStrings": 0
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "ru-RU",
+            "file": "data/crowdin/ru-RU/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+            "bytes": 17336,
+            "usableStrings": 0
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "ru-RU",
+            "file": "data/crowdin/ru-RU/data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+            "bytes": 2425,
+            "usableStrings": 0
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "ru-RU",
+            "file": "data/crowdin/ru-RU/data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+            "bytes": 7584,
+            "usableStrings": 0
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "ru-RU",
+            "file": "data/crowdin/ru-RU/data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+            "bytes": 5468,
+            "usableStrings": 0
           }
         ],
         "mergedFrom": []
@@ -777,50 +913,67 @@
           "th"
         ],
         "filesExpected": 6,
-        "filesPresent": 0,
-        "filesMissing": [
-          "data/source/StringCn_zh-Hans.textmap.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
-          "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json"
-        ],
-        "usableStrings": 0,
-        "translationReady": false,
+        "filesPresent": 6,
+        "filesMissing": [],
+        "usableStrings": 300,
+        "translationReady": true,
         "translationComplete": false,
         "uiMessages": false,
-        "selectable": false,
+        "selectable": true,
         "translationFiles": [
           {
             "crowdinPath": "/StringCn_zh-Hans.textmap.json",
             "translationPath": "data/source/StringCn_zh-Hans.textmap.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "th-TH",
+            "file": "data/crowdin/th-TH/data/source/StringCn_zh-Hans.textmap.json",
+            "bytes": 1024810,
+            "usableStrings": 300
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "th-TH",
+            "file": "data/crowdin/th-TH/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+            "bytes": 57995,
+            "usableStrings": 0
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "th-TH",
+            "file": "data/crowdin/th-TH/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+            "bytes": 17336,
+            "usableStrings": 0
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "th-TH",
+            "file": "data/crowdin/th-TH/data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+            "bytes": 2425,
+            "usableStrings": 0
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "th-TH",
+            "file": "data/crowdin/th-TH/data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+            "bytes": 7584,
+            "usableStrings": 0
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
             "translationPath": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
-            "status": "missing"
+            "status": "present",
+            "directory": "th-TH",
+            "file": "data/crowdin/th-TH/data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+            "bytes": 5468,
+            "usableStrings": 0
           }
         ],
         "mergedFrom": []
@@ -837,19 +990,19 @@
         "shortCode": "VI",
         "enabled": true,
         "sourceLanguage": false,
-        "translationProgress": 82,
-        "approvalProgress": 82,
+        "translationProgress": 85,
+        "approvalProgress": 85,
         "words": {
           "total": 217388,
-          "translated": 180099,
+          "translated": 186664,
           "preTranslateAppliedTo": 0,
-          "approved": 180065
+          "approved": 186664
         },
         "phrases": {
           "total": 13229,
-          "translated": 9097,
+          "translated": 10493,
           "preTranslateAppliedTo": 0,
-          "approved": 9073
+          "approved": 10493
         },
         "translationDirectories": [
           "vi-VN",
@@ -858,9 +1011,9 @@
         "filesExpected": 6,
         "filesPresent": 6,
         "filesMissing": [],
-        "usableStrings": 1187,
+        "usableStrings": 6411,
         "translationReady": true,
-        "translationComplete": false,
+        "translationComplete": true,
         "uiMessages": true,
         "selectable": true,
         "translationFiles": [
@@ -870,8 +1023,8 @@
             "status": "present",
             "directory": "vi-VN",
             "file": "data/crowdin/vi-VN/data/source/StringCn_zh-Hans.textmap.json",
-            "bytes": 210321,
-            "usableStrings": 1172
+            "bytes": 1373221,
+            "usableStrings": 6276
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
@@ -879,8 +1032,8 @@
             "status": "present",
             "directory": "vi-VN",
             "file": "data/crowdin/vi-VN/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
-            "bytes": 41919,
-            "usableStrings": 7
+            "bytes": 76171,
+            "usableStrings": 48
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
@@ -888,8 +1041,8 @@
             "status": "present",
             "directory": "vi-VN",
             "file": "data/crowdin/vi-VN/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
-            "bytes": 10611,
-            "usableStrings": 0
+            "bytes": 17347,
+            "usableStrings": 18
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json",
@@ -897,7 +1050,7 @@
             "status": "present",
             "directory": "vi-VN",
             "file": "data/crowdin/vi-VN/data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
-            "bytes": 3099,
+            "bytes": 3090,
             "usableStrings": 8
           },
           {
@@ -906,8 +1059,8 @@
             "status": "present",
             "directory": "vi-VN",
             "file": "data/crowdin/vi-VN/data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
-            "bytes": 5720,
-            "usableStrings": 0
+            "bytes": 8526,
+            "usableStrings": 41
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
@@ -915,8 +1068,8 @@
             "status": "present",
             "directory": "vi-VN",
             "file": "data/crowdin/vi-VN/data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
-            "bytes": 1252,
-            "usableStrings": 0
+            "bytes": 7593,
+            "usableStrings": 20
           }
         ],
         "mergedFrom": []
@@ -924,9 +1077,9 @@
     ],
     "counts": {
       "configuredTargetLanguages": 11,
-      "translationReadyLanguages": 2,
-      "selectableTargetLanguages": 2,
-      "websiteLocales": 3
+      "translationReadyLanguages": 11,
+      "selectableTargetLanguages": 11,
+      "websiteLocales": 12
     },
     "duplicates": [],
     "sourceLanguageExcludedFromTargets": 0,

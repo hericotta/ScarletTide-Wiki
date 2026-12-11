@@ -977,7 +977,7 @@
 
 | # | Step |
 | ---: | --- |
-| 1 | Request /api/locale/fr without following redirects. |
+| 1 | Request /api/locale/xx without following redirects. |
 | 2 | Assert HTTP 400 and the unsupported-locale response. |
 
 #### LOC-005 — Locale redirect parameter rejects protocol-relative and external targets

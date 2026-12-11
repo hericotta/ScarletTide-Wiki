@@ -14,7 +14,8 @@
       "sourceKey": "Enum.AttrTypeAtt",
       "observed": {
         "zh-CN": "攻击",
-        "en": "Attack"
+        "en": "Attack",
+        "vi": "tấn công"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -24,7 +25,8 @@
       "sourceKey": "Enum.AttrTypeBlockMil",
       "observed": {
         "zh-CN": "格挡",
-        "en": "Absorption"
+        "en": "Absorption",
+        "vi": "Chặn"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -34,7 +36,8 @@
       "sourceKey": "Enum.AttrTypeBlockStrMil",
       "observed": {
         "zh-CN": "格挡强度",
-        "en": "Stack intensity"
+        "en": "Stack intensity",
+        "vi": "Cường độ chặn"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -44,7 +47,8 @@
       "sourceKey": "Enum.AttrTypeCriDmgMil",
       "observed": {
         "zh-CN": "暴击伤害",
-        "en": "Critical hit damage"
+        "en": "Critical hit damage",
+        "vi": "Sát thương bạo kích"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -54,7 +58,8 @@
       "sourceKey": "Enum.AttrTypeCriDmgRedMil",
       "observed": {
         "zh-CN": "暴击减伤",
-        "en": "Riot Reductions"
+        "en": "Riot Reductions",
+        "vi": "Giảm sát thương bạo kích nhận"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -64,7 +69,8 @@
       "sourceKey": "Enum.AttrTypeCriMil",
       "observed": {
         "zh-CN": "暴击",
-        "en": "Strike"
+        "en": "Strike",
+        "vi": "chí mạng"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -74,7 +80,8 @@
       "sourceKey": "Enum.AttrTypeCriResMil",
       "observed": {
         "zh-CN": "暴击抗性",
-        "en": "Critical Resistance"
+        "en": "Critical Resistance",
+        "vi": "Kháng bạo kích"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -84,7 +91,8 @@
       "sourceKey": "Enum.AttrTypeCurrentHP",
       "observed": {
         "zh-CN": "活力",
-        "en": "Active"
+        "en": "Active",
+        "vi": "Sinh lực"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -94,7 +102,8 @@
       "sourceKey": "Enum.AttrTypeCurrentStamina",
       "observed": {
         "zh-CN": "饥饿",
-        "en": "Hunger"
+        "en": "Hunger",
+        "vi": "Cơn đói"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -104,7 +113,8 @@
       "sourceKey": "Enum.AttrTypeDef",
       "observed": {
         "zh-CN": "防御",
-        "en": "Defend"
+        "en": "Defend",
+        "vi": "phòng ngự"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -114,7 +124,8 @@
       "sourceKey": "Enum.AttrTypeEvaMil",
       "observed": {
         "zh-CN": "闪避",
-        "en": "Dodge"
+        "en": "Dodge",
+        "vi": "tránh né"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -124,7 +135,8 @@
       "sourceKey": "Enum.AttrTypeHealMil",
       "observed": {
         "zh-CN": "治疗加成",
-        "en": "Heal bonus"
+        "en": "Heal bonus",
+        "vi": "Tăng hồi phục"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -134,7 +146,8 @@
       "sourceKey": "Enum.AttrTypeHitMil",
       "observed": {
         "zh-CN": "命中",
-        "en": "Hit"
+        "en": "Hit",
+        "vi": "độ chính xác"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -144,7 +157,8 @@
       "sourceKey": "Enum.AttrTypeHp",
       "observed": {
         "zh-CN": "最大血量",
-        "en": "Maximum amount of blood"
+        "en": "Maximum amount of blood",
+        "vi": "Máu tối đa"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -154,7 +168,8 @@
       "sourceKey": "Enum.AttrTypeNil",
       "observed": {
         "zh-CN": "属性枚举",
-        "en": "Attribute enumeration"
+        "en": "Attribute enumeration",
+        "vi": "Enum thuộc tính"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -164,7 +179,8 @@
       "sourceKey": "Enum.AttrTypePierceMil",
       "observed": {
         "zh-CN": "穿透",
-        "en": "Getting through"
+        "en": "Getting through",
+        "vi": "xuyên giáp"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -174,7 +190,8 @@
       "sourceKey": "Enum.AttrTypePierceStrMil",
       "observed": {
         "zh-CN": "穿透强度",
-        "en": "penetrating strength"
+        "en": "penetrating strength",
+        "vi": "Cường độ xuyên thấu"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -184,7 +201,8 @@
       "sourceKey": "Enum.BlueTypeConsumed",
       "observed": {
         "zh-CN": "消耗型蓝图, 每次使用后消耗一个",
-        "en": "Consumable blueprint, consume one after each use"
+        "en": "Consumable blueprint, consume one after each use",
+        "vi": "Bản vẽ tiêu hao, mỗi lần sử dụng tiêu hao một cái"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -194,7 +212,8 @@
       "sourceKey": "Enum.BlueTypeNil",
       "observed": {
         "zh-CN": "蓝图类型",
-        "en": "Blueprint Type"
+        "en": "Blueprint Type",
+        "vi": "Loại bản vẽ"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -204,7 +223,8 @@
       "sourceKey": "Enum.BlueTypePermanent",
       "observed": {
         "zh-CN": "永久型蓝图",
-        "en": "Permanent Blueprint"
+        "en": "Permanent Blueprint",
+        "vi": "Bản vẽ vĩnh viễn"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -214,7 +234,8 @@
       "sourceKey": "Enum.BuildTypeArmorStore",
       "observed": {
         "zh-CN": "装配店",
-        "en": "assembly shop"
+        "en": "assembly shop",
+        "vi": "Cửa Hàng Trang Bị"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -224,7 +245,8 @@
       "sourceKey": "Enum.BuildTypeCookbench",
       "observed": {
         "zh-CN": "料理台",
-        "en": "Sheet"
+        "en": "Sheet",
+        "vi": "Bàn Nấu Ăn"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -234,7 +256,8 @@
       "sourceKey": "Enum.BuildTypeCraftbench",
       "observed": {
         "zh-CN": "制造台",
-        "en": "Make Table"
+        "en": "Make Table",
+        "vi": "Bàn Chế Tạo"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -244,7 +267,8 @@
       "sourceKey": "Enum.BuildTypeEnhanceHall",
       "observed": {
         "zh-CN": "强化所",
-        "en": "Reinforcements"
+        "en": "Reinforcements",
+        "vi": "Khu Cường Hóa"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -254,7 +278,8 @@
       "sourceKey": "Enum.BuildTypeFarmland",
       "observed": {
         "zh-CN": "农场",
-        "en": "Farm"
+        "en": "Farm",
+        "vi": "Nông Trại"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -264,7 +289,8 @@
       "sourceKey": "Enum.BuildTypeHall",
       "observed": {
         "zh-CN": "城镇大厅",
-        "en": "Town Lobby"
+        "en": "Town Lobby",
+        "vi": "Đại Sảnh Thị Trấn"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -274,7 +300,8 @@
       "sourceKey": "Enum.BuildTypeHospital",
       "observed": {
         "zh-CN": "医疗站",
-        "en": "Medical Station"
+        "en": "Medical Station",
+        "vi": "Trạm Y Tế"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -284,7 +311,8 @@
       "sourceKey": "Enum.BuildTypeMarket",
       "observed": {
         "zh-CN": "交易所",
-        "en": "Exchange"
+        "en": "Exchange",
+        "vi": "Sàn Giao Dịch"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -294,7 +322,8 @@
       "sourceKey": "Enum.BuildTypeNil",
       "observed": {
         "zh-CN": "建筑类型",
-        "en": "Building Type"
+        "en": "Building Type",
+        "vi": "Loại công trình"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -315,7 +344,8 @@
       "sourceKey": "Enum.BuildTypeRestaurant",
       "observed": {
         "zh-CN": "餐厅",
-        "en": "Restaurant"
+        "en": "Restaurant",
+        "vi": "Nhà Hàng"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -325,7 +355,8 @@
       "sourceKey": "Enum.BuildTypeSawmill",
       "observed": {
         "zh-CN": "伐木场",
-        "en": "Lumberjack"
+        "en": "Lumberjack",
+        "vi": "Xưởng Cưa"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -335,7 +366,8 @@
       "sourceKey": "Enum.BuildTypeStorage",
       "observed": {
         "zh-CN": "仓库",
-        "en": "Repository"
+        "en": "Repository",
+        "vi": "Kho Hàng"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -345,7 +377,8 @@
       "sourceKey": "Enum.CareerAoE",
       "observed": {
         "zh-CN": "群体输出",
-        "en": "Group output"
+        "en": "Group output",
+        "vi": "Sát thương diện rộng"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -355,7 +388,8 @@
       "sourceKey": "Enum.CareerDamage",
       "observed": {
         "zh-CN": "输出",
-        "en": "Output"
+        "en": "Output",
+        "vi": "Kết quả"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -365,7 +399,8 @@
       "sourceKey": "Enum.CareerHealer",
       "observed": {
         "zh-CN": "治疗",
-        "en": "Treatment"
+        "en": "Treatment",
+        "vi": "Trị Liệu"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -375,7 +410,8 @@
       "sourceKey": "Enum.CareerNil",
       "observed": {
         "zh-CN": "职业",
-        "en": "Profession"
+        "en": "Profession",
+        "vi": "Nghề nghiệp"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -385,7 +421,8 @@
       "sourceKey": "Enum.CareerSingleTarget",
       "observed": {
         "zh-CN": "单体输出",
-        "en": "Mono output"
+        "en": "Mono output",
+        "vi": "Sát thương đơn thể"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -395,7 +432,8 @@
       "sourceKey": "Enum.CareerSummoner",
       "observed": {
         "zh-CN": "召唤输出",
-        "en": "Summon Output"
+        "en": "Summon Output",
+        "vi": "Sát thương triệu hồi"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -405,7 +443,8 @@
       "sourceKey": "Enum.CareerSupport",
       "observed": {
         "zh-CN": "辅助",
-        "en": "Aux"
+        "en": "Aux",
+        "vi": "Hỗ trợ"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -415,7 +454,8 @@
       "sourceKey": "Enum.CareerWarrior",
       "observed": {
         "zh-CN": "战士",
-        "en": "Warrior"
+        "en": "Warrior",
+        "vi": "Chiến sĩ"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -435,7 +475,8 @@
       "sourceKey": "Enum.CommonIdNil",
       "observed": {
         "zh-CN": "Common.ID 枚举",
-        "en": "Common.IDs"
+        "en": "Common.IDs",
+        "vi": "Enum Common.ID"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -445,7 +486,8 @@
       "sourceKey": "Enum.DungeonConsumeTypeLimitNum",
       "observed": {
         "zh-CN": "爬塔次数",
-        "en": "Number of crawls"
+        "en": "Number of crawls",
+        "vi": "Số lượt leo tháp"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -455,7 +497,8 @@
       "sourceKey": "Enum.DungeonConsumeTypeNil",
       "observed": {
         "zh-CN": "副本开启消耗类型(0不消耗)",
-        "en": "Copy on consumption type (0 inexpensive)"
+        "en": "Copy on consumption type (0 inexpensive)",
+        "vi": "Loại tiêu hao mở phó bản (0 = không tiêu hao)"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -465,7 +508,8 @@
       "sourceKey": "Enum.DungeonConsumeTypeVitality",
       "observed": {
         "zh-CN": "体力",
-        "en": "Stamina"
+        "en": "Stamina",
+        "vi": "Thể lực"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -475,7 +519,8 @@
       "sourceKey": "Enum.DungeonTypeActivity",
       "observed": {
         "zh-CN": "当前活动",
-        "en": "Current Activity"
+        "en": "Current Activity",
+        "vi": "Hoạt động hiện tại"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -485,7 +530,8 @@
       "sourceKey": "Enum.DungeonTypeBoss",
       "observed": {
         "zh-CN": "BOSS挑战",
-        "en": "BOSS Challenge"
+        "en": "BOSS Challenge",
+        "vi": "Thử thách BOSS"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -495,7 +541,8 @@
       "sourceKey": "Enum.DungeonTypeLikability",
       "observed": {
         "zh-CN": "好感度关卡",
-        "en": "Good sensory level"
+        "en": "Good sensory level",
+        "vi": "Màn độ thân mật"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -505,7 +552,8 @@
       "sourceKey": "Enum.DungeonTypeMain",
       "observed": {
         "zh-CN": "主航线",
-        "en": "Main route"
+        "en": "Main route",
+        "vi": "chính tuyến"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -515,7 +563,8 @@
       "sourceKey": "Enum.DungeonTypeNil",
       "observed": {
         "zh-CN": "副本类型",
-        "en": "Copy Type"
+        "en": "Copy Type",
+        "vi": "Loại phó bản"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -525,7 +574,8 @@
       "sourceKey": "Enum.DungeonTypePlot",
       "observed": {
         "zh-CN": "剧情关卡",
-        "en": "Scene level"
+        "en": "Scene level",
+        "vi": "Màn cốt truyện"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -535,7 +585,8 @@
       "sourceKey": "Enum.DungeonTypeSide",
       "observed": {
         "zh-CN": "探索线",
-        "en": "Discovery Line"
+        "en": "Discovery Line",
+        "vi": "Tuyến khám phá"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -545,7 +596,8 @@
       "sourceKey": "Enum.DungeonTypeStory",
       "observed": {
         "zh-CN": "故事一览",
-        "en": "Story Overview"
+        "en": "Story Overview",
+        "vi": "Tổng quan câu chuyện"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -555,7 +607,8 @@
       "sourceKey": "Enum.DungeonTypeTower",
       "observed": {
         "zh-CN": "爬塔关卡",
-        "en": "Creeper level"
+        "en": "Creeper level",
+        "vi": "Màn leo tháp"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -565,7 +618,8 @@
       "sourceKey": "Enum.Element",
       "observed": {
         "zh-CN": "元素",
-        "en": "Element"
+        "en": "Element",
+        "vi": "Nguyên tố"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -575,7 +629,8 @@
       "sourceKey": "Enum.ElementElectricity",
       "observed": {
         "zh-CN": "电",
-        "en": "Electric"
+        "en": "Electric",
+        "vi": "Điện"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -585,7 +640,8 @@
       "sourceKey": "Enum.ElementFire",
       "observed": {
         "zh-CN": "火",
-        "en": "Fire"
+        "en": "Fire",
+        "vi": "Lửa"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -595,7 +651,8 @@
       "sourceKey": "Enum.ElementFrost",
       "observed": {
         "zh-CN": "水冰",
-        "en": "Ice"
+        "en": "Ice",
+        "vi": "Băng"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -605,7 +662,8 @@
       "sourceKey": "Enum.ElementNature",
       "observed": {
         "zh-CN": "自然",
-        "en": "Nature"
+        "en": "Nature",
+        "vi": "Thiên nhiên"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -615,7 +673,8 @@
       "sourceKey": "Enum.ElementNil",
       "observed": {
         "zh-CN": "无",
-        "en": "None"
+        "en": "None",
+        "vi": "Không có"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -625,7 +684,8 @@
       "sourceKey": "Enum.ElementPhysical",
       "observed": {
         "zh-CN": "物理",
-        "en": "Physics"
+        "en": "Physics",
+        "vi": "vật lý"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -735,7 +795,8 @@
       "sourceKey": "Enum.EventTypePlayerLevel",
       "observed": {
         "zh-CN": "玩家等级达到{0}级",
-        "en": "Player level reached level{0}"
+        "en": "Player level reached level{0}",
+        "vi": "Đẳng cấp người chơi đạt tới {0} cấp"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -745,7 +806,19 @@
       "sourceKey": "Enum.EventTypePreStage",
       "observed": {
         "zh-CN": "通关关卡{0}",
-        "en": "Level{0}"
+        "en": "Level{0}",
+        "vi": "Thông vượt ải {0}"
+      },
+      "origin": "source-enum",
+      "approvalStatus": "source-string-not-glossary-approved"
+    },
+    {
+      "sourceTerm": "注册满{0}天",
+      "sourceKey": "Enum.EventTypeRegisterDays",
+      "observed": {
+        "zh-CN": "注册满{0}天",
+        "en": "Registered for {0} days",
+        "vi": "Đăng ký đủ {0} ngày"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -755,7 +828,8 @@
       "sourceKey": "Enum.GachaTypeActivity",
       "observed": {
         "zh-CN": "限时",
-        "en": "Time period"
+        "en": "Time period",
+        "vi": "giới hạn thời gian"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -765,7 +839,8 @@
       "sourceKey": "Enum.GachaTypeNil",
       "observed": {
         "zh-CN": "抽卡类型",
-        "en": "Pickup type"
+        "en": "Pickup type",
+        "vi": "Loại quay thẻ"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -775,7 +850,8 @@
       "sourceKey": "Enum.GachaTypeNormal",
       "observed": {
         "zh-CN": "常规",
-        "en": "General"
+        "en": "General",
+        "vi": "Thường"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -785,7 +861,8 @@
       "sourceKey": "Enum.GachaTypeRookie",
       "observed": {
         "zh-CN": "新手",
-        "en": "Novice"
+        "en": "Novice",
+        "vi": "Tân thủ"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -795,7 +872,8 @@
       "sourceKey": "Enum.PositionBack",
       "observed": {
         "zh-CN": "后排",
-        "en": "Rear"
+        "en": "Rear",
+        "vi": "Hàng sau"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -805,7 +883,8 @@
       "sourceKey": "Enum.PositionFront",
       "observed": {
         "zh-CN": "前排",
-        "en": "Forward"
+        "en": "Forward",
+        "vi": "Hàng trước"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -815,7 +894,8 @@
       "sourceKey": "Enum.PositionMiddle",
       "observed": {
         "zh-CN": "中排",
-        "en": "National Police"
+        "en": "National Police",
+        "vi": "Hàng giữa"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -825,7 +905,8 @@
       "sourceKey": "Enum.PositionNil",
       "observed": {
         "zh-CN": "站位",
-        "en": "Site"
+        "en": "Site",
+        "vi": "Vị trí đứng"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -835,7 +916,8 @@
       "sourceKey": "Enum.PowerArk",
       "observed": {
         "zh-CN": "方舟",
-        "en": "Ark"
+        "en": "Ark",
+        "vi": "Con tàu"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -845,7 +927,8 @@
       "sourceKey": "Enum.PowerAtlas",
       "observed": {
         "zh-CN": "阿特拉斯",
-        "en": "Highlights"
+        "en": "Highlights",
+        "vi": "Atlas"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -855,7 +938,8 @@
       "sourceKey": "Enum.PowerEran",
       "observed": {
         "zh-CN": "埃兰",
-        "en": "Eland"
+        "en": "Eland",
+        "vi": "Elan"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -865,7 +949,8 @@
       "sourceKey": "Enum.PowerNavino",
       "observed": {
         "zh-CN": "纳维诺",
-        "en": "Navino"
+        "en": "Navino",
+        "vi": "Navigator"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -875,7 +960,8 @@
       "sourceKey": "Enum.PowerNil",
       "observed": {
         "zh-CN": "阵营",
-        "en": "Faction"
+        "en": "Faction",
+        "vi": "Phe phái"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -885,7 +971,8 @@
       "sourceKey": "Enum.PowerNova",
       "observed": {
         "zh-CN": "诺瓦帝国",
-        "en": "Nowa-Empire"
+        "en": "Nowa-Empire",
+        "vi": "Đế quốc Nova"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -895,7 +982,8 @@
       "sourceKey": "Enum.PowerQilingTech",
       "observed": {
         "zh-CN": "齐零科技",
-        "en": "Zero Tech"
+        "en": "Zero Tech",
+        "vi": "Tập đoàn Công nghệ Zero-Alignment"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -905,7 +993,8 @@
       "sourceKey": "Enum.PowerSisyphean",
       "observed": {
         "zh-CN": "西西弗斯",
-        "en": "Sisyphus"
+        "en": "Sisyphus",
+        "vi": "Sisyphus"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -915,7 +1004,8 @@
       "sourceKey": "Enum.PowerVictoria",
       "observed": {
         "zh-CN": "维多利亚",
-        "en": "Victoria"
+        "en": "Victoria",
+        "vi": "Victoria"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -925,7 +1015,8 @@
       "sourceKey": "Enum.PowerYunmeng",
       "observed": {
         "zh-CN": "云梦",
-        "en": "Cloud Dream"
+        "en": "Cloud Dream",
+        "vi": "Yunmeng"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -935,7 +1026,8 @@
       "sourceKey": "Enum.PowerZeroera",
       "observed": {
         "zh-CN": "赤潮",
-        "en": "RAD"
+        "en": "RAD",
+        "vi": "Thủy Triều Đỏ"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -945,7 +1037,8 @@
       "sourceKey": "Enum.Rare1",
       "observed": {
         "zh-CN": "1星",
-        "en": "1 star"
+        "en": "1 star",
+        "vi": "1 sao"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -955,7 +1048,8 @@
       "sourceKey": "Enum.Rare2",
       "observed": {
         "zh-CN": "2星",
-        "en": "2 stars"
+        "en": "2 stars",
+        "vi": "2 sao"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -965,7 +1059,8 @@
       "sourceKey": "Enum.Rare3",
       "observed": {
         "zh-CN": "3星",
-        "en": "3 stars"
+        "en": "3 stars",
+        "vi": "3 sao"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -975,7 +1070,8 @@
       "sourceKey": "Enum.Rare4",
       "observed": {
         "zh-CN": "4星",
-        "en": "4 stars"
+        "en": "4 stars",
+        "vi": "4 sao"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -985,7 +1081,8 @@
       "sourceKey": "Enum.Rare5",
       "observed": {
         "zh-CN": "5星",
-        "en": "5 stars"
+        "en": "5 stars",
+        "vi": "5 sao"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -995,7 +1092,8 @@
       "sourceKey": "Enum.Rare6",
       "observed": {
         "zh-CN": "6星",
-        "en": "6 stars"
+        "en": "6 stars",
+        "vi": "6 sao"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1005,7 +1103,8 @@
       "sourceKey": "Enum.RareNil",
       "observed": {
         "zh-CN": "稀有度（星级）",
-        "en": "Rarity (star)"
+        "en": "Rarity (star)",
+        "vi": "Độ hiếm (mức sao)"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1015,7 +1114,8 @@
       "sourceKey": "Enum.RewardGoodsAbitique",
       "observed": {
         "zh-CN": "博物馆道具",
-        "en": "Museum Items"
+        "en": "Museum Items",
+        "vi": "Đạo cụ bảo tàng"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1035,7 +1135,8 @@
       "sourceKey": "Enum.RewardGoodsFood",
       "observed": {
         "zh-CN": "餐饮道具",
-        "en": "Cafeteria"
+        "en": "Cafeteria",
+        "vi": "Đạo cụ ẩm thực"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1065,7 +1166,8 @@
       "sourceKey": "Enum.RewardGoodsMedic",
       "observed": {
         "zh-CN": "医疗道具",
-        "en": "Medical Items"
+        "en": "Medical Items",
+        "vi": "Đạo cụ y tế"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1075,7 +1177,8 @@
       "sourceKey": "Enum.RewardGoodsNil",
       "observed": {
         "zh-CN": "道具类型枚举",
-        "en": "Enum Type"
+        "en": "Enum Type",
+        "vi": "Enum loại đạo cụ"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1085,7 +1188,8 @@
       "sourceKey": "Enum.RewardGoodsUsable",
       "observed": {
         "zh-CN": "消耗型道具",
-        "en": "Consumable items"
+        "en": "Consumable items",
+        "vi": "Đạo cụ tiêu hao"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1095,7 +1199,8 @@
       "sourceKey": "Enum.RewardResCereal",
       "observed": {
         "zh-CN": "粮食",
-        "en": "Food"
+        "en": "Food",
+        "vi": "Lương thực"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1105,7 +1210,8 @@
       "sourceKey": "Enum.RewardResCerealHigh",
       "observed": {
         "zh-CN": "高级粮食",
-        "en": "Advanced Food"
+        "en": "Advanced Food",
+        "vi": "Lương thực cao cấp"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1115,7 +1221,8 @@
       "sourceKey": "Enum.RewardResCoin",
       "observed": {
         "zh-CN": "贝里",
-        "en": "country_bb"
+        "en": "country_bb",
+        "vi": "Berry"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1125,7 +1232,8 @@
       "sourceKey": "Enum.RewardResDiamond",
       "observed": {
         "zh-CN": "钻石",
-        "en": "Diamonds"
+        "en": "Diamonds",
+        "vi": "Kim cương"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1135,7 +1243,8 @@
       "sourceKey": "Enum.RewardResNil",
       "observed": {
         "zh-CN": "资源枚举",
-        "en": "Resource enumeration"
+        "en": "Resource enumeration",
+        "vi": "Enum tài nguyên"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1145,7 +1254,8 @@
       "sourceKey": "Enum.RewardResWood",
       "observed": {
         "zh-CN": "木头",
-        "en": "Wood"
+        "en": "Wood",
+        "vi": "Gỗ"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1155,7 +1265,8 @@
       "sourceKey": "Enum.RewardResWoodHigh",
       "observed": {
         "zh-CN": "高级木材",
-        "en": "Advanced Timber"
+        "en": "Advanced Timber",
+        "vi": "Gỗ cao cấp"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1165,7 +1276,8 @@
       "sourceKey": "Enum.RewardTypeBlueprint",
       "observed": {
         "zh-CN": "蓝图",
-        "en": "Blueprint"
+        "en": "Blueprint",
+        "vi": "Bản vẽ"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1175,7 +1287,8 @@
       "sourceKey": "Enum.RewardTypeGoods",
       "observed": {
         "zh-CN": "道具",
-        "en": "Items"
+        "en": "Items",
+        "vi": "Đạo cụ"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1185,7 +1298,8 @@
       "sourceKey": "Enum.RewardTypeHero",
       "observed": {
         "zh-CN": "伙伴",
-        "en": "Partner"
+        "en": "Partner",
+        "vi": "đồng minh"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1195,7 +1309,8 @@
       "sourceKey": "Enum.RewardTypeNil",
       "observed": {
         "zh-CN": "奖励类型",
-        "en": "Reward Type"
+        "en": "Reward Type",
+        "vi": "Loại phần thưởng"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1205,7 +1320,8 @@
       "sourceKey": "Enum.RewardTypeRes",
       "observed": {
         "zh-CN": "资源",
-        "en": "Resources"
+        "en": "Resources",
+        "vi": "Tài nguyên"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1215,7 +1331,8 @@
       "sourceKey": "Enum.TowerGoalTypeClear",
       "observed": {
         "zh-CN": "通关",
-        "en": "Run"
+        "en": "Run",
+        "vi": "Hoàn thành"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1225,7 +1342,8 @@
       "sourceKey": "Enum.TowerGoalTypeDeadMax",
       "observed": {
         "zh-CN": "阵亡伙伴不超过{0}人",
-        "en": "No more than{0}killed partners"
+        "en": "No more than{0}killed partners",
+        "vi": "Đồng đội tử vong không quá {0} người"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1235,7 +1353,8 @@
       "sourceKey": "Enum.TowerGoalTypeDeadMax.Zero",
       "observed": {
         "zh-CN": "无伙伴阵亡",
-        "en": "Unpartnered death"
+        "en": "Unpartnered death",
+        "vi": "Không đồng đội tử vong"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1245,7 +1364,8 @@
       "sourceKey": "Enum.TowerGoalTypeHpPercent",
       "observed": {
         "zh-CN": "通关时队伍剩余生命不低于{0}%",
-        "en": "Team life is no less than{0} % at customs clearance"
+        "en": "Team life is no less than{0} % at customs clearance",
+        "vi": "Khi hoàn thành, HP còn lại của đội không thấp hơn {0}%"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1255,7 +1375,8 @@
       "sourceKey": "Enum.TowerGoalTypeTimeLimit",
       "observed": {
         "zh-CN": "{0}秒内通关",
-        "en": "Session {0}seconds"
+        "en": "Session {0}seconds",
+        "vi": "Hoàn thành trong {0} giây"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1265,7 +1386,8 @@
       "sourceKey": "Enum.TowerTypeLimited",
       "observed": {
         "zh-CN": "限时挑战",
-        "en": "Time Limit Challenge"
+        "en": "Time Limit Challenge",
+        "vi": "Thử thách giới hạn thời gian"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1275,7 +1397,8 @@
       "sourceKey": "Enum.TowerTypePermanent",
       "observed": {
         "zh-CN": "常驻挑战",
-        "en": "Resident Challenge"
+        "en": "Resident Challenge",
+        "vi": "Thử thách cố định"
       },
       "origin": "source-enum",
       "approvalStatus": "source-string-not-glossary-approved"
@@ -1306,6 +1429,75 @@
       "approvalStatus": "unapproved-observation"
     },
     {
+      "term": "Physical DMG",
+      "occurrencesInEn": 74,
+      "examples": [
+        {
+          "sourceKey": "DesAXE_Attack_1",
+          "source": "用战斧吉他劈砍5码内最近的敌人，造成最大生命7%的物理伤害；每第3下顺势扫弦，对周围2码内敌人造成最大生命5%的物理伤害",
+          "target": "Chops the nearest enemy within 5m with his battle-axe guitar, dealing Physical D"
+        },
+        {
+          "sourceKey": "DesAXE_Attack_1",
+          "source": "用战斧吉他劈砍5码内最近的敌人，造成最大生命7%的物理伤害；每第3下顺势扫弦，对周围2码内敌人造成最大生命5%的物理伤害",
+          "target": "Chops the nearest enemy within 5m with his battle-axe guitar, dealing Physical D"
+        },
+        {
+          "sourceKey": "DesAXE_Attack_2",
+          "source": "跳进敌群中央摆出英雄姿势，落地电光炸开：对半径3码内敌人造成最大生命10%的物理伤害，并嘲讽他们3秒。冷却6秒",
+          "target": "Leaps into the center of the enemy group striking a heroic pose; on landing, ele"
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
+      "term": "Magic DMG",
+      "occurrencesInEn": 68,
+      "examples": [
+        {
+          "sourceKey": "DesHeming_Attack_1",
+          "source": "延迟1秒发射一针麻醉制剂（速度30），对击中的敌人造成攻击力75%的法术伤害，冷却2秒",
+          "target": "After a 1s delay, fires an anesthetic agent (speed 30), dealing Magic DMG equal "
+        },
+        {
+          "sourceKey": "DesIgna_Attack_1",
+          "source": "法杖射出一团黛默的雾气，攻击11码内最近的敌人，造成攻击力50%的法术伤害，并附加1层「腐蚀」：防御降低3%，最多5层，",
+          "target": "The staff shoots out a ball of Daimo's mist, attacking the nearest enemy within "
+        },
+        {
+          "sourceKey": "DesIgna_Attack_2",
+          "source": "在敌人最密集处埋下陷阱，1秒后炸开，对半径3码内敌人造成攻击力60%的法术伤害，并降低防御20%，持续6秒。冷却9秒",
+          "target": "Plants a trap at the densest point of enemies; after 1s it explodes, dealing Mag"
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
+      "term": "Max HP",
+      "occurrencesInEn": 54,
+      "examples": [
+        {
+          "sourceKey": "AbyssBuffDes.90002",
+          "source": "开场时，己方全体获得护盾，护盾值为自身最大生命的10%，护盾耗尽后消失。",
+          "target": "At battle start, all allies gain a shield equal to 10% of their Max HP; the shie"
+        },
+        {
+          "sourceKey": "AbyssBuffDes.90007",
+          "source": "战斗进行30秒时，己方当前生命值最低的伙伴获得自身最大生命10%的护盾，护盾耗尽后消失。",
+          "target": "At 30s into battle, the ally with the lowest current HP gains a shield equal to "
+        },
+        {
+          "sourceKey": "DesAXE_Attack_1",
+          "source": "用战斧吉他劈砍5码内最近的敌人，造成最大生命7%的物理伤害；每第3下顺势扫弦，对周围2码内敌人造成最大生命5%的物理伤害",
+          "target": "Chops the nearest enemy within 5m with his battle-axe guitar, dealing Physical D"
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
       "term": "Gift Thanks",
       "occurrencesInEn": 42,
       "examples": [
@@ -1329,23 +1521,46 @@
       "approvalStatus": "unapproved-observation"
     },
     {
-      "term": "Tidal Sky Name",
-      "occurrencesInEn": 27,
+      "term": "Tidemark Talent Name",
+      "occurrencesInEn": 41,
       "examples": [
         {
           "sourceKey": "SubcardTalentName1",
           "source": "汐痕天赋名称1",
-          "target": "Tidal Sky Name 1"
+          "target": "Tidemark Talent Name 1"
         },
         {
           "sourceKey": "SubcardTalentName2",
           "source": "汐痕天赋名称2",
-          "target": "Tidal Sky Name 2"
+          "target": "Tidemark Talent Name 2"
         },
         {
           "sourceKey": "SubcardTalentName201",
           "source": "汐痕天赋名称201",
-          "target": "Tidal Sky Name 201"
+          "target": "Tidemark Talent Name 201"
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
+      "term": "Defender No",
+      "occurrencesInEn": 23,
+      "examples": [
+        {
+          "sourceKey": "DesKPW-3_Ultimate",
+          "source": "发出警报，嘲讽3码内所有敌人，持续2秒，被嘲讽的敌人只能攻击防卫3号，获得等于自身最大生命5%的护盾",
+          "target": "Sounds an alarm, Taunting all enemies within 3m for 2s; Taunted enemies can only"
+        },
+        {
+          "sourceKey": "DesKPW-3_Ultimate_1",
+          "source": "发出警报，嘲讽3码内所有敌人，持续2秒，被嘲讽的敌人只能攻击防卫3号，获得等于自身最大生命7%的护盾",
+          "target": "Sounds an alarm, Taunting all enemies within 3m for 2s; Taunted enemies can only"
+        },
+        {
+          "sourceKey": "DesKPW-3_Ultimate_2",
+          "source": "发出警报，嘲讽3码内所有敌人，持续4秒，被嘲讽的敌人只能攻击防卫3号，获得等于自身最大生命7%的护盾",
+          "target": "Sounds an alarm, Taunting all enemies within 3m for 4s; Taunted enemies can only"
         }
       ],
       "origin": "frequency-observation-en",
@@ -1559,6 +1774,29 @@
       "approvalStatus": "unapproved-observation"
     },
     {
+      "term": "Deals Physical DMG",
+      "occurrencesInEn": 17,
+      "examples": [
+        {
+          "sourceKey": "DesFang_Attack_1",
+          "source": "对目标造成自身防御100%的物理伤害。冷却1.5秒",
+          "target": "Deals Physical DMG equal to 100% of own DEF to the target. CD: 1.5s."
+        },
+        {
+          "sourceKey": "MonsterSkillDes.100101",
+          "source": "单体攻击，对仇恨目标造成自身攻击力100%的物理伤害",
+          "target": "Single-target attack. Deals Physical DMG equal to 100% of its ATK to the aggro t"
+        },
+        {
+          "sourceKey": "MonsterSkillDes.100701",
+          "source": "单体攻击，对仇恨目标造成自身攻击力100%的物理伤害",
+          "target": "Single-target attack. Deals Physical DMG equal to 100% of its ATK to the aggro t"
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
       "term": "Medical Clinic",
       "occurrencesInEn": 17,
       "examples": [
@@ -1605,6 +1843,167 @@
       "approvalStatus": "unapproved-observation"
     },
     {
+      "term": "Nova Empire",
+      "occurrencesInEn": 15,
+      "examples": [
+        {
+          "sourceKey": "AvgSummary.1007bb",
+          "source": "后勤部的米可洛洛带领航者和奥普雷参观西西弗斯号，认真地讲起这艘船的意义——是它让诺瓦帝国不再是一座孤岛。西西弗斯号驶入巨",
+          "target": "The Department of Logistics, Micololo, who led the voyage and Oprere, visited th"
+        },
+        {
+          "sourceKey": "AvgSummary.3002bb",
+          "source": "靠港前，奥普雷和医疗5号向大家介绍维多利亚：这是诺瓦帝国的盟友，也是历任领航者上任后的第一站。防卫3号刚讲完四个城区和宫",
+          "target": "Prior to the port, Auphore and Medicine 5 introduced Victoria：an ally of the Nov"
+        },
+        {
+          "sourceKey": "FoodDes.700001",
+          "source": "香甜酥脆的口感广受孩子们的喜爱，又因方便携带，成了诺瓦帝国随处可见的特色零食之一。",
+          "target": "The sweetness of the nervousness of the children is widely felt, and the porous "
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
+      "term": "Normal Attack",
+      "occurrencesInEn": 15,
+      "examples": [
+        {
+          "sourceKey": "HeroTalentDes.Buff.AtkCdCut",
+          "source": "普攻冷却时间缩短 20%。",
+          "target": "Normal Attack cooldown reduced by 20%."
+        },
+        {
+          "sourceKey": "HeroTalentDes.Buff.AtkDmgUp",
+          "source": "普攻伤害提高 5%。",
+          "target": "Normal Attack damage increased by 5%."
+        },
+        {
+          "sourceKey": "MonsterSkillName.100401",
+          "source": "普通攻击",
+          "target": "Normal Attack"
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
+      "term": "Qiling Technology",
+      "occurrencesInEn": 14,
+      "examples": [
+        {
+          "sourceKey": "HeroStory.4003",
+          "source": "古书记载，海洋约占我们所居住的星球表面积七成，「第一天灾」爆发后，科学家预估或占八成以上。\n \n四大上古文明皆起源于水，",
+          "target": "\n\n\n\n\"I've been watching you for a while, so…\"\n\"Where exactly is your 'ill omen'?"
+        },
+        {
+          "sourceKey": "HeroStory.4003_6",
+          "source": "「真的不用我帮你吗？」\n \n「我自己可以。」\n \n海冥说到做到，只借助工具，便娴熟地给自己受伤的手臂固定上了夹板。\n \n",
+          "target": "\"Really no need for me to help you?\"\n\n\"I myself can.\"\n\nHaiming said and did: onl"
+        },
+        {
+          "sourceKey": "HeroStory.5001_5",
+          "source": "「教授，弥先生刚才申请了为您所有的，关于『0』能量文件的阅读权限。您之前说过，要是有人查阅您的文件，就需向您报告，所以…",
+          "target": "\"Professor, Mr. Mi just applied for read access to all your files concerning '0'"
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
+      "term": "Lancaster House",
+      "occurrencesInEn": 14,
+      "examples": [
+        {
+          "sourceKey": "HeroStory.5004",
+          "source": "【维多利亚第一家族——兰卡斯特家，必将遗臭万年】\n \n兰卡斯特家，自新历173年始，时任家主卡里尔·兰卡斯特被乌瑟王授予",
+          "target": "[Victoria's First Family — The Lancaster House, Bound to Stink for Ten Thousand "
+        },
+        {
+          "sourceKey": "HeroStory.5004",
+          "source": "【维多利亚第一家族——兰卡斯特家，必将遗臭万年】\n \n兰卡斯特家，自新历173年始，时任家主卡里尔·兰卡斯特被乌瑟王授予",
+          "target": "[Victoria's First Family — The Lancaster House, Bound to Stink for Ten Thousand "
+        },
+        {
+          "sourceKey": "HeroStory.5004",
+          "source": "【维多利亚第一家族——兰卡斯特家，必将遗臭万年】\n \n兰卡斯特家，自新历173年始，时任家主卡里尔·兰卡斯特被乌瑟王授予",
+          "target": "[Victoria's First Family — The Lancaster House, Bound to Stink for Ten Thousand "
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
+      "term": "Deals Magic DMG",
+      "occurrencesInEn": 13,
+      "examples": [
+        {
+          "sourceKey": "DesIgna_Attack_1 ",
+          "source": "单体攻击，对仇恨目标造成自身攻击力100%的法术伤害",
+          "target": "Single-target attack. Deals Magic DMG equal to 100% of its ATK to the aggro targ"
+        },
+        {
+          "sourceKey": "MonsterSkillDes.100201",
+          "source": "单体攻击，对仇恨目标造成自身攻击力100%的法术伤害",
+          "target": "Single-target attack. Deals Magic DMG equal to 100% of its ATK to the aggro targ"
+        },
+        {
+          "sourceKey": "MonsterSkillDes.100301",
+          "source": "单体攻击，对仇恨目标造成自身攻击力100%的法术伤害",
+          "target": "Single-target attack. Deals Magic DMG equal to 100% of its ATK to the aggro targ"
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
+      "term": "Viren White Tower",
+      "occurrencesInEn": 13,
+      "examples": [
+        {
+          "sourceKey": "HeroStory.4005",
+          "source": "6月24日  晴\n\n今天的毕业典礼上，成功完成了优秀学生演讲！\n\n虽然上台之前确实很紧张，不过一站在那个地方，想要说的话",
+          "target": "June 24, sunny\n\nAt today's graduation ceremony, I successfully completed an outs"
+        },
+        {
+          "sourceKey": "HeroStory.4005",
+          "source": "6月24日  晴\n\n今天的毕业典礼上，成功完成了优秀学生演讲！\n\n虽然上台之前确实很紧张，不过一站在那个地方，想要说的话",
+          "target": "June 24, sunny\n\nAt today's graduation ceremony, I successfully completed an outs"
+        },
+        {
+          "sourceKey": "HeroStory.4005",
+          "source": "6月24日  晴\n\n今天的毕业典礼上，成功完成了优秀学生演讲！\n\n虽然上台之前确实很紧张，不过一站在那个地方，想要说的话",
+          "target": "June 24, sunny\n\nAt today's graduation ceremony, I successfully completed an outs"
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
+      "term": "Equipper ATK",
+      "occurrencesInEn": 12,
+      "examples": [
+        {
+          "sourceKey": "SubCardEquipDesc.300101_0",
+          "source": "装备者攻击力提高10%；队伍里有利齿时，利齿防御提高10%",
+          "target": "Equipper ATK increased by 10%; when Fang is in the team, Fang's DEF increased by"
+        },
+        {
+          "sourceKey": "SubCardEquipDesc.300101_1",
+          "source": "装备者攻击力提高12%；队伍里有利齿时，利齿防御提高12%",
+          "target": "Equipper ATK increased by 12%; when Fang is in the team, Fang's DEF increased by"
+        },
+        {
+          "sourceKey": "SubCardEquipDesc.300101_2",
+          "source": "装备者攻击力提高14%；队伍里有利齿时，利齿防御提高14%",
+          "target": "Equipper ATK increased by 14%; when Fang is in the team, Fang's DEF increased by"
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
       "term": "West Velin",
       "occurrencesInEn": 11,
       "examples": [
@@ -1628,23 +2027,115 @@
       "approvalStatus": "unapproved-observation"
     },
     {
-      "term": "Normal Attack",
+      "term": "CRIT Rate",
       "occurrencesInEn": 11,
       "examples": [
         {
-          "sourceKey": "MonsterSkillName.100401",
-          "source": "普通攻击",
-          "target": "Normal Attack"
+          "sourceKey": "DesOpray_Ultimate",
+          "source": "通过广播传遍全队：全体友方攻击力提高20%、暴击率提高15%，持续10秒",
+          "target": "Broadcast to the whole team: all allies' ATK increased by 20%, CRIT Rate increas"
         },
         {
-          "sourceKey": "MonsterSkillName.100501",
-          "source": "普通攻击",
-          "target": "Normal Attack"
+          "sourceKey": "DesOpray_Ultimate_1",
+          "source": "通过广播传遍全队：全体友方攻击力提高25%、暴击率提高15%，持续10秒",
+          "target": "Broadcast to the whole team: all allies' ATK increased by 25%, CRIT Rate increas"
         },
         {
-          "sourceKey": "MonsterSkillName.100601",
-          "source": "普通攻击",
-          "target": "Normal Attack"
+          "sourceKey": "DesOpray_Ultimate_2",
+          "source": "通过广播传遍全队：全体友方攻击力提高25%、暴击率提高15%，持续10秒；大招期间，全体友方暴击伤害提高30%",
+          "target": "Broadcast to the whole team: all allies' ATK increased by 25%, CRIT Rate increas"
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
+      "term": "Professor Scorpion",
+      "occurrencesInEn": 11,
+      "examples": [
+        {
+          "sourceKey": "HeroStory.5001_5",
+          "source": "「教授，弥先生刚才申请了为您所有的，关于『0』能量文件的阅读权限。您之前说过，要是有人查阅您的文件，就需向您报告，所以…",
+          "target": "\"Professor, Mr. Mi just applied for read access to all your files concerning '0'"
+        },
+        {
+          "sourceKey": "HeroStory.5001_6",
+          "source": "人类狂妄，却也与飞禽走兽，一并丰盈世间。\n \n其又与飞禽走兽不同，会违背求生本能，为达目的不惜赴死，亦能感同身受，可以不",
+          "target": "Humans are arrogant, yet also, together with birds and beasts, enrich the world."
+        },
+        {
+          "sourceKey": "HeroStory.5001_6",
+          "source": "人类狂妄，却也与飞禽走兽，一并丰盈世间。\n \n其又与飞禽走兽不同，会违背求生本能，为达目的不惜赴死，亦能感同身受，可以不",
+          "target": "Humans are arrogant, yet also, together with birds and beasts, enrich the world."
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
+      "term": "Reversing Sands",
+      "occurrencesInEn": 10,
+      "examples": [
+        {
+          "sourceKey": "DesSeverin_Ultimate",
+          "source": "倒流之沙发动，全场敌人定格1.5秒；然后对每个敌人各炸一次血爆，造成攻击力100%的法术伤害；花掉全部血焰，每层再造成攻",
+          "target": "Reversing Sands activated: all enemies Freeze for 1.5s; then each enemy suffers "
+        },
+        {
+          "sourceKey": "DesSeverin_Ultimate_1",
+          "source": "倒流之沙发动，全场敌人定格2.5秒，定格期间敌人受到西维林的伤害提高20%；然后对每个敌人各炸一次血爆，造成攻击力100",
+          "target": "Reversing Sands activated: all enemies Freeze for 2.5s; during Freeze, enemies t"
+        },
+        {
+          "sourceKey": "DesSeverin_Ultimate_2",
+          "source": "倒流之沙发动，全场敌人定格2.5秒，定格期间敌人受到西维林的伤害提高20%；然后对每个敌人各炸一次血爆，造成攻击力125",
+          "target": "Reversing Sands activated: all enemies Freeze for 2.5s; during Freeze, enemies t"
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
+      "term": "Calamity Victims",
+      "occurrencesInEn": 10,
+      "examples": [
+        {
+          "sourceKey": "HeroStory.4001",
+          "source": "一、合法，即被记录在案、接受统一管理的「灾变者」，一律称作「放逐者」。\n \n二、放逐者严禁进入安全区，活动范围仅限原始森",
+          "target": "I. Lawful — namely, recorded on file and uniformly managed \"Calamity Victims\" — "
+        },
+        {
+          "sourceKey": "HeroStory.4001",
+          "source": "一、合法，即被记录在案、接受统一管理的「灾变者」，一律称作「放逐者」。\n \n二、放逐者严禁进入安全区，活动范围仅限原始森",
+          "target": "I. Lawful — namely, recorded on file and uniformly managed \"Calamity Victims\" — "
+        },
+        {
+          "sourceKey": "HeroStory.4001",
+          "source": "一、合法，即被记录在案、接受统一管理的「灾变者」，一律称作「放逐者」。\n \n二、放逐者严禁进入安全区，活动范围仅限原始森",
+          "target": "I. Lawful — namely, recorded on file and uniformly managed \"Calamity Victims\" — "
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
+      "term": "Qiling Medical",
+      "occurrencesInEn": 10,
+      "examples": [
+        {
+          "sourceKey": "HeroStory.4003",
+          "source": "古书记载，海洋约占我们所居住的星球表面积七成，「第一天灾」爆发后，科学家预估或占八成以上。\n \n四大上古文明皆起源于水，",
+          "target": "\n\n\n\n\"I've been watching you for a while, so…\"\n\"Where exactly is your 'ill omen'?"
+        },
+        {
+          "sourceKey": "HeroStory.4003",
+          "source": "古书记载，海洋约占我们所居住的星球表面积七成，「第一天灾」爆发后，科学家预估或占八成以上。\n \n四大上古文明皆起源于水，",
+          "target": "\n\n\n\n\"I've been watching you for a while, so…\"\n\"Where exactly is your 'ill omen'?"
+        },
+        {
+          "sourceKey": "HeroStory.4003",
+          "source": "古书记载，海洋约占我们所居住的星球表面积七成，「第一天灾」爆发后，科学家预估或占八成以上。\n \n四大上古文明皆起源于水，",
+          "target": "\n\n\n\n\"I've been watching you for a while, so…\"\n\"Where exactly is your 'ill omen'?"
         }
       ],
       "origin": "frequency-observation-en",
@@ -1720,6 +2211,52 @@
       "approvalStatus": "unapproved-observation"
     },
     {
+      "term": "Bomb Doll",
+      "occurrencesInEn": 7,
+      "examples": [
+        {
+          "sourceKey": "DesCoviello_Attack_2",
+          "source": "用红、蓝两色杂耍球表演一轮，收尾时两颗球都落地变成团员，落地时对半径1.5码内敌人造成攻击力50%的伤害。红球变「爆弹人",
+          "target": "Performs a round with red and blue juggling balls; at the finale both balls land"
+        },
+        {
+          "sourceKey": "DesCoviello_Ultimate_1",
+          "source": "跳起扔出一把银色杂耍球，砸向当前目标，对半径3码内敌人造成攻击力250%的伤害；接着「谢幕」，引爆场上所有召唤物，每个对",
+          "target": "Leaps up throwing a handful of silver juggling balls smashing toward the current"
+        },
+        {
+          "sourceKey": "DesCoviello_Ultimate_2",
+          "source": "跳起扔出一把银色杂耍球，砸向当前目标，对半径3码内敌人造成攻击力250%的伤害；接着「谢幕」，引爆场上所有召唤物，每个对",
+          "target": "Leaps up throwing a handful of silver juggling balls smashing toward the current"
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
+      "term": "Curtain Call",
+      "occurrencesInEn": 7,
+      "examples": [
+        {
+          "sourceKey": "DesCoviello_Ultimate_1",
+          "source": "跳起扔出一把银色杂耍球，砸向当前目标，对半径3码内敌人造成攻击力250%的伤害；接着「谢幕」，引爆场上所有召唤物，每个对",
+          "target": "Leaps up throwing a handful of silver juggling balls smashing toward the current"
+        },
+        {
+          "sourceKey": "DesCoviello_Ultimate_2",
+          "source": "跳起扔出一把银色杂耍球，砸向当前目标，对半径3码内敌人造成攻击力250%的伤害；接着「谢幕」，引爆场上所有召唤物，每个对",
+          "target": "Leaps up throwing a handful of silver juggling balls smashing toward the current"
+        },
+        {
+          "sourceKey": "DesCoviello_Ultimate_3",
+          "source": "跳起扔出一把银色杂耍球，砸向当前目标，对半径3码内敌人造成攻击力275%的伤害；接着「谢幕」，引爆场上所有召唤物，每个对",
+          "target": "Leaps up throwing a handful of silver juggling balls smashing toward the current"
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
       "term": "Ape Night",
       "occurrencesInEn": 7,
       "examples": [
@@ -1743,322 +2280,46 @@
       "approvalStatus": "unapproved-observation"
     },
     {
-      "term": "Recommended Level",
+      "term": "The Lancaster House",
       "occurrencesInEn": 7,
       "examples": [
         {
-          "sourceKey": "PortalReasonTitle1",
-          "source": "船头：推荐等级",
-          "target": "Heading：Recommended Level"
+          "sourceKey": "HeroStory.5004",
+          "source": "【维多利亚第一家族——兰卡斯特家，必将遗臭万年】\n \n兰卡斯特家，自新历173年始，时任家主卡里尔·兰卡斯特被乌瑟王授予",
+          "target": "[Victoria's First Family — The Lancaster House, Bound to Stink for Ten Thousand "
         },
         {
-          "sourceKey": "PortalReasonTitle2",
-          "source": "船尾：推荐等级",
-          "target": "End：Recommended Level"
+          "sourceKey": "HeroStory.5004",
+          "source": "【维多利亚第一家族——兰卡斯特家，必将遗臭万年】\n \n兰卡斯特家，自新历173年始，时任家主卡里尔·兰卡斯特被乌瑟王授予",
+          "target": "[Victoria's First Family — The Lancaster House, Bound to Stink for Ten Thousand "
         },
         {
-          "sourceKey": "Send_BattleLeft",
-          "source": "船头，推荐等级",
-          "target": "How, Recommended Level"
+          "sourceKey": "HeroStory.5004",
+          "source": "【维多利亚第一家族——兰卡斯特家，必将遗臭万年】\n \n兰卡斯特家，自新历173年始，时任家主卡里尔·兰卡斯特被乌瑟王授予",
+          "target": "[Victoria's First Family — The Lancaster House, Bound to Stink for Ten Thousand "
         }
       ],
       "origin": "frequency-observation-en",
       "approvalStatus": "unapproved-observation"
     },
     {
-      "term": "Make Item",
+      "term": "Electric Blue Hero",
       "occurrencesInEn": 7,
       "examples": [
         {
-          "sourceKey": "TaskTitle_200003",
-          "source": "制造物品",
-          "target": "Make Item"
+          "sourceKey": "HeroStory.5006_4",
+          "source": "「反正这个世界已经到处都是污垢了，与其让白色去做无意义的牺牲，不如干脆，让整个世界彻底陷入灰暗之中吧！」\n \n「电蓝英雄",
+          "target": "\"Anyway, this world is already full of filth everywhere. Rather than let white m"
         },
         {
-          "sourceKey": "TaskTitle_200006",
-          "source": "制造物品",
-          "target": "Make Item"
+          "sourceKey": "HeroStory.5006_4",
+          "source": "「反正这个世界已经到处都是污垢了，与其让白色去做无意义的牺牲，不如干脆，让整个世界彻底陷入灰暗之中吧！」\n \n「电蓝英雄",
+          "target": "\"Anyway, this world is already full of filth everywhere. Rather than let white m"
         },
         {
-          "sourceKey": "TaskTitle_200009",
-          "source": "制造物品",
-          "target": "Make Item"
-        }
-      ],
-      "origin": "frequency-observation-en",
-      "approvalStatus": "unapproved-observation"
-    },
-    {
-      "term": "Push Main Line",
-      "occurrencesInEn": 7,
-      "examples": [
-        {
-          "sourceKey": "TaskTitle_200101",
-          "source": "推进主线",
-          "target": "Push Main Line"
-        },
-        {
-          "sourceKey": "TaskTitle_200104",
-          "source": "推进主线",
-          "target": "Push Main Line"
-        },
-        {
-          "sourceKey": "TaskTitle_200107",
-          "source": "推进主线",
-          "target": "Push Main Line"
-        }
-      ],
-      "origin": "frequency-observation-en",
-      "approvalStatus": "unapproved-observation"
-    },
-    {
-      "term": "Good Feel",
-      "occurrencesInEn": 7,
-      "examples": [
-        {
-          "sourceKey": "UI.HeroWarehouse.Likability.LevelOnly",
-          "source": "好感 {0}",
-          "target": "Good Feel {0}"
-        },
-        {
-          "sourceKey": "UI.HeroWarehouse.Likability.Short",
-          "source": "好感 {0} · {1}",
-          "target": "Good Feel {0} · {1}"
-        },
-        {
-          "sourceKey": "UI.LemonKitchen.FavorGain",
-          "source": "{0} 好感 {1}{2}",
-          "target": "{0} Good Feel {1}{2}"
-        }
-      ],
-      "origin": "frequency-observation-en",
-      "approvalStatus": "unapproved-observation"
-    },
-    {
-      "term": "Nova Empire",
-      "occurrencesInEn": 6,
-      "examples": [
-        {
-          "sourceKey": "AvgSummary.1007bb",
-          "source": "后勤部的米可洛洛带领航者和奥普雷参观西西弗斯号，认真地讲起这艘船的意义——是它让诺瓦帝国不再是一座孤岛。西西弗斯号驶入巨",
-          "target": "The Department of Logistics, Micololo, who led the voyage and Oprere, visited th"
-        },
-        {
-          "sourceKey": "AvgSummary.3002bb",
-          "source": "靠港前，奥普雷和医疗5号向大家介绍维多利亚：这是诺瓦帝国的盟友，也是历任领航者上任后的第一站。防卫3号刚讲完四个城区和宫",
-          "target": "Prior to the port, Auphore and Medicine 5 introduced Victoria：an ally of the Nov"
-        },
-        {
-          "sourceKey": "FoodDes.700001",
-          "source": "香甜酥脆的口感广受孩子们的喜爱，又因方便携带，成了诺瓦帝国随处可见的特色零食之一。",
-          "target": "The sweetness of the nervousness of the children is widely felt, and the porous "
-        }
-      ],
-      "origin": "frequency-observation-en",
-      "approvalStatus": "unapproved-observation"
-    },
-    {
-      "term": "Drop Diem",
-      "occurrencesInEn": 6,
-      "examples": [
-        {
-          "sourceKey": "DesIgna_Ultimate",
-          "source": "放出黛默，附身在11码内防御最高的敌人身上，持续8秒：目标防御降低20%，并立即挨一道审判光柱，受到攻击力100%的法术",
-          "target": "Drop Diem, attached to the highest defensible enemy in the 11 codec, duration of"
-        },
-        {
-          "sourceKey": "DesIgna_Ultimate_1",
-          "source": "放出黛默，附身在11码内防御最高的敌人身上，持续8秒：目标防御降低30%，并立即挨一道审判光柱，受到攻击力100%的法术",
-          "target": "Drop Diem, attached to the highest defensible enemy in the 11 codec, duration of"
-        },
-        {
-          "sourceKey": "DesIgna_Ultimate_2",
-          "source": "放出黛默，附身在11码内防御最高的敌人身上，持续8秒：目标防御降低30%，并立即挨一道审判光柱，受到攻击力100%的法术",
-          "target": "Drop Diem, attached to the highest defensible enemy in the first 11 declines, du"
-        }
-      ],
-      "origin": "frequency-observation-en",
-      "approvalStatus": "unapproved-observation"
-    },
-    {
-      "term": "Deep Thinking",
-      "occurrencesInEn": 6,
-      "examples": [
-        {
-          "sourceKey": "Gacha.Gacha3StarHeroDes11",
-          "source": "伙伴：防卫3号/医疗5号/皮皮\n汐痕：玩闹逃逸/有求必应/深度思考",
-          "target": "Partner：Defend 3/Medicine/Piece\nTidal notte：Fugitive from Fugest/Deep Thinking"
-        },
-        {
-          "sourceKey": "Gacha.Gacha3StarHeroDes12",
-          "source": "伙伴：防卫3号/医疗5号/皮皮\n汐痕：玩闹逃逸/有求必应/深度思考",
-          "target": "Partner：Defend 3/Medicine/Piece\nTidal notte：Fugitive from Fugest/Deep Thinking"
-        },
-        {
-          "sourceKey": "Gacha.Gacha3StarSubCardDes2",
-          "source": "玩闹逃逸/有求必应/深度思考",
-          "target": "Play Fugge/Must Response/Deep Thinking"
-        }
-      ],
-      "origin": "frequency-observation-en",
-      "approvalStatus": "unapproved-observation"
-    },
-    {
-      "term": "Group Attack",
-      "occurrencesInEn": 6,
-      "examples": [
-        {
-          "sourceKey": "MonsterSkillDes.100602",
-          "source": "群体攻击，对仇恨目标半径2.5范围内的所有敌人造成自身攻击150%的法术伤害",
-          "target": "Group Attack, causing 150% forensic damage to all enemies within 2.5 radius of h"
-        },
-        {
-          "sourceKey": "MonsterSkillDes.101302",
-          "source": "群体攻击，移动路径上的目标造成自身攻击力150%的物理伤害",
-          "target": "Group Attack, target on mobile path causes 150% physical damage"
-        },
-        {
-          "sourceKey": "MonsterSkillDes.200201",
-          "source": "群体攻击，对火焰燃烧路径上的所有敌方单位造成自身攻击力100%的物理伤害",
-          "target": "Group Attack, inflicts 100% physical damage on all enemy units on the flame burn"
-        }
-      ],
-      "origin": "frequency-observation-en",
-      "approvalStatus": "unapproved-observation"
-    },
-    {
-      "term": "Gateway Main Level",
-      "occurrencesInEn": 6,
-      "examples": [
-        {
-          "sourceKey": "TaskDes_200101",
-          "source": "通关主线关卡0-9",
-          "target": "Gateway Main Level 0-9"
-        },
-        {
-          "sourceKey": "TaskDes_200104",
-          "source": "通关主线关卡1-7",
-          "target": "Gateway Main Level 1-7"
-        },
-        {
-          "sourceKey": "TaskDes_200107",
-          "source": "通关主线关卡1-14",
-          "target": "Gateway Main Level 1-14"
-        }
-      ],
-      "origin": "frequency-observation-en",
-      "approvalStatus": "unapproved-observation"
-    },
-    {
-      "term": "Tidal Trail",
-      "occurrencesInEn": 6,
-      "examples": [
-        {
-          "sourceKey": "TaskDes_210605",
-          "source": "1个汐痕60级",
-          "target": "1 Tidal Trail 60"
-        },
-        {
-          "sourceKey": "TaskDes_210706",
-          "source": "1个汐痕70级",
-          "target": "1 Tidal Trail 70"
-        },
-        {
-          "sourceKey": "TaskTitle_210605",
-          "source": "1个汐痕60级",
-          "target": "1 Tidal Trail 60"
-        }
-      ],
-      "origin": "frequency-observation-en",
-      "approvalStatus": "unapproved-observation"
-    },
-    {
-      "term": "Player Cooking Level",
-      "occurrencesInEn": 5,
-      "examples": [
-        {
-          "sourceKey": "CookLevel1",
-          "source": "玩家烹饪等级达到1级解锁",
-          "target": "Player Cooking Level 1 Unlocks"
-        },
-        {
-          "sourceKey": "CookLevel3",
-          "source": "玩家烹饪等级达到3级解锁",
-          "target": "Player Cooking Level 3 Unlocks"
-        },
-        {
-          "sourceKey": "CookLevel4",
-          "source": "玩家烹饪等级达到4级解锁",
-          "target": "Player Cooking Level 4 Unlocks"
-        }
-      ],
-      "origin": "frequency-observation-en",
-      "approvalStatus": "unapproved-observation"
-    },
-    {
-      "term": "White Pigeon Night",
-      "occurrencesInEn": 5,
-      "examples": [
-        {
-          "sourceKey": "Gacha.Gacha5StarSubCardDes2",
-          "source": "孤鸣时/白鸽翩飞夜",
-          "target": "Tonn/White Pigeon Night"
-        },
-        {
-          "sourceKey": "Material.265003",
-          "source": "白鸽翩飞夜的回念",
-          "target": "White Pigeon Night Replay"
-        },
-        {
-          "sourceKey": "SkinName.500302",
-          "source": "白鸽翩飞夜",
-          "target": "White Pigeon Night"
-        }
-      ],
-      "origin": "frequency-observation-en",
-      "approvalStatus": "unapproved-observation"
-    },
-    {
-      "term": "Players Level",
-      "occurrencesInEn": 5,
-      "examples": [
-        {
-          "sourceKey": "TaskDes_200120",
-          "source": "玩家等级达到18级",
-          "target": "Players Level 18"
-        },
-        {
-          "sourceKey": "TaskDes_210501",
-          "source": "玩家11级",
-          "target": "Players Level 11"
-        },
-        {
-          "sourceKey": "TaskDes_210701",
-          "source": "玩家15级",
-          "target": "Players Level 15"
-        }
-      ],
-      "origin": "frequency-observation-en",
-      "approvalStatus": "unapproved-observation"
-    },
-    {
-      "term": "Role Attitude Level",
-      "occurrencesInEn": 5,
-      "examples": [
-        {
-          "sourceKey": "VoiceUnlockHobbyLevel2",
-          "source": "角色好感度等级达到2级解锁",
-          "target": "Role Attitude Level Level 2 Unlocks"
-        },
-        {
-          "sourceKey": "VoiceUnlockHobbyLevel3",
-          "source": "角色好感度等级达到3级解锁",
-          "target": "Role Attitude Level 3 Unlocks"
-        },
-        {
-          "sourceKey": "VoiceUnlockHobbyLevel4",
-          "source": "角色好感度等级达到4级解锁",
-          "target": "Role Attitude Level 4 Unlocks"
+          "sourceKey": "HeroStory.5006_4",
+          "source": "「反正这个世界已经到处都是污垢了，与其让白色去做无意义的牺牲，不如干脆，让整个世界彻底陷入灰暗之中吧！」\n \n「电蓝英雄",
+          "target": "\"Anyway, this world is already full of filth everywhere. Rather than let white m"
         }
       ],
       "origin": "frequency-observation-en",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T10:05:19.379Z",
+  "generatedAt": "2026-12-11T12:57:38.077Z",
   "projectSlug": "sca-tid-zeroera",
   "sourceLanguage": "zh-CN",
   "targetLanguages": [
@@ -32,8 +32,8 @@
   "summary": {
     "locales": 11,
     "files": 66,
-    "valid": 12,
-    "untranslated": 54,
+    "valid": 66,
+    "untranslated": 0,
     "invalid": 0,
     "errors": 0,
     "warnings": 0
@@ -43,8 +43,8 @@
       "locale": "de",
       "websiteLocale": "de",
       "files": 6,
-      "valid": 0,
-      "untranslated": 6,
+      "valid": 6,
+      "untranslated": 0,
       "invalid": 0,
       "errors": 0,
       "warnings": 0
@@ -63,8 +63,8 @@
       "locale": "fr",
       "websiteLocale": "fr",
       "files": 6,
-      "valid": 0,
-      "untranslated": 6,
+      "valid": 6,
+      "untranslated": 0,
       "invalid": 0,
       "errors": 0,
       "warnings": 0
@@ -73,8 +73,8 @@
       "locale": "id",
       "websiteLocale": "id",
       "files": 6,
-      "valid": 0,
-      "untranslated": 6,
+      "valid": 6,
+      "untranslated": 0,
       "invalid": 0,
       "errors": 0,
       "warnings": 0
@@ -83,8 +83,8 @@
       "locale": "it",
       "websiteLocale": "it",
       "files": 6,
-      "valid": 0,
-      "untranslated": 6,
+      "valid": 6,
+      "untranslated": 0,
       "invalid": 0,
       "errors": 0,
       "warnings": 0
@@ -93,8 +93,8 @@
       "locale": "ja",
       "websiteLocale": "ja",
       "files": 6,
-      "valid": 0,
-      "untranslated": 6,
+      "valid": 6,
+      "untranslated": 0,
       "invalid": 0,
       "errors": 0,
       "warnings": 0
@@ -103,8 +103,8 @@
       "locale": "ko",
       "websiteLocale": "ko",
       "files": 6,
-      "valid": 0,
-      "untranslated": 6,
+      "valid": 6,
+      "untranslated": 0,
       "invalid": 0,
       "errors": 0,
       "warnings": 0
@@ -113,8 +113,8 @@
       "locale": "pt-PT",
       "websiteLocale": "pt-PT",
       "files": 6,
-      "valid": 0,
-      "untranslated": 6,
+      "valid": 6,
+      "untranslated": 0,
       "invalid": 0,
       "errors": 0,
       "warnings": 0
@@ -123,8 +123,8 @@
       "locale": "ru",
       "websiteLocale": "ru",
       "files": 6,
-      "valid": 0,
-      "untranslated": 6,
+      "valid": 6,
+      "untranslated": 0,
       "invalid": 0,
       "errors": 0,
       "warnings": 0
@@ -133,8 +133,8 @@
       "locale": "th",
       "websiteLocale": "th",
       "files": 6,
-      "valid": 0,
-      "untranslated": 6,
+      "valid": 6,
+      "untranslated": 0,
       "invalid": 0,
       "errors": 0,
       "warnings": 0
