@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T09:09:37.723Z",
+  "generatedAt": "2026-12-11T12:57:33.342Z",
   "method": "Frequency observations over the exported Vietnamese targets. Key families are derived from XLIFF resname prefixes. This is not a glossary and does not assert term equivalence.",
   "caveats": [
     "Capitalized-phrase frequency includes sentence-initial noise that survived filtering; review before use.",

@@ -4,14 +4,14 @@
   "sourceLanguage": "zh-CN",
   "inputs": {
     "data/source/StringCn_zh-Hans.textmap.json": "917b8a021a8de696d8d601b337ca663364df331b4c9f2debca015db96fecd0a2",
-    "data/crowdin/en/data/source/StringCn_zh-Hans.textmap.json": "56fc9181917d1978b67b777729b031a740442ea473a89e4ea6375cc78569dd8c",
-    "data/crowdin/vi/data/source/StringCn_zh-Hans.textmap.json": "bd1699a3eae6adc88513484633affa6ce03880c3083a7f5ef1ea810b8519b5e7",
-    "data/localization/intelligence/vi-corpus.json": "4e37adcc66223286ddc7ab5596f7092c96f8ab9a2f9c0736445f4360d131e560"
+    "data/crowdin/en/data/source/StringCn_zh-Hans.textmap.json": "57a6d330fd0c83dc1a8fc03a5ce14a74dda65582c518d547c3f7089c451bb49e",
+    "data/crowdin/vi/data/source/StringCn_zh-Hans.textmap.json": "87a04c41ee9a273e2382458300c4256652bbd1d2dd711d3d5479ba1957cf8019",
+    "data/localization/intelligence/vi-corpus.json": "4ff8fc9956b5f05ae3003dcaaa05fb46a84557068c417eb3311903f43e7fd1e8"
   },
   "counts": {
-    "en": 9923,
-    "vi": 2542,
-    "viTextmap": 1172,
+    "en": 10221,
+    "vi": 7646,
+    "viTextmap": 6276,
     "viGameTables": 1370
   }
 }
