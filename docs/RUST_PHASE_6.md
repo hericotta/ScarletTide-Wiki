@@ -51,7 +51,7 @@ cargo clippy --all-targets -D warnings
 cargo test                         25 unit + 15 contract tests passed, 0 failed
 ```
 
-Project asset inventory with `docs/asset-manifest.json`:
+Project asset inventory with `static/data/assets/asset-manifest.json`:
 
 ```text
 operation: assets.inventory
