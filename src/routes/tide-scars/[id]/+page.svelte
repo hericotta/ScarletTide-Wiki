@@ -77,6 +77,7 @@
       fit="contain"
       showBadge={false}
       loading="eager"
+      allowModeToggle
     />
 
     <div class="mt-4 min-w-0">

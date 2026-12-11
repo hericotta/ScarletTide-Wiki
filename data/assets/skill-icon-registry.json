@@ -1,0 +1,338 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T07:09:52.032Z",
+  "generatedBy": "scripts/assets/originals.mjs deploy",
+  "policy": "Skill icons are byte-identical copies of the verified staging originals, addressed by skill id.",
+  "icons": [
+    {
+      "skillId": 8,
+      "dataName": "Serval_Attack_1",
+      "path": "/assets/skills/8/skill-basic-attack-c21ce5032883.png",
+      "sha256": "c21ce5032883274b286b8718b9ca9d848eb200d6259b26fe4acc9f8dba7cfd86",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 18561
+    },
+    {
+      "skillId": 9,
+      "dataName": "Serval_Attack_2",
+      "path": "/assets/skills/9/skill-skill-e2b6511046c4.png",
+      "sha256": "e2b6511046c4503a8f7270da136aa1f3c7d04836839f6453ebf7b63427a2e488",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 21956
+    },
+    {
+      "skillId": 10,
+      "dataName": "Serval_Ultimate",
+      "path": "/assets/skills/10/skill-ultimate-a0f00a5cba63.png",
+      "sha256": "a0f00a5cba63c5715a37d7bd594727a9bb3fb114ca67e8dac792a2184bde0773",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 21700
+    },
+    {
+      "skillId": 46,
+      "dataName": "Sacador_Attack_1",
+      "path": "/assets/skills/46/skill-basic-attack-457d31fbaa92.png",
+      "sha256": "457d31fbaa92e618b4c3e4e8f64133c867845049df9ee5367a0ba20d9f7af9be",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 16048
+    },
+    {
+      "skillId": 47,
+      "dataName": "Sacador_Attack_2",
+      "path": "/assets/skills/47/skill-skill-d1408205a61a.png",
+      "sha256": "d1408205a61a98b9cc92d105e31c582ecdad35656886064e9e572c0c3cd887b3",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 16441
+    },
+    {
+      "skillId": 48,
+      "dataName": "Sacador_Ultimate",
+      "path": "/assets/skills/48/skill-ultimate-debc7c94fa20.png",
+      "sha256": "debc7c94fa20067c191aa23390f5ad5476668a42fa89a2f6396f46b17d727174",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 24808
+    },
+    {
+      "skillId": 50,
+      "dataName": "Severin_Attack_1",
+      "path": "/assets/skills/50/skill-basic-attack-3a1754f2c546.png",
+      "sha256": "3a1754f2c5461b3510eaf5c14253b49f0eb41ce425dd9bb9ed533f89bf8f64c5",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 19300
+    },
+    {
+      "skillId": 51,
+      "dataName": "Severin_Attack_2",
+      "path": "/assets/skills/51/skill-skill-b62635363d8f.png",
+      "sha256": "b62635363d8f687933bdef5ca598d5a941ac337843e76f3102000cb0ff12857b",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 18020
+    },
+    {
+      "skillId": 54,
+      "dataName": "Severin_Ultimate",
+      "path": "/assets/skills/54/skill-ultimate-ddedb70651a3.png",
+      "sha256": "ddedb70651a37705d2a7cf1042bf1d0f0144545ab944bd47d2b09f1f9ac60214",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 19707
+    },
+    {
+      "skillId": 77,
+      "dataName": "Fang_Attack_1",
+      "path": "/assets/skills/77/skill-basic-attack-6b9856c34a46.png",
+      "sha256": "6b9856c34a46e19acae3c9200700dbf984bd02384d0038372e9394784bd54dd7",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 21263
+    },
+    {
+      "skillId": 78,
+      "dataName": "Fang_Attack_2",
+      "path": "/assets/skills/78/skill-skill-6f63921546af.png",
+      "sha256": "6f63921546af514c2880e11833bea518958b62b5b9268e02abccd99ac73eaddd",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 20831
+    },
+    {
+      "skillId": 79,
+      "dataName": "Fang_Ultimate",
+      "path": "/assets/skills/79/skill-ultimate-f122688c4dea.png",
+      "sha256": "f122688c4dea668fcf95d3cda0dff954ece4ed9aa281c5591c589e15e6ad107d",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 21223
+    },
+    {
+      "skillId": 82,
+      "dataName": "AXE_Attack_1",
+      "path": "/assets/skills/82/skill-basic-attack-0cf6e32963a4.png",
+      "sha256": "0cf6e32963a40e234b14ce5b471befcab5b9d9fa36d1a215120b9bcc92b8c004",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 18884
+    },
+    {
+      "skillId": 83,
+      "dataName": "AXE_Attack_2",
+      "path": "/assets/skills/83/skill-skill-46c903248986.png",
+      "sha256": "46c903248986cb992935fb776153f3198a8c225218405a5665579e7c7c5d69a7",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 21612
+    },
+    {
+      "skillId": 84,
+      "dataName": "AXE_Ultimate",
+      "path": "/assets/skills/84/skill-ultimate-9c478616c546.png",
+      "sha256": "9c478616c546fc5f04668bafda8743983bbead54a677134691aa6f3bcdf8718a",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 18572
+    },
+    {
+      "skillId": 85,
+      "dataName": "AXE_Ultimate_1",
+      "path": "/assets/skills/85/skill-ultimate-d9975f0fcd87.png",
+      "sha256": "d9975f0fcd87e7cbe34fc1abe1fdf80d50b78665fd395502c59c445b4deda2b9",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 23536
+    },
+    {
+      "skillId": 87,
+      "dataName": "Scorpion_Attack_1",
+      "path": "/assets/skills/87/skill-basic-attack-a99cf60e8438.png",
+      "sha256": "a99cf60e8438e6b373b6d401a0c29f53ca6358879df1db74423c744e7dece1c6",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 15949
+    },
+    {
+      "skillId": 88,
+      "dataName": "Scorpion_Attack_2",
+      "path": "/assets/skills/88/skill-skill-ceccf1a6c335.png",
+      "sha256": "ceccf1a6c335f4e23f4e93a17e8b098bf98dab3e2d6d50b95824a1134367d731",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 16082
+    },
+    {
+      "skillId": 89,
+      "dataName": "Scorpion_Ultimate",
+      "path": "/assets/skills/89/skill-ultimate-acf9d55e0ec9.png",
+      "sha256": "acf9d55e0ec9eedc6e523fe89950365f921ea7c04644e2109be31ce29ad0fa73",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 14745
+    },
+    {
+      "skillId": 92,
+      "dataName": "Liufeng_Attack_1",
+      "path": "/assets/skills/92/skill-basic-attack-9dfd5894c914.png",
+      "sha256": "9dfd5894c91443a494c53891babdbbd784f574916a53c0c8d3d2d7e4a02c209b",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 17936
+    },
+    {
+      "skillId": 93,
+      "dataName": "Liufeng_Attack_2",
+      "path": "/assets/skills/93/skill-skill-c63081fed861.png",
+      "sha256": "c63081fed8612cea01701875eab5ece9a689522fbed8152b42bc62c68bdadd43",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 16046
+    },
+    {
+      "skillId": 94,
+      "dataName": "Liufeng_Ultimate",
+      "path": "/assets/skills/94/skill-ultimate-a87c7cba4f5b.png",
+      "sha256": "a87c7cba4f5bd907c5526cf2ce9b977f622dbee3ad37600ea11ae6d4f97d418a",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 18110
+    },
+    {
+      "skillId": 97,
+      "dataName": "Ricochet_Attack_1",
+      "path": "/assets/skills/97/skill-basic-attack-176914acb2f7.png",
+      "sha256": "176914acb2f7e4fc7eb3d120f873711e3f28cac258dbb1a4a0df57ac3c47f21d",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 18299
+    },
+    {
+      "skillId": 98,
+      "dataName": "Ricochet_Attack_2",
+      "path": "/assets/skills/98/skill-skill-54aa1cfb19fe.png",
+      "sha256": "54aa1cfb19fe6e3a616a5d57b3706333cbeb0c3a743d26abb73bacd304838b9f",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 20473
+    },
+    {
+      "skillId": 99,
+      "dataName": "Ricochet_Ultimate",
+      "path": "/assets/skills/99/skill-ultimate-6a1a77f6390b.png",
+      "sha256": "6a1a77f6390b1cb6ed53cfbf833a9e6b3de86354d16fdbe1e1d1e1da625af6d3",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 19893
+    },
+    {
+      "skillId": 102,
+      "dataName": "Joshua_Attack_1",
+      "path": "/assets/skills/102/skill-basic-attack-a4edcc672daf.png",
+      "sha256": "a4edcc672daf7b8ac58f04fd171f68bdd6125aaa265dde0384517ae9d692bdf7",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 18618
+    },
+    {
+      "skillId": 103,
+      "dataName": "Joshua_Attack_2",
+      "path": "/assets/skills/103/skill-skill-06f5a1f45eb9.png",
+      "sha256": "06f5a1f45eb9258b21c57ce244bfbe34aa2c0c0d80ecda6ff1d31a7a78be45b8",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 19664
+    },
+    {
+      "skillId": 104,
+      "dataName": "Joshua_Ultimate",
+      "path": "/assets/skills/104/skill-ultimate-98f0bc439b9a.png",
+      "sha256": "98f0bc439b9a198ff1d14b5dd6a686c1092647449b345e8f922db58a78f5830b",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 18604
+    },
+    {
+      "skillId": 107,
+      "dataName": "Oday_Attack_1",
+      "path": "/assets/skills/107/skill-basic-attack-26ae96142658.png",
+      "sha256": "26ae9614265863373a232aa1c2613af5f9106a6565eae2fad41a26f01ab6017f",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 21887
+    },
+    {
+      "skillId": 108,
+      "dataName": "Oday_Attack_2",
+      "path": "/assets/skills/108/skill-skill-cb491b388cf3.png",
+      "sha256": "cb491b388cf320ec2c308f6629553d69652d536a55bd51c726198bc7adbebd5c",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 17831
+    },
+    {
+      "skillId": 109,
+      "dataName": "Oday_Ultimate",
+      "path": "/assets/skills/109/skill-ultimate-cb491b388cf3.png",
+      "sha256": "cb491b388cf320ec2c308f6629553d69652d536a55bd51c726198bc7adbebd5c",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 17831
+    },
+    {
+      "skillId": 112,
+      "dataName": "Andoni_Attack_1",
+      "path": "/assets/skills/112/skill-basic-attack-f1f9119d7980.png",
+      "sha256": "f1f9119d7980ecb5fa3d681cc334de57c0c77a4eb018f71cf29b68ae2afc2ebf",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 19598
+    },
+    {
+      "skillId": 113,
+      "dataName": "Andoni_Attack_2",
+      "path": "/assets/skills/113/skill-skill-b0fcbd6fc90d.png",
+      "sha256": "b0fcbd6fc90d13b350e7f54fc6a354fc2afdc6d8b30d4dab8c75a1903dde8872",
+      "width": 128,
+      "height": 128,
+      "format": "PNG",
+      "bytes": 18193
+    }
+  ]
+}

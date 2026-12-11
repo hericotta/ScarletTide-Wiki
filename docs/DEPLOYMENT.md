@@ -299,35 +299,35 @@ Node to `127.0.0.1` is safer.
 
 ## Asset delivery and static-host limits
 
-Splash art is the only large media category currently shipped. The production
-build is about 125 MB and every individual asset is below 10 MB, so it fits
-Netlify's recommended per-file guidance and Cloudflare Pages' 25 MiB hard limit.
+Splash art is the only large media category currently shipped. Individual
+animated originals can exceed 10 MB, so check the current host's per-file limit
+before deploying: Cloudflare Pages allows 25 MiB per file, while Netlify's
+guidance is stricter. The files are served as static assets from
+`static/assets/{characters,tidemarks,skills}/` with content-addressed names.
 
 Do not rely on files being present only on the build machine:
 
-- all used splash files must be committed under `static/assets/splash/`;
-- `.gitignore` must not exclude any file in that directory;
-- run `npm run assets:validate -- --source "/path/to/Zeroera Asset"` before a
-  release;
+- every file listed in `data/assets/splash-registry.json` and
+  `data/assets/skill-icon-registry.json` must be committed;
+- `.gitignore` must not exclude the asset directories;
+- run `npm run assets:originals:validate` before a release (checks SHA-256,
+  dimensions, animation frames, alpha, looping and staging integrity);
 - run `npm run build` and `npm run test:e2e` to verify the served bytes, MIME
   types, animation frame counts and loop metadata.
 
 Before a Git-based deployment, confirm the deployed tree really contains every
-used asset:
+registered asset:
 
 ```bash
-git ls-files static/assets/splash | wc -l   # must be 35
-git check-ignore -v static/assets/splash/*  # must print nothing
+node -e "const r=require('./data/assets/splash-registry.json'); console.log(r.assets.length)"
+git check-ignore -v static/assets/characters static/assets/tidemarks static/assets/skills  # must print nothing
 ```
 
-At the time of the asset audit, 24 splash files were tracked and 11 were
-untracked; those 11 must be committed before Netlify/Cloudflare can serve them.
-
-Stable splash paths use ETag revalidation. Do not add a long-lived immutable
-cache rule for `/assets/splash/*` unless the filenames become content-hashed;
-otherwise replaced artwork can remain stale in browsers or a CDN. After
-deployment, verify one animation and one PNG return the correct `content-type`,
-exact `content-length`, `accept-ranges: bytes`, and a strong `ETag`.
+Content-addressed paths can use a long-lived immutable cache rule; legacy
+`/assets/splash/*` paths without a content hash must keep ETag revalidation.
+After deployment, verify one animation and one PNG return the correct
+`content-type`, exact `content-length`, `accept-ranges: bytes`, and a strong
+`ETag`.
 
 No video asset is shipped. Do not add a `<video>` element or a generic player
 without a verified, deployment-ready clip; the external 61-minute reference

@@ -1,4 +1,4 @@
-import { assert } from '../lib/assert.mjs';
+import { assert, assertEqual } from '../lib/assert.mjs';
 
 export function cards(page, prefix) {
   return page.locator(`main a.zr-card[href^="${prefix}"]`);
@@ -215,4 +215,48 @@ export async function accessibilitySnapshot(page) {
       interactiveCount: interactive.length
     };
   });
+}
+
+/**
+ * Exercises the dynamic/still splash toggle: it must exist only when both
+ * forms are present, switch the served source instantly, keep the rendered
+ * box stable and persist the choice.
+ */
+export async function exerciseSplashToggle(page) {
+  const figure = page.locator('figure[data-splash-mode]').first();
+  const toggle = page.locator('[data-splash-toggle]').first();
+  assertEqual(await toggle.count(), 1, 'Splash mode toggle is missing where both art forms exist');
+  const image = figure.locator('img').first();
+  const snapshot = async () => ({
+    mode: await figure.getAttribute('data-splash-mode'),
+    src: await image.getAttribute('src'),
+    pressed: await toggle.getAttribute('aria-pressed'),
+    box: await image.boundingBox()
+  });
+  const before = await snapshot();
+  await toggle.click();
+  await page.waitForTimeout(200);
+  const after = await snapshot();
+  assert(before.mode !== after.mode, `Splash mode did not change from ${before.mode}`);
+  assert(before.src !== after.src, 'Splash image source did not change');
+  assertEqual(
+    Math.round(after.box?.width ?? 0),
+    Math.round(before.box?.width ?? 0),
+    'Splash toggle shifted the layout horizontally'
+  );
+  assertEqual(
+    Math.round(after.box?.height ?? 0),
+    Math.round(before.box?.height ?? 0),
+    'Splash toggle shifted the layout vertically'
+  );
+  assertEqual(
+    await page.evaluate(() => localStorage.getItem('st-splash-mode')),
+    after.mode,
+    'Splash mode preference was not persisted'
+  );
+  await toggle.click();
+  await page.waitForTimeout(200);
+  const back = await snapshot();
+  assertEqual(back.mode, before.mode, 'Splash mode did not toggle back');
+  return { initial: before.mode, toggled: after.mode };
 }

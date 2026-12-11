@@ -9,7 +9,8 @@ const ROOT = process.cwd();
 const SOURCE_DIR = path.join(ROOT, 'data', 'source');
 const SECONDARY_DIR = path.join(ROOT, 'data', 'secondary');
 const TABLES_DIR = path.join(SOURCE_DIR, 'game-tables', 'ScarletTide-ZeroEra-GameTables');
-const SPLASH_DIR = path.join(ROOT, 'static', 'assets', 'splash');
+const SPLASH_REGISTRY_PATH = path.join(ROOT, 'data', 'assets', 'splash-registry.json');
+const SKILL_ICON_REGISTRY_PATH = path.join(ROOT, 'data', 'assets', 'skill-icon-registry.json');
 const OUT_DIR = path.join(ROOT, 'data', 'normalized');
 
 const TABLES = [
@@ -629,14 +630,23 @@ function main() {
   }
   const skillById = new Map(skillRows.map((skill) => [skill.ID, skill]));
 
-  // Splash art naming convention (files live in static/assets/splash):
+  // Splash art is resolved through the checked-in local registry produced by
+  // scripts/assets/originals.mjs from the verified R2 staging originals.
   //   {Base}_idle.webp          animated hero splash
   //   {Base}_FullArt-T.png      still hero splash
   //   {Base}Sub1_idle.webp      animated Tidemark splash
   //   {Base}Sub1_FullArt-T.png  still Tidemark splash
   // {Base} is the hero DataName without the _Data suffix (e.g. Serval_Data -> Serval).
   // Tidemark assets are keyed by the linked hero base, not the SubCard DataName.
-  const splashFiles = new Set(fs.existsSync(SPLASH_DIR) ? fs.readdirSync(SPLASH_DIR) : []);
+  const splashRegistry = fs.existsSync(SPLASH_REGISTRY_PATH)
+    ? JSON.parse(fs.readFileSync(SPLASH_REGISTRY_PATH, 'utf8'))
+    : { assets: [] };
+  const splashByBase = new Map();
+  for (const entry of splashRegistry.assets) {
+    if (!splashByBase.has(entry.base)) splashByBase.set(entry.base, []);
+    splashByBase.get(entry.base).push(entry);
+  }
+  const splashFiles = new Set(splashRegistry.assets.map((entry) => entry.path));
   function splashBase(dataName) {
     return String(dataName || '').replace(/_Data$/i, '') || null;
   }
@@ -644,18 +654,20 @@ function main() {
     if (!base) {
       return { base: null, animatedSrc: null, staticSrc: null, subAnimatedSrc: null, subStaticSrc: null };
     }
-    const animated = `${base}_idle.webp`;
-    const still = `${base}_FullArt-T.png`;
-    const subAnimated = `${base}Sub1_idle.webp`;
-    const subStill = `${base}Sub1_FullArt-T.png`;
+    const entries = splashByBase.get(base) ?? [];
+    const find = (scope, mode) => entries.find((entry) => entry.scope === scope && entry.mode === mode)?.path ?? null;
     return {
       base,
-      animatedSrc: splashFiles.has(animated) ? `/assets/splash/${animated}` : null,
-      staticSrc: splashFiles.has(still) ? `/assets/splash/${still}` : null,
-      subAnimatedSrc: splashFiles.has(subAnimated) ? `/assets/splash/${subAnimated}` : null,
-      subStaticSrc: splashFiles.has(subStill) ? `/assets/splash/${subStill}` : null
+      animatedSrc: find('character', 'dynamic'),
+      staticSrc: find('character', 'static'),
+      subAnimatedSrc: find('tidemark', 'dynamic'),
+      subStaticSrc: find('tidemark', 'static')
     };
   }
+  const skillIconRegistry = fs.existsSync(SKILL_ICON_REGISTRY_PATH)
+    ? JSON.parse(fs.readFileSync(SKILL_ICON_REGISTRY_PATH, 'utf8'))
+    : { icons: [] };
+  const skillIconById = new Map(skillIconRegistry.icons.map((icon) => [icon.skillId, icon.path]));
 
   const talentLevelsByGroup = new Map();
   for (const row of heroTalentLevelRows) {
@@ -912,6 +924,7 @@ function main() {
           resonanceLevel: ultimateMatch ? Number(ultimateMatch[1] ?? 0) : null,
           skillId: skill.ID,
           skillPath: entityPath('skills', skill.ID),
+          iconSrc: skillIconById.get(skill.ID) ?? null,
           dataName,
           name: localized(skill.Name, zhMap, viMap, enMap),
           description: localized(skill.Description, zhMap, viMap, enMap)
@@ -1072,6 +1085,7 @@ function main() {
     isUltimate: Boolean(skill.IsUltimate),
     icon: skill.Icon || null,
     icon2: skill.Icon2 || null,
+    iconSrc: skillIconById.get(skill.ID) ?? null,
     heroes: [...(skillHeroes.get(skill.ID)?.values() || [])].map((hero) => ({
       id: hero.ID,
       path: entityPath('characters', hero.ID),
@@ -1944,7 +1958,7 @@ function main() {
       `${xliff.stats.contextKeys} XLIFF context keys not present in TextMap were quarantined.`,
       `${xliff.stats.conflicts} conflicting TextMap keys were excluded from VI import.`,
       `${zhMap.size - new Set([...zhMap.keys()].map((key) => key.trim())).size} TextMap keys collide after whitespace trimming.`,
-      `${splashFiles.size} splash files are mapped by naming convention in static/assets/splash; missing assets fall back to a placeholder.`,
+      `${splashFiles.size} splash assets are resolved through data/assets/splash-registry.json (verified R2 originals, content-addressed); missing slots fall back to a placeholder.`,
       `${emptyTables.length} source tables are empty: ${emptyTables.join(', ')}.`
     ],
     modules: [

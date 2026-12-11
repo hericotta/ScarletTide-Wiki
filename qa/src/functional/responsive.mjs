@@ -1,5 +1,5 @@
 import { assert, assertEqual, assertIncludes } from '../lib/assert.mjs';
-import { assertNoRootOverflow, brokenVisibleImages, mainHeading } from './helpers.mjs';
+import { assertNoRootOverflow, brokenVisibleImages, mainHeading, exerciseSplashToggle } from './helpers.mjs';
 
 function keyPaths(fixtures) {
   return [
@@ -180,6 +180,27 @@ export const responsiveTests = [
       }
       assert(issues.length === 0, `Missing mobile title or H1: ${JSON.stringify(issues)}`, { issues });
       ctx.setActual('Home, characters, items, story and database expose titles and H1s on mobile.');
+    }
+  },
+  {
+    id: 'RSP-005',
+    name: 'Splash art toggle works without layout shift on mobile',
+    suite: 'responsive',
+    tags: ['regression', 'mobile', 'assets'],
+    severity: 'P2',
+    viewport: 'mobile',
+    preconditions: 'The mobile viewport is active and AXE (5006) has both animated and still splash art.',
+    steps: [
+      'Open /characters/5006 on the mobile viewport.',
+      'Switch splash mode and back, checking the source, persisted preference and image bounding box.',
+      'Assert the page does not overflow horizontally.'
+    ],
+    expected: 'The splash toggle is usable on mobile, switches instantly and does not shift the layout.',
+    async run(ctx) {
+      await ctx.goto('/characters/5006');
+      const result = await exerciseSplashToggle(ctx.page);
+      await assertNoRootOverflow(ctx.page, 'character detail');
+      ctx.setActual(`Mobile splash toggle switched ${result.initial} -> ${result.toggled} with a stable bounding box.`);
     }
   }
 ];

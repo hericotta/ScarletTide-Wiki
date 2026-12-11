@@ -39,7 +39,24 @@
   let reduceMotion = $state(false);
   let preferred = $state<'auto' | 'animated' | 'still'>('auto');
 
+  // Persisted user choice; the project had no splash-mode preference before.
+  const MODE_KEY = 'st-splash-mode';
+
   onMount(() => {
+    try {
+      const stored = localStorage.getItem(MODE_KEY);
+      if (stored === 'animated' || stored === 'still') preferred = stored;
+    } catch {
+      /* storage unavailable (private mode) */
+    }
+    // Warm the alternate mode so toggling swaps instantly without a flash.
+    if (allowModeToggle) {
+      for (const src of [animatedSrc, stillSrc]) {
+        if (!src) continue;
+        const preload = new Image();
+        preload.src = src;
+      }
+    }
     if (typeof matchMedia !== 'function') return;
     const query = matchMedia('(prefers-reduced-motion: reduce)');
     reduceMotion = query.matches;
@@ -66,7 +83,8 @@
       ? resolveAssetUrl({
           category: kind === 'tidemark' ? 'tidemark/splash' : 'characters/splash',
           filename: liveSrc.split('/').at(-1) ?? null,
-          localUrl: liveSrc
+          localUrl: liveSrc,
+          preferLocal: true
         })
       : null
   );
@@ -90,6 +108,15 @@
     broken = { ...broken, [src]: true };
   }
 
+  function toggleMode() {
+    preferred = isAnimated ? 'still' : 'animated';
+    try {
+      localStorage.setItem(MODE_KEY, preferred);
+    } catch {
+      /* storage unavailable */
+    }
+  }
+
   function handleImageError() {
     if (!liveSrc) return;
     if (resolution?.source === 'r2' && !remoteFailed[liveSrc]) {
@@ -100,7 +127,10 @@
   }
 </script>
 
-<figure class="relative overflow-hidden rounded-xl border border-ink-700/70 bg-ink-950/60 shadow-inner {className}">
+<figure
+  class="relative overflow-hidden rounded-xl border border-ink-700/70 bg-ink-950/60 shadow-inner {className}"
+  data-splash-mode={liveSrc ? (isAnimated ? 'animated' : 'still') : 'missing'}
+>
   {#if liveSrc}
     <img
       src={imageSrc}
@@ -129,7 +159,7 @@
       aria-label={isAnimated ? t(locale, 'assets.still') : t(locale, 'assets.animated')}
       title={isAnimated ? t(locale, 'assets.still') : t(locale, 'assets.animated')}
       class="absolute right-1.5 top-1.5 z-10 inline-flex min-h-8 items-center gap-1 rounded border border-ink-600/80 bg-ink-950/85 px-2 py-1 text-[9px] text-ink-200 backdrop-blur transition hover:border-ember-400 hover:text-white"
-      onclick={() => (preferred = isAnimated ? 'still' : 'animated')}
+      onclick={toggleMode}
     >
       <Icon name={isAnimated ? 'image' : 'sparkles'} size={10} />
       {isAnimated ? t(locale, 'assets.still') : t(locale, 'assets.animated')}
