@@ -53,7 +53,11 @@
     "test": "node --test tests/*.test.mjs",
     "test:e2e": "node scripts/smoke-test.mjs",
     "test:auth": "node scripts/auth-smoke-test.mjs",
-    "assets:import": "node scripts/assets/r2-import.mjs inventory"
+    "assets:import": "node scripts/assets/r2-import.mjs inventory",
+    "assets:originals:audit": "node scripts/assets/originals.mjs audit",
+    "assets:originals:deploy": "node scripts/assets/originals.mjs deploy",
+    "assets:originals:validate": "node scripts/assets/originals.mjs validate",
+    "assets:originals:cleanup": "node scripts/assets/originals.mjs cleanup"
   },
   "devDependencies": {
     "@sveltejs/adapter-netlify": "^7.1.1",

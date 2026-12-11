@@ -1,5 +1,5 @@
 import { assert, assertAtLeast, assertEqual, assertIncludes } from '../lib/assert.mjs';
-import { mainHeading, rangeChipText, setRange } from './helpers.mjs';
+import { mainHeading, rangeChipText, setRange, exerciseSplashToggle } from './helpers.mjs';
 
 async function rangeMax(page, selector) {
   const max = await page.locator(selector).getAttribute('max');
@@ -86,11 +86,33 @@ export const detailTests = [
 
       const splashToggle = ctx.page.locator('[data-splash-toggle]').first();
       if (await splashToggle.count()) {
-        const before = await splashToggle.getAttribute('aria-pressed');
+        const figure = ctx.page.locator('figure[data-splash-mode]').first();
+        const splashImage = figure.locator('img').first();
+        const round = (value) => Math.round(value ?? 0);
+        const before = {
+          pressed: await splashToggle.getAttribute('aria-pressed'),
+          mode: await figure.getAttribute('data-splash-mode'),
+          src: await splashImage.getAttribute('src'),
+          box: await splashImage.boundingBox()
+        };
         await splashToggle.click();
         await ctx.page.waitForTimeout(150);
-        const after = await splashToggle.getAttribute('aria-pressed');
-        assert(before !== after, 'Splash art mode toggle did not change state');
+        const after = {
+          pressed: await splashToggle.getAttribute('aria-pressed'),
+          mode: await figure.getAttribute('data-splash-mode'),
+          src: await splashImage.getAttribute('src'),
+          box: await splashImage.boundingBox()
+        };
+        assert(before.pressed !== after.pressed, 'Splash art mode toggle did not change state');
+        assert(before.mode !== after.mode, 'Splash art mode attribute did not change');
+        assert(before.src !== after.src, 'Splash art image source did not change');
+        assertEqual(round(after.box?.width), round(before.box?.width), 'Splash toggle changed the image width (layout shift)');
+        assertEqual(round(after.box?.height), round(before.box?.height), 'Splash toggle changed the image height (layout shift)');
+        assertEqual(
+          await ctx.page.evaluate(() => localStorage.getItem('st-splash-mode')),
+          after.mode,
+          'Splash mode preference was not persisted'
+        );
       }
 
       const text = await ctx.page.locator('#main-content').innerText();
@@ -519,6 +541,36 @@ export const detailTests = [
       const text = await ctx.page.locator('#main-content').innerText();
       assertIncludes(text, '404', 'Invalid detail page does not display 404');
       ctx.setActual(`Invalid character ID returned HTTP 404 with H1 "${heading}".`);
+    }
+  },
+  {
+    id: 'DET-015',
+    name: 'Splash art toggle switches, persists and keeps layout stable',
+    suite: 'details',
+    tags: ['regression', 'assets'],
+    severity: 'P2',
+    preconditions: 'AXE (character 5006) and Tidemark 500601 have both animated and still splash art; /tide-scars/300301 has only a still.',
+    steps: [
+      'Open /characters/5006 and assert the splash mode toggle exists.',
+      'Switch mode and back, checking src, data-splash-mode, localStorage and the image bounding box.',
+      'Repeat on /tide-scars/500601.',
+      'Open /tide-scars/300301 and assert no dead toggle is rendered.'
+    ],
+    expected: 'The toggle only appears when both forms exist, switches instantly without layout shift and persists the preference.',
+    async run(ctx) {
+      await ctx.goto('/characters/5006');
+      const character = await exerciseSplashToggle(ctx.page);
+      await ctx.goto('/tide-scars/500601');
+      const tidemark = await exerciseSplashToggle(ctx.page);
+      await ctx.goto('/tide-scars/300301');
+      assertEqual(
+        await ctx.page.locator('[data-splash-toggle]').count(),
+        0,
+        'Still-only Tidemark page shows a dead toggle'
+      );
+      ctx.setActual(
+        `Character switched ${character.initial} -> ${character.toggled}; Tidemark switched ${tidemark.initial} -> ${tidemark.toggled}; still-only page had no toggle.`
+      );
     }
   }
 ];

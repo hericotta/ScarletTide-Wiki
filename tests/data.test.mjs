@@ -49,23 +49,26 @@ test('module counts match metadata', () => {
   assert.equal(meta.counts.stages, stages.length);
 });
 
-test('splash assets are mapped by naming convention with placeholder fallback data', () => {
-  assert.equal(meta.counts.splashFiles, 35);
+test('splash assets are resolved through the local registry with placeholder fallback data', () => {
+  const registry = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data', 'assets', 'splash-registry.json'), 'utf8'));
+  assert.equal(meta.counts.splashFiles, registry.assets.length);
+  const slot = (base, scope, mode) =>
+    registry.assets.find((entry) => entry.base === base && entry.scope === scope && entry.mode === mode)?.path ?? null;
   const axe = characters.find((row) => row.id === 5006);
-  assert.equal(axe.assets.animatedSrc, '/assets/splash/AXE_idle.webp');
-  assert.equal(axe.assets.subAnimatedSrc, '/assets/splash/AXESub1_idle.webp');
+  assert.equal(axe.assets.animatedSrc, slot('AXE', 'character', 'dynamic'));
+  assert.equal(axe.assets.subAnimatedSrc, slot('AXE', 'tidemark', 'dynamic'));
   const serval = characters.find((row) => row.id === 4001);
-  assert.equal(serval.assets.animatedSrc, '/assets/splash/Serval_idle.webp');
-  assert.equal(serval.assets.staticSrc, '/assets/splash/Serval_FullArt-T.png');
+  assert.equal(serval.assets.animatedSrc, slot('Serval', 'character', 'dynamic'));
+  assert.equal(serval.assets.staticSrc, slot('Serval', 'character', 'static'));
   const rydon = characters.find((row) => row.id === 3001);
   assert.equal(rydon.assets.animatedSrc, null);
   assert.equal(rydon.assets.staticSrc, null);
   const andoniTide = tidemarks.find((row) => row.id === 300301);
-  assert.equal(andoniTide.assets.subStaticSrc, '/assets/splash/AndoniSub1_FullArt-T.png');
+  assert.equal(andoniTide.assets.subStaticSrc, slot('Andoni', 'tidemark', 'static'));
   assert.equal(andoniTide.assets.subAnimatedSrc, null);
   const odayTide = tidemarks.find((row) => row.id === 400301);
-  assert.equal(odayTide.assets.subAnimatedSrc, '/assets/splash/OdaySub1_idle.webp');
-  assert.equal(odayTide.assets.subStaticSrc, '/assets/splash/OdaySub1_FullArt-T.png');
+  assert.equal(odayTide.assets.subAnimatedSrc, slot('Oday', 'tidemark', 'dynamic'));
+  assert.equal(odayTide.assets.subStaticSrc, slot('Oday', 'tidemark', 'static'));
 });
 
 test('entity identities are unique', () => {

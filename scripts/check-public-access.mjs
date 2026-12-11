@@ -92,14 +92,27 @@ for (const route of routes) {
   }
 }
 
+const publicProbe = (() => {
+  try {
+    const registry = JSON.parse(
+      fs.readFileSync(path.join(ROOT, 'data', 'assets', 'splash-registry.json'), 'utf8')
+    );
+    const entry = registry.assets.find((item) => item.format === 'Animated WebP');
+    if (entry) return { path: entry.path, type: 'image/webp' };
+  } catch {
+    /* fall through to a retained still */
+  }
+  return { path: '/assets/splash/AXE_FullArt-T.png', type: 'image/png' };
+})();
+
 try {
-  const response = await fetch(`${base}/assets/splash/Andoni_idle.webp`);
+  const response = await fetch(`${base}${publicProbe.path}`);
   const type = response.headers.get('content-type') || '';
   const bytes = (await response.arrayBuffer()).byteLength;
-  if (response.status === 200 && type === 'image/webp' && bytes > 0) pass('/assets/splash/Andoni_idle.webp', `${type}, ${bytes} bytes`);
-  else fail('/assets/splash/Andoni_idle.webp', `${response.status} ${type} ${bytes} bytes`);
+  if (response.status === 200 && type === publicProbe.type && bytes > 0) pass(publicProbe.path, `${type}, ${bytes} bytes`);
+  else fail(publicProbe.path, `${response.status} ${type} ${bytes} bytes`);
 } catch (error) {
-  fail('/assets/splash/Andoni_idle.webp', error instanceof Error ? error.message : String(error));
+  fail(publicProbe.path, error instanceof Error ? error.message : String(error));
 }
 
 try {

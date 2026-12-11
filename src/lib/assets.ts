@@ -154,7 +154,13 @@ export function resolveAssetUrl(options: {
   filename?: string | null;
   localUrl?: string | null;
   allowPending?: boolean;
+  preferLocal?: boolean;
 }): { url: string; source: 'r2' | 'local' | 'placeholder'; asset: AssetRecord | null } {
+  // Locally deployed originals are authoritative when requested; the R2
+  // manifest remains the upload pipeline and a fallback for other categories.
+  if (options.preferLocal && options.localUrl) {
+    return { url: options.localUrl, source: 'local', asset: null };
+  }
   let asset: AssetRecord | null = null;
   if (options.entityId !== undefined && options.entityId !== null) {
     asset = assetForEntity(options.category.split('/')[0], options.entityId, {

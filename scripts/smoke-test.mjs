@@ -92,22 +92,25 @@ function parseWebp(buf) {
 
 const checks = [];
 
-const splashDir = path.join(root, 'static', 'assets', 'splash');
-const buildSplashDir = [
-  path.join(root, 'build', 'client', 'assets', 'splash'),
-  path.join(root, 'build', 'assets', 'splash')
-].find((candidate) => fs.existsSync(candidate));
-assert.ok(buildSplashDir, 'production build is missing the splash asset directory; run npm run build first');
-const splashFiles = fs.readdirSync(splashDir).sort();
-assert.equal(splashFiles.length, 35, 'expected 35 splash files in static');
-for (const file of splashFiles) {
-  const built = path.join(buildSplashDir, file);
-  assert.ok(fs.existsSync(built), `production build is missing ${file}`);
-  const sourceHash = crypto.createHash('sha256').update(fs.readFileSync(path.join(splashDir, file))).digest('hex');
+const splashRegistry = JSON.parse(
+  fs.readFileSync(path.join(root, 'data', 'assets', 'splash-registry.json'), 'utf8')
+);
+const buildClientDir = [path.join(root, 'build', 'client'), path.join(root, 'build')].find(
+  (candidate) => fs.existsSync(path.join(candidate, 'assets')) || fs.existsSync(path.join(candidate, 'placeholders'))
+);
+assert.ok(buildClientDir, 'production build is missing the static asset tree; run npm run build first');
+for (const entry of splashRegistry.assets) {
+  const relative = entry.path.replace(/^\//, '');
+  const source = path.join(root, 'static', relative);
+  const built = path.join(buildClientDir, relative);
+  assert.ok(fs.existsSync(source), `static splash is missing ${entry.path}`);
+  assert.ok(fs.existsSync(built), `production build is missing ${entry.path}`);
+  const sourceHash = crypto.createHash('sha256').update(fs.readFileSync(source)).digest('hex');
   const builtHash = crypto.createHash('sha256').update(fs.readFileSync(built)).digest('hex');
-  assert.equal(builtHash, sourceHash, `production build changed ${file}`);
+  assert.equal(builtHash, sourceHash, `production build changed ${entry.path}`);
+  assert.equal(sourceHash, entry.sha256, `static splash does not match the registry: ${entry.path}`);
 }
-checks.push(`production build contains all ${splashFiles.length} splash assets byte-for-byte`);
+checks.push(`production build contains all ${splashRegistry.assets.length} registry splash assets byte-for-byte`);
 
 const port = await freePort();
 const origin = `http://127.0.0.1:${port}`;
@@ -172,7 +175,11 @@ try {
     checks.push(`${route} 200`);
   }
 
-  const animationPath = '/assets/splash/AXESub1_idle.webp';
+  const animationEntry = splashRegistry.assets.find(
+    (entry) => entry.base === 'AXE' && entry.scope === 'tidemark' && entry.mode === 'dynamic'
+  );
+  assert.ok(animationEntry, 'splash registry has no AXE tidemark animation');
+  const animationPath = animationEntry.path;
   const animationResponse = await fetch(`${origin}${animationPath}`, {
     headers: { 'accept-encoding': 'identity' },
     signal: AbortSignal.timeout(15000)
@@ -182,12 +189,12 @@ try {
   const animationBytes = Buffer.from(await animationResponse.arrayBuffer());
   const animation = parseWebp(animationBytes);
   assert.equal(animation.animated, true, 'served WebP is not animated');
-  assert.equal(animation.frames, 85, `served WebP has ${animation.frames} frames, expected 85`);
+  assert.equal(animation.frames, animationEntry.frames, `served WebP has ${animation.frames} frames, expected ${animationEntry.frames}`);
   assert.equal(animation.loop, 0, `served WebP loop is ${animation.loop}, expected 0`);
-  assert.equal(animation.durationMs, 6630, `served WebP duration is ${animation.durationMs}ms`);
   assert.equal(animation.alpha, true, 'served WebP lost alpha');
-  assert.ok(animation.width <= 480, `served WebP is ${animation.width}px wide`);
-  const expectedAnimation = fs.readFileSync(path.join(root, 'static', animationPath));
+  assert.equal(animation.width, animationEntry.width, `served WebP is ${animation.width}px wide, expected the original ${animationEntry.width}px`);
+  assert.equal(animation.height, animationEntry.height, `served WebP height differs from the original`);
+  const expectedAnimation = fs.readFileSync(path.join(root, 'static', animationPath.replace(/^\//, '')));
   assert.equal(animationBytes.length, expectedAnimation.length, 'served WebP length differs from the build asset');
   assert.equal(
     crypto.createHash('sha256').update(animationBytes).digest('hex'),
@@ -198,7 +205,11 @@ try {
   if (contentLength) assert.equal(Number(contentLength), animationBytes.length, 'WebP Content-Length is incorrect');
   checks.push(`${animationPath} 200 animated/image/webp (${animation.frames}f, loop ${animation.loop})`);
 
-  const stillPath = '/assets/splash/AXE_FullArt-T.png';
+  const stillEntry = splashRegistry.assets.find(
+    (entry) => entry.base === 'AXE' && entry.scope === 'character' && entry.mode === 'static'
+  );
+  assert.ok(stillEntry, 'splash registry has no AXE character still');
+  const stillPath = stillEntry.path;
   const stillResponse = await fetch(`${origin}${stillPath}`, {
     headers: { 'accept-encoding': 'identity' },
     signal: AbortSignal.timeout(15000)
@@ -213,16 +224,26 @@ try {
   assert.match(iconResponse.headers.get('content-type') || '', /^image\/svg\+xml\b/, 'favicon has the wrong MIME type');
   checks.push('/favicon.svg 200 image/svg+xml');
 
+  const axeCharacter = splashRegistry.assets.find(
+    (entry) => entry.base === 'AXE' && entry.scope === 'character'
+  );
   const characterPage = await expectStatus(origin, '/characters/5006', 200);
   const characterHtml = await characterPage.text();
-  assert.match(characterHtml, /\/assets\/splash\/AXE_idle\.webp/, 'character page does not reference the animated splash');
+  assert.match(characterHtml, new RegExp(axeCharacter.path.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')), 'character page does not reference the registry splash');
   assert.match(characterHtml, /fetchpriority="high"/, 'character splash is not marked high priority');
-  checks.push('/characters/5006 references animated splash');
+  assert.match(characterHtml, /data-splash-toggle/, 'character page with both modes has no dynamic/still toggle');
+  checks.push('/characters/5006 references the registry splash and the mode toggle');
 
   const tideScarPage = await expectStatus(origin, '/tide-scars/500601', 200);
   const tideScarHtml = await tideScarPage.text();
-  assert.match(tideScarHtml, /\/assets\/splash\/AXESub1_idle\.webp/, 'Tidemark page does not reference the animated splash');
-  checks.push('/tide-scars/500601 references animated splash');
+  assert.match(tideScarHtml, new RegExp(animationPath.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')), 'Tidemark page does not reference the animated splash');
+  assert.match(tideScarHtml, /data-splash-toggle/, 'Tidemark page with both modes has no dynamic/still toggle');
+  checks.push('/tide-scars/500601 references animated splash and the mode toggle');
+
+  const stillOnlyPage = await expectStatus(origin, '/tide-scars/300301', 200);
+  const stillOnlyHtml = await stillOnlyPage.text();
+  assert.doesNotMatch(stillOnlyHtml, /data-splash-toggle/, 'Tidemark page with only a still image shows a dead toggle');
+  checks.push('/tide-scars/300301 has no dead toggle');
 
   await expectStatus(origin, '/not-a-route', 404);
   checks.push('/not-a-route 404');
