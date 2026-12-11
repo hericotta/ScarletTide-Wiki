@@ -8,6 +8,8 @@
   let { locale, languages }: { locale: Locale; languages: LanguageOption[] } = $props();
 
   let open = $state(false);
+  let loading = $state(false);
+  let error: string | null = null;
   let root: HTMLDivElement | undefined = $state();
   let trigger: HTMLButtonElement | undefined = $state();
 
@@ -16,14 +18,30 @@
   let configured = $derived(languages.filter((item) => item.kind === 'target').length);
   let ready = $derived(languages.filter((item) => item.kind === 'target' && item.selectable).length);
 
+  /** Convert a 2-letter region code to a Unicode regional indicator emoji flag. */
+  function flagEmoji(short: string | undefined): string {
+    if (!short || short.length < 2) return '🏳';
+    const base = 0x1f1e6;
+    const a = short.charCodeAt(0) - 65;
+    const b = short.charCodeAt(1) - 65;
+    if (a < 0 || a > 25 || b < 0 || b > 25) return '🏳';
+    return String.fromCodePoint(base + a, base + b);
+  }
+
+  function progressBarHtml(progress: number | null): string {
+    if (progress === null) return '<span class="text-ink-500">—</span>';
+    const pct = Math.min(100, Math.max(0, progress));
+    const filled = Math.round(pct / 100 * 16);
+    const empty = 16 - filled;
+    const bar = '█'.repeat(filled) + '░'.repeat(empty);
+    const colorClass = pct >= 100 ? 'text-ember-400' : pct >= 80 ? 'text-jade-400' : pct >= 50 ? 'text-amber-400' : pct >= 1 ? 'text-rose-400' : 'text-ink-500';
+    return `<span class="font-mono text-[10px] ${colorClass}">${bar}</span> <span class="text-[10px] text-ink-500">${pct.toFixed(1)}%</span>`;
+  }
+
   function hrefFor(option: LanguageOption): string {
     return `/api/locale/${encodeURIComponent(option.code)}?redirect=${encodeURIComponent(currentUrl)}`;
   }
 
-  // Focus model: native focus on the selectable <a> options (disabled options
-  // are non-focusable <div>s, so they are skipped by construction). Arrow keys
-  // move between selectable options and clamp at both ends; moving focus never
-  // activates an option or changes the locale.
   function selectableOptionLinks(): HTMLAnchorElement[] {
     if (!root) return [];
     return Array.from(root.querySelectorAll<HTMLAnchorElement>('[role="listbox"] a[role="option"]'));
@@ -73,9 +91,6 @@
     const onKeydown = (event: KeyboardEvent) => {
       if (event.key !== 'Escape') return;
       open = false;
-      // Return focus to the trigger instead of dropping it on <body> when the
-      // focused option unmounts. Optional chaining keeps this safe if the
-      // component is being unmounted.
       trigger?.focus();
     };
     window.addEventListener('pointerdown', onPointerDown);
@@ -133,11 +148,36 @@
               {option.short}
             </span>
             <span class="min-w-0 flex-1">
-              <span class="block truncate">{option.label}</span>
+              <span class="block truncate">{flagEmoji(option.short)} {option.label}</span>
               <span class="block truncate text-[10px] text-ink-500">
                 {option.code}{option.kind === 'source' ? ` · ${t(locale, 'language.original')}` : ''}{option.kind === 'target' && option.partial ? ` · ${option.coveragePercent ?? 0}% · ${t(locale, 'language.updating')}` : ''}
               </span>
             </span>
+            <div class="shrink-0 w-[110px] text-left">
+              <div class="flex items-center gap-1 text-[9px] leading-tight">
+                <span class="text-ink-400">{t(locale, 'common.translated')}</span>
+                <span class="text-ink-200">{option.translationProgress ?? 0}%</span>
+              </div>
+              <div class="h-[8px] w-full rounded overflow-hidden border border-ink-700 bg-ink-950 mt-0.5">
+                <div
+                  class="h-full bg-ember-500 transition-all duration-300"
+                  style:width={Math.min(100, Math.max(0, option.translationProgress ?? 0)) + '%'}
+                ></div>
+              </div>
+              {#if option.approvalProgress !== null && option.approvalProgress !== undefined}
+                <div class="flex items-center gap-1 text-[9px] leading-tight mt-0.5">
+                  <span class="text-ink-400">{t(locale, 'common.verified')}</span>
+                  <span class="text-ink-200">{option.approvalProgress}%</span>
+                </div>
+              {/if}
+              {#if option.websiteSyncProgress !== null}
+                <div class="flex items-center gap-1 text-[9px] leading-tight mt-0.5">
+                  <span class="text-ink-400">{t(locale, 'common.fallback')} sync</span>
+                  <span class="text-ink-200">{option.websiteSyncProgress}%</span>
+                </div>
+              {/if}
+              <span class="block text-[9px] text-ink-500 mt-0.5 uppercase tracking-wider">{option.statusBand}</span>
+            </div>
             {#if isCurrent}
               <Icon name="check" size={14} className="shrink-0 text-ember-300" />
             {/if}
@@ -153,11 +193,21 @@
               {option.short}
             </span>
             <span class="min-w-0 flex-1">
-              <span class="block truncate">{option.label}</span>
+              <span class="block truncate">{flagEmoji(option.short)} {option.label}</span>
               <span class="block truncate text-[10px]">
                 {option.code} · {t(locale, 'language.notReady')}
               </span>
             </span>
+            <div class="shrink-0 w-[110px] text-left">
+              <div class="flex items-center gap-1 text-[9px] leading-tight">
+                <span class="text-ink-400">{t(locale, 'common.translated')}</span>
+                <span class="text-ink-500">0%</span>
+              </div>
+              <div class="h-[8px] w-full rounded overflow-hidden border border-ink-700 bg-ink-950 mt-0.5">
+                <div class="h-full bg-ink-700" style:width="0%"></div>
+              </div>
+              <span class="block text-[9px] text-ink-500 mt-0.5 uppercase tracking-wider">{option.statusBand}</span>
+            </div>
           </div>
         {/if}
       {/each}

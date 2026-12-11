@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T08:56:10.153Z",
+  "projectSlug": "sca-tid-zeroera",
+  "sourceLanguage": "zh-CN",
+  "targetLanguages": [
+    "de",
+    "en",
+    "fr",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "pt-PT",
+    "ru",
+    "th",
+    "vi"
+  ],
+  "websiteLocales": [
+    "de",
+    "en",
+    "fr",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "pt-PT",
+    "ru",
+    "th",
+    "vi"
+  ],
+  "summary": {
+    "locales": 11,
+    "files": 66,
+    "valid": 12,
+    "untranslated": 54,
+    "invalid": 0,
+    "errors": 0,
+    "warnings": 0
+  },
+  "locales": {
+    "de": {
+      "locale": "de",
+      "websiteLocale": "de",
+      "files": 6,
+      "valid": 0,
+      "untranslated": 6,
+      "invalid": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "en": {
+      "locale": "en",
+      "websiteLocale": "en",
+      "files": 6,
+      "valid": 6,
+      "untranslated": 0,
+      "invalid": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "fr": {
+      "locale": "fr",
+      "websiteLocale": "fr",
+      "files": 6,
+      "valid": 0,
+      "untranslated": 6,
+      "invalid": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "id": {
+      "locale": "id",
+      "websiteLocale": "id",
+      "files": 6,
+      "valid": 0,
+      "untranslated": 6,
+      "invalid": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "it": {
+      "locale": "it",
+      "websiteLocale": "it",
+      "files": 6,
+      "valid": 0,
+      "untranslated": 6,
+      "invalid": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "ja": {
+      "locale": "ja",
+      "websiteLocale": "ja",
+      "files": 6,
+      "valid": 0,
+      "untranslated": 6,
+      "invalid": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "ko": {
+      "locale": "ko",
+      "websiteLocale": "ko",
+      "files": 6,
+      "valid": 0,
+      "untranslated": 6,
+      "invalid": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "pt-PT": {
+      "locale": "pt-PT",
+      "websiteLocale": "pt-PT",
+      "files": 6,
+      "valid": 0,
+      "untranslated": 6,
+      "invalid": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "ru": {
+      "locale": "ru",
+      "websiteLocale": "ru",
+      "files": 6,
+      "valid": 0,
+      "untranslated": 6,
+      "invalid": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "th": {
+      "locale": "th",
+      "websiteLocale": "th",
+      "files": 6,
+      "valid": 0,
+      "untranslated": 6,
+      "invalid": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "vi": {
+      "locale": "vi",
+      "websiteLocale": "vi",
+      "files": 6,
+      "valid": 6,
+      "untranslated": 0,
+      "invalid": 0,
+      "errors": 0,
+      "warnings": 0
+    }
+  },
+  "valid": true
+}
