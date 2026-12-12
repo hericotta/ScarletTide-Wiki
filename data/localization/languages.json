@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T19:19:40.670Z",
+  "generatedAt": "2026-12-12T11:32:12.295Z",
   "generator": "scripts/crowdin/sync-languages.mjs",
   "source": "crowdin-api",
-  "apiVerifiedAt": "2026-12-11T19:19:40.670Z",
+  "apiVerifiedAt": "2026-12-12T11:32:12.295Z",
   "project": {
     "id": 950551,
     "slug": "sca-tid-zeroera",
@@ -34,15 +34,15 @@
         "approvalProgress": 23,
         "words": {
           "total": 214407,
-          "translated": 49376,
+          "translated": 51337,
           "preTranslateAppliedTo": 0,
-          "approved": 49372
+          "approved": 51324
         },
         "phrases": {
           "total": 13228,
-          "translated": 720,
+          "translated": 1023,
           "preTranslateAppliedTo": 0,
-          "approved": 719
+          "approved": 1021
         },
         "translationDirectories": [
           "de-DE",
@@ -127,18 +127,18 @@
         "enabled": true,
         "sourceLanguage": false,
         "translationProgress": 100,
-        "approvalProgress": 67,
+        "approvalProgress": 100,
         "words": {
           "total": 214407,
           "translated": 214407,
           "preTranslateAppliedTo": 130293,
-          "approved": 144978
+          "approved": 214407
         },
         "phrases": {
           "total": 13228,
           "translated": 13228,
           "preTranslateAppliedTo": 12916,
-          "approved": 3819
+          "approved": 13228
         },
         "translationDirectories": [
           "en-US",
@@ -147,7 +147,7 @@
         "filesExpected": 6,
         "filesPresent": 6,
         "filesMissing": [],
-        "usableStrings": 10411,
+        "usableStrings": 10395,
         "translationReady": true,
         "translationComplete": true,
         "uiMessages": true,
@@ -159,8 +159,8 @@
             "status": "present",
             "directory": "en-US",
             "file": "data/crowdin/en-US/data/source/StringCn_zh-Hans.textmap.json",
-            "bytes": 1079151,
-            "usableStrings": 10221
+            "bytes": 1092034,
+            "usableStrings": 10222
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
@@ -168,7 +168,7 @@
             "status": "present",
             "directory": "en-US",
             "file": "data/crowdin/en-US/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
-            "bytes": 57485,
+            "bytes": 62479,
             "usableStrings": 57
           },
           {
@@ -177,8 +177,8 @@
             "status": "present",
             "directory": "en-US",
             "file": "data/crowdin/en-US/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
-            "bytes": 17346,
-            "usableStrings": 25
+            "bytes": 17399,
+            "usableStrings": 22
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json",
@@ -186,8 +186,8 @@
             "status": "present",
             "directory": "en-US",
             "file": "data/crowdin/en-US/data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
-            "bytes": 2475,
-            "usableStrings": 29
+            "bytes": 2604,
+            "usableStrings": 17
           },
           {
             "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
@@ -195,7 +195,7 @@
             "status": "present",
             "directory": "en-US",
             "file": "data/crowdin/en-US/data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
-            "bytes": 7908,
+            "bytes": 8468,
             "usableStrings": 57
           },
           {
@@ -204,8 +204,8 @@
             "status": "present",
             "directory": "en-US",
             "file": "data/crowdin/en-US/data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
-            "bytes": 5404,
-            "usableStrings": 22
+            "bytes": 5574,
+            "usableStrings": 20
           }
         ],
         "mergedFrom": []

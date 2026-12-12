@@ -1420,23 +1420,23 @@
   ],
   "frequentPhrases": [
     {
-      "term": "Premium Upgrade",
-      "occurrencesInEn": 105,
+      "term": "Affection Level Up",
+      "occurrencesInEn": 126,
       "examples": [
         {
           "sourceKey": "VoiceName.300111",
           "source": "好感度升级1",
-          "target": "Premium Upgrade 1"
+          "target": "Affection Level Up 1"
         },
         {
           "sourceKey": "VoiceName.300112",
           "source": "好感度升级2",
-          "target": "Premium Upgrade 2"
+          "target": "Affection Level Up 2"
         },
         {
-          "sourceKey": "VoiceName.300114",
-          "source": "好感度升级4",
-          "target": "Premium Upgrade 4"
+          "sourceKey": "VoiceName.300113",
+          "source": "好感度升级3",
+          "target": "Affection Level Up 3"
         }
       ],
       "origin": "frequency-observation-en",
@@ -1489,6 +1489,29 @@
       "approvalStatus": "unapproved-observation"
     },
     {
+      "term": "Gift Thanks",
+      "occurrencesInEn": 63,
+      "examples": [
+        {
+          "sourceKey": "VoiceName.300108",
+          "source": "送礼感谢1",
+          "target": "Gift Thanks 1"
+        },
+        {
+          "sourceKey": "VoiceName.300109",
+          "source": "送礼感谢2",
+          "target": "Gift Thanks 2"
+        },
+        {
+          "sourceKey": "VoiceName.300110",
+          "source": "送礼感谢3",
+          "target": "Gift Thanks 3"
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
       "term": "Max HP",
       "occurrencesInEn": 54,
       "examples": [
@@ -1506,29 +1529,6 @@
           "sourceKey": "DesAXE_Attack_1",
           "source": "用战斧吉他劈砍5码内最近的敌人，造成最大生命7%的物理伤害；每第3下顺势扫弦，对周围2码内敌人造成最大生命5%的物理伤害",
           "target": "Chops the nearest enemy within 5m with his battle-axe guitar, dealing Physical D"
-        }
-      ],
-      "origin": "frequency-observation-en",
-      "approvalStatus": "unapproved-observation"
-    },
-    {
-      "term": "Gift Thanks",
-      "occurrencesInEn": 42,
-      "examples": [
-        {
-          "sourceKey": "VoiceName.300109",
-          "source": "送礼感谢2",
-          "target": "Gift Thanks 2"
-        },
-        {
-          "sourceKey": "VoiceName.300110",
-          "source": "送礼感谢3",
-          "target": "Gift Thanks 3"
-        },
-        {
-          "sourceKey": "VoiceName.300209",
-          "source": "送礼感谢2",
-          "target": "Gift Thanks 2"
         }
       ],
       "origin": "frequency-observation-en",
@@ -1558,6 +1558,52 @@
       "approvalStatus": "unapproved-observation"
     },
     {
+      "term": "Qiling Technology",
+      "occurrencesInEn": 28,
+      "examples": [
+        {
+          "sourceKey": "AvgSummary.1001ps",
+          "source": "领航者在齐零科技的实验室里醒来，却想不起自己是谁。在发小奥普雷的劝说和一个陌生又熟悉的声音的指引下，领航者决定瞒下失忆，",
+          "target": "The Navigator woke up in Qiling Technology's laboratory but could not remember w"
+        },
+        {
+          "sourceKey": "AvgSummary.1002ab",
+          "source": "首战告捷，齐零科技安保科的弹痕前来传话，让二人去见蝎。与此同时，大楼的窗边，利齿正和一道黑影谈论着新任领航者的「失序能力",
+          "target": "The first battle ended in victory. Ricochet of Qiling Technology's security depa"
+        },
+        {
+          "sourceKey": "AvgSummary.1002bb",
+          "source": "领航者趁机向奥普雷「补课」，了解齐零科技和蝎的来历。话音未落，灾祸竟突破赤晶防护袭击了齐零科技大楼，领航者在奥普雷的鼓励",
+          "target": "The Navigator took the chance to \"make up lessons\" with Opray, learning about th"
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
+      "term": "Default Outfit",
+      "occurrencesInEn": 24,
+      "examples": [
+        {
+          "sourceKey": "SkinName.300101",
+          "source": "常服",
+          "target": "Default Outfit"
+        },
+        {
+          "sourceKey": "SkinName.300201",
+          "source": "常服",
+          "target": "Default Outfit"
+        },
+        {
+          "sourceKey": "SkinName.300301",
+          "source": "常服",
+          "target": "Default Outfit"
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
       "term": "Defender No",
       "occurrencesInEn": 23,
       "examples": [
@@ -1581,184 +1627,230 @@
       "approvalStatus": "unapproved-observation"
     },
     {
-      "term": "Dark Night",
-      "occurrencesInEn": 23,
+      "term": "The Navigator",
+      "occurrencesInEn": 21,
       "examples": [
         {
-          "sourceKey": "UI.PhoneChat.TheaterTimeLate",
-          "source": "深夜",
-          "target": "Dark Night"
+          "sourceKey": "AvgSummary.1001ps",
+          "source": "领航者在齐零科技的实验室里醒来，却想不起自己是谁。在发小奥普雷的劝说和一个陌生又熟悉的声音的指引下，领航者决定瞒下失忆，",
+          "target": "The Navigator woke up in Qiling Technology's laboratory but could not remember w"
         },
         {
-          "sourceKey": "UI.ShipCabin.Period.Late",
-          "source": "深夜",
-          "target": "Dark Night"
+          "sourceKey": "AvgSummary.1002bb",
+          "source": "领航者趁机向奥普雷「补课」，了解齐零科技和蝎的来历。话音未落，灾祸竟突破赤晶防护袭击了齐零科技大楼，领航者在奥普雷的鼓励",
+          "target": "The Navigator took the chance to \"make up lessons\" with Opray, learning about th"
         },
         {
-          "sourceKey": "VoiceName.300104",
-          "source": "打招呼-深夜",
-          "target": "Call - Dark Night"
+          "sourceKey": "AvgSummary.2001ps",
+          "source": "少年失去了记忆，检测结果显示他是失序者；领航者第一次用失序能力触碰他，却什么也没看到。最终少年留在船上，用齐零科技的商标",
+          "target": "The youth had lost his memory; test results showed he was a Disordered. The Navi"
         }
       ],
       "origin": "frequency-observation-en",
       "approvalStatus": "unapproved-observation"
     },
     {
-      "term": "Combat Victory",
-      "occurrencesInEn": 22,
-      "examples": [
-        {
-          "sourceKey": "UI.Fixed.SettlementWindow.TitleSuccess",
-          "source": "战斗胜利",
-          "target": "Combat Victory"
-        },
-        {
-          "sourceKey": "VoiceName.300123",
-          "source": "战斗胜利",
-          "target": "Combat Victory"
-        },
-        {
-          "sourceKey": "VoiceName.300223",
-          "source": "战斗胜利",
-          "target": "Combat Victory"
-        }
-      ],
-      "origin": "frequency-observation-en",
-      "approvalStatus": "unapproved-observation"
-    },
-    {
-      "term": "Initial Access",
+      "term": "First Obtained",
       "occurrencesInEn": 21,
       "examples": [
         {
           "sourceKey": "VoiceName.300101",
           "source": "初次获得",
-          "target": "Initial Access"
+          "target": "First Obtained"
         },
         {
           "sourceKey": "VoiceName.300201",
           "source": "初次获得",
-          "target": "Initial Access"
+          "target": "First Obtained"
         },
         {
           "sourceKey": "VoiceName.300301",
           "source": "初次获得",
-          "target": "Initial Access"
+          "target": "First Obtained"
         }
       ],
       "origin": "frequency-observation-en",
       "approvalStatus": "unapproved-observation"
     },
     {
-      "term": "Role Details Interaction",
+      "term": "Late Night",
+      "occurrencesInEn": 21,
+      "examples": [
+        {
+          "sourceKey": "VoiceName.300104",
+          "source": "打招呼-深夜",
+          "target": "Greeting - Late Night"
+        },
+        {
+          "sourceKey": "VoiceName.300204",
+          "source": "打招呼-深夜",
+          "target": "Greeting - Late Night"
+        },
+        {
+          "sourceKey": "VoiceName.300304",
+          "source": "打招呼-深夜",
+          "target": "Greeting - Late Night"
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
+      "term": "Character Details Interaction",
       "occurrencesInEn": 21,
       "examples": [
         {
           "sourceKey": "VoiceName.300105",
           "source": "角色详情互动",
-          "target": "Role Details Interaction"
+          "target": "Character Details Interaction"
         },
         {
           "sourceKey": "VoiceName.300205",
           "source": "角色详情互动",
-          "target": "Role Details Interaction"
+          "target": "Character Details Interaction"
         },
         {
           "sourceKey": "VoiceName.300305",
           "source": "角色详情互动",
-          "target": "Role Details Interaction"
+          "target": "Character Details Interaction"
         }
       ],
       "origin": "frequency-observation-en",
       "approvalStatus": "unapproved-observation"
     },
     {
-      "term": "Chat Interaction",
+      "term": "Chat Interface Interaction",
       "occurrencesInEn": 21,
       "examples": [
         {
           "sourceKey": "VoiceName.300106",
           "source": "聊天界面互动",
-          "target": "Chat Interaction"
+          "target": "Chat Interface Interaction"
         },
         {
           "sourceKey": "VoiceName.300206",
           "source": "聊天界面互动",
-          "target": "Chat Interaction"
+          "target": "Chat Interface Interaction"
         },
         {
           "sourceKey": "VoiceName.300306",
           "source": "聊天界面互动",
-          "target": "Chat Interaction"
+          "target": "Chat Interface Interaction"
         }
       ],
       "origin": "frequency-observation-en",
       "approvalStatus": "unapproved-observation"
     },
     {
-      "term": "Send Gift Screen",
+      "term": "Gift Interface Interaction",
       "occurrencesInEn": 21,
       "examples": [
         {
           "sourceKey": "VoiceName.300107",
           "source": "送礼界面互动",
-          "target": "Send Gift Screen Interaction"
+          "target": "Gift Interface Interaction"
         },
         {
           "sourceKey": "VoiceName.300207",
           "source": "送礼界面互动",
-          "target": "Send Gift Screen Interaction"
+          "target": "Gift Interface Interaction"
         },
         {
           "sourceKey": "VoiceName.300307",
           "source": "送礼界面互动",
-          "target": "Send Gift Screen Interaction"
+          "target": "Gift Interface Interaction"
         }
       ],
       "origin": "frequency-observation-en",
       "approvalStatus": "unapproved-observation"
     },
     {
-      "term": "Good Look",
+      "term": "Ultimate Cast",
       "occurrencesInEn": 21,
       "examples": [
         {
-          "sourceKey": "VoiceName.300113",
-          "source": "好感度升级3",
-          "target": "Good Look 3"
+          "sourceKey": "VoiceName.300121",
+          "source": "释放大招",
+          "target": "Ultimate Cast"
         },
         {
-          "sourceKey": "VoiceName.300213",
-          "source": "好感度升级3",
-          "target": "Good Look 3"
+          "sourceKey": "VoiceName.300221",
+          "source": "释放大招",
+          "target": "Ultimate Cast"
         },
         {
-          "sourceKey": "VoiceName.300313",
-          "source": "好感度升级3",
-          "target": "Good Look 3"
+          "sourceKey": "VoiceName.300321",
+          "source": "释放大招",
+          "target": "Ultimate Cast"
         }
       ],
       "origin": "frequency-observation-en",
       "approvalStatus": "unapproved-observation"
     },
     {
-      "term": "Send Battle",
+      "term": "Near Death",
       "occurrencesInEn": 21,
       "examples": [
         {
-          "sourceKey": "VoiceName.300120",
-          "source": "派遣战斗",
-          "target": "Send Battle"
+          "sourceKey": "VoiceName.300122",
+          "source": "战斗濒死",
+          "target": "Battle - Near Death"
         },
         {
-          "sourceKey": "VoiceName.300220",
-          "source": "派遣战斗",
-          "target": "Send Battle"
+          "sourceKey": "VoiceName.300222",
+          "source": "战斗濒死",
+          "target": "Battle - Near Death"
         },
         {
-          "sourceKey": "VoiceName.300320",
-          "source": "派遣战斗",
-          "target": "Send Battle"
+          "sourceKey": "VoiceName.300322",
+          "source": "战斗濒死",
+          "target": "Battle - Near Death"
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
+      "term": "Battle Victory",
+      "occurrencesInEn": 21,
+      "examples": [
+        {
+          "sourceKey": "VoiceName.300123",
+          "source": "战斗胜利",
+          "target": "Battle Victory"
+        },
+        {
+          "sourceKey": "VoiceName.300223",
+          "source": "战斗胜利",
+          "target": "Battle Victory"
+        },
+        {
+          "sourceKey": "VoiceName.300323",
+          "source": "战斗胜利",
+          "target": "Battle Victory"
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
+      "term": "Nova Empire",
+      "occurrencesInEn": 20,
+      "examples": [
+        {
+          "sourceKey": "AvgSummary.1007bb",
+          "source": "后勤部的米可洛洛带领航者和奥普雷参观西西弗斯号，认真地讲起这艘船的意义——是它让诺瓦帝国不再是一座孤岛。西西弗斯号驶入巨",
+          "target": "Mikololo of the Logistics Department led the Navigator and Opray on a tour of th"
+        },
+        {
+          "sourceKey": "AvgSummary.3002bb",
+          "source": "靠港前，奥普雷和医疗5号向大家介绍维多利亚：这是诺瓦帝国的盟友，也是历任领航者上任后的第一站。防卫3号刚讲完四个城区和宫",
+          "target": "Before docking, Opray and Med-5 introduced Victoria to everyone: it is the Nova "
+        },
+        {
+          "sourceKey": "FoodDes.700001",
+          "source": "香甜酥脆的口感广受孩子们的喜爱，又因方便携带，成了诺瓦帝国随处可见的特色零食之一。",
+          "target": "The sweetness of the nervousness of the children is widely felt, and the porous "
         }
       ],
       "origin": "frequency-observation-en",
@@ -1782,6 +1874,52 @@
           "sourceKey": "HeroState.Place.1021",
           "source": "娱乐室",
           "target": "Recreation Room"
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
+      "term": "Tidal Scar",
+      "occurrencesInEn": 18,
+      "examples": [
+        {
+          "sourceKey": "MaterialDes.263001",
+          "source": "用于提升弹痕汐痕的突破等级。",
+          "target": "Used to raise Ricochet: Tidal Scar's breakthrough level."
+        },
+        {
+          "sourceKey": "MaterialDes.263004",
+          "source": "用于提升医疗5号汐痕的突破等级。",
+          "target": "Used to raise RTW-5: Tidal Scar's breakthrough level."
+        },
+        {
+          "sourceKey": "MaterialDes.263005",
+          "source": "用于提升防卫3号汐痕的突破等级。",
+          "target": "Used to raise RPW-3: Tidal Scar's breakthrough level."
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
+      "term": "Viren White Tower",
+      "occurrencesInEn": 17,
+      "examples": [
+        {
+          "sourceKey": "AvgSummary.3005ps",
+          "source": "领航者一行在港关见识了奇特的核验技术，维伦白塔的学者莱蒙前来担任向导，还变出曲奇当见面礼，讲起维多利亚的魔法。街头，有人",
+          "target": "The Navigator's party witnessed the port's peculiar verification technology. Lai"
+        },
+        {
+          "sourceKey": "AvgSummary.3015ab",
+          "source": "西维林没有对落败的恩佐等人赶尽杀绝，还记得送货工人的名字，领航者渐渐觉得他不像传闻中的杀人犯。二人深夜来到维伦白塔，向魔",
+          "target": "Severin did not exterminate the defeated Enzo and his men, and even remembered t"
+        },
+        {
+          "sourceKey": "HeroStory.4005",
+          "source": "6月24日  晴\n\n今天的毕业典礼上，成功完成了优秀学生演讲！\n\n虽然上台之前确实很紧张，不过一站在那个地方，想要说的话",
+          "target": "June 24, sunny\n\nAt today's graduation ceremony, I successfully completed an outs"
         }
       ],
       "origin": "frequency-observation-en",
@@ -1857,29 +1995,6 @@
       "approvalStatus": "unapproved-observation"
     },
     {
-      "term": "Nova Empire",
-      "occurrencesInEn": 15,
-      "examples": [
-        {
-          "sourceKey": "AvgSummary.1007bb",
-          "source": "后勤部的米可洛洛带领航者和奥普雷参观西西弗斯号，认真地讲起这艘船的意义——是它让诺瓦帝国不再是一座孤岛。西西弗斯号驶入巨",
-          "target": "The Department of Logistics, Micololo, who led the voyage and Oprere, visited th"
-        },
-        {
-          "sourceKey": "AvgSummary.3002bb",
-          "source": "靠港前，奥普雷和医疗5号向大家介绍维多利亚：这是诺瓦帝国的盟友，也是历任领航者上任后的第一站。防卫3号刚讲完四个城区和宫",
-          "target": "Prior to the port, Auphore and Medicine 5 introduced Victoria：an ally of the Nov"
-        },
-        {
-          "sourceKey": "FoodDes.700001",
-          "source": "香甜酥脆的口感广受孩子们的喜爱，又因方便携带，成了诺瓦帝国随处可见的特色零食之一。",
-          "target": "The sweetness of the nervousness of the children is widely felt, and the porous "
-        }
-      ],
-      "origin": "frequency-observation-en",
-      "approvalStatus": "unapproved-observation"
-    },
-    {
       "term": "Normal Attack",
       "occurrencesInEn": 15,
       "examples": [
@@ -1897,29 +2012,6 @@
           "sourceKey": "MonsterSkillName.100401",
           "source": "普通攻击",
           "target": "Normal Attack"
-        }
-      ],
-      "origin": "frequency-observation-en",
-      "approvalStatus": "unapproved-observation"
-    },
-    {
-      "term": "Qiling Technology",
-      "occurrencesInEn": 14,
-      "examples": [
-        {
-          "sourceKey": "HeroStory.4003",
-          "source": "古书记载，海洋约占我们所居住的星球表面积七成，「第一天灾」爆发后，科学家预估或占八成以上。\n \n四大上古文明皆起源于水，",
-          "target": "\n\n\n\n\"I've been watching you for a while, so…\"\n\"Where exactly is your 'ill omen'?"
-        },
-        {
-          "sourceKey": "HeroStory.4003_6",
-          "source": "「真的不用我帮你吗？」\n \n「我自己可以。」\n \n海冥说到做到，只借助工具，便娴熟地给自己受伤的手臂固定上了夹板。\n \n",
-          "target": "\"Really no need for me to help you?\"\n\n\"I myself can.\"\n\nHaiming said and did: onl"
-        },
-        {
-          "sourceKey": "HeroStory.5001_5",
-          "source": "「教授，弥先生刚才申请了为您所有的，关于『0』能量文件的阅读权限。您之前说过，要是有人查阅您的文件，就需向您报告，所以…",
-          "target": "\"Professor, Mr. Mi just applied for read access to all your files concerning '0'"
         }
       ],
       "origin": "frequency-observation-en",
@@ -1972,23 +2064,23 @@
       "approvalStatus": "unapproved-observation"
     },
     {
-      "term": "Viren White Tower",
-      "occurrencesInEn": 13,
+      "term": "The Sisyphus",
+      "occurrencesInEn": 12,
       "examples": [
         {
-          "sourceKey": "HeroStory.4005",
-          "source": "6月24日  晴\n\n今天的毕业典礼上，成功完成了优秀学生演讲！\n\n虽然上台之前确实很紧张，不过一站在那个地方，想要说的话",
-          "target": "June 24, sunny\n\nAt today's graduation ceremony, I successfully completed an outs"
+          "sourceKey": "HeroDes.4004",
+          "source": "是西西弗斯号最坚固的堡垒，亦是船员中最强悍的战力。不论何种状况都能坦然接受，以积极的心态面对一切境遇，唯有阴雨天会让他稍",
+          "target": "The Sisyphus's sturdiest fortress, and also the crew's strongest fighting power."
         },
         {
-          "sourceKey": "HeroStory.4005",
-          "source": "6月24日  晴\n\n今天的毕业典礼上，成功完成了优秀学生演讲！\n\n虽然上台之前确实很紧张，不过一站在那个地方，想要说的话",
-          "target": "June 24, sunny\n\nAt today's graduation ceremony, I successfully completed an outs"
+          "sourceKey": "HeroStory.3003",
+          "source": "「西西弗斯号」内部结构复杂，管道纵横交错，皮皮作为一只拥有全舰「通行特权」的猫，最大的乐趣之一就是探索那些人类很少涉足的",
+          "target": "The Sisyphus's internal structure was complex, pipes crisscrossing everywhere. P"
         },
         {
-          "sourceKey": "HeroStory.4005",
-          "source": "6月24日  晴\n\n今天的毕业典礼上，成功完成了优秀学生演讲！\n\n虽然上台之前确实很紧张，不过一站在那个地方，想要说的话",
-          "target": "June 24, sunny\n\nAt today's graduation ceremony, I successfully completed an outs"
+          "sourceKey": "HeroStory.3003_2",
+          "source": "「西西弗斯号」内部结构复杂，管道纵横交错，皮皮作为一只拥有全舰「通行特权」的猫，最大的乐趣之一就是探索那些人类很少涉足的",
+          "target": "The Sisyphus's internal structure was complex, pipes crisscrossing everywhere. P"
         }
       ],
       "origin": "frequency-observation-en",
@@ -2012,29 +2104,6 @@
           "sourceKey": "SubCardEquipDesc.300101_2",
           "source": "装备者攻击力提高14%；队伍里有利齿时，利齿防御提高14%",
           "target": "Equipper ATK increased by 14%; when Fang is in the team, Fang's DEF increased by"
-        }
-      ],
-      "origin": "frequency-observation-en",
-      "approvalStatus": "unapproved-observation"
-    },
-    {
-      "term": "West Velin",
-      "occurrencesInEn": 11,
-      "examples": [
-        {
-          "sourceKey": "AvgSummary.3010bb",
-          "source": "宫宴难以下咽，国王据说着了凉没有出席，霍尔还对亚瑟王子出言不逊。离开王宫后迷了路的一行人，在夜巷撞见受伤的少年和追来的西",
-          "target": "The palace is hard to swallow, the King is said to have been cooled and to have "
-        },
-        {
-          "sourceKey": "AvgSummary.3010bb",
-          "source": "宫宴难以下咽，国王据说着了凉没有出席，霍尔还对亚瑟王子出言不逊。离开王宫后迷了路的一行人，在夜巷撞见受伤的少年和追来的西",
-          "target": "The palace is hard to swallow, the King is said to have been cooled and to have "
-        },
-        {
-          "sourceKey": "AvgSummary.3017ps",
-          "source": "两小时前，零和奥普雷连夜找莱蒙求助，莱蒙认出带走领航者的正是西维林。另一边，咏昼提议取无名墓旁的泥土追踪气味，领航者和西",
-          "target": "On the other hand, the singing proposed the taste of the unnamed grab to trace t"
         }
       ],
       "origin": "frequency-observation-en",
@@ -2081,6 +2150,29 @@
           "sourceKey": "HeroStory.5001_6",
           "source": "人类狂妄，却也与飞禽走兽，一并丰盈世间。\n \n其又与飞禽走兽不同，会违背求生本能，为达目的不惜赴死，亦能感同身受，可以不",
           "target": "Humans are arrogant, yet also, together with birds and beasts, enrich the world."
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
+      "term": "Electric Blue Hero",
+      "occurrencesInEn": 11,
+      "examples": [
+        {
+          "sourceKey": "HeroStory.5006_4",
+          "source": "「反正这个世界已经到处都是污垢了，与其让白色去做无意义的牺牲，不如干脆，让整个世界彻底陷入灰暗之中吧！」\n \n「电蓝英雄",
+          "target": "\"Anyway, this world is already full of filth everywhere. Rather than let white m"
+        },
+        {
+          "sourceKey": "HeroStory.5006_4",
+          "source": "「反正这个世界已经到处都是污垢了，与其让白色去做无意义的牺牲，不如干脆，让整个世界彻底陷入灰暗之中吧！」\n \n「电蓝英雄",
+          "target": "\"Anyway, this world is already full of filth everywhere. Rather than let white m"
+        },
+        {
+          "sourceKey": "HeroStory.5006_4",
+          "source": "「反正这个世界已经到处都是污垢了，与其让白色去做无意义的牺牲，不如干脆，让整个世界彻底陷入灰暗之中吧！」\n \n「电蓝英雄",
+          "target": "\"Anyway, this world is already full of filth everywhere. Rather than let white m"
         }
       ],
       "origin": "frequency-observation-en",
@@ -2156,6 +2248,75 @@
       "approvalStatus": "unapproved-observation"
     },
     {
+      "term": "Abyssal Shallows",
+      "occurrencesInEn": 10,
+      "examples": [
+        {
+          "sourceKey": "StageDes.100101",
+          "source": "深渊浅层的第一道关口。（占位）",
+          "target": "The first checkpoint of the Abyssal Shallows. (Placeholder)"
+        },
+        {
+          "sourceKey": "StageDes.100102",
+          "source": "深渊浅层的第二道关口。（占位）",
+          "target": "The second checkpoint of the Abyssal Shallows. (Placeholder)"
+        },
+        {
+          "sourceKey": "StageDes.100103",
+          "source": "深渊浅层的第三道关口。（占位）",
+          "target": "The third checkpoint of the Abyssal Shallows. (Placeholder)"
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
+      "term": "Rift Depths",
+      "occurrencesInEn": 10,
+      "examples": [
+        {
+          "sourceKey": "StageDes.100201",
+          "source": "裂脉深处的第一道关口。（占位）",
+          "target": "The first checkpoint of the Rift Depths. (Placeholder)"
+        },
+        {
+          "sourceKey": "StageDes.100202",
+          "source": "裂脉深处的第二道关口。（占位）",
+          "target": "The second checkpoint of the Rift Depths. (Placeholder)"
+        },
+        {
+          "sourceKey": "StageDes.100203",
+          "source": "裂脉深处的第三道关口。（占位）",
+          "target": "The third checkpoint of the Rift Depths. (Placeholder)"
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
+      "term": "Outdated Level Name",
+      "occurrencesInEn": 10,
+      "examples": [
+        {
+          "sourceKey": "StageName.21",
+          "source": "已过时关卡名称",
+          "target": "Outdated Level Name"
+        },
+        {
+          "sourceKey": "StageName.22",
+          "source": "已过时关卡名称",
+          "target": "Outdated Level Name"
+        },
+        {
+          "sourceKey": "StageName.23",
+          "source": "已过时关卡名称",
+          "target": "Outdated Level Name"
+        }
+      ],
+      "origin": "frequency-observation-en",
+      "approvalStatus": "unapproved-observation"
+    },
+    {
       "term": "Continue Adventure",
       "occurrencesInEn": 9,
       "examples": [
@@ -2173,167 +2334,6 @@
           "sourceKey": "TaskTitle_1007",
           "source": "继续冒险",
           "target": "Continue Adventure"
-        }
-      ],
-      "origin": "frequency-observation-en",
-      "approvalStatus": "unapproved-observation"
-    },
-    {
-      "term": "Zero Tech",
-      "occurrencesInEn": 8,
-      "examples": [
-        {
-          "sourceKey": "Enum.PowerQilingTech",
-          "source": "齐零科技",
-          "target": "Zero Tech"
-        },
-        {
-          "sourceKey": "HeroState.Place.500507",
-          "source": "齐零科技",
-          "target": "Zero Tech"
-        },
-        {
-          "sourceKey": "HeroState.Place.500508",
-          "source": "齐零科技",
-          "target": "Zero Tech"
-        }
-      ],
-      "origin": "frequency-observation-en",
-      "approvalStatus": "unapproved-observation"
-    },
-    {
-      "term": "National Police",
-      "occurrencesInEn": 7,
-      "examples": [
-        {
-          "sourceKey": "CV.3001",
-          "source": "真理",
-          "target": "National Police"
-        },
-        {
-          "sourceKey": "Enum.PositionMiddle",
-          "source": "中排",
-          "target": "National Police"
-        },
-        {
-          "sourceKey": "StageName.1",
-          "source": "伊始",
-          "target": "National Police"
-        }
-      ],
-      "origin": "frequency-observation-en",
-      "approvalStatus": "unapproved-observation"
-    },
-    {
-      "term": "Bomb Doll",
-      "occurrencesInEn": 7,
-      "examples": [
-        {
-          "sourceKey": "DesCoviello_Attack_2",
-          "source": "用红、蓝两色杂耍球表演一轮，收尾时两颗球都落地变成团员，落地时对半径1.5码内敌人造成攻击力50%的伤害。红球变「爆弹人",
-          "target": "Performs a round with red and blue juggling balls; at the finale both balls land"
-        },
-        {
-          "sourceKey": "DesCoviello_Ultimate_1",
-          "source": "跳起扔出一把银色杂耍球，砸向当前目标，对半径3码内敌人造成攻击力250%的伤害；接着「谢幕」，引爆场上所有召唤物，每个对",
-          "target": "Leaps up throwing a handful of silver juggling balls smashing toward the current"
-        },
-        {
-          "sourceKey": "DesCoviello_Ultimate_2",
-          "source": "跳起扔出一把银色杂耍球，砸向当前目标，对半径3码内敌人造成攻击力250%的伤害；接着「谢幕」，引爆场上所有召唤物，每个对",
-          "target": "Leaps up throwing a handful of silver juggling balls smashing toward the current"
-        }
-      ],
-      "origin": "frequency-observation-en",
-      "approvalStatus": "unapproved-observation"
-    },
-    {
-      "term": "Curtain Call",
-      "occurrencesInEn": 7,
-      "examples": [
-        {
-          "sourceKey": "DesCoviello_Ultimate_1",
-          "source": "跳起扔出一把银色杂耍球，砸向当前目标，对半径3码内敌人造成攻击力250%的伤害；接着「谢幕」，引爆场上所有召唤物，每个对",
-          "target": "Leaps up throwing a handful of silver juggling balls smashing toward the current"
-        },
-        {
-          "sourceKey": "DesCoviello_Ultimate_2",
-          "source": "跳起扔出一把银色杂耍球，砸向当前目标，对半径3码内敌人造成攻击力250%的伤害；接着「谢幕」，引爆场上所有召唤物，每个对",
-          "target": "Leaps up throwing a handful of silver juggling balls smashing toward the current"
-        },
-        {
-          "sourceKey": "DesCoviello_Ultimate_3",
-          "source": "跳起扔出一把银色杂耍球，砸向当前目标，对半径3码内敌人造成攻击力275%的伤害；接着「谢幕」，引爆场上所有召唤物，每个对",
-          "target": "Leaps up throwing a handful of silver juggling balls smashing toward the current"
-        }
-      ],
-      "origin": "frequency-observation-en",
-      "approvalStatus": "unapproved-observation"
-    },
-    {
-      "term": "Ape Night",
-      "occurrencesInEn": 7,
-      "examples": [
-        {
-          "sourceKey": "Gacha.Gacha4StarHeroDes11",
-          "source": "伙伴：瑟瓦尔/奥普雷/海冥/莱蒙/弹痕\n汐痕：悠扬午后/猩色夜境/未停者/天际会/松软周日/健身时刻/苍白曲",
-          "target": "Partner：Sorv/Opure/Seiped/Lemon/Strest\nTidal：Long Afternoon/Ape Night / Unstoppe"
-        },
-        {
-          "sourceKey": "Gacha.Gacha4StarHeroDes12",
-          "source": "伙伴：瑟瓦尔/奥普雷/海冥/莱蒙/弹痕\n汐痕：悠扬午后/猩色夜境/未停者/天际会/松软周日/健身时刻/苍白曲",
-          "target": "Partner：Sorv/Opure/Seiped/Lemon/Strest\nTidal：Long Afternoon/Ape Night / Unstoppe"
-        },
-        {
-          "sourceKey": "Gacha.Gacha4StarSubCardDes2",
-          "source": "悠扬午后/猩色夜境/未停者/天际会/松软周日/健身时刻/苍白曲",
-          "target": "Length/Ape Night / Unstopped/Skym/Song Sunday/Fit/Fittrack"
-        }
-      ],
-      "origin": "frequency-observation-en",
-      "approvalStatus": "unapproved-observation"
-    },
-    {
-      "term": "The Lancaster House",
-      "occurrencesInEn": 7,
-      "examples": [
-        {
-          "sourceKey": "HeroStory.5004",
-          "source": "【维多利亚第一家族——兰卡斯特家，必将遗臭万年】\n \n兰卡斯特家，自新历173年始，时任家主卡里尔·兰卡斯特被乌瑟王授予",
-          "target": "[Victoria's First Family — The Lancaster House, Bound to Stink for Ten Thousand "
-        },
-        {
-          "sourceKey": "HeroStory.5004",
-          "source": "【维多利亚第一家族——兰卡斯特家，必将遗臭万年】\n \n兰卡斯特家，自新历173年始，时任家主卡里尔·兰卡斯特被乌瑟王授予",
-          "target": "[Victoria's First Family — The Lancaster House, Bound to Stink for Ten Thousand "
-        },
-        {
-          "sourceKey": "HeroStory.5004",
-          "source": "【维多利亚第一家族——兰卡斯特家，必将遗臭万年】\n \n兰卡斯特家，自新历173年始，时任家主卡里尔·兰卡斯特被乌瑟王授予",
-          "target": "[Victoria's First Family — The Lancaster House, Bound to Stink for Ten Thousand "
-        }
-      ],
-      "origin": "frequency-observation-en",
-      "approvalStatus": "unapproved-observation"
-    },
-    {
-      "term": "Electric Blue Hero",
-      "occurrencesInEn": 7,
-      "examples": [
-        {
-          "sourceKey": "HeroStory.5006_4",
-          "source": "「反正这个世界已经到处都是污垢了，与其让白色去做无意义的牺牲，不如干脆，让整个世界彻底陷入灰暗之中吧！」\n \n「电蓝英雄",
-          "target": "\"Anyway, this world is already full of filth everywhere. Rather than let white m"
-        },
-        {
-          "sourceKey": "HeroStory.5006_4",
-          "source": "「反正这个世界已经到处都是污垢了，与其让白色去做无意义的牺牲，不如干脆，让整个世界彻底陷入灰暗之中吧！」\n \n「电蓝英雄",
-          "target": "\"Anyway, this world is already full of filth everywhere. Rather than let white m"
-        },
-        {
-          "sourceKey": "HeroStory.5006_4",
-          "source": "「反正这个世界已经到处都是污垢了，与其让白色去做无意义的牺牲，不如干脆，让整个世界彻底陷入灰暗之中吧！」\n \n「电蓝英雄",
-          "target": "\"Anyway, this world is already full of filth everywhere. Rather than let white m"
         }
       ],
       "origin": "frequency-observation-en",

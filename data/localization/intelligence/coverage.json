@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T19:27:42.137Z",
+  "generatedAt": "2026-12-12T11:33:15.287Z",
   "description": "Coverage evidence from the API registry, the committed XLIFF export and the pruned repository locale exports. Exports are not a live API read.",
   "inputs": {
     "languages": "data/localization/languages.json",
-    "languagesSha256": "4b4a2d9d980eda4c43ba3b82e396a7eced5678cfed2b765ae782e2a66982337f",
+    "languagesSha256": "3e59db2e6e29c114bfff5e7415f68e1bef3003b5dcf30ed580702f59e9a8e6a8",
     "xliff": "data/source/Thủy Triều Đỏ_ ZeroERA_vi.xliff",
     "xliffSha256": "0c8d9e0258869423e3d026616f33a20d6e6feb92a320319bb47e773c496a3aef",
     "textmap": "data/source/StringCn_zh-Hans.textmap.json",
@@ -13,7 +13,7 @@
   "api": {
     "projectId": 950551,
     "slug": "sca-tid-zeroera",
-    "apiVerifiedAt": "2026-12-11T19:19:40.670Z",
+    "apiVerifiedAt": "2026-12-12T11:32:12.295Z",
     "targetLanguages": [
       {
         "id": "de",
@@ -23,15 +23,15 @@
         "approvalProgress": 23,
         "words": {
           "total": 214407,
-          "translated": 49376,
+          "translated": 51337,
           "preTranslateAppliedTo": 0,
-          "approved": 49372
+          "approved": 51324
         },
         "phrases": {
           "total": 13228,
-          "translated": 720,
+          "translated": 1023,
           "preTranslateAppliedTo": 0,
-          "approved": 719
+          "approved": 1021
         },
         "translationReady": true,
         "translationComplete": false
@@ -41,18 +41,18 @@
         "englishName": "English",
         "nativeName": "English",
         "translationProgress": 100,
-        "approvalProgress": 67,
+        "approvalProgress": 100,
         "words": {
           "total": 214407,
           "translated": 214407,
           "preTranslateAppliedTo": 130293,
-          "approved": 144978
+          "approved": 214407
         },
         "phrases": {
           "total": 13228,
           "translated": 13228,
           "preTranslateAppliedTo": 12916,
-          "approved": 3819
+          "approved": 13228
         },
         "translationReady": true,
         "translationComplete": true
@@ -321,7 +321,7 @@
       "textmap": {
         "keys": 10396,
         "nonEmpty": 10396,
-        "sha256": "57a6d330fd0c83dc1a8fc03a5ce14a74dda65582c518d547c3f7089c451bb49e"
+        "sha256": "3759a9155bc131e10616b93e92bc792ea7eb889540f7fbfa67c753480298ad38"
       },
       "gameTables": {
         "files": [
@@ -361,7 +361,7 @@
       "textmap": {
         "keys": 10396,
         "nonEmpty": 10396,
-        "sha256": "57a6d330fd0c83dc1a8fc03a5ce14a74dda65582c518d547c3f7089c451bb49e"
+        "sha256": "3759a9155bc131e10616b93e92bc792ea7eb889540f7fbfa67c753480298ad38"
       },
       "gameTables": {
         "files": [

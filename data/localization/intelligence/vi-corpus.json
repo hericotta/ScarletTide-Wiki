@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T19:27:42.137Z",
+  "generatedAt": "2026-12-12T11:33:15.287Z",
   "description": "Vietnamese parallel segments exported from Crowdin in XLIFF. Observation layer only; state is preserved and no segment is promoted.",
   "sourceLanguage": "zh-CN",
   "targetLanguage": "vi",
