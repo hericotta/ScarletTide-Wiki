@@ -4,12 +4,12 @@
   "sourceLanguage": "zh-CN",
   "inputs": {
     "data/source/StringCn_zh-Hans.textmap.json": "917b8a021a8de696d8d601b337ca663364df331b4c9f2debca015db96fecd0a2",
-    "data/crowdin/en/data/source/StringCn_zh-Hans.textmap.json": "57a6d330fd0c83dc1a8fc03a5ce14a74dda65582c518d547c3f7089c451bb49e",
+    "data/crowdin/en/data/source/StringCn_zh-Hans.textmap.json": "3759a9155bc131e10616b93e92bc792ea7eb889540f7fbfa67c753480298ad38",
     "data/crowdin/vi/data/source/StringCn_zh-Hans.textmap.json": "cd54df8e07d43b983d89e3fc6c3e19bc9f5bf0c17150a6f7b8940d18a1e5e96b",
-    "data/localization/intelligence/vi-corpus.json": "1f980a95875eabc05c219682ea789d672bad2785ee2bc0e85d91a2fbf069fffe"
+    "data/localization/intelligence/vi-corpus.json": "c20fd5a7a7c405a46993999244a3b7e4ec01bccf2cb5c0bc44b80a8006660a7e"
   },
   "counts": {
-    "en": 10221,
+    "en": 10222,
     "vi": 11589,
     "viTextmap": 10219,
     "viGameTables": 1370

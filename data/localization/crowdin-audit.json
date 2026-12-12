@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T19:27:48.135Z",
+  "generatedAt": "2026-12-12T11:33:26.437Z",
   "source": "crowdin-api-registry + local exports (offline dry-run)",
   "project": {
     "id": 950551,
@@ -17,11 +17,11 @@
     "translationReady": 11,
     "selectable": 11,
     "totalStringsCrowdin": 13228,
-    "translatedStringsCrowdin": 32188,
-    "approvedStringsCrowdin": 22774,
-    "untranslatedStringsCrowdin": 113320,
-    "needsReviewCrowdin": 9414,
-    "websiteUsableStrings": 26475,
+    "translatedStringsCrowdin": 32491,
+    "approvedStringsCrowdin": 32485,
+    "untranslatedStringsCrowdin": 113017,
+    "needsReviewCrowdin": 6,
+    "websiteUsableStrings": 26459,
     "filesSynced": 11,
     "filesPartial": 0,
     "filesNotSynced": 0
@@ -41,18 +41,18 @@
       },
       "crowdin": {
         "totalStrings": 13228,
-        "translatedStrings": 720,
-        "approvedStrings": 719,
-        "untranslatedStrings": 12508,
-        "needsReviewStrings": 1,
+        "translatedStrings": 1023,
+        "approvedStrings": 1021,
+        "untranslatedStrings": 12205,
+        "needsReviewStrings": 2,
         "outdatedStrings": 0,
         "translationProgress": 23,
         "approvalProgress": 23,
         "words": {
           "total": 214407,
-          "translated": 49376,
+          "translated": 51337,
           "preTranslateAppliedTo": 0,
-          "approved": 49372
+          "approved": 51324
         }
       },
       "website": {
@@ -79,7 +79,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-11T19:19:40.670Z"
+        "lastSyncedAt": "2026-12-12T11:32:12.295Z"
       },
       "fileDetails": [
         {
@@ -155,7 +155,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-11T19:19:40.670Z",
+      "lastSynchronized": "2026-12-12T11:32:12.295Z",
       "syncStatus": "synced"
     },
     {
@@ -173,24 +173,24 @@
       "crowdin": {
         "totalStrings": 13228,
         "translatedStrings": 13228,
-        "approvedStrings": 3819,
+        "approvedStrings": 13228,
         "untranslatedStrings": 0,
-        "needsReviewStrings": 9409,
+        "needsReviewStrings": 0,
         "outdatedStrings": 0,
         "translationProgress": 100,
-        "approvalProgress": 67,
+        "approvalProgress": 100,
         "words": {
           "total": 214407,
           "translated": 214407,
           "preTranslateAppliedTo": 130293,
-          "approved": 144978
+          "approved": 214407
         }
       },
       "website": {
         "totalStrings": 10870,
-        "translatedStrings": 10411,
+        "translatedStrings": 10395,
         "approvedStrings": null,
-        "untranslatedStrings": 459,
+        "untranslatedStrings": 475,
         "needsReviewStrings": null,
         "outdatedStrings": null,
         "filesPresent": 6,
@@ -198,7 +198,7 @@
         "filesMissing": 0,
         "translationReady": true,
         "selectable": true,
-        "usableStrings": 10411
+        "usableStrings": 10395
       },
       "comparison": {
         "missingOnWeb": null,
@@ -210,15 +210,15 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-11T19:19:40.670Z"
+        "lastSyncedAt": "2026-12-12T11:32:12.295Z"
       },
       "fileDetails": [
         {
           "crowdinPath": "/StringCn_zh-Hans.textmap.json",
           "relative": "data/source/StringCn_zh-Hans.textmap.json",
           "status": "present",
-          "bytes": 1079151,
-          "usableStrings": 10221,
+          "bytes": 1092034,
+          "usableStrings": 10222,
           "missingKeys": 0,
           "unknownKeys": 0,
           "emptyTranslations": 0,
@@ -229,7 +229,7 @@
           "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
           "relative": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
           "status": "present",
-          "bytes": 57485,
+          "bytes": 62479,
           "usableStrings": 57,
           "missingKeys": 0,
           "unknownKeys": 0,
@@ -241,8 +241,8 @@
           "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
           "relative": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
           "status": "present",
-          "bytes": 17346,
-          "usableStrings": 25,
+          "bytes": 17399,
+          "usableStrings": 22,
           "missingKeys": 0,
           "unknownKeys": 0,
           "emptyTranslations": 0,
@@ -253,8 +253,8 @@
           "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json",
           "relative": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
           "status": "present",
-          "bytes": 2475,
-          "usableStrings": 29,
+          "bytes": 2604,
+          "usableStrings": 17,
           "missingKeys": 0,
           "unknownKeys": 0,
           "emptyTranslations": 0,
@@ -265,7 +265,7 @@
           "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
           "relative": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
           "status": "present",
-          "bytes": 7908,
+          "bytes": 8468,
           "usableStrings": 57,
           "missingKeys": 0,
           "unknownKeys": 0,
@@ -277,8 +277,8 @@
           "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
           "relative": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
           "status": "present",
-          "bytes": 5404,
-          "usableStrings": 22,
+          "bytes": 5574,
+          "usableStrings": 20,
           "missingKeys": 0,
           "unknownKeys": 0,
           "emptyTranslations": 0,
@@ -286,7 +286,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-11T19:19:40.670Z",
+      "lastSynchronized": "2026-12-12T11:32:12.295Z",
       "syncStatus": "synced"
     },
     {
@@ -341,7 +341,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-11T19:19:40.670Z"
+        "lastSyncedAt": "2026-12-12T11:32:12.295Z"
       },
       "fileDetails": [
         {
@@ -417,7 +417,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-11T19:19:40.670Z",
+      "lastSynchronized": "2026-12-12T11:32:12.295Z",
       "syncStatus": "synced"
     },
     {
@@ -472,7 +472,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-11T19:19:40.670Z"
+        "lastSyncedAt": "2026-12-12T11:32:12.295Z"
       },
       "fileDetails": [
         {
@@ -548,7 +548,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-11T19:19:40.670Z",
+      "lastSynchronized": "2026-12-12T11:32:12.295Z",
       "syncStatus": "synced"
     },
     {
@@ -603,7 +603,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-11T19:19:40.670Z"
+        "lastSyncedAt": "2026-12-12T11:32:12.295Z"
       },
       "fileDetails": [
         {
@@ -679,7 +679,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-11T19:19:40.670Z",
+      "lastSynchronized": "2026-12-12T11:32:12.295Z",
       "syncStatus": "synced"
     },
     {
@@ -734,7 +734,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-11T19:19:40.670Z"
+        "lastSyncedAt": "2026-12-12T11:32:12.295Z"
       },
       "fileDetails": [
         {
@@ -810,7 +810,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-11T19:19:40.670Z",
+      "lastSynchronized": "2026-12-12T11:32:12.295Z",
       "syncStatus": "synced"
     },
     {
@@ -865,7 +865,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-11T19:19:40.670Z"
+        "lastSyncedAt": "2026-12-12T11:32:12.295Z"
       },
       "fileDetails": [
         {
@@ -941,7 +941,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-11T19:19:40.670Z",
+      "lastSynchronized": "2026-12-12T11:32:12.295Z",
       "syncStatus": "synced"
     },
     {
@@ -996,7 +996,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-11T19:19:40.670Z"
+        "lastSyncedAt": "2026-12-12T11:32:12.295Z"
       },
       "fileDetails": [
         {
@@ -1072,7 +1072,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-11T19:19:40.670Z",
+      "lastSynchronized": "2026-12-12T11:32:12.295Z",
       "syncStatus": "synced"
     },
     {
@@ -1127,7 +1127,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-11T19:19:40.670Z"
+        "lastSyncedAt": "2026-12-12T11:32:12.295Z"
       },
       "fileDetails": [
         {
@@ -1203,7 +1203,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-11T19:19:40.670Z",
+      "lastSynchronized": "2026-12-12T11:32:12.295Z",
       "syncStatus": "synced"
     },
     {
@@ -1258,7 +1258,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-11T19:19:40.670Z"
+        "lastSyncedAt": "2026-12-12T11:32:12.295Z"
       },
       "fileDetails": [
         {
@@ -1334,7 +1334,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-11T19:19:40.670Z",
+      "lastSynchronized": "2026-12-12T11:32:12.295Z",
       "syncStatus": "synced"
     },
     {
@@ -1389,7 +1389,7 @@
         "unknownKeys": 0,
         "emptyTranslations": 0,
         "invalidJson": false,
-        "lastSyncedAt": "2026-12-11T19:19:40.670Z"
+        "lastSyncedAt": "2026-12-12T11:32:12.295Z"
       },
       "fileDetails": [
         {
@@ -1465,7 +1465,7 @@
           "error": null
         }
       ],
-      "lastSynchronized": "2026-12-11T19:19:40.670Z",
+      "lastSynchronized": "2026-12-12T11:32:12.295Z",
       "syncStatus": "synced"
     }
   ]

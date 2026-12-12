@@ -1,5 +1,5 @@
 {
-  "lastSyncAt": "2026-12-11T19:27:50.313Z",
+  "lastSyncAt": "2026-12-12T11:33:32.019Z",
   "sourceCommit": null,
   "workflowRun": null,
   "projectSlug": "sca-tid-zeroera",
@@ -38,9 +38,9 @@
     "websiteLocales": 12
   },
   "registry": {
-    "generatedAt": "2026-12-11T19:19:40.670Z",
+    "generatedAt": "2026-12-12T11:32:12.295Z",
     "source": "crowdin-api",
-    "apiVerifiedAt": "2026-12-11T19:19:40.670Z"
+    "apiVerifiedAt": "2026-12-12T11:32:12.295Z"
   },
   "validation": "passed"
 }
