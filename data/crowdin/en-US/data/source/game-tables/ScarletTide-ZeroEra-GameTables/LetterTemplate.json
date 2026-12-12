@@ -1,16 +1,16 @@
 [
 	{
-		"Comment": "Generic knowledge of day 7 (main line 261028 redrafted, AI prepared, text plan confirmation)",
+		"Comment": "General · Day 7 of acquaintance (rewritten from main quest 261028, AI-drafted, pending copywriter confirmation)",
 		"Day": 7,
 		"HeroId": 0,
 		"ID": 1007,
 		"Review": 0,
 		"Text": "The pilot：\n\nis unconscious and we know that a week has passed. This is a few days more new things on the ship and think back that you all seem to have.\n\nI remember the time I spent these days. Although the export is a bit unpleasant, I would like to say an：thank you.\n\nI would like to learn more later.",
-		"TextKey": "LetterTemplate.",
+		"TextKey": "LetterTemplate.1007",
 		"Type": 1
 	},
 	{
-		"Comment": "General • Awareness Day 30 (to be written)",
+		"Comment": "General · Day 30 of acquaintance (to be written)",
 		"Day": 30,
 		"HeroId": 0,
 		"ID": 1030,
@@ -20,7 +20,7 @@
 		"Type": 1
 	},
 	{
-		"Comment": "General • Awareness Day 100 (to be written)",
+		"Comment": "General · Day 100 of acquaintance (to be written)",
 		"Day": 100,
 		"HeroId": 0,
 		"ID": 1100,
@@ -30,7 +30,7 @@
 		"Type": 1
 	},
 	{
-		"Comment": "General knowledge of day 365 (to be written)",
+		"Comment": "General · Day 365 of acquaintance (to be written)",
 		"Day": 365,
 		"HeroId": 0,
 		"ID": 1365,
@@ -50,27 +50,27 @@
 		"Type": 2
 	},
 	{
-		"Comment": "Zero Awareness Day 7 (to be writed)",
+		"Comment": "Zero · Day 7 of acquaintance (to be written)",
 		"Day": 7,
 		"HeroId": 5001,
 		"ID": 50011007,
 		"Review": 0,
 		"Text": "Leader!\n\nis the 7th day we know! I steal the circle on the calendar, draw one day and draw a lot of things like\n\nI know how many new things：in the restaurant, seabirds on the deck, and who say \"good in the morning\" every day. But happy, I still see the pilot every day!\n\nwill be about it again?\n\n— zero",
-		"TextKey": "LetterTemplate.1001",
+		"TextKey": "LetterTemplate.50011007",
 		"Type": 1
 	},
 	{
-		"Comment": "Zero Awareness Day 30 (to be writed)",
+		"Comment": "Zero · Day 30 of acquaintance (to be written)",
 		"Day": 30,
 		"HeroId": 5001,
 		"ID": 50011030,
 		"Review": 0,
-		"Text": "Leader!\n\na month! Opresre says “What a month is commemorating”, but I think super is worth remembering it!\n\nFor these 30 days, the pilot taught me how many things were. Although my previous memories were not seen, there is now a new recollection every day, full of nothing.\n\nAlso like next month, please teach one half of the Butin you today!\n\n— zero is zero",
+		"Text": "Navigator!\n\nOne month!\nOpray says, \"What's worth commemorating about one month?\", but I think it's super worth commemorating!\n\nIn these thirty days, you've taught me so many, many things. Although my memories from before are all gone, now every day new memories fill up inside me, full to the brim, not empty at all.\n\nPlease take care of me again next month too! I'll share half of today's pudding with you!\n\n——Zero",
 		"TextKey": "LetterTemplate.50011030",
 		"Type": 1
 	},
 	{
-		"Comment": "Zero Awareness Day 100 (to be written)",
+		"Comment": "Zero · Day 100 of acquaintance (to be written)",
 		"Day": 100,
 		"HeroId": 5001,
 		"ID": 50011100,
@@ -80,7 +80,7 @@
 		"Type": 1
 	},
 	{
-		"Comment": "Zero awareness day 365 (main line 261028 redrafted, AI prepared, text plan confirmation)",
+		"Comment": "Zero · Day 365 of acquaintance (rewritten from main quest 261028, AI-drafted, pending copywriter confirmation)",
 		"Day": 365,
 		"HeroId": 5001,
 		"ID": 50011365,
@@ -90,7 +90,7 @@
 		"Type": 1
 	},
 	{
-		"Comment": "Zero birthday (pending)",
+		"Comment": "Zero · Zero's birthday (to be written)",
 		"Day": 0,
 		"HeroId": 5001,
 		"ID": 50012000,
