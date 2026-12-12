@@ -3,15 +3,15 @@
 		"Comment": "Tower Climb · ATK Up: All allies ATK +5% (entire battle)",
 		"Cond": "AbyssBuffCond. Passive",
 		"DataName": "90001_AbyssAtk_Buff",
-		"Des": "AbyssBuffDes.9001",
+		"Des": "AbyssBuffDes.90001",
 		"Effect": "AbyssBuffEffect.Output",
 		"ID": 90001,
-		"Icon": "AbyssBuff_9001",
-		"Name": "AbyssBuffName.9001",
+		"Icon": "AbyssBuff_90001",
+		"Name": "AbyssBuffName.90001",
 		"RereLevel": 1
 	},
 	{
-		"Comment": "Creeper Shield: Start your own with 10% of your maximum life, disappear",
+		"Comment": "Tower Climb · Shield: at the start, each ally gains a shield equal to 10% of own max HP; disappears when depleted",
 		"Cond": "AbyssBuffCond. Passive",
 		"DataName": "90002_AbysShield_Buff",
 		"Des": "AbyssBuffDes.90002",
@@ -22,18 +22,18 @@
 		"RereLevel": 1
 	},
 	{
-		"Comment": "Creeper Reply: 100 HP per second in 10 seconds after battle starts",
+		"Comment": "Tower Climb · Heal: within 10s after battle starts, all allies restore 100 HP per second",
 		"Cond": "AbyssBuffCond. Passive",
 		"DataName": "90003_AbysRegen_Buff",
-		"Des": "AbyssBuffDes.9003",
+		"Des": "AbyssBuffDes.90003",
 		"Effect": "AbyssBuffEffect.Survive",
 		"ID": 90003,
-		"Icon": "AbyssBuff_9003",
-		"Name": "AbyssBuffName.9003",
+		"Icon": "AbyssBuff_90003",
+		"Name": "AbyssBuffName.90003",
 		"RereLevel": 1
 	},
 	{
-		"Comment": "Creeper Shift: enemy defenses -5% (whole scene, monsters are active)",
+		"Comment": "Tower Climb · DEF Down: all enemies DEF -5% (whole battle, effective as soon as monsters appear)",
 		"Cond": "AbyssBuffCond. Passive",
 		"DataName": "90004_AbyssDefDown_Buff",
 		"Des": "AbyssBuffDes.90004",
@@ -47,11 +47,11 @@
 		"Comment": "Tower Climb · Burn: Within 10s after battle starts, all enemies take 50 damage per second and gain Physical Vulnerability 10% (vulnerability value TBD)",
 		"Cond": "AbyssBuffCond. Passive",
 		"DataName": "90005_AbyssBurn_Buff",
-		"Des": "AbyssBuffDes.9005",
+		"Des": "AbyssBuffDes.90005",
 		"Effect": "AbyssBuffEffect.Output",
 		"ID": 90005,
-		"Icon": "AbyssBuff_9005",
-		"Name": "AbyssBuffName.9005",
+		"Icon": "AbyssBuff_90005",
+		"Name": "AbyssBuffName.90005",
 		"RereLevel": 1
 	},
 	{
@@ -66,14 +66,14 @@
 		"RereLevel": 1
 	},
 	{
-		"Comment": "Example (UI2.0 boss buff pop)：Zero Abandon",
-		"DataName": "361_Zero_Buff_atk3_1",
-		"Des": "BuffDes.301",
+		"Comment": "Example (UI2.0 boss buff popup): Zero ultimate Immobilize",
+		"DataName": "3001_Zero_Buff_atk3_1",
+		"Des": "BuffDes.3001",
 		"ID": 3001,
-		"Name": "BuffName.301"
+		"Name": "BuffName.3001"
 	},
 	{
-		"Comment": "Example (UI2.0 boss buff pop)：black sheeting",
+		"Comment": "Example (UI2.0 boss buff popup): Blackblaze Armor Break",
 		"DataName": "6012_BossRochett_DeBuff",
 		"Des": "BuffDes.6012",
 		"ID": 6012,

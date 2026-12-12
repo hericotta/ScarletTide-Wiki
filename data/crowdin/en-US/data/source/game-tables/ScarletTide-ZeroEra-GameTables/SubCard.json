@@ -2,7 +2,7 @@
 	{
 		"Baseinfo": "SubCardinfo.300101",
 		"Cexprience": "SubCardStory.300101",
-		"Comment": "Scratch",
+		"Comment": "Ricochet",
 		"DataName": "Ricochet_Data",
 		"Description": "SubCardDes.300101",
 		"DisassembleItem": 250003,
@@ -80,9 +80,9 @@
 		]
 	},
 	{
-		"Baseinfo": "SubCardinfo.3001",
+		"Baseinfo": "SubCardinfo.300301",
 		"Cexprience": "SubCardStory.300301",
-		"Comment": "Andini (11-10 hero heres)",
+		"Comment": "Anthony (hero affiliation added per Zonghao decision on 11-10)",
 		"DataName": "Andini_Data",
 		"Description": "SubCardDes.300301",
 		"DisassembleItem": 250003,
@@ -123,7 +123,7 @@
 	{
 		"Baseinfo": "SubCardinfo.300401",
 		"Cexprience": "SubCardStory.300401",
-		"Comment": "First Aid 5",
+		"Comment": "RTW-5",
 		"DataName": "RTW-5_Data",
 		"Description": "SubCardDes.300401",
 		"DisassembleItem": 250003,
@@ -162,7 +162,7 @@
 	{
 		"Baseinfo": "SubCardinfo.300501",
 		"Cexprience": "SubCardStory.300501",
-		"Comment": "Main War 3",
+		"Comment": "RPW-3",
 		"DataName": "KPW-3_Data",
 		"Description": "SubCardDes.300501",
 		"DisassembleItem": 250003,
@@ -199,9 +199,9 @@
 		]
 	},
 	{
-		"Baseinfo": "SubCardinfo.30060",
+		"Baseinfo": "SubCardinfo.300601",
 		"Cexprience": "SubCardStory.300601",
-		"Comment": "Boya",
+		"Comment": "Joshua",
 		"DataName": "Bright_Data",
 		"Description": "SubCardDes.300601",
 		"DisassembleItem": 250003,
@@ -242,7 +242,7 @@
 	{
 		"Baseinfo": "SubCardinfo.400101",
 		"Cexprience": "SubCardStory.400101",
-		"Comment": "Sovar",
+		"Comment": "Serval",
 		"DataName": "Server_Data",
 		"Description": "SubCardDes.400101",
 		"DisassembleItem": 250003,
@@ -283,7 +283,7 @@
 	{
 		"Baseinfo": "SubCardinfo.400201",
 		"Cexprience": "SubCardStory.400201",
-		"Comment": "Scorpion",
+		"Comment": "Paracel",
 		"DataName": "Paracel_Data",
 		"Description": "SubCardDes.400201",
 		"DisassembleItem": 250003,
@@ -324,7 +324,7 @@
 	{
 		"Baseinfo": "SubCardinfo.400301",
 		"Cexprience": "SubCardStory.400301",
-		"Comment": "singing day (11-10 hero heres)",
+		"Comment": "Oday (hero affiliation added per Zonghao decision on 11-10)",
 		"DataName": "Joshua_Data",
 		"Description": "SubCardDes.400301",
 		"DisassembleItem": 250003,
@@ -365,7 +365,7 @@
 	{
 		"Baseinfo": "SubCardinfo.400401",
 		"Cexprience": "SubCardStory.400401",
-		"Comment": "Ridon",
+		"Comment": "Rydon",
 		"DataName": "BulletScar_Data",
 		"Description": "SubCardDes.400401",
 		"DisassembleItem": 250003,
@@ -406,7 +406,7 @@
 	{
 		"Baseinfo": "SubCardinfo.400501",
 		"Cexprience": "SubCardStory.400501",
-		"Comment": "Lemmon",
+		"Comment": "Laimont",
 		"DataName": "Laimont_Data",
 		"Description": "SubCardDes.400501",
 		"DisassembleItem": 250003,
@@ -447,7 +447,7 @@
 	{
 		"Baseinfo": "SubCardinfo.400601",
 		"Cexprience": "SubCardStory.400601",
-		"Comment": "Streaming",
+		"Comment": "Liufeng",
 		"DataName": "Liufeng_Data",
 		"Description": "SubCardDes.400601",
 		"DisassembleItem": 250003,
@@ -488,7 +488,7 @@
 	{
 		"Baseinfo": "SubCardinfo.400701",
 		"Cexprience": "SubCardStory.400701",
-		"Comment": "Miniter",
+		"Comment": "Heming",
 		"DataName": "SeaDark_Data",
 		"Description": "SubCardDes.400701",
 		"DisassembleItem": 250003,
@@ -529,7 +529,7 @@
 	{
 		"Baseinfo": "SubCardinfo.400801",
 		"Cexprience": "SubCardStory.400801",
-		"Comment": "Pie",
+		"Comment": "Piece",
 		"DataName": "BulletScar_Data",
 		"Description": "SubCardDes.400801",
 		"DisassembleItem": 250003,
@@ -569,7 +569,7 @@
 	{
 		"Baseinfo": "SubCardinfo.500101",
 		"Cexprience": "SubCardStory.500101",
-		"Comment": "zero",
+		"Comment": "Zero",
 		"DataName": "Zero_Data",
 		"Description": "SubCardDes.500101",
 		"DisassembleItem": 250004,
@@ -609,7 +609,7 @@
 	{
 		"Baseinfo": "SubCardinfo.500201",
 		"Cexprience": "SubCardStory.500201",
-		"Comment": "Liquidation",
+		"Comment": "Fang",
 		"DataName": "Fang_Data",
 		"Description": "SubCardDes.500201",
 		"DisassembleItem": 250004,
@@ -650,7 +650,7 @@
 	{
 		"Baseinfo": "SubCardinfo.500301",
 		"Cexprience": "SubCardStory.500301",
-		"Comment": "Sachig",
+		"Comment": "Sacador",
 		"DataName": "Sacador_Data",
 		"Description": "SubCardDes.500301",
 		"DisassembleItem": 250004,
@@ -691,7 +691,7 @@
 	{
 		"Baseinfo": "SubCardinfo.500401",
 		"Cexprience": "SubCardStory.500401",
-		"Comment": "West Willin",
+		"Comment": "Severin",
 		"DataName": "Severin_Data",
 		"Description": "SubCardDes.500401",
 		"DisassembleItem": 250004,
@@ -729,9 +729,9 @@
 		]
 	},
 	{
-		"Baseinfo": "SubCardinfo.5501",
+		"Baseinfo": "SubCardinfo.500501",
 		"Cexprience": "SubCardStory.500501",
-		"Comment": "Opule",
+		"Comment": "Opray",
 		"DataName": "Paracel_Data",
 		"Description": "SubCardDes.500501",
 		"DisassembleItem": 250004,
