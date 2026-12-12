@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "locale": "fr",
+  "origin": "authored-style-rules",
+  "verified": false,
+  "note": "Authored linguistic guidance, not data-derived statistics. Native-speaker review required before production approval.",
+  "languageName": "French",
+  "script": "Latin",
+  "sentenceOrder": "SVO; adjectives usually after nouns.",
+  "capitalization": "Sentence case; French typographic spaces before : ; ? ! (narrow no-break space best).",
+  "punctuation": "Use « guillemets »; non-breaking space before double punctuation.",
+  "numerals": "Narrow no-break space thousands separator, comma decimal (1 234,5); % with no-break space.",
+  "mechanicsStyle": "Infinitive or imperative consistently; \"Inflige\", \"Rend\", \"Réduit\"; avoid anglicisms when a French game term exists.",
+  "register": "Vouvoiement for player-facing UI by default; tutoiement only for deliberate intimate voice.",
+  "placeholders": "Preserve {0}, %s, tags; plural categories one/other.",
+  "commonPitfalls": [
+    "Capitalizing every noun (English Title Case)",
+    "Missing French spaces before punctuation"
+  ],
+  "terminologyPolicy": "Prefer official-style terms: Taux CRIT, DGT CRIT, Régénération d'énergie."
+}

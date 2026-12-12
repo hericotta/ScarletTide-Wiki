@@ -85,3 +85,38 @@ test('never treats the source language as a translation target', () => {
   assert.ok(result.warnings.some((warning) => warning.includes('source language')));
   fs.rmSync(root, { recursive: true, force: true });
 });
+
+test('source echoes with normalized punctuation are not stored as translations', () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'zeroera-crowdin-echo-'));
+  fs.mkdirSync(path.join(root, 'data/source'), { recursive: true });
+  fs.mkdirSync(path.join(root, 'data/crowdin/de/data/source'), { recursive: true });
+  fs.writeFileSync(
+    path.join(root, 'data/crowdin/file-map.json'),
+    JSON.stringify({
+      sourceLanguage: 'zh-CN',
+      translationRoot: 'data/crowdin',
+      files: [{ source: 'data/source/strings.json', translationPath: 'data/source/strings.json', crowdinPath: '/strings.json' }]
+    })
+  );
+  fs.writeFileSync(
+    path.join(root, 'data/source/strings.json'),
+    JSON.stringify({ schedule: '6：30 起床', real: 'Hello' })
+  );
+  fs.writeFileSync(
+    path.join(root, 'data/crowdin/de/data/source/strings.json'),
+    // Crowdin exports an untranslated entry as the source with half-width punctuation.
+    JSON.stringify({ schedule: '6:30 起床', real: 'Hallo' })
+  );
+  const fileMap = JSON.parse(fs.readFileSync(path.join(root, 'data/crowdin/file-map.json'), 'utf8'));
+  const metadata = {
+    project: {
+      sourceLanguage: { crowdinId: 'zh-CN', websiteLocale: 'zh' },
+      targetLanguages: [{ crowdinId: 'de', websiteLocale: 'de', translationDirectories: ['de'] }]
+    }
+  };
+  const result = loadCrowdinTranslations({ root, fileMap, metadata, sourceTextMap: new Map() });
+  const german = result.byWebsiteLocale.get('de');
+  assert.equal(german.byKey.has('schedule'), false, 'punctuation-normalized source echo was stored as German');
+  assert.equal(german.byKey.get('real'), 'Hallo');
+  fs.rmSync(root, { recursive: true, force: true });
+});

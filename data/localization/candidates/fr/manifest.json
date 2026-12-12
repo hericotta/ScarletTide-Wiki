@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "locale": "fr",
+  "batchId": "seed-3ff87d4fea4b",
+  "keys": [
+    "UI.SDeck.AxeLine",
+    "BlueprintDes.30023",
+    "DesRTW-5_Attack_1",
+    "CookLevelUpgrade_Des",
+    "Buff.json#0.Comment",
+    "AvgSummary.3002bb"
+  ],
+  "sourceKeysChecksum": "3ff87d4fea4ba5167ca1e352d42367741fce06941dcd52427006e2b98c36c31b",
+  "status": "seed-complete-full-retranslation-pending",
+  "candidateCount": 6,
+  "bands": {
+    "high-quality": 6
+  },
+  "technicalFailures": 0,
+  "correctionCount": 0,
+  "correctionTechnicalFailures": 0,
+  "completedAt": "2026-12-10T00:00:00.000Z"
+}

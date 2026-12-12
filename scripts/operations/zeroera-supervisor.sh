@@ -15,7 +15,7 @@ SUPERVISOR_PID_FILE="$STATE/zeroera-supervisor.pid"
 STOP_FILE="$STATE/zeroera-supervisor-stop"
 WATCHDOG_INTERVAL=${ZEROERA_WATCHDOG_INTERVAL:-60}
 MAX_RESTARTS=${ZEROERA_MAX_RESTARTS:-5}
-PUBLIC_URL=https://sisyphus.share.zrok.io
+PUBLIC_URL=${PUBLIC_BASE_URL:-https://sisyphus.share.zrok.io}
 LOCAL_PORT=${ZEROERA_PRODUCTION_PORT:-3001}
 mkdir -p "$STATE" "$OPS_STATE"
 exec 9>"$LOCK"
@@ -57,7 +57,9 @@ owns() {
   return 0
 }
 http_code() {
-  curl -sS --max-time "${2:-8}" -o /dev/null -w '%{http_code}' "$1" 2>/dev/null || printf '000'
+  local code
+  code=$(curl -sS --max-time "${2:-8}" -o /dev/null -w '%{http_code}' "$1" 2>/dev/null) || code=000
+  printf '%s' "${code:-000}"
 }
 http_ttfb() {
   curl -sS --max-time "${2:-20}" -o /dev/null -w '%{time_starttransfer}' "$1" 2>/dev/null || printf '0'
@@ -76,7 +78,8 @@ start_app() {
     return 1
   fi
   log "starting application supervisor"
-  nohup setsid bash "$STATE/supervisor.sh" >/dev/null 2>&1 &
+  DATA_DIR="${ZEROERA_DATA_DIR:-$ROOT/data/normalized}" \
+    nohup setsid bash "$STATE/supervisor.sh" >/dev/null 2>&1 9>&- &
   for _ in $(seq 1 20); do
     app_ok && app_child_ok && return 0
     sleep 1
@@ -87,14 +90,15 @@ start_app() {
 
 start_watcher() {
   watcher_ok && return 0
-  if [ ! -x "$ROOT/scripts/production-auto-deploy.sh" ]; then
-    log "watcher script missing: $ROOT/scripts/production-auto-deploy.sh"
+  local watcher_root="${ZEROERA_WATCHER_ROOT:-$ROOT}"
+  if [ ! -f "$watcher_root/scripts/production-auto-deploy.sh" ]; then
+    log "watcher script missing: $watcher_root/scripts/production-auto-deploy.sh"
     return 1
   fi
-  log "starting deployment watcher"
-  ZEROERA_ENV_FILE="${ZEROERA_ENV_FILE:-$ROOT/.env}" \
-  ZEROERA_DATA_DIR="${ZEROERA_DATA_DIR:-$ROOT/data/normalized}" \
-    bash "$ROOT/scripts/production-auto-deploy.sh" start >/dev/null 2>&1 || true
+  log "starting deployment watcher (root=$watcher_root)"
+  ZEROERA_ENV_FILE="${ZEROERA_ENV_FILE:-$watcher_root/.env}" \
+  ZEROERA_DATA_DIR="${ZEROERA_DATA_DIR:-$watcher_root/data/normalized}" \
+    bash "$watcher_root/scripts/production-auto-deploy.sh" start >/dev/null 2>&1 9>&- || true
   for _ in $(seq 1 10); do
     watcher_ok && return 0
     sleep 1
@@ -114,7 +118,7 @@ start_zrok() {
     return 1
   fi
   log "starting zrok public supervisor"
-  nohup setsid bash "$STATE/zrok-public-supervisor.sh" >/dev/null 2>&1 &
+  nohup setsid bash "$STATE/zrok-public-supervisor.sh" >/dev/null 2>&1 9>&- &
   for _ in $(seq 1 20); do
     zrok_sup_ok && zrok_share_ok && return 0
     sleep 1
@@ -159,6 +163,7 @@ write_state() {
     --argjson zrokShare "$(zrok_share_ok && printf true || printf false)" \
     --arg localHttp "$local_code" \
     --arg publicHttp "$public_code" \
+    --arg publicUrl "$PUBLIC_URL" \
     --arg localTtfb "$local_ttfb" \
     --arg publicTtfb "$public_ttfb" \
     --arg registryUpdatedAt "$registry_at" \
@@ -167,7 +172,10 @@ write_state() {
     '{
       schemaVersion: 1,
       generatedAt: $generatedAt,
-      overall: $overall,
+      overall: (if $overall == "FAILED" or $overall == "RECOVERING" then $overall
+        elif $localHttp != "200" then "FAILED"
+        elif $appSupervisor and $appChild and $watcher and $zrokSupervisor and $zrokShare and $publicHttp == "200" then "HEALTHY"
+        else "DEGRADED" end),
       git: { deployedSha: (if $deployedSha == "" then null else $deployedSha end),
              originMainSha: (if $originMainSha == "" then null else $originMainSha end) },
       services: {
@@ -182,7 +190,7 @@ write_state() {
         localTtfbSeconds: ($localTtfb | tonumber),
         publicHttp: $publicHttp,
         publicTtfbSeconds: ($publicTtfb | tonumber),
-        publicUrl: "https://sisyphus.share.zrok.io"
+        publicUrl: $publicUrl
       },
       crowdin: {
         registryUpdatedAt: (if $registryUpdatedAt == "" then null else $registryUpdatedAt end),
@@ -276,7 +284,8 @@ start_cmd() {
   fi
   rm -f "$STOP_FILE"
   export ZEROERA_SUPERVISOR_MODE=1
-  nohup setsid bash "$0" run >/dev/null 2>&1 &
+  export ZEROERA_ALLOW_AUTO_DISPATCH="${ZEROERA_ALLOW_AUTO_DISPATCH:-1}"
+  nohup setsid bash "$0" run >/dev/null 2>&1 9>&- &
   for _ in $(seq 1 10); do
     [ -f "$SUPERVISOR_PID_FILE" ] && return 0
     sleep 1
@@ -306,6 +315,7 @@ restart_cmd() {
 
 run_cmd() {
   export ZEROERA_SUPERVISOR_MODE=1
+  export ZEROERA_ALLOW_AUTO_DISPATCH="${ZEROERA_ALLOW_AUTO_DISPATCH:-1}"
   printf '%s\n' "$$" >"$SUPERVISOR_PID_FILE"
   trap 'touch "$STOP_FILE"; rm -f "$SUPERVISOR_PID_FILE"; exit 0' TERM INT
   local failures=0
@@ -313,6 +323,13 @@ run_cmd() {
     if ensure_all; then
       failures=0
       write_state "$(overall_state)"
+      # Bounded Crowdin schedule recovery: dispatch at most once per dedupe
+      # window, only when ZEROERA_ALLOW_AUTO_DISPATCH=1 (set by start_cmd).
+      if [ -f "$ROOT/scripts/operations/crowdin-schedule-watchdog.mjs" ]; then
+        timeout 120 node "$ROOT/scripts/operations/crowdin-schedule-watchdog.mjs" --dispatch-if-stale >/dev/null 2>&1 \
+          && log "crowdin watchdog: recent sync OK" \
+          || log "crowdin watchdog: stale-sync recovery checked (see ops:watchdog)"
+      fi
     else
       failures=$((failures + 1))
       log "ensure_all failed (count=$failures)"

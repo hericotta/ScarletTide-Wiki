@@ -1,9 +1,10 @@
 import type { PageServerLoad } from './$types';
 import { getStory } from '#lib/server/data';
 import { paginate } from '#lib/pagination';
+import { searchText } from '#lib/search-text';
 
 function haystack(entry: any): string {
-  return [
+  return searchText([
     entry.id,
     entry.kind,
     entry.title,
@@ -17,10 +18,7 @@ function haystack(entry: any): string {
     entry.section,
     ...entry.lines.flatMap((line: any) => [line.label, line.text, line.textValue?.vi, line.textValue?.en]),
     ...entry.heroes.flatMap((hero: any) => [hero.id, hero.name?.zh, hero.name?.vi, hero.name?.en])
-  ]
-    .filter(Boolean)
-    .join(' ')
-    .toLowerCase();
+  ]);
 }
 
 export const load: PageServerLoad = ({ url }) => {

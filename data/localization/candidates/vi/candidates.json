@@ -1,0 +1,595 @@
+{
+  "schemaVersion": 1,
+  "locale": "vi",
+  "languageName": "vi",
+  "sourceLanguage": "zh-CN",
+  "description": "Seeded candidate set produced by the ZeroERA localization skills. Not approved, not uploaded. Technical layers are computed; semantic/linguistic/terminology layers are agent self-assessment pending human/native review.",
+  "generatedBy": "scripts/localization/build-candidate-seed.mjs",
+  "candidates": [
+    {
+      "stringId": 15117,
+      "sourceKey": "UI.SDeck.AxeLine",
+      "file": "StringCn_zh-Hans.textmap.json",
+      "category": "UI",
+      "source": "感受战栗吧！",
+      "locale": "vi",
+      "candidate": "Hãy run sợ đi!",
+      "contextRefs": [
+        "data/localization/intelligence/source-context/index.json",
+        "data/localization/intelligence/translation-memory/vi.jsonl"
+      ],
+      "tmMatches": [],
+      "terminologyDecisions": [],
+      "modelVersion": "zeroera-localization-agent/seed-2026-12-10",
+      "skillVersions": {
+        "zeroera-translation-intelligence": "1",
+        "zeroera-vietnamese-localization": "1",
+        "zeroera-game-mechanics-writing": "1",
+        "zeroera-multilingual-localization": "1",
+        "zeroera-terminology-governance": "1",
+        "zeroera-localization-lqa": "1",
+        "zeroera-translation-review": "1"
+      },
+      "lqa": {
+        "layers": {
+          "semantic": {
+            "status": "SELF-ASSESSED",
+            "score": 28
+          },
+          "linguistic": {
+            "status": "SELF-ASSESSED",
+            "score": 18
+          },
+          "terminology": {
+            "status": "SELF-ASSESSED",
+            "score": 14
+          },
+          "mechanical": {
+            "status": "PASS",
+            "score": 25
+          },
+          "technical": {
+            "status": "PASS",
+            "score": 10
+          }
+        },
+        "findings": [],
+        "total": 95,
+        "band": "high-quality"
+      },
+      "confidence": "high",
+      "reviewStatus": "pending-human-review",
+      "revisionHistory": [
+        {
+          "revision": 1,
+          "at": "2026-12-10T00:00:00.000Z",
+          "by": "zeroera-localization-agent/seed-2026-12-10",
+          "decision": "created",
+          "reason": "Seed candidate batch."
+        }
+      ],
+      "existing": {
+        "target": "Hài Ảnh Miêu (Đòn Nện Mạnh gây 150 sát thương, có thể hạ gục chỉ bằng một đòn), Sứa Vuốt Hung, Bạch Tuộc.",
+        "decision": "replace",
+        "reason": "Live-confirmed critical defect: target belongs to a different source string."
+      }
+    },
+    {
+      "stringId": 299,
+      "sourceKey": "BlueprintDes.30023",
+      "file": "StringCn_zh-Hans.textmap.json",
+      "category": "Items",
+      "source": "可制作装备：高级雾霭假面。蓝图可反复使用",
+      "locale": "vi",
+      "candidate": "Trang bị có thể chế tạo: Mặt Nạ Mù Sương Cao Cấp. Bản vẽ có thể dùng lại nhiều lần.",
+      "contextRefs": [
+        "data/localization/intelligence/source-context/index.json",
+        "data/localization/intelligence/translation-memory/vi.jsonl"
+      ],
+      "tmMatches": [],
+      "terminologyDecisions": [],
+      "modelVersion": "zeroera-localization-agent/seed-2026-12-10",
+      "skillVersions": {
+        "zeroera-translation-intelligence": "1",
+        "zeroera-vietnamese-localization": "1",
+        "zeroera-game-mechanics-writing": "1",
+        "zeroera-multilingual-localization": "1",
+        "zeroera-terminology-governance": "1",
+        "zeroera-localization-lqa": "1",
+        "zeroera-translation-review": "1"
+      },
+      "lqa": {
+        "layers": {
+          "semantic": {
+            "status": "SELF-ASSESSED",
+            "score": 28
+          },
+          "linguistic": {
+            "status": "SELF-ASSESSED",
+            "score": 18
+          },
+          "terminology": {
+            "status": "SELF-ASSESSED",
+            "score": 14
+          },
+          "mechanical": {
+            "status": "PASS",
+            "score": 25
+          },
+          "technical": {
+            "status": "PASS",
+            "score": 10
+          }
+        },
+        "findings": [],
+        "total": 95,
+        "band": "high-quality"
+      },
+      "confidence": "high",
+      "reviewStatus": "pending-human-review",
+      "revisionHistory": [
+        {
+          "revision": 1,
+          "at": "2026-12-10T00:00:00.000Z",
+          "by": "zeroera-localization-agent/seed-2026-12-10",
+          "decision": "created",
+          "reason": "Seed candidate batch."
+        }
+      ],
+      "existing": {
+        "target": "可制作装备：高级雾霭假面。蓝图可反复使用Có thể chế tạo trang bị: Mặt Nạ Mù Sương Cao Cấp\nBản vẽ có thể tái sử dụng nhiều lần",
+        "decision": "replace",
+        "reason": "Live-confirmed critical defect: Chinese source prefix concatenated with the translation."
+      }
+    },
+    {
+      "stringId": 1775,
+      "sourceKey": "DesRTW-5_Attack_1",
+      "file": "StringCn_zh-Hans.textmap.json",
+      "category": "Skills",
+      "source": "射出一枚扫描针，攻击11码内最近的敌人，造成攻击力50%的物理伤害，冷却2秒",
+      "locale": "vi",
+      "candidate": "Bắn ra một mũi kim quét, tấn công kẻ địch gần nhất trong phạm vi 11m, gây Sát Thương Vật Lý bằng 50% Tấn Công. CD: 2s.",
+      "contextRefs": [
+        "data/localization/intelligence/source-context/index.json",
+        "data/localization/intelligence/translation-memory/vi.jsonl"
+      ],
+      "tmMatches": [],
+      "terminologyDecisions": [],
+      "modelVersion": "zeroera-localization-agent/seed-2026-12-10",
+      "skillVersions": {
+        "zeroera-translation-intelligence": "1",
+        "zeroera-vietnamese-localization": "1",
+        "zeroera-game-mechanics-writing": "1",
+        "zeroera-multilingual-localization": "1",
+        "zeroera-terminology-governance": "1",
+        "zeroera-localization-lqa": "1",
+        "zeroera-translation-review": "1"
+      },
+      "lqa": {
+        "layers": {
+          "semantic": {
+            "status": "SELF-ASSESSED",
+            "score": 28
+          },
+          "linguistic": {
+            "status": "SELF-ASSESSED",
+            "score": 18
+          },
+          "terminology": {
+            "status": "SELF-ASSESSED",
+            "score": 14
+          },
+          "mechanical": {
+            "status": "PASS",
+            "score": 25
+          },
+          "technical": {
+            "status": "PASS",
+            "score": 10
+          }
+        },
+        "findings": [],
+        "total": 95,
+        "band": "high-quality"
+      },
+      "confidence": "high",
+      "reviewStatus": "pending-human-review",
+      "revisionHistory": [
+        {
+          "revision": 1,
+          "at": "2026-12-10T00:00:00.000Z",
+          "by": "zeroera-localization-agent/seed-2026-12-10",
+          "decision": "created",
+          "reason": "Seed candidate batch."
+        }
+      ],
+      "existing": {
+        "target": "Bắn ra một mũi kim quét về phía kẻ địch gần nhất trong phạm vi 1s, gây Sát Thương Vật Lý bằng 50% Tấn Công.\nCD: 2s.",
+        "decision": "replace",
+        "reason": "Live-confirmed major defect: range 11码 rendered as 1s."
+      }
+    },
+    {
+      "stringId": 1123,
+      "sourceKey": "CookLevelUpgrade_Des",
+      "file": "StringCn_zh-Hans.textmap.json",
+      "category": "System",
+      "source": "解锁{0}级<sprite name=icon_personalskills_3_2>烹饪配方",
+      "locale": "vi",
+      "candidate": "Mở khóa công thức nấu ăn cấp {0} <sprite name=icon_personalskills_3_2>",
+      "contextRefs": [
+        "data/localization/intelligence/source-context/index.json",
+        "data/localization/intelligence/translation-memory/vi.jsonl"
+      ],
+      "tmMatches": [],
+      "terminologyDecisions": [],
+      "modelVersion": "zeroera-localization-agent/seed-2026-12-10",
+      "skillVersions": {
+        "zeroera-translation-intelligence": "1",
+        "zeroera-vietnamese-localization": "1",
+        "zeroera-game-mechanics-writing": "1",
+        "zeroera-multilingual-localization": "1",
+        "zeroera-terminology-governance": "1",
+        "zeroera-localization-lqa": "1",
+        "zeroera-translation-review": "1"
+      },
+      "lqa": {
+        "layers": {
+          "semantic": {
+            "status": "SELF-ASSESSED",
+            "score": 28
+          },
+          "linguistic": {
+            "status": "SELF-ASSESSED",
+            "score": 18
+          },
+          "terminology": {
+            "status": "SELF-ASSESSED",
+            "score": 14
+          },
+          "mechanical": {
+            "status": "PASS",
+            "score": 25
+          },
+          "technical": {
+            "status": "PASS",
+            "score": 10
+          }
+        },
+        "findings": [],
+        "total": 95,
+        "band": "high-quality"
+      },
+      "confidence": "high",
+      "reviewStatus": "pending-human-review",
+      "revisionHistory": [
+        {
+          "revision": 1,
+          "at": "2026-12-10T00:00:00.000Z",
+          "by": "zeroera-localization-agent/seed-2026-12-10",
+          "decision": "created",
+          "reason": "Seed candidate batch."
+        }
+      ],
+      "existing": {
+        "target": "Mở khóa công thức nấu ăn <sprite name=icon_personalskills_3_2> cấp 0",
+        "decision": "replace",
+        "reason": "Live-confirmed critical defect: placeholder {0} lost (literal 0 shown)."
+      }
+    },
+    {
+      "stringId": 25381,
+      "sourceKey": "Buff.json#0.Comment",
+      "file": "ScarletTide-ZeroEra-GameTables/Buff.json",
+      "category": "Buffs",
+      "source": "爬塔·加攻:己方全体攻击+5%(整场)",
+      "locale": "vi",
+      "candidate": "Leo tháp · Tăng công: toàn bộ đồng minh +5% Tấn Công (cả trận)",
+      "contextRefs": [
+        "data/localization/intelligence/source-context/index.json",
+        "data/localization/intelligence/translation-memory/vi.jsonl"
+      ],
+      "tmMatches": [],
+      "terminologyDecisions": [],
+      "modelVersion": "zeroera-localization-agent/seed-2026-12-10",
+      "skillVersions": {
+        "zeroera-translation-intelligence": "1",
+        "zeroera-vietnamese-localization": "1",
+        "zeroera-game-mechanics-writing": "1",
+        "zeroera-multilingual-localization": "1",
+        "zeroera-terminology-governance": "1",
+        "zeroera-localization-lqa": "1",
+        "zeroera-translation-review": "1"
+      },
+      "lqa": {
+        "layers": {
+          "semantic": {
+            "status": "SELF-ASSESSED",
+            "score": 28
+          },
+          "linguistic": {
+            "status": "SELF-ASSESSED",
+            "score": 18
+          },
+          "terminology": {
+            "status": "SELF-ASSESSED",
+            "score": 14
+          },
+          "mechanical": {
+            "status": "PASS",
+            "score": 25
+          },
+          "technical": {
+            "status": "PASS",
+            "score": 10
+          }
+        },
+        "findings": [],
+        "total": 95,
+        "band": "high-quality"
+      },
+      "confidence": "high",
+      "reviewStatus": "pending-human-review",
+      "revisionHistory": [
+        {
+          "revision": 1,
+          "at": "2026-12-10T00:00:00.000Z",
+          "by": "zeroera-localization-agent/seed-2026-12-10",
+          "decision": "created",
+          "reason": "Seed candidate batch."
+        }
+      ],
+      "existing": {
+        "target": "Leo tháp · Tăng sát thương: Tăng 5% sát thương cho toàn đội (toàn trận)",
+        "decision": "replace",
+        "reason": "Potential semantic drift: source increases ATK, existing target says damage. Needs review before change."
+      }
+    },
+    {
+      "stringId": 145,
+      "sourceKey": "AvgSummary.3002bb",
+      "file": "StringCn_zh-Hans.textmap.json",
+      "category": "Story",
+      "source": "靠港前，奥普雷和医疗5号向大家介绍维多利亚：这是诺瓦帝国的盟友，也是历任领航者上任后的第一站。防卫3号刚讲完四个城区和宫宴的安排，雷达就发出了灾祸预警。",
+      "locale": "vi",
+      "candidate": "Trước khi cập cảng, Opray và RTW-5 giới thiệu Victoria với mọi người: đây là đồng minh của Đế Quốc Nova, đồng thời là điểm dừng đầu tiên của mỗi Người Dẫn Lối sau khi nhậm chức. RPW-3 vừa trình bày xong kế hoạch cho bốn khu vực và yến tiệc cung đình thì radar phát ra cảnh báo tai họa.",
+      "contextRefs": [
+        "data/localization/intelligence/source-context/index.json",
+        "data/localization/intelligence/translation-memory/vi.jsonl"
+      ],
+      "tmMatches": [],
+      "terminologyDecisions": [],
+      "modelVersion": "zeroera-localization-agent/seed-2026-12-10",
+      "skillVersions": {
+        "zeroera-translation-intelligence": "1",
+        "zeroera-vietnamese-localization": "1",
+        "zeroera-game-mechanics-writing": "1",
+        "zeroera-multilingual-localization": "1",
+        "zeroera-terminology-governance": "1",
+        "zeroera-localization-lqa": "1",
+        "zeroera-translation-review": "1"
+      },
+      "lqa": {
+        "layers": {
+          "semantic": {
+            "status": "SELF-ASSESSED",
+            "score": 28
+          },
+          "linguistic": {
+            "status": "SELF-ASSESSED",
+            "score": 18
+          },
+          "terminology": {
+            "status": "SELF-ASSESSED",
+            "score": 14
+          },
+          "mechanical": {
+            "status": "PASS",
+            "score": 25
+          },
+          "technical": {
+            "status": "PASS",
+            "score": 10
+          }
+        },
+        "findings": [],
+        "total": 95,
+        "band": "high-quality"
+      },
+      "confidence": "high",
+      "reviewStatus": "pending-human-review",
+      "revisionHistory": [
+        {
+          "revision": 1,
+          "at": "2026-12-10T00:00:00.000Z",
+          "by": "zeroera-localization-agent/seed-2026-12-10",
+          "decision": "created",
+          "reason": "Seed candidate batch."
+        }
+      ],
+      "existing": {
+        "target": "：",
+        "decision": "replace",
+        "reason": "Live-confirmed critical defect: catastrophic truncation (target is only a colon)."
+      }
+    }
+  ],
+  "corrections": [
+    {
+      "stringId": 833,
+      "sourceKey": "CabinLine.Text.3004007",
+      "file": "StringCn_zh-Hans.textmap.json",
+      "source": "充电中……电量百分之六十三……领航者，晚安。",
+      "existingTarget": "Đang sạc... Dung lượng pin còn 62%... Người Dẫn Lối, chúc ngủ ngon.",
+      "defect": "Numeric error: source 63%, target 62%.",
+      "candidate": "Đang sạc…… Pin còn 63%…… Người Dẫn Lối, chúc ngủ ngon.",
+      "locale": "vi",
+      "kind": "correction-of-approved-defect",
+      "lqa": {
+        "findings": [],
+        "technical": "PASS"
+      },
+      "reviewStatus": "pending-human-review",
+      "revisionHistory": [
+        {
+          "revision": 1,
+          "at": "2026-12-10T00:00:00.000Z",
+          "by": "zeroera-localization-agent/seed-2026-12-10",
+          "decision": "created",
+          "reason": "Batch-2 correction of a live-confirmed defect."
+        }
+      ]
+    },
+    {
+      "stringId": 15575,
+      "sourceKey": "UI.SDeck.Desc.Serval7",
+      "file": "StringCn_zh-Hans.textmap.json",
+      "source": "放下 {0} 秒后潜伏（半透明、不挡路、选不中、范围打不到）。第一个走进他这一格的敌人触发闪身背刺：周围 {1} 格内所有敌人各 {2}，然后现身变成普通近战。",
+      "existingTarget": "Sau khi được triển khai 0 giây, ... gây 2 sát thương ... phạm vi 1 ô ...",
+      "defect": "Placeholders {0},{1},{2} replaced by literal values; values swapped.",
+      "candidate": "Sau {0} giây kể từ khi được đặt xuống, Serval sẽ ẩn nấp (bán trong suốt, không cản đường, không thể bị chọn làm mục tiêu, không thể bị đánh trúng bởi đòn đánh diện rộng). Kẻ địch đầu tiên bước vào ô của Serval sẽ kích hoạt đòn đâm lén: gây {2} sát thương lên mọi kẻ địch trong {1} ô xung quanh, sau đó Serval hiện ra và trở thành cận chiến thường.",
+      "locale": "vi",
+      "kind": "correction-of-approved-defect",
+      "lqa": {
+        "findings": [],
+        "technical": "PASS"
+      },
+      "reviewStatus": "pending-human-review",
+      "revisionHistory": [
+        {
+          "revision": 1,
+          "at": "2026-12-10T00:00:00.000Z",
+          "by": "zeroera-localization-agent/seed-2026-12-10",
+          "decision": "created",
+          "reason": "Batch-2 correction of a live-confirmed defect."
+        }
+      ]
+    },
+    {
+      "stringId": 1345,
+      "sourceKey": "CraftLevelUpgrade_Des",
+      "file": "StringCn_zh-Hans.textmap.json",
+      "source": "解锁{0}级<sprite name=icon_personalskills_4_2>制造配方",
+      "existingTarget": "Mở khóa công thức nấu ăn <sprite name=icon_personalskills_4_2> cấp 0",
+      "defect": "Placeholder {0} lost; says cooking recipe for a crafting recipe.",
+      "candidate": "Mở khóa công thức chế tạo cấp {0} <sprite name=icon_personalskills_4_2>",
+      "locale": "vi",
+      "kind": "correction-of-approved-defect",
+      "lqa": {
+        "findings": [],
+        "technical": "PASS"
+      },
+      "reviewStatus": "pending-human-review",
+      "revisionHistory": [
+        {
+          "revision": 1,
+          "at": "2026-12-10T00:00:00.000Z",
+          "by": "zeroera-localization-agent/seed-2026-12-10",
+          "decision": "created",
+          "reason": "Batch-2 correction of a live-confirmed defect."
+        }
+      ]
+    },
+    {
+      "stringId": 1535,
+      "sourceKey": "CropLevelUpgrade_Des",
+      "file": "StringCn_zh-Hans.textmap.json",
+      "source": "解锁{0}级<sprite name=icon_personalskills_2_2>作物种",
+      "existingTarget": "Mở khóa giống cây trônf <sprite name=icon_personalskills_2_2> cấp 0",
+      "defect": "Placeholder {0} lost; spelling error trônf.",
+      "candidate": "Mở khóa giống cây trồng cấp {0} <sprite name=icon_personalskills_2_2>",
+      "locale": "vi",
+      "kind": "correction-of-approved-defect",
+      "lqa": {
+        "findings": [],
+        "technical": "PASS"
+      },
+      "reviewStatus": "pending-human-review",
+      "revisionHistory": [
+        {
+          "revision": 1,
+          "at": "2026-12-10T00:00:00.000Z",
+          "by": "zeroera-localization-agent/seed-2026-12-10",
+          "decision": "created",
+          "reason": "Batch-2 correction of a live-confirmed defect."
+        }
+      ]
+    },
+    {
+      "stringId": 1815,
+      "sourceKey": "DesRydon_Ultimate_2",
+      "file": "StringCn_zh-Hans.textmap.json",
+      "source": "回想全体友方过去5秒受到的伤害，每人立即恢复其中的25%（至少恢复攻击力110%），之后5秒内每秒再恢复攻击力25%的生命",
+      "existingTarget": "...trong 3 giây vừa qua...",
+      "defect": "Lookback duration 5s rendered as 3s.",
+      "candidate": "Ghi nhớ sát thương mà toàn bộ đồng minh đã nhận trong 5 giây qua, mỗi người lập tức hồi 25% lượng sát thương đó (tối thiểu bằng 110% Tấn Công), sau đó trong 5 giây tiếp theo mỗi giây hồi thêm HP bằng 25% Tấn Công.",
+      "locale": "vi",
+      "kind": "correction-of-approved-defect",
+      "lqa": {
+        "findings": [],
+        "technical": "PASS"
+      },
+      "reviewStatus": "pending-human-review",
+      "revisionHistory": [
+        {
+          "revision": 1,
+          "at": "2026-12-10T00:00:00.000Z",
+          "by": "zeroera-localization-agent/seed-2026-12-10",
+          "decision": "created",
+          "reason": "Batch-2 correction of a live-confirmed defect."
+        }
+      ]
+    },
+    {
+      "stringId": 1817,
+      "sourceKey": "DesRydon_Ultimate_3",
+      "file": "StringCn_zh-Hans.textmap.json",
+      "source": "回想全体友方过去5秒受到的伤害，每人立即恢复其中的30%（至少恢复攻击力120%），之后5秒内每秒再恢复攻击力30%的生命",
+      "existingTarget": "...trong 3 giây vừa qua...",
+      "defect": "Lookback duration 5s rendered as 3s.",
+      "candidate": "Ghi nhớ sát thương mà toàn bộ đồng minh đã nhận trong 5 giây qua, mỗi người lập tức hồi 30% lượng sát thương đó (tối thiểu bằng 120% Tấn Công), sau đó trong 5 giây tiếp theo mỗi giây hồi thêm HP bằng 30% Tấn Công.",
+      "locale": "vi",
+      "kind": "correction-of-approved-defect",
+      "lqa": {
+        "findings": [],
+        "technical": "PASS"
+      },
+      "reviewStatus": "pending-human-review",
+      "revisionHistory": [
+        {
+          "revision": 1,
+          "at": "2026-12-10T00:00:00.000Z",
+          "by": "zeroera-localization-agent/seed-2026-12-10",
+          "decision": "created",
+          "reason": "Batch-2 correction of a live-confirmed defect."
+        }
+      ]
+    },
+    {
+      "stringId": 1889,
+      "sourceKey": "DesSeverin_Ultimate_4",
+      "file": "StringCn_zh-Hans.textmap.json",
+      "source": "倒流之沙发动，全场敌人定格2.5秒，定格期间敌人受到西维林的伤害提高20%；然后对每个敌人各炸一次血爆，造成攻击力150%的法术伤害；花掉全部血焰，每层再造成攻击力20%的法术伤害；血爆后点燃每个敌人，每秒造成攻击力20%的法术伤害，持续4秒",
+      "existingTarget": "...gây Sát Thương Phép bằng 125% Tấn Công...",
+      "defect": "Damage error: source 150%, target 125%.",
+      "candidate": "Kích hoạt Dòng Cát Hồi Chuyển, đóng băng toàn bộ kẻ địch trên chiến trường trong 2,5 giây; trong thời gian đó sát thương Severin gây lên chúng tăng 20%. Sau đó, mỗi kẻ địch chịu một vụ nổ máu, gây Sát Thương Phép bằng 150% Tấn Công; tiêu hao toàn bộ Huyết Diễm, mỗi tầng gây thêm Sát Thương Phép bằng 20% Tấn Công; sau vụ nổ, thiêu đốt từng kẻ địch, gây Sát Thương Phép bằng 20% Tấn Công mỗi giây trong 4 giây.",
+      "locale": "vi",
+      "kind": "correction-of-approved-defect",
+      "lqa": {
+        "findings": [],
+        "technical": "PASS"
+      },
+      "reviewStatus": "pending-human-review",
+      "revisionHistory": [
+        {
+          "revision": 1,
+          "at": "2026-12-10T00:00:00.000Z",
+          "by": "zeroera-localization-agent/seed-2026-12-10",
+          "decision": "created",
+          "reason": "Batch-2 correction of a live-confirmed defect."
+        }
+      ]
+    }
+  ]
+}

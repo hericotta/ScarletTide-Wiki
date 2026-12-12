@@ -1,6 +1,6 @@
 [
 	{
-		"Comment": "Leo tháp · Tăng sát thương: Tăng 5% sát thương cho toàn đội (toàn trận)",
+		"Comment": "Leo tháp · Tăng công: toàn bộ đồng minh +5% Tấn Công (cả trận)",
 		"Cond": "AbyssBuffCond.Passive",
 		"DataName": "90001_AbyssAtk_Buff",
 		"Des": "AbyssBuffDes.90001",

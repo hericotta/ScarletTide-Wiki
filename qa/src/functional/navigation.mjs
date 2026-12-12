@@ -208,5 +208,28 @@ export const navigationTests = [
       assert(links >= 1, 'Search results did not contain the expected character detail link');
       ctx.setActual(`Slash focused search; Rydon query reached ${ctx.page.url()} with the expected character link.`);
     }
+  },
+  {
+    id: 'NAV-008',
+    name: 'Shell footer shows the localized data freshness date',
+    suite: 'navigation',
+    tags: ['regression', 'presentation'],
+    severity: 'P2',
+    preconditions: 'Meta generatedAt exists in normalized data and the desktop sidebar is visible.',
+    steps: [
+      'Open / in a desktop context.',
+      'Read the sidebar footer freshness block.',
+      'Assert it shows the localized "Data updated" label with a formatted year and no raw ISO timestamp.'
+    ],
+    expected: 'The shell displays when the public data was last updated, formatted for the active locale.',
+    async run(ctx) {
+      await ctx.goto('/');
+      await ctx.page.locator('#app-sidebar').getByText(/Data updated/).waitFor({ state: 'visible', timeout: 15000 });
+      const footer = await ctx.page.locator('#app-sidebar').innerText();
+      assertIncludes(footer, 'Data updated', 'Sidebar footer is missing the data-updated label');
+      assert(/Data updated:.*\d{4}/.test(footer), 'Sidebar freshness date has no formatted year');
+      assert(!/T\d{2}:\d{2}:\d{2}/.test(footer), 'Sidebar freshness shows a raw ISO timestamp');
+      ctx.setActual('Sidebar footer shows a localized, formatted data-updated date.');
+    }
   }
 ];

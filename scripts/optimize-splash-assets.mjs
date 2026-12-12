@@ -1,7 +1,9 @@
 #!/usr/bin/env node
 /**
- * Generate display-sized, deployment-safe derivatives of the original animated
- * ZeroERA splash art. Originals in the source folder are never modified.
+ * Diagnostic: generate display-sized derivatives of the original animated
+ * ZeroERA splash art for comparison only. Originals are never modified and
+ * derivatives are never installed into the website tree - the site serves the
+ * verified R2 originals through data/assets/splash-registry.json.
  *
  * Every derivative is checked for:
  * - identical frame count
@@ -12,11 +14,9 @@
  *
  * Usage:
  *   node scripts/optimize-splash-assets.mjs --source "/path/to/Zeroera Asset"
- *   node scripts/optimize-splash-assets.mjs --source "..." --apply
  *
- * Without --apply the derivatives are written to .asset-cache/splash-optimized.
- * With --apply they replace the web copies in static/assets/splash, while the
- * originals remain in the source folder. Requires ffmpeg with libwebp_anim.
+ * Derivatives are written to .asset-cache/splash-optimized. Requires ffmpeg
+ * with libwebp_anim.
  */
 import crypto from 'node:crypto';
 import fs from 'node:fs';
@@ -25,7 +25,6 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const SPLASH_DIR = path.join(ROOT, 'static', 'assets', 'splash');
 const args = process.argv.slice(2);
 function argValue(name) {
   const index = args.indexOf(name);
@@ -207,15 +206,11 @@ const report = {
 fs.writeFileSync(path.join(outDir, 'manifest.json'), JSON.stringify(report, null, 2));
 
 if (apply) {
-  fs.mkdirSync(SPLASH_DIR, { recursive: true });
-  for (const result of results) {
-    fs.copyFileSync(path.join(outDir, result.file), path.join(SPLASH_DIR, result.file));
-  }
-  const docs = path.join(ROOT, 'docs', 'asset-derivatives.json');
-  fs.mkdirSync(path.dirname(docs), { recursive: true });
-  fs.writeFileSync(docs, JSON.stringify(report, null, 2));
-  console.log(`applied ${results.length} derivatives to static/assets/splash`);
-  console.log(`derivative manifest written to ${path.relative(ROOT, docs)}`);
+  console.error(
+    'Refusing to install derivatives: the site serves the verified R2 originals (data/assets/splash-registry.json). ' +
+      'The generated files are available under .asset-cache/splash-optimized for inspection only.'
+  );
+  process.exitCode = 2;
 } else {
-  console.log(`derivatives written to ${path.relative(ROOT, outDir)} (re-run with --apply to install)`);
+  console.log(`derivatives written to ${path.relative(ROOT, outDir)} (diagnostic only; never installed)`);
 }

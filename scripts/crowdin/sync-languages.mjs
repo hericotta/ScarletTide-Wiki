@@ -25,6 +25,7 @@ import path from 'node:path';
 import {
   UI_MESSAGE_LOCALES,
   canonicalizeLocale,
+  countUsableStrings,
   dedupeLanguageEntries,
   englishLanguageName,
   htmlLangFor,
@@ -36,6 +37,8 @@ import {
   translationPathFor,
   websiteLocaleFor
 } from '../localization/language-registry.mjs';
+
+export { countUsableStrings };
 
 const ROOT = process.cwd();
 const args = process.argv.slice(2);
@@ -61,70 +64,6 @@ function log(message) {
   console.error(`crowdin languages: ${message}`);
 }
 
-function collapse(value) {
-  return String(value ?? '').replace(/\s+/g, ' ').trim();
-}
-
-function commonIdField(rows) {
-  if (!Array.isArray(rows) || rows.length === 0) return null;
-  if (!rows.every((row) => row && typeof row === 'object' && !Array.isArray(row))) return null;
-  for (const candidate of ['ID', 'id', 'Key', 'key']) {
-    if (rows.every((row) => row[candidate] !== undefined && String(row[candidate]).trim() !== '')) {
-      return candidate;
-    }
-  }
-  return null;
-}
-
-/**
- * Count strings that are actually translated (non-empty and different from the
- * source). A file exported at 0% is present but must not make a language ready.
- */
-export function countUsableStrings(source, target) {
-  if (typeof source === 'string') {
-    return typeof target === 'string' && target.trim() !== '' && collapse(target) !== collapse(source) ? 1 : 0;
-  }
-  if (Array.isArray(source) && Array.isArray(target)) {
-    const idField = commonIdField(source);
-    const targetIdsUsable =
-      idField &&
-      target.every((row) => row && row[idField] !== undefined && String(row[idField]).trim() !== '') &&
-      new Set(target.map((row) => String(row[idField]))).size === target.length;
-    const sourceById = targetIdsUsable
-      ? new Map(source.map((row) => [String(row[idField]), row]))
-      : null;
-    let count = 0;
-    const length = Math.min(source.length, target.length);
-    for (let index = 0; index < length; index += 1) {
-      const sourceRow = sourceById ? sourceById.get(String(target[index]?.[idField])) : source[index];
-      const targetRow = target[index];
-      if (!sourceRow || !targetRow || typeof sourceRow !== 'object' || typeof targetRow !== 'object') {
-        continue;
-      }
-      for (const [field, value] of Object.entries(targetRow)) {
-        if (!(field in sourceRow)) continue;
-        count += countUsableStrings(sourceRow[field], value);
-      }
-    }
-    return count;
-  }
-  if (
-    source &&
-    target &&
-    typeof source === 'object' &&
-    typeof target === 'object' &&
-    !Array.isArray(source) &&
-    !Array.isArray(target)
-  ) {
-    let count = 0;
-    for (const [key, value] of Object.entries(target)) {
-      if (!(key in source)) continue;
-      count += countUsableStrings(source[key], value);
-    }
-    return count;
-  }
-  return 0;
-}
 
 function readJson(file) {
   return JSON.parse(fs.readFileSync(file, 'utf8'));

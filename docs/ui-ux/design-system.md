@@ -162,6 +162,7 @@ Elevation is expressed by border + background + shadow, not by stacking many sha
 - Units convert exactly once in `formatTypedValue`: permille (‰) ÷10 → `%` with trimmed zeros, ratio ×100 → `%`, flat values never convert. The `‰` symbol does not appear in the UI.
 - Numbers use locale-aware grouping (`formatNumber(value, locale)`); birthdays use `formatBirthday(raw, locale)` (month/day only, no invented year, no timezone shift).
 - Unverified mappings (no source-backed id→name binding) render an explicit localized fallback ("Unverified …") — never a guessed name. Registry evidence and blocked sets: `docs/localization/attribute-registry.md`, `docs/localization/enum-mapping-registry.md`.
+- The localization resolver (`t()`) never renders an internal key: missing translations degrade locale → en → vi → localized generic. Ordinary headers/placeholders must not name source tables or internal fields (e.g. no "DataName", no table names in page descriptions); the verbatim raw browser (`/database`, `/api/raw`) is the explicitly labelled advanced-inspection area.
 
 ### Filters
 
@@ -268,3 +269,5 @@ Rules:
 | 2026-12-09 | Added responsive QA viewports | Visual QA requirements |
 | 2026-12-09 | Added Global Search shell dialog contract (`Ctrl/Cmd+K`, grouped results, `/api/search`) | UX-012 shell-level command search |
 | 2026-12-09 | Added semantic presentation contract (attribute/enum registries, permille→percent, locale birthdays) | UX-020 global presentation audit |
+| 2026-12-09 | Localization resolver never renders internal keys; ordinary copy must not name source tables/fields; raw browser explicitly labelled advanced inspection | UX-021 human-centered presentation pipeline |
+| 2026-12-10 | Sidebar footer shows localized data-updated timestamp from `meta.generatedAt` (hidden when invalid) | UX-013 data freshness |

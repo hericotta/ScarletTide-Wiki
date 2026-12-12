@@ -214,3 +214,189 @@ test('rollback restores the previous build when production restart fails', (t) =
   assert.equal(fs.readFileSync(path.join(state, 'build', 'marker.txt'), 'utf8'), 'previous-good-build\n');
   assert.equal(fs.readFileSync(path.join(state, 'deployed-sha'), 'utf8'), 'previous-sha\n', 'rollback must not advance the deployed SHA');
 });
+
+// --- deploy_once data pipeline -------------------------------------------------
+// deploy_once must build and validate normalized data from the target commit
+// before the app build and any promotion. Every failure mode must leave the
+// running production build, its paired data, and the deployed SHA untouched.
+const FAKE_NPM = `#!/usr/bin/env bash
+echo "fake-npm $*" >> "$FAKE_NPM_LOG"
+case "$*" in
+  "run data:build")
+    [ "\${FAKE_DATA_BUILD_RC:-0}" = "0" ] || exit "$FAKE_DATA_BUILD_RC"
+    mkdir -p data/normalized data/source/game-tables/ScarletTide-ZeroEra-GameTables
+    printf '%s' "\${FAKE_DATA_CONTENT:-good-data}" > data/normalized/marker.json
+    printf '{}' > data/normalized/meta.json
+    printf 'raw-table' > data/source/game-tables/ScarletTide-ZeroEra-GameTables/Raw.json
+    ;;
+  "run data:validate") exit "\${FAKE_DATA_VALIDATE_RC:-0}" ;;
+  "run build")
+    [ "\${FAKE_APP_BUILD_RC:-0}" = "0" ] || exit "$FAKE_APP_BUILD_RC"
+    if [ "\${FAKE_BUILD_SLEEP:-0}" = "1" ]; then sleep 10; fi
+    mkdir -p build/client
+    printf 'new-app' > build/index.js
+    ;;
+  *) echo "unexpected npm args: $*" >&2; exit 99 ;;
+esac
+`;
+
+function makeDeploySandbox(t) {
+  const sandbox = makeSandbox(t);
+  const bin = path.join(sandbox.root, 'bin');
+  fs.mkdirSync(bin, { recursive: true });
+  const npmPath = path.join(bin, 'npm');
+  fs.writeFileSync(npmPath, FAKE_NPM, { mode: 0o755 });
+  fs.mkdirSync(path.join(sandbox.state, 'build', 'data'), { recursive: true });
+  fs.writeFileSync(path.join(sandbox.state, 'build', 'index.js'), 'old-app');
+  fs.writeFileSync(path.join(sandbox.state, 'build', 'data', 'marker.json'), 'old-data');
+  fs.writeFileSync(path.join(sandbox.state, 'deployed-sha'), 'oldsha\n');
+  return { ...sandbox, bin, npmLog: path.join(sandbox.root, 'npm.log') };
+}
+
+function runDeployOnce(sandbox, extraEnv = {}) {
+  const harness = [
+    `source "${sandbox.sandboxScript}"`,
+    'remote_sha() { printf \'%s\\n\' "$FAKE_REMOTE_SHA"; }',
+    'ensure_worktree() { :; }',
+    'install_deps() { :; }',
+    'check_build() { return "${FAKE_CANDIDATE_RC:-0}"; }',
+    'restart_production() { return "${FAKE_RESTART_RC:-0}"; }',
+    'deploy_once'
+  ].join('; ');
+  const result = spawnSync('bash', ['-c', harness], {
+    encoding: 'utf8',
+    timeout: 120000,
+    env: {
+      ...process.env,
+      PATH: `${sandbox.bin}:${process.env.PATH}`,
+      ZEROERA_DEPLOY_WORKTREE: sandbox.deployWt,
+      ZEROERA_ENV_FILE: sandbox.envFile,
+      FAKE_NPM_LOG: sandbox.npmLog,
+      FAKE_REMOTE_SHA: 'newsha',
+      ...extraEnv
+    }
+  });
+  const stateJson = JSON.parse(fs.readFileSync(path.join(sandbox.state, 'auto-deploy-state.json'), 'utf8'));
+  return { status: result.status, output: `${result.stdout ?? ''}\n${result.stderr ?? ''}`, stateJson };
+}
+
+function assertProductionUntouched(sandbox, expectedSha = 'oldsha\n') {
+  assert.equal(fs.readFileSync(path.join(sandbox.state, 'deployed-sha'), 'utf8'), expectedSha);
+  assert.equal(fs.readFileSync(path.join(sandbox.state, 'build', 'index.js'), 'utf8'), 'old-app');
+  assert.equal(fs.readFileSync(path.join(sandbox.state, 'build', 'data', 'marker.json'), 'utf8'), 'old-data');
+}
+
+test('deploy_once builds data, validates, builds app, then promotes build + paired data', (t) => {
+  const sandbox = makeDeploySandbox(t);
+  const { status, output, stateJson } = runDeployOnce(sandbox, { FAKE_DATA_CONTENT: 'fresh-data' });
+  assert.equal(status, 0, output);
+  assert.equal(fs.readFileSync(path.join(sandbox.state, 'deployed-sha'), 'utf8'), 'newsha\n');
+  assert.equal(fs.readFileSync(path.join(sandbox.state, 'build', 'index.js'), 'utf8'), 'new-app');
+  assert.equal(fs.readFileSync(path.join(sandbox.state, 'build', 'data', 'marker.json'), 'utf8'), 'fresh-data');
+  assert.equal(
+    fs.readFileSync(path.join(sandbox.state, 'build', 'raw-tables', 'Raw.json'), 'utf8'),
+    'raw-table'
+  );
+  const backups = fs.readdirSync(sandbox.state).filter((name) => name.startsWith('build.previous-'));
+  assert.equal(backups.length, 1, 'previous build must be retained for rollback');
+  assert.equal(stateJson.lastResult, 'deployed');
+  const npmCalls = fs.readFileSync(sandbox.npmLog, 'utf8');
+  assert.ok(npmCalls.indexOf('data:build') < npmCalls.indexOf('run build'), 'data must be built before the app');
+});
+
+test('deploy_once: data:build failure leaves production untouched', (t) => {
+  const sandbox = makeDeploySandbox(t);
+  const { status, stateJson } = runDeployOnce(sandbox, { FAKE_DATA_BUILD_RC: '7' });
+  assert.notEqual(status, 0);
+  assertProductionUntouched(sandbox);
+  assert.equal(stateJson.lastResult, 'data-build-failed');
+});
+
+test('deploy_once: data:validate failure leaves production untouched', (t) => {
+  const sandbox = makeDeploySandbox(t);
+  const { status, stateJson } = runDeployOnce(sandbox, { FAKE_DATA_VALIDATE_RC: '7' });
+  assert.notEqual(status, 0);
+  assertProductionUntouched(sandbox);
+  assert.equal(stateJson.lastResult, 'data-validation-failed');
+});
+
+test('deploy_once: application build failure leaves production untouched', (t) => {
+  const sandbox = makeDeploySandbox(t);
+  const { status, stateJson } = runDeployOnce(sandbox, { FAKE_APP_BUILD_RC: '7' });
+  assert.notEqual(status, 0);
+  assertProductionUntouched(sandbox);
+  assert.equal(stateJson.lastResult, 'build-failed');
+});
+
+test('deploy_once: candidate failure leaves production untouched', (t) => {
+  const sandbox = makeDeploySandbox(t);
+  const { status, stateJson } = runDeployOnce(sandbox, { FAKE_CANDIDATE_RC: '1' });
+  assert.notEqual(status, 0);
+  assertProductionUntouched(sandbox);
+  assert.equal(stateJson.lastResult, 'candidate-health-failed');
+});
+
+test('deploy_once: restart failure rolls back build and its paired data', (t) => {
+  const sandbox = makeDeploySandbox(t);
+  const { status, stateJson } = runDeployOnce(sandbox, { FAKE_RESTART_RC: '1', FAKE_DATA_CONTENT: 'fresh-data' });
+  assert.notEqual(status, 0);
+  assertProductionUntouched(sandbox);
+  assert.equal(stateJson.lastResult, 'restart-failed');
+});
+
+test('child processes must not inherit the deployment flock (lock survives watcher death)', (t) => {
+  const sandbox = makeDeploySandbox(t);
+  // Simulate the watcher being killed mid-build: the harness is hard-killed
+  // by the spawn timeout while the fake build (and its sleep child) still
+  // hold inherited file descriptors. If the build spawn inherits fd 9, the
+  // flock stays held by the orphaned sleeper and no future watcher can ever
+  // deploy again ("another deployment holds the lock" forever).
+  const harness = [
+    `source "${sandbox.sandboxScript}"`,
+    'remote_sha() { printf \'%s\\n\' "$FAKE_REMOTE_SHA"; }',
+    'ensure_worktree() { :; }',
+    'install_deps() { :; }',
+    'check_build() { return 0; }',
+    'restart_production() { return 0; }',
+    'deploy_once'
+  ].join('; ');
+  spawnSync('bash', ['-c', harness], {
+    encoding: 'utf8',
+    timeout: 2500,
+    env: {
+      ...process.env,
+      PATH: `${sandbox.bin}:${process.env.PATH}`,
+      ZEROERA_DEPLOY_WORKTREE: sandbox.deployWt,
+      ZEROERA_ENV_FILE: sandbox.envFile,
+      FAKE_NPM_LOG: sandbox.npmLog,
+      FAKE_REMOTE_SHA: 'newsha',
+      FAKE_BUILD_SLEEP: '1'
+    }
+  });
+  const lockPath = path.join(sandbox.state, 'auto-deploy.lock');
+  const probe = spawnSync('flock', ['-n', lockPath, 'true'], { encoding: 'utf8', timeout: 10000 });
+  assert.equal(probe.status, 0, 'deployment lock must be free after the watcher process died mid-build');
+});
+
+test('status reports the selected watcher root and head SHA', (t) => {
+  const sandbox = makeSandbox(t);
+  const result = spawnSync('bash', ['-c', `source "${sandbox.sandboxScript}"; status`], {
+    encoding: 'utf8',
+    timeout: 60000,
+    env: { ...process.env, ZEROERA_DEPLOY_WORKTREE: sandbox.deployWt }
+  });
+  assert.equal(result.status, 0, result.stderr);
+  const parsed = JSON.parse(result.stdout);
+  assert.equal(parsed.watcherRoot, sandbox.root);
+  assert.equal(typeof parsed.watcherHeadSha, 'string');
+  assert.ok(parsed.watcherHeadSha.length > 0);
+});
+
+test('deploy_once: no-op cycle runs no builds at all', (t) => {
+  const sandbox = makeDeploySandbox(t);
+  const { status, stateJson } = runDeployOnce(sandbox, { FAKE_REMOTE_SHA: 'oldsha' });
+  assert.equal(status, 0);
+  assertProductionUntouched(sandbox);
+  assert.equal(stateJson.lastResult, 'no-change');
+  assert.equal(fs.existsSync(sandbox.npmLog), false, 'no npm build may run on a no-op cycle');
+});

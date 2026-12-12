@@ -1,6 +1,6 @@
 [
 	{
-		"Comment": "",
+		"Comment": "Tower Climb · ATK Up: All allies ATK +5% (entire battle)",
 		"Cond": "AbyssBuffCond. Passive",
 		"DataName": "90001_AbyssAtk_Buff",
 		"Des": "AbyssBuffDes.9001",
@@ -44,7 +44,7 @@
 		"RereLevel": 1
 	},
 	{
-		"Comment": "",
+		"Comment": "Tower Climb · Burn: Within 10s after battle starts, all enemies take 50 damage per second and gain Physical Vulnerability 10% (vulnerability value TBD)",
 		"Cond": "AbyssBuffCond. Passive",
 		"DataName": "90005_AbyssBurn_Buff",
 		"Des": "AbyssBuffDes.9005",
@@ -55,7 +55,7 @@
 		"RereLevel": 1
 	},
 	{
-		"Comment": "",
+		"Comment": "Tower Climb · Poison: Within 10s after battle starts, all enemies take 50 damage per second and gain Magic Vulnerability 10% (vulnerability value TBD)",
 		"Cond": "AbyssBuffCond. Passive",
 		"DataName": "90006_AbysPoison_Buff",
 		"Des": "AbyssBuffDes.90006",

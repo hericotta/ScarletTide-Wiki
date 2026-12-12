@@ -80,9 +80,10 @@ export const listTests = [
       const cardCount = await cards(ctx.page, '/characters/').count();
       assertAtLeast(cardCount, 1, `Rarity ${rarity} returned no characters`);
       const texts = await cards(ctx.page, '/characters/').evaluateAll((items) => items.map((item) => item.innerText));
-      const invalid = texts.filter((text) => !text.includes(`${rarity}★`));
-      assertEqual(invalid.length, 0, `${invalid.length} card(s) did not display the ${rarity}★ badge`);
-      ctx.setActual(`Rarity ${rarity} returned ${cardCount} cards, all with the ${rarity}★ badge.`);
+      const stars = '★'.repeat(Number(rarity));
+      const invalid = texts.filter((text) => !text.includes(stars) || text.includes(`${rarity}★`));
+      assertEqual(invalid.length, 0, `${invalid.length} card(s) did not display ${stars} (or still showed ${rarity}★)`);
+      ctx.setActual(`Rarity ${rarity} returned ${cardCount} cards, all with ${stars} and no numeric prefix.`);
     }
   },
   {
@@ -145,17 +146,20 @@ export const listTests = [
     expected: 'Equipment filtering yields matching cards and card clicks open the correct detail page.',
     async run(ctx) {
       await ctx.goto('/equipment');
-      assertAtLeast(await cards(ctx.page, '/equipment/').count(), 1, 'Equipment list rendered no cards');
+      assertAtLeast(await ctx.page.locator('main [data-equip-piece]').count(), 1, 'Equipment list rendered no pieces');
+      assertAtLeast(await ctx.page.locator('main [data-equipment-set]').count(), 1, 'Equipment list rendered no set entries');
+      assertAtLeast(await ctx.page.locator('main [data-equipment-set] [data-rarity-stars]').count(), 1, 'Equipment set entries show no rarity stars');
       const form = ctx.page.locator('main form[method="GET"]').first();
       const rare = await selectFirstNonEmpty(ctx.page, 'main select[name="rare"]');
       await submitForm(ctx.page, form);
       assertEqual(new URL(ctx.page.url()).searchParams.get('rare'), rare, 'Equipment rarity missing from URL');
-      const filtered = cards(ctx.page, '/equipment/');
+      const filtered = ctx.page.locator('main [data-equip-piece]');
       const count = await filtered.count();
-      assertAtLeast(count, 1, `Equipment rarity ${rare} returned no cards`);
+      assertAtLeast(count, 1, `Equipment rarity ${rare} returned no pieces`);
       const texts = await filtered.evaluateAll((items) => items.map((item) => item.innerText));
-      const invalid = texts.filter((text) => !text.includes(`${rare}★`));
-      assertEqual(invalid.length, 0, `${invalid.length} equipment card(s) lacked the ${rare}★ badge`);
+      const stars = '★'.repeat(Number(rare));
+      const invalid = texts.filter((text) => !text.includes(stars) || text.includes(`${rare}★`));
+      assertEqual(invalid.length, 0, `${invalid.length} equipment card(s) lacked ${stars} (or still showed ${rare}★)`);
       const firstHref = await filtered.first().getAttribute('href');
       await filtered.first().click();
       await ctx.page.waitForURL(`**${firstHref}`, { timeout: 15000 });
@@ -239,6 +243,94 @@ export const listTests = [
       const heading = await mainHeading(ctx.page);
       assert(heading.length > 0, 'Item detail H1 is empty');
       ctx.setActual(`Type ${type} returned ${count} cards; ${href} opened with H1 "${heading}".`);
+    }
+  },
+  {
+    id: 'EQUIP-002',
+    name: 'Equipment Parts selector updates the selected piece without losing the set context',
+    suite: 'modules',
+    tags: ['regression', 'presentation'],
+    severity: 'P1',
+    preconditions: 'An equipment detail fixture with a multi-piece set exists.',
+    steps: [
+      'Open the equipment detail page.',
+      'Assert the set effects and at least two Parts are rendered.',
+      'Select another Part and assert the selected panel and URL update while set effects remain.'
+    ],
+    expected: 'Selecting a Part updates the piece information and shareable URL, keeping the set header/effects.',
+    async run(ctx) {
+      const equipment = ctx.fixtures.equipment;
+      assert(equipment, 'No equipment fixture available');
+      await ctx.goto(equipment.path);
+      const parts = ctx.page.locator('main [data-equip-part]');
+      const partCount = await parts.count();
+      assertAtLeast(partCount, 2, 'Equipment detail shows fewer than two Parts');
+      const setHeader = await ctx.page.locator('main [data-equipment-set-detail] [data-detail-header]').innerText();
+      assert(setHeader.includes('★'), 'Set header does not show rarity stars');
+      const firstPart = parts.first();
+      const firstSelected = await ctx.page.locator('main [data-equip-selected]').innerText();
+      const target = parts.nth(1);
+      const targetId = await target.getAttribute('data-equip-part');
+      await target.click();
+      await ctx.page.waitForTimeout(250);
+      const secondSelected = await ctx.page.locator('main [data-equip-selected]').innerText();
+      assert(secondSelected !== firstSelected, 'Selected piece panel did not change');
+      assertEqual(await firstPart.getAttribute('aria-selected'), 'false', 'Previous Part is still aria-selected');
+      assert(
+        new URL(ctx.page.url()).pathname === `/equipment/${targetId}`,
+        `URL was not updated to the selected piece: ${ctx.page.url()}`
+      );
+      assertEqual(await target.getAttribute('aria-selected'), 'true', 'Selected Part is not marked aria-selected');
+      assert((await ctx.page.locator('main [data-equipment-set-detail] [data-detail-header]').innerText()) === setHeader, 'Set header changed after selecting a Part');
+      ctx.setActual(`Parts ${partCount}; selected ${firstSelected} -> ${secondSelected}; URL ${new URL(ctx.page.url()).pathname}.`);
+    }
+  },
+  {
+    id: 'EQUIP-003',
+    name: 'Set-oriented search and filters keep one entry per set with full rarity availability',
+    suite: 'modules',
+    tags: ['regression', 'presentation'],
+    severity: 'P1',
+    preconditions: 'Equipment sets with localized names exist.',
+    steps: [
+      'Open /equipment and record the first set id, name and rarity levels.',
+      'Search for that set name and assert exactly one set entry with the same id is shown.',
+      'Filter by the first slot and assert no duplicate set entries appear.',
+      'Filter by the first rarity and assert the set rarity indicator still lists every available level.'
+    ],
+    expected: 'Search and filters operate on pieces while the list shows each matching parent set exactly once with its full rarity availability.',
+    async run(ctx) {
+      await ctx.goto('/equipment');
+      const setCards = ctx.page.locator('main [data-equipment-set]');
+      assertAtLeast(await setCards.count(), 1, 'No equipment sets rendered');
+      const first = setCards.first();
+      const setId = await first.getAttribute('data-equipment-set');
+      const setName = (await first.locator('h2').innerText()).replace(/\s*★[\s\S]*$/, '').trim();
+      assert(setName.length > 0, 'First set has no readable name');
+      const rarityBefore = await first.locator('[data-rarity-stars]').first().getAttribute('data-rarity-stars');
+      assert(rarityBefore, 'First set has no rarity indicator');
+
+      const form = () => ctx.page.locator('main form[method="GET"]').first();
+      await ctx.page.locator('main input[name="q"]').fill(setName);
+      await submitForm(ctx.page, form());
+      assertEqual(await ctx.page.locator('main [data-equipment-set]').count(), 1, `Search for set name "${setName}" did not return exactly one set`);
+      assertEqual(await ctx.page.locator('main [data-equipment-set]').first().getAttribute('data-equipment-set'), setId, 'Search returned a different set');
+
+      await ctx.goto('/equipment');
+      const position = await selectFirstNonEmpty(ctx.page, 'main select[name="position"]');
+      await submitForm(ctx.page, form());
+      const ids = await ctx.page.locator('main [data-equipment-set]').evaluateAll((els) => els.map((el) => el.getAttribute('data-equipment-set')));
+      assertAtLeast(ids.length, 1, `Slot filter ${position} returned no sets`);
+      assertEqual(new Set(ids).size, ids.length, `Slot filter ${position} produced duplicate set entries: ${ids.join(',')}`);
+
+      await ctx.goto('/equipment');
+      const rare = await selectFirstNonEmpty(ctx.page, 'main select[name="rare"]');
+      await submitForm(ctx.page, form());
+      const target = ctx.page.locator(`main [data-equipment-set="${setId}"]`);
+      if (await target.count()) {
+        assertEqual(await target.locator('[data-rarity-stars]').first().getAttribute('data-rarity-stars'), rarityBefore, 'Set rarity indicator changed under filtering');
+      }
+      ctx.setActual(`Set ${setId} "${setName}" found once by name; slot ${position} and rarity ${rare} produced no duplicate sets and kept full rarity.`);
     }
   },
   {

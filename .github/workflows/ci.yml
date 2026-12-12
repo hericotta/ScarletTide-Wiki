@@ -50,6 +50,8 @@ jobs:
           node --test \
             tests/admin-auth.test.mjs \
             tests/asset-pipeline.test.mjs \
+            tests/crowdin-agent-workflow.test.mjs \
+            tests/crowdin-autonomous-pipeline.test.mjs \
             tests/crowdin-translations.test.mjs \
             tests/crowdin-prune.test.mjs \
             tests/crowdin-validation.test.mjs \
@@ -57,6 +59,7 @@ jobs:
             tests/hashes.test.mjs \
             tests/import-analysis.test.mjs \
             tests/language-registry.test.mjs \
+            tests/localization-intelligence.test.mjs \
             tests/pagination.test.mjs \
             tests/rust-operations.test.mjs
 

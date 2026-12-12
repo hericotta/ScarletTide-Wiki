@@ -202,8 +202,8 @@ The UI states these limitations explicitly. Do not deploy the admin route public
 
 - No official English game localization exists. English is limited to `Hero.NameEng` plus clearly-labelled secondary item fields.
 - No complete canonical Vietnamese master exists. Crowdin alone covers a small fraction of TextMap keys.
-- Hero and Tidemark pages show splash art from `static/assets/splash/` by naming convention (`{Base}_idle.webp`, `{Base}_FullArt-T.png`, `{Base}Sub1_idle.webp`, `{Base}Sub1_FullArt-T.png`, where `{Base}` is the linked hero DataName without `_Data`). Missing files automatically fall back to a placeholder panel.
-- Splash art is verified and mapped for 10 playable characters; 12 playable characters have no supplied art and remain placeholder-only. See `docs/ASSET_AUDIT_AND_REPAIR.md` and `docs/asset-manifest.json`.
+- Hero and Tidemark pages show splash art resolved through `data/assets/splash-registry.json`, which `scripts/assets/originals.mjs` generates from the verified R2 staging originals. Verified originals live at content-stable paths under `static/assets/{characters,tidemarks}/<entityId>/`; the few website files without a staging original stay at their legacy `static/assets/splash/` path until their origin is verified. Missing slots automatically fall back to a placeholder panel.
+- Splash art is mapped to playable characters and Tidemarks in `data/assets/asset-mapping.json`; entities without supplied art remain placeholder-only. See `data/assets/downgraded-assets-audit.json` and `data/assets/asset-deployment-report.json`.
 - Five reserve-character renders in `Zeroera Asset` (Chonglan, LuWuyuan, Cangqi, Trophy, Tyr) have no playable `Hero` row and are intentionally not integrated. Two Severin idle files are byte-identical duplicates.
 - No verified skill/equipment/item/enemy/UI/story/video asset manifest exists because those source assets were not supplied.
 - Five source tables are empty: `Activity`, `Blueprint`, `EquipLevelUP`, `SkinVoice`, `VoiceFestival`.
@@ -233,4 +233,4 @@ Latest local checks:
 | production smoke test | all major routes returned 200; unknown route returned 404 |
 | admin dry-run smoke test | JSON inspect and ZIP inspect returned 200; ZIP traversal path flagged, no writes |
 
-See `PROGRESS.md` for the phase log, `docs/ASSET_AUDIT_AND_REPAIR.md` for the asset inventory and repair report, and `docs/` for the source audit.
+See `PROGRESS.md` for the phase log, `docs/ASSET_R2_PIPELINE.md` for the asset inventory and R2 pipeline report, and `docs/` for the source audit.

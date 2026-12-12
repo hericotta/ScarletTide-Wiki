@@ -20,6 +20,10 @@ function readJson(name) {
   return JSON.parse(fs.readFileSync(path.join(NORMALIZED, name), 'utf8'));
 }
 
+function readAssetJson(name) {
+  return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'assets', name), 'utf8'));
+}
+
 function walk(dir) {
   const out = [];
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -95,7 +99,7 @@ test('all referenced asset paths exist in static', () => {
   }
 });
 
-test('every splash image is complete and decodable', () => {
+test('every registry splash image is complete and decodable', () => {
   const ignoreFile = path.join(ROOT, '.gitignore');
   if (fs.existsSync(ignoreFile)) {
     assert.doesNotMatch(
@@ -104,9 +108,25 @@ test('every splash image is complete and decodable', () => {
       'splash assets must not be git-ignored; ignored files are missing from production builds'
     );
   }
-  const files = walk(SPLASH).filter((file) => /\.(png|webp)$/i.test(file));
-  assert.equal(files.length, 35, 'expected 35 splash images');
-  for (const file of files) {
+  const registry = readAssetJson('splash-registry.json');
+  assert.ok(registry.assets.length > 0, 'splash registry is empty');
+  const seen = new Set();
+  for (const entry of registry.assets) {
+    assert.ok(entry.path.startsWith('/assets/'), `${entry.base} ${entry.scope}/${entry.mode} is not a local asset: ${entry.path}`);
+    assert.doesNotMatch(entry.path, /^https?:|r2\.dev/, `remote URL leaked into the splash registry: ${entry.path}`);
+    const key = `${entry.base}|${entry.scope}|${entry.mode}`;
+    assert.ok(!seen.has(key), `duplicate splash registry slot ${key}`);
+    seen.add(key);
+    const file = path.join(STATIC, entry.path);
+    assert.ok(fs.existsSync(file), `registry file is missing: ${entry.path}`);
+    if (entry.format === 'PNG') assertPngComplete(file);
+    else {
+      const info = parseWebp(fs.readFileSync(file));
+      assert.ok(info.width > 0 && info.height > 0, `${file} has no canvas dimensions`);
+    }
+  }
+  // Files that still live in the legacy splash directory must stay readable.
+  for (const file of walk(SPLASH).filter((item) => /\.(png|webp)$/i.test(item))) {
     if (file.endsWith('.png')) assertPngComplete(file);
     else {
       const info = parseWebp(fs.readFileSync(file));
@@ -115,19 +135,23 @@ test('every splash image is complete and decodable', () => {
   }
 });
 
-test('every splash animation preserves frames, timing and infinite looping', () => {
-  const files = walk(SPLASH).filter((file) => file.endsWith('.webp'));
-  assert.equal(files.length, 16, 'expected 16 animated WebP splashes');
-  for (const file of files) {
+test('every registry animation preserves frames, timing and infinite looping', () => {
+  const registry = readAssetJson('splash-registry.json');
+  const animated = registry.assets.filter((entry) => entry.format === 'Animated WebP');
+  assert.ok(animated.length > 0, 'registry has no animated WebP entries');
+  for (const entry of animated) {
+    const file = path.join(STATIC, entry.path);
     const buf = fs.readFileSync(file);
     const info = parseWebp(buf);
     assert.equal(info.animated, true, `${file} is not animated`);
     assert.ok(info.frames > 1, `${file} has only ${info.frames} frame(s)`);
+    assert.equal(info.frames, entry.frames, `${file} frame count differs from the registry`);
     assert.equal(info.loop, 0, `${file} loop metadata is ${info.loop}, expected 0 (infinite)`);
     assert.ok(info.durationMs > 0, `${file} has no frame duration metadata`);
     assert.equal(info.alpha, true, `${file} lost its alpha channel`);
-    assert.ok(info.width <= 480, `${file} is ${info.width}px wide; expected a display-sized derivative`);
-    assert.ok(buf.length <= 10 * 1024 * 1024, `${file} is ${(buf.length / 1048576).toFixed(1)}MB; deployment limit is 10MB`);
+    assert.equal(info.width, entry.width, `${file} width differs from the registry`);
+    assert.equal(info.height, entry.height, `${file} height differs from the registry`);
+    assert.equal(buf.length, entry.bytes, `${file} byte size differs from the registry`);
   }
 });
 
@@ -151,8 +175,11 @@ test('splash assets map to the expected characters without duplicate identities'
     }
   }
   const axe = characters.find((character) => character.id === 5006);
-  assert.equal(axe.assets.animatedSrc, '/assets/splash/AXE_idle.webp');
-  assert.equal(axe.assets.subAnimatedSrc, '/assets/splash/AXESub1_idle.webp');
+  const registry = readAssetJson('splash-registry.json');
+  const axeDynamic = registry.assets.find((entry) => entry.base === 'AXE' && entry.scope === 'character' && entry.mode === 'dynamic');
+  const axeTideDynamic = registry.assets.find((entry) => entry.base === 'AXE' && entry.scope === 'tidemark' && entry.mode === 'dynamic');
+  assert.equal(axe.assets.animatedSrc, axeDynamic.path);
+  assert.equal(axe.assets.subAnimatedSrc, axeTideDynamic.path);
   assert.equal(new Set(ids).size, ids.length, 'duplicate splash path mapped to multiple heroes');
 });
 

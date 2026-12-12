@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "locale": "ko",
+  "origin": "authored-style-rules",
+  "verified": false,
+  "note": "Authored linguistic guidance, not data-derived statistics. Native-speaker review required before production approval.",
+  "languageName": "Korean",
+  "script": "Hangul",
+  "sentenceOrder": "SOV",
+  "capitalization": "Not applicable.",
+  "punctuation": "Standard Korean punctuation; avoid Chinese full-width marks.",
+  "numerals": "Comma thousands separator; % no space.",
+  "mechanicsStyle": "Use consistent verb endings (합니다체 for UI descriptions); keep numeric expressions compact.",
+  "register": "Formal polite for UI; character voice may vary.",
+  "placeholders": "Preserve; one plural category.",
+  "commonPitfalls": [
+    "Mixing 해요체/합니다체",
+    "Translating placeholder names"
+  ],
+  "terminologyPolicy": "치명타 확률, 치명타 피해, 원소 충전 효율."
+}

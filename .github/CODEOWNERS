@@ -1,0 +1,7 @@
+# Security-sensitive CI/CD definitions.
+# The repository currently has one maintainer. The main ruleset requires a pull
+# request and status checks; code-owner review cannot be made mandatory without a
+# second eligible reviewer. Enable "Require review from Code Owners" only after a
+# second trusted maintainer or team is available.
+/.github/workflows/ @hericotta
+/.github/CODEOWNERS @hericotta

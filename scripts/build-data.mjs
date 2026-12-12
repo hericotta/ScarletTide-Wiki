@@ -3,12 +3,14 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 
 import { loadCrowdinTranslations } from './localization/crowdin-translations.mjs';
+import { pinyin } from 'pinyin-pro';
 
 const ROOT = process.cwd();
 const SOURCE_DIR = path.join(ROOT, 'data', 'source');
 const SECONDARY_DIR = path.join(ROOT, 'data', 'secondary');
 const TABLES_DIR = path.join(SOURCE_DIR, 'game-tables', 'ScarletTide-ZeroEra-GameTables');
-const SPLASH_DIR = path.join(ROOT, 'static', 'assets', 'splash');
+const SPLASH_REGISTRY_PATH = path.join(ROOT, 'data', 'assets', 'splash-registry.json');
+const SKILL_ICON_REGISTRY_PATH = path.join(ROOT, 'data', 'assets', 'skill-icon-registry.json');
 const OUT_DIR = path.join(ROOT, 'data', 'normalized');
 
 const TABLES = [
@@ -45,17 +47,43 @@ const VI_CORRECTIONS = [
 ];
 const viCorrectionCounts = new Map();
 
-function correctVi(value) {
+/**
+ * The same non-canonical hero readings can appear in English secondary-source
+ * text (e.g. "Yongzhou's Journal"). The canonical English name is Hero.NameEng,
+ * so the EN display text uses the same replacement without touching Crowdin.
+ */
+function correctEn(value) {
+  if (value === null || value === undefined) return value;
+  return String(value).split('Yongzhou').join('Oday');
+}
+
+function applyNameCorrections(value, counts) {
   if (value === null || value === undefined) return value;
   let text = String(value);
   for (const correction of VI_CORRECTIONS) {
     if (!text.includes(correction.from)) continue;
     const occurrences = text.split(correction.from).length - 1;
     text = text.split(correction.from).join(correction.to);
-    const label = `${correction.from} → ${correction.to}`;
-    viCorrectionCounts.set(label, (viCorrectionCounts.get(label) ?? 0) + occurrences);
+    if (counts) {
+      const label = `${correction.from} → ${correction.to}`;
+      counts.set(label, (counts.get(label) ?? 0) + occurrences);
+    }
   }
   return text;
+}
+
+function correctVi(value) {
+  return applyNameCorrections(value, viCorrectionCounts);
+}
+
+/** Same correction for lookup indexes: applied silently, never double-counted. */
+function correctViSilent(value) {
+  return applyNameCorrections(value, null);
+}
+
+function correctViTextIndex(index) {
+  for (const [source, target] of index.byText) index.byText.set(source, correctViSilent(target));
+  return index;
 }
 
 function fail(message) {
@@ -245,19 +273,45 @@ function genericTranslations(sourceText, zhMap, key) {
   for (const [locale, entry] of localeSources) {
     if (locale === 'zh') continue;
     const direct = key ? entry.byKey.get(key) : null;
-    if (direct) {
-      translations[locale] = direct;
+    // Crowdin exports the source text for untranslated entries. An echo of the
+    // Chinese source is not a translation and must fall back with a badge
+    // instead of being labelled as the target language.
+    const zhText = key ? zhMap.get(key) : sourceText;
+    const directIsRealTranslation =
+      typeof direct === 'string' &&
+      direct.trim() !== '' &&
+      collapse(direct) !== collapse(zhText ?? '');
+    if (directIsRealTranslation) {
+      // The canonical-name corrections apply to every VI projection, not only
+      // to the direct vi map.
+      translations[locale] = locale === 'vi' ? correctVi(direct) : direct;
       translationSources[locale] = 'crowdin';
       continue;
     }
-    const zhText = key ? zhMap.get(key) : sourceText;
     const reused = zhText ? entry.byText.get(collapse(zhText)) : null;
     if (reused) {
-      translations[locale] = reused;
+      translations[locale] = locale === 'vi' ? correctVi(reused) : reused;
       translationSources[locale] = 'reuse-crowdin';
     }
   }
   return { translations, translationSources };
+}
+
+
+/**
+ * Latin display name for a voice actor: Chinese names become toneless pinyin
+ * with capitalized syllables ("真理" -> "Zhen Li"), Latin names are returned
+ * unchanged. Derived from the original Chinese, never from a Han-Vietnamese
+ * rendering. Returns null when the source is empty or already Latin (the UI
+ * then keeps the original Latin name).
+ */
+function cvPinyin(rawKey, zhMap) {
+  const zh = rawKey ? zhMap.get(rawKey) : null;
+  if (!zh || !/[\u4e00-\u9fff]/.test(zh)) return null;
+  const syllables = pinyin(zh, { toneType: 'none', type: 'array' });
+  return syllables
+    .map((syllable) => (/^[a-z]/.test(syllable) ? syllable.charAt(0).toUpperCase() + syllable.slice(1) : syllable))
+    .join(' ');
 }
 
 function localized(key, zhMap, viMap, enMap = new Map()) {
@@ -438,10 +492,10 @@ function main() {
   if (!Array.isArray(secondaryViRows) || !Array.isArray(secondaryEnRows)) {
     fail('Secondary item translation files must have array roots');
   }
-  const secondaryViText = collectTextTranslations(secondaryViRows, [
+  const secondaryViText = correctViTextIndex(collectTextTranslations(secondaryViRows, [
     ['name', 'name_vi'],
     ['description', 'description_vi']
-  ]);
+  ]));
   const secondaryEnText = collectTextTranslations(secondaryEnRows, [
     ['name', 'name_en'],
     ['description', 'description_en']
@@ -450,9 +504,10 @@ function main() {
   for (const [source, target] of downloadedVi?.byText ?? []) {
     if (!crowdinViText.byText.has(source)) crowdinViText.byText.set(source, target);
   }
+  correctViTextIndex(crowdinViText);
   const legacyViRows = readJson(legacyViFile);
   const legacyVi = new Map(Object.entries(legacyViRows));
-  const legacyViText = collectCrowdinByText(legacyVi, zhMap);
+  const legacyViText = correctViTextIndex(collectCrowdinByText(legacyVi, zhMap));
   for (const [source, target] of legacyViText.byText) {
     if (source === collapse(target)) legacyViText.byText.delete(source);
   }
@@ -611,14 +666,23 @@ function main() {
   }
   const skillById = new Map(skillRows.map((skill) => [skill.ID, skill]));
 
-  // Splash art naming convention (files live in static/assets/splash):
+  // Splash art is resolved through the checked-in local registry produced by
+  // scripts/assets/originals.mjs from the verified R2 staging originals.
   //   {Base}_idle.webp          animated hero splash
   //   {Base}_FullArt-T.png      still hero splash
   //   {Base}Sub1_idle.webp      animated Tidemark splash
   //   {Base}Sub1_FullArt-T.png  still Tidemark splash
   // {Base} is the hero DataName without the _Data suffix (e.g. Serval_Data -> Serval).
   // Tidemark assets are keyed by the linked hero base, not the SubCard DataName.
-  const splashFiles = new Set(fs.existsSync(SPLASH_DIR) ? fs.readdirSync(SPLASH_DIR) : []);
+  const splashRegistry = fs.existsSync(SPLASH_REGISTRY_PATH)
+    ? JSON.parse(fs.readFileSync(SPLASH_REGISTRY_PATH, 'utf8'))
+    : { assets: [] };
+  const splashByBase = new Map();
+  for (const entry of splashRegistry.assets) {
+    if (!splashByBase.has(entry.base)) splashByBase.set(entry.base, []);
+    splashByBase.get(entry.base).push(entry);
+  }
+  const splashFiles = new Set(splashRegistry.assets.map((entry) => entry.path));
   function splashBase(dataName) {
     return String(dataName || '').replace(/_Data$/i, '') || null;
   }
@@ -626,18 +690,20 @@ function main() {
     if (!base) {
       return { base: null, animatedSrc: null, staticSrc: null, subAnimatedSrc: null, subStaticSrc: null };
     }
-    const animated = `${base}_idle.webp`;
-    const still = `${base}_FullArt-T.png`;
-    const subAnimated = `${base}Sub1_idle.webp`;
-    const subStill = `${base}Sub1_FullArt-T.png`;
+    const entries = splashByBase.get(base) ?? [];
+    const find = (scope, mode) => entries.find((entry) => entry.scope === scope && entry.mode === mode)?.path ?? null;
     return {
       base,
-      animatedSrc: splashFiles.has(animated) ? `/assets/splash/${animated}` : null,
-      staticSrc: splashFiles.has(still) ? `/assets/splash/${still}` : null,
-      subAnimatedSrc: splashFiles.has(subAnimated) ? `/assets/splash/${subAnimated}` : null,
-      subStaticSrc: splashFiles.has(subStill) ? `/assets/splash/${subStill}` : null
+      animatedSrc: find('character', 'dynamic'),
+      staticSrc: find('character', 'static'),
+      subAnimatedSrc: find('tidemark', 'dynamic'),
+      subStaticSrc: find('tidemark', 'static')
     };
   }
+  const skillIconRegistry = fs.existsSync(SKILL_ICON_REGISTRY_PATH)
+    ? JSON.parse(fs.readFileSync(SKILL_ICON_REGISTRY_PATH, 'utf8'))
+    : { icons: [] };
+  const skillIconById = new Map(skillIconRegistry.icons.map((icon) => [icon.skillId, icon.path]));
 
   const talentLevelsByGroup = new Map();
   for (const row of heroTalentLevelRows) {
@@ -802,7 +868,7 @@ function main() {
     const directSecondaryName = correctVi(String(secondaryVi?.name_vi ?? '').trim());
     const nameVi = crowdinName || (directSecondaryName && directSecondaryName !== row.name ? directSecondaryName : null);
     const nameViSource = crowdinName ? 'crowdin' : nameVi ? 'secondary' : null;
-    const secondaryNameEn = String(secondaryEn?.name_en ?? '').trim();
+    const secondaryNameEn = correctEn(String(secondaryEn?.name_en ?? '').trim());
     const nameEn = secondaryNameEn && secondaryNameEn !== row.name ? secondaryNameEn : null;
     const crowdinDescription = pickTextTranslation(row.description, crowdinViText.byText);
     const secondaryDescription = correctVi(String(secondaryVi?.description_vi ?? '').trim());
@@ -814,10 +880,10 @@ function main() {
       : descriptionVi
         ? 'secondary'
         : null;
-    const secondaryDescriptionEn = String(secondaryEn?.description_en ?? '').trim();
+    const secondaryDescriptionEn = correctEn(String(secondaryEn?.description_en ?? '').trim());
     const descriptionEn = secondaryDescriptionEn && secondaryDescriptionEn !== row.description
       ? secondaryDescriptionEn
-      : pickTextTranslation(row.description, secondaryEnText.byText);
+      : correctEn(pickTextTranslation(row.description, secondaryEnText.byText));
     return {
       key: `itemdb:${id}:${row.type}`,
       slug: itemSlug,
@@ -868,6 +934,7 @@ function main() {
     const story = localized(hero.Cstory, zhMap, viMap, enMap);
     const baseinfo = localized(hero.Baseinfo, zhMap, viMap, enMap);
     const cv = localized(hero.CV, zhMap, viMap, enMap);
+    const cvLatin = cvPinyin(hero.CV, zhMap);
     const stars = heroStarRows
       .filter((row) => row.HeroID === hero.ID)
       .sort((a, b) => a.StarLevel - b.StarLevel);
@@ -893,6 +960,7 @@ function main() {
           resonanceLevel: ultimateMatch ? Number(ultimateMatch[1] ?? 0) : null,
           skillId: skill.ID,
           skillPath: entityPath('skills', skill.ID),
+          iconSrc: skillIconById.get(skill.ID) ?? null,
           dataName,
           name: localized(skill.Name, zhMap, viMap, enMap),
           description: localized(skill.Description, zhMap, viMap, enMap)
@@ -998,6 +1066,7 @@ function main() {
       story,
       baseinfo,
       cv,
+      cvPinyin: cvLatin,
       birthday: hero.Birthday || null,
       dataName: hero.DataName || null,
       rareLevel: hero.RareLevel ?? null,
@@ -1052,6 +1121,7 @@ function main() {
     isUltimate: Boolean(skill.IsUltimate),
     icon: skill.Icon || null,
     icon2: skill.Icon2 || null,
+    iconSrc: skillIconById.get(skill.ID) ?? null,
     heroes: [...(skillHeroes.get(skill.ID)?.values() || [])].map((hero) => ({
       id: hero.ID,
       path: entityPath('characters', hero.ID),
@@ -1924,7 +1994,7 @@ function main() {
       `${xliff.stats.contextKeys} XLIFF context keys not present in TextMap were quarantined.`,
       `${xliff.stats.conflicts} conflicting TextMap keys were excluded from VI import.`,
       `${zhMap.size - new Set([...zhMap.keys()].map((key) => key.trim())).size} TextMap keys collide after whitespace trimming.`,
-      `${splashFiles.size} splash files are mapped by naming convention in static/assets/splash; missing assets fall back to a placeholder.`,
+      `${splashFiles.size} splash assets are resolved through data/assets/splash-registry.json (verified R2 originals, content-addressed); missing slots fall back to a placeholder.`,
       `${emptyTables.length} source tables are empty: ${emptyTables.join(', ')}.`
     ],
     modules: [

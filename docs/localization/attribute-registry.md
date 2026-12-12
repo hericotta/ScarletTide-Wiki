@@ -64,6 +64,10 @@ Verified via `AttrPower.json` and `BattlePoint.json` Comment columns (identical 
 - Missing translations fall back through the existing `t()` chain (vi/en/zh in code; other Crowdin target languages via the dynamic registry). The raw TextMap key is never used as a public fallback.
 - vi/en attribute names are UI-authored game terms registered as i18n keys (zh verified from TextMap above); they sync to other languages through the existing Crowdin workflow. No Crowdin approval was performed.
 
+## Metadata (UX-021)
+
+Every registered definition carries `category` (`core` for flat stats, `rate` for permille rates — presentation grouping only) and `verified: true` (set only for the TextMap/AttrPower-backed mappings above). Unregistered ids/fields have no definition and use the generic fallback below; there is deliberately no way to register a guessed mapping in code review without citing a source here.
+
 ## Consumers
 
 `StatChips.svelte` (character/tidemark levels & breaks, enemy growth, talent AttrList), equipment detail suit bonuses, skill/talent rate panels (via `formatPermilleAsPercent`), tide-scars HP% column, enemy detail stat labels.

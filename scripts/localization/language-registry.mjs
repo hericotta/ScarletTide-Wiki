@@ -156,6 +156,65 @@ export function translationDirectoriesFor(entry, availableDirectories = []) {
  * published translation files wins, then the one with the highest approval
  * progress, then a stable lexical id. The merged-away ids are preserved.
  */
+/**
+ * Shared string counting for Crowdin exports. A target string only counts as
+ * translated when it is non-empty and differs from the source after whitespace
+ * collapsing; arrays are matched by their common identity field when possible.
+ */
+function collapseText(value) {
+  return String(value ?? '').replace(/\s+/g, ' ').trim();
+}
+
+function commonIdField(rows) {
+  if (!Array.isArray(rows) || rows.length === 0) return null;
+  if (!rows.every((row) => row && typeof row === 'object' && !Array.isArray(row))) return null;
+  for (const candidate of ['ID', 'id', 'Key', 'key']) {
+    if (rows.every((row) => row[candidate] !== undefined && String(row[candidate]).trim() !== '')) {
+      return candidate;
+    }
+  }
+  return null;
+}
+
+export function countUsableStrings(source, target) {
+  if (typeof source === 'string') {
+    return typeof target === 'string' && target.trim() !== '' && collapseText(target) !== collapseText(source) ? 1 : 0;
+  }
+  if (Array.isArray(source) && Array.isArray(target)) {
+    const idField = commonIdField(source);
+    const targetIdsUsable =
+      idField &&
+      target.every((row) => row && row[idField] !== undefined && String(row[idField]).trim() !== '') &&
+      new Set(target.map((row) => String(row[idField]))).size === target.length;
+    const sourceById = targetIdsUsable
+      ? new Map(source.map((row) => [String(row[idField]), row]))
+      : null;
+    let count = 0;
+    const length = Math.min(source.length, target.length);
+    for (let index = 0; index < length; index += 1) {
+      const sourceRow = sourceById ? sourceById.get(String(target[index]?.[idField])) : source[index];
+      const targetRow = target[index];
+      if (!sourceRow || !targetRow || typeof sourceRow !== 'object' || typeof targetRow !== 'object') {
+        continue;
+      }
+      for (const [field, value] of Object.entries(targetRow)) {
+        if (!(field in sourceRow)) continue;
+        count += countUsableStrings(sourceRow[field], value);
+      }
+    }
+    return count;
+  }
+  if (source && target && typeof source === 'object' && typeof target === 'object' && !Array.isArray(source) && !Array.isArray(target)) {
+    let count = 0;
+    for (const [key, value] of Object.entries(target)) {
+      if (!(key in source)) continue;
+      count += countUsableStrings(source[key], value);
+    }
+    return count;
+  }
+  return 0;
+}
+
 export function dedupeLanguageEntries(entries) {
   const byFamily = new Map();
   for (const entry of entries) {

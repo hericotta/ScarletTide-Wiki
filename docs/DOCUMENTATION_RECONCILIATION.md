@@ -37,8 +37,8 @@ They are not changed in this pass because:
    the favicon), while the meaning of the old `428` denominator is unverified.
    Replacing only the numerator would create a misleading ratio.
 
-The current verified asset evidence is in `docs/asset-manifest.json`,
-`docs/asset-validation-report.json`, and `docs/ASSET_AUDIT_AND_REPAIR.md`.
+The current verified asset evidence is in `static/data/assets/asset-manifest.json`,
+`data/assets/asset-validation-report.json`, and `docs/ASSET_R2_PIPELINE.md`.
 
 ## Historical or pending documents
 

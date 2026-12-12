@@ -101,10 +101,10 @@ export const presentationTests = [
     async run(ctx) {
       await ctx.goto('/characters/3001');
       const en = await birthdayText(ctx.page);
-      assertEqual(en, '12/7', `English birthday should be 12/7, got "${en}"`);
+      assertEqual(en, 'December 7', `English birthday should be December 7, got "${en}"`);
       await ctx.goto('/api/locale/vi?redirect=/characters/3001');
       const vi = await birthdayText(ctx.page);
-      assertEqual(vi, '7/12', `Vietnamese birthday should be 7/12, got "${vi}"`);
+      assertEqual(vi, '7 tháng 12', `Vietnamese birthday should be 7 tháng 12, got "${vi}"`);
       ctx.setActual(`Birthday rendered as ${en} (en) and ${vi} (vi) from raw 12.7.`);
     }
   },
@@ -197,6 +197,98 @@ export const presentationTests = [
       assert(equip, 'Raw type value EquipName missing from filter');
       assertNotIncludes(equip.text, 'EquipName', 'Item type option shows the raw EquipName token');
       ctx.setActual(`Item type options localized; values preserved (${options.length} options).`);
+    }
+  },
+  {
+    id: 'PRES-009',
+    name: 'Skills list renders localized summaries and type labels without object artifacts',
+    suite: 'presentation',
+    tags: ['regression', 'presentation', 'i18n'],
+    severity: 'P1',
+    preconditions: 'Skills list data is available with localized descriptions.',
+    steps: [
+      'Open /skills and inspect the first cards.',
+      'Assert no "[object Object]" artifact appears in card text.',
+      'Assert the type filter options show localized labels while values stay raw tokens.'
+    ],
+    expected: 'Skill cards show localized description text (never [object Object]) and the type dropdown shows localized categories.',
+    async run(ctx) {
+      await ctx.goto('/skills');
+      const text = await ctx.page.locator('#main-content').innerText();
+      assertNotIncludes(text, '[object Object]', 'Skills list renders an object artifact as summary text');
+      const option = ctx.page.locator('select[name="type"] option[value="SkillTypeAttack"]');
+      assert((await option.count()) >= 1, 'SkillTypeAttack filter value missing');
+      assertIncludes((await option.first().textContent()) ?? '', 'Attack skill', 'Skills type dropdown shows the raw enum token');
+      ctx.setActual('Skills cards render localized summaries; type dropdown localized with raw values preserved.');
+    }
+  },
+  {
+    id: 'PRES-010',
+    name: 'Search results localize type tokens in subtitles',
+    suite: 'presentation',
+    tags: ['regression', 'presentation'],
+    severity: 'P1',
+    preconditions: 'Search index contains skill entries with SkillType subtitles.',
+    steps: [
+      'Open /search?q=Rydon.',
+      'Assert result subtitles contain no raw SkillType tokens.',
+      'Assert the localized skill category appears instead.'
+    ],
+    expected: 'Search subtitles show localized type labels (e.g. Attack skill) via the presentation resolver.',
+    async run(ctx) {
+      await ctx.goto('/search?q=Rydon');
+      const text = await ctx.page.locator('#main-content').innerText();
+      assertNotIncludes(text, 'SkillTypeAttack', 'Search results expose the raw SkillTypeAttack token');
+      assertNotIncludes(text, 'SkillTypeHeal', 'Search results expose the raw SkillTypeHeal token');
+      assertIncludes(text, 'Attack skill', 'Search results do not show the localized skill category');
+      ctx.setActual('Search subtitles render localized type categories without raw tokens.');
+    }
+  },
+  {
+    id: 'PRES-011',
+    name: 'Buffs list cards do not expose DataName identifiers',
+    suite: 'presentation',
+    tags: ['regression', 'presentation'],
+    severity: 'P2',
+    preconditions: 'Buffs list data is available.',
+    steps: [
+      'Open /buffs.',
+      'Collect card paragraph texts.',
+      'Assert no paragraph is a bare DataName-style identifier and no "Buff #" fallback appears.'
+    ],
+    expected: 'Buff cards show names/descriptions only; internal identifiers stay in raw inspection views.',
+    async run(ctx) {
+      await ctx.goto('/buffs');
+      const text = await ctx.page.locator('#main-content').innerText();
+      assertNotIncludes(text, 'Buff #', 'Buffs list exposes an internal-id fallback title');
+      const identifiers = await ctx.page
+        .locator('main p')
+        .evaluateAll((els) =>
+          els.map((el) => (el.textContent ?? '').trim()).filter((t) => /^[A-Za-z][A-Za-z0-9]*_[A-Za-z0-9_]+$/.test(t))
+        );
+      assertEqual(identifiers.length, 0, `Buffs cards expose DataName identifiers: ${identifiers.slice(0, 3).join(', ')}`);
+      ctx.setActual('Buffs cards render without DataName identifiers or id fallbacks.');
+    }
+  },
+  {
+    id: 'PRES-012',
+    name: 'Database page is labelled as advanced raw inspection and keeps raw tables accessible',
+    suite: 'presentation',
+    tags: ['regression', 'presentation'],
+    severity: 'P2',
+    preconditions: 'Database browser data is available.',
+    steps: [
+      'Open /database.',
+      'Assert the raw-inspection notice is present.',
+      'Assert raw table links remain available (inspector preserved, not hidden).'
+    ],
+    expected: 'The database browser is explicitly labelled as verbatim raw inspection while table access remains intact.',
+    async run(ctx) {
+      await ctx.goto('/database');
+      const text = await ctx.page.locator('#main-content').innerText();
+      assertIncludes(text, 'Rendered verbatim', 'Database page does not show the raw-inspection notice');
+      assertAtLeast(await ctx.page.locator('main a[href^="/database/"]').count(), 1, 'Database raw table links missing');
+      ctx.setActual('Database browser shows the verbatim raw-inspection notice with table links preserved.');
     }
   }
 ];

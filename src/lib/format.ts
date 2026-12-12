@@ -132,12 +132,27 @@ export function formatBirthday(raw: string | number | null | undefined, locale: 
   if (!Number.isInteger(month) || !Number.isInteger(day) || month < 1 || month > 12 || day < 1 || day > 31) {
     return '—';
   }
+  // Natural locale order with the locale's own month name: "February 5" (en),
+  // "5 tháng 2" (vi). No year is invented; UTC pins the calendar day.
   const date = new Date(Date.UTC(2000, month - 1, day));
   return new Intl.DateTimeFormat(localeTag(locale), {
-    month: 'numeric',
+    month: 'long',
     day: 'numeric',
     timeZone: 'UTC'
   }).format(date);
+}
+
+/**
+ * Format an ISO timestamp (e.g. meta.generatedAt) for display in the active
+ * locale. Returns null for missing/invalid values so callers can hide the
+ * row instead of rendering a broken date. Unlike birthdays, timestamps are
+ * instants, so the viewer's timezone conversion is applied intentionally.
+ */
+export function formatTimestamp(value: string | number | Date | null | undefined, locale: Locale): string | null {
+  if (value === null || value === undefined || value === '') return null;
+  const date = value instanceof Date ? value : new Date(value);
+  if (Number.isNaN(date.getTime())) return null;
+  return new Intl.DateTimeFormat(localeTag(locale), { dateStyle: 'medium', timeStyle: 'short' }).format(date);
 }
 
 export function formatBytes(bytes: number): string {
@@ -147,9 +162,25 @@ export function formatBytes(bytes: number): string {
   return `${(bytes / 1024 ** index).toFixed(index === 0 ? 0 : 1)} ${units[index]}`;
 }
 
+/**
+ * Global rarity display: repeated star glyphs instead of "n★" (3★ → ★★★).
+ * The numeric rarity value in data is never changed; filters and sorting keep
+ * using the raw value. This is the single shared renderer for the whole site.
+ */
 export function rarityLabel(value: number | string | null | undefined): string {
   if (value === null || value === undefined || value === '') return '—';
-  return `${value}★`;
+  const count = Number(value);
+  if (!Number.isFinite(count)) return String(value);
+  const stars = Math.round(count);
+  if (stars < 1) return `${value}★`;
+  return '★'.repeat(stars);
+}
+
+export function rarityLevelsLabel(levels: Array<number | string | null | undefined>): string {
+  const unique = [...new Set(levels.filter((v) => v !== null && v !== undefined && v !== '').map(Number))]
+    .filter((v) => Number.isFinite(v))
+    .sort((a, b) => a - b);
+  return unique.map((level) => rarityLabel(level)).join(' · ');
 }
 
 export function prettyJson(value: unknown): string {

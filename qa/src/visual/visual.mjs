@@ -9,8 +9,10 @@ const VIEWPORTS = ['mobile-360', 'mobile', 'tablet', 'desktop-1366', 'desktop'];
 const PAGES = [
   { id: 'home', path: '/' },
   { id: 'characters', path: '/characters' },
+  { id: 'equipment-list', path: '/equipment' },
   { id: 'equipment-detail', path: '/equipment/601016' },
-  { id: 'story-detail', path: '/story/avg-1' }
+  { id: 'story-detail', path: '/story/avg-1' },
+  { id: 'tidemark-detail', path: '/tide-scars/300101' }
 ];
 
 const platformKey = process.env.QA_VISUAL_PLATFORM || (process.platform === 'android' ? 'termux' : process.platform);
@@ -43,17 +45,22 @@ function comparePng(baselineBuffer, currentBuffer, label) {
 async function settle(page) {
   await page.evaluate(async () => {
     if (document.fonts?.ready) await document.fonts.ready;
-    await Promise.all(
-      [...document.images]
-        .filter((image) => !image.complete)
-        .map(
-          (image) =>
-            new Promise((resolve) => {
-              image.addEventListener('load', resolve, { once: true });
-              image.addEventListener('error', resolve, { once: true });
-            })
-        )
-    );
+    // Off-screen lazy images may never load; bound the wait so screenshots
+    // are not blocked forever by a legitimate pending state.
+    await Promise.race([
+      Promise.all(
+        [...document.images]
+          .filter((image) => !image.complete)
+          .map(
+            (image) =>
+              new Promise((resolve) => {
+                image.addEventListener('load', resolve, { once: true });
+                image.addEventListener('error', resolve, { once: true });
+              })
+          )
+      ),
+      new Promise((resolve) => setTimeout(resolve, 15000))
+    ]);
   });
   await page.waitForTimeout(250);
 }

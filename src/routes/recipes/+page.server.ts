@@ -1,9 +1,10 @@
 import type { PageServerLoad } from './$types';
 import { getRecipes } from '#lib/server/data';
 import { paginate } from '#lib/pagination';
+import { searchText } from '#lib/search-text';
 
 function haystack(recipe: any): string {
-  return [
+  return searchText([
     recipe.id,
     recipe.kind,
     recipe.comment,
@@ -16,10 +17,7 @@ function haystack(recipe: any): string {
     recipe.itemId,
     recipe.category,
     recipe.mode
-  ]
-    .filter(Boolean)
-    .join(' ')
-    .toLowerCase();
+  ]);
 }
 
 export const load: PageServerLoad = ({ url }) => {

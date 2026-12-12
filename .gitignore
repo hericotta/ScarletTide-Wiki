@@ -3,12 +3,17 @@ node_modules
 build
 data/normalized/*.json
 data/normalized/*.db
+data/operations/health-state.json
+data/operations/initial-state.json
 data/imports
 .env
 .env.*
 !.env.example
 .DS_Store
 *.log
+
+# Crowdin local agent scratch resources (context, glossary, TM, drafts)
+.crowdin/
 
 # Local Netlify folder
 .netlify

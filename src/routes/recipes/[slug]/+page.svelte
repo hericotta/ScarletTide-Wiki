@@ -1,6 +1,6 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
-  import { display, displayName, formatNumber, recipeKindLabel } from '#lib/format';
+  import { display, displayName, formatNumber, rarityLabel, recipeKindLabel } from '#lib/format';
   import { lifeSkillTypeLabel } from '#lib/enum-display';
   import CandidateLinks from '#lib/components/CandidateLinks.svelte';
   import EmptyState from '#lib/components/EmptyState.svelte';
@@ -29,7 +29,7 @@
         title={name.text ?? recipe.comment ?? t(locale, 'recipes.title')}
         fallback={name.fallback}
         kicker={recipeKindLabel(locale, recipe.kind)}
-        chips={recipe.rareLevel !== null ? [{ label: `${recipe.rareLevel}★` }] : []}
+        chips={recipe.rareLevel !== null ? [{ label: rarityLabel(recipe.rareLevel) }] : []}
       />
       <p class="mt-2 max-w-3xl text-[13px] leading-5 text-ink-300">
         {#if description.text}{description.text}{#if description.fallback}<span class="ml-1 text-[9px] text-ink-500">ZH</span>{/if}{:else}<span class="text-ink-500">{t(locale, 'common.noData')}</span>{/if}

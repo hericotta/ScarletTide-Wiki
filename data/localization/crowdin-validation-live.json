@@ -1,0 +1,1322 @@
+{
+  "generatedAt": "2026-12-11T12:56:58.489Z",
+  "projectSlug": "sca-tid-zeroera",
+  "sourceLanguage": "zh-CN",
+  "targetLanguages": [
+    "de",
+    "en",
+    "fr",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "pt-PT",
+    "ru",
+    "th",
+    "vi"
+  ],
+  "websiteLocales": [
+    "de",
+    "en",
+    "fr",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "pt-PT",
+    "ru",
+    "th",
+    "vi"
+  ],
+  "languageRegistry": "data/localization/languages.json",
+  "excludedSourceLanguages": [],
+  "duplicateLocales": [],
+  "translationsRoot": "data/crowdin",
+  "summary": {
+    "locales": 11,
+    "websiteLocales": 11,
+    "files": 66,
+    "valid": 66,
+    "untranslated": 0,
+    "invalid": 0,
+    "errors": 0,
+    "warnings": 1
+  },
+  "locales": {
+    "de": {
+      "websiteLocale": "de",
+      "crowdinLocale": "de-DE",
+      "directories": [
+        "de-DE",
+        "de"
+      ],
+      "files": 6,
+      "valid": 6,
+      "untranslated": 0,
+      "invalid": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "en": {
+      "websiteLocale": "en",
+      "crowdinLocale": "en-US",
+      "directories": [
+        "en-US",
+        "en"
+      ],
+      "files": 6,
+      "valid": 6,
+      "untranslated": 0,
+      "invalid": 0,
+      "errors": 0,
+      "warnings": 1
+    },
+    "fr": {
+      "websiteLocale": "fr",
+      "crowdinLocale": "fr-FR",
+      "directories": [
+        "fr-FR",
+        "fr"
+      ],
+      "files": 6,
+      "valid": 6,
+      "untranslated": 0,
+      "invalid": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "id": {
+      "websiteLocale": "id",
+      "crowdinLocale": "id-ID",
+      "directories": [
+        "id-ID",
+        "id"
+      ],
+      "files": 6,
+      "valid": 6,
+      "untranslated": 0,
+      "invalid": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "it": {
+      "websiteLocale": "it",
+      "crowdinLocale": "it-IT",
+      "directories": [
+        "it-IT",
+        "it"
+      ],
+      "files": 6,
+      "valid": 6,
+      "untranslated": 0,
+      "invalid": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "ja": {
+      "websiteLocale": "ja",
+      "crowdinLocale": "ja-JP",
+      "directories": [
+        "ja-JP",
+        "ja"
+      ],
+      "files": 6,
+      "valid": 6,
+      "untranslated": 0,
+      "invalid": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "ko": {
+      "websiteLocale": "ko",
+      "crowdinLocale": "ko-KR",
+      "directories": [
+        "ko-KR",
+        "ko"
+      ],
+      "files": 6,
+      "valid": 6,
+      "untranslated": 0,
+      "invalid": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "pt-PT": {
+      "websiteLocale": "pt-PT",
+      "crowdinLocale": "pt-PT",
+      "directories": [
+        "pt-PT",
+        "pt"
+      ],
+      "files": 6,
+      "valid": 6,
+      "untranslated": 0,
+      "invalid": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "ru": {
+      "websiteLocale": "ru",
+      "crowdinLocale": "ru-RU",
+      "directories": [
+        "ru-RU",
+        "ru"
+      ],
+      "files": 6,
+      "valid": 6,
+      "untranslated": 0,
+      "invalid": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "th": {
+      "websiteLocale": "th",
+      "crowdinLocale": "th-TH",
+      "directories": [
+        "th-TH",
+        "th"
+      ],
+      "files": 6,
+      "valid": 6,
+      "untranslated": 0,
+      "invalid": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "vi": {
+      "websiteLocale": "vi",
+      "crowdinLocale": "vi-VN",
+      "directories": [
+        "vi-VN",
+        "vi"
+      ],
+      "files": 6,
+      "valid": 6,
+      "untranslated": 0,
+      "invalid": 0,
+      "errors": 0,
+      "warnings": 0
+    }
+  },
+  "valid": true,
+  "files": [
+    {
+      "locale": "de",
+      "websiteLocale": "de",
+      "crowdinLocale": "de-DE",
+      "crowdinPath": "/StringCn_zh-Hans.textmap.json",
+      "source": "data/source/StringCn_zh-Hans.textmap.json",
+      "translation": "data/crowdin/de-DE/data/source/StringCn_zh-Hans.textmap.json",
+      "sourceSha256": "917b8a021a8de696d8d601b337ca663364df331b4c9f2debca015db96fecd0a2",
+      "translationSha256": "2fb425d1fce4bf2b7c3b7ee9b60a99e81cc2c1bc2e7be13a10f8c9b1acf82a36",
+      "stats": {
+        "translatedStrings": 10396,
+        "missingKeys": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "de",
+      "websiteLocale": "de",
+      "crowdinLocale": "de-DE",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "translation": "data/crowdin/de-DE/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "sourceSha256": "5c217dee7282d3ef9b2092018639dc0337cb5bd3c8cc08d30d5bb71f13e6c2b5",
+      "translationSha256": "d54e2916e4245cb97a7005027d0eb7a84114c80970737801d0c3dabaa86b9319",
+      "stats": {
+        "translatedStrings": 141,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "de",
+      "websiteLocale": "de",
+      "crowdinLocale": "de-DE",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "translation": "data/crowdin/de-DE/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "sourceSha256": "1d7e17ab294ef37b53ebfc93b19a9056a81715fd88996bfab8ebb5d98364f259",
+      "translationSha256": "1d7e17ab294ef37b53ebfc93b19a9056a81715fd88996bfab8ebb5d98364f259",
+      "stats": {
+        "translatedStrings": 380,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "de",
+      "websiteLocale": "de",
+      "crowdinLocale": "de-DE",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "translation": "data/crowdin/de-DE/data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "sourceSha256": "ffc1dd30b364ea3ff25303de8c084ebf042f1e9b35e9d05fc6824bdafffdf2ac",
+      "translationSha256": "f0cae64f6d4d089edfb592f3b9977684f0302d1ee9dc7d90bb9c122115749723",
+      "stats": {
+        "translatedStrings": 50,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "de",
+      "websiteLocale": "de",
+      "crowdinLocale": "de-DE",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "translation": "data/crowdin/de-DE/data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "sourceSha256": "2b01d5beee845f4af72ea284b9983e733dfcbc8dd2b74eeb7cc90d6f9089b6db",
+      "translationSha256": "e964301277c2d9bd0573518d3705aa4eb8536a212714983776fa31c73765e197",
+      "stats": {
+        "translatedStrings": 113,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "de",
+      "websiteLocale": "de",
+      "crowdinLocale": "de-DE",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "translation": "data/crowdin/de-DE/data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "sourceSha256": "76804e8da2fc3aae1a9338d803c715988ba6b3300dbc97be16830ab7c1fd1d2f",
+      "translationSha256": "1e35dcc31b026230b652abe77272a1e12d1088148c8d29c07db3cf8ed8d4c22b",
+      "stats": {
+        "translatedStrings": 30,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "en",
+      "websiteLocale": "en",
+      "crowdinLocale": "en-US",
+      "crowdinPath": "/StringCn_zh-Hans.textmap.json",
+      "source": "data/source/StringCn_zh-Hans.textmap.json",
+      "translation": "data/crowdin/en-US/data/source/StringCn_zh-Hans.textmap.json",
+      "sourceSha256": "917b8a021a8de696d8d601b337ca663364df331b4c9f2debca015db96fecd0a2",
+      "translationSha256": "57a6d330fd0c83dc1a8fc03a5ce14a74dda65582c518d547c3f7089c451bb49e",
+      "stats": {
+        "translatedStrings": 10396,
+        "missingKeys": 0
+      },
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "PLACEHOLDER_MISMATCH",
+          "pointer": "/UI.PhoneChat.GiftDailyLimit2",
+          "message": "source [{0}], translation [{0}, {0}]"
+        }
+      ],
+      "status": "valid"
+    },
+    {
+      "locale": "en",
+      "websiteLocale": "en",
+      "crowdinLocale": "en-US",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "translation": "data/crowdin/en-US/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "sourceSha256": "5c217dee7282d3ef9b2092018639dc0337cb5bd3c8cc08d30d5bb71f13e6c2b5",
+      "translationSha256": "c828464b49fbd5191c8911082853cae70c2b78d72320bc71025eb4fee0b5fd6c",
+      "stats": {
+        "translatedStrings": 141,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "en",
+      "websiteLocale": "en",
+      "crowdinLocale": "en-US",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "translation": "data/crowdin/en-US/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "sourceSha256": "1d7e17ab294ef37b53ebfc93b19a9056a81715fd88996bfab8ebb5d98364f259",
+      "translationSha256": "e0b95672e1523bbd845662d2aae9f26290bdab1e421042c4ff2fdd8ae21b8b2e",
+      "stats": {
+        "translatedStrings": 380,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "en",
+      "websiteLocale": "en",
+      "crowdinLocale": "en-US",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "translation": "data/crowdin/en-US/data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "sourceSha256": "ffc1dd30b364ea3ff25303de8c084ebf042f1e9b35e9d05fc6824bdafffdf2ac",
+      "translationSha256": "29c5cdd469da3d9a501b3b7c6fac176292d2503092f62f5acb5308d71e94cec9",
+      "stats": {
+        "translatedStrings": 50,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "en",
+      "websiteLocale": "en",
+      "crowdinLocale": "en-US",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "translation": "data/crowdin/en-US/data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "sourceSha256": "2b01d5beee845f4af72ea284b9983e733dfcbc8dd2b74eeb7cc90d6f9089b6db",
+      "translationSha256": "6089d6505426687a6174af9e5ce6a6f9bb86a724b1d6186e18291e54648215e6",
+      "stats": {
+        "translatedStrings": 113,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "en",
+      "websiteLocale": "en",
+      "crowdinLocale": "en-US",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "translation": "data/crowdin/en-US/data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "sourceSha256": "76804e8da2fc3aae1a9338d803c715988ba6b3300dbc97be16830ab7c1fd1d2f",
+      "translationSha256": "aa6384240d73c010637f2752228f2aa00144e90dc92cde817fd82ae95748dd2b",
+      "stats": {
+        "translatedStrings": 30,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "fr",
+      "websiteLocale": "fr",
+      "crowdinLocale": "fr-FR",
+      "crowdinPath": "/StringCn_zh-Hans.textmap.json",
+      "source": "data/source/StringCn_zh-Hans.textmap.json",
+      "translation": "data/crowdin/fr-FR/data/source/StringCn_zh-Hans.textmap.json",
+      "sourceSha256": "917b8a021a8de696d8d601b337ca663364df331b4c9f2debca015db96fecd0a2",
+      "translationSha256": "e5bab437bb390ee0b15a2ebe6b090b0303d948802609cd9125d0f5e38b20dcd2",
+      "stats": {
+        "translatedStrings": 10396,
+        "missingKeys": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "fr",
+      "websiteLocale": "fr",
+      "crowdinLocale": "fr-FR",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "translation": "data/crowdin/fr-FR/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "sourceSha256": "5c217dee7282d3ef9b2092018639dc0337cb5bd3c8cc08d30d5bb71f13e6c2b5",
+      "translationSha256": "d54e2916e4245cb97a7005027d0eb7a84114c80970737801d0c3dabaa86b9319",
+      "stats": {
+        "translatedStrings": 141,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "fr",
+      "websiteLocale": "fr",
+      "crowdinLocale": "fr-FR",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "translation": "data/crowdin/fr-FR/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "sourceSha256": "1d7e17ab294ef37b53ebfc93b19a9056a81715fd88996bfab8ebb5d98364f259",
+      "translationSha256": "1d7e17ab294ef37b53ebfc93b19a9056a81715fd88996bfab8ebb5d98364f259",
+      "stats": {
+        "translatedStrings": 380,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "fr",
+      "websiteLocale": "fr",
+      "crowdinLocale": "fr-FR",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "translation": "data/crowdin/fr-FR/data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "sourceSha256": "ffc1dd30b364ea3ff25303de8c084ebf042f1e9b35e9d05fc6824bdafffdf2ac",
+      "translationSha256": "f0cae64f6d4d089edfb592f3b9977684f0302d1ee9dc7d90bb9c122115749723",
+      "stats": {
+        "translatedStrings": 50,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "fr",
+      "websiteLocale": "fr",
+      "crowdinLocale": "fr-FR",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "translation": "data/crowdin/fr-FR/data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "sourceSha256": "2b01d5beee845f4af72ea284b9983e733dfcbc8dd2b74eeb7cc90d6f9089b6db",
+      "translationSha256": "e964301277c2d9bd0573518d3705aa4eb8536a212714983776fa31c73765e197",
+      "stats": {
+        "translatedStrings": 113,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "fr",
+      "websiteLocale": "fr",
+      "crowdinLocale": "fr-FR",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "translation": "data/crowdin/fr-FR/data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "sourceSha256": "76804e8da2fc3aae1a9338d803c715988ba6b3300dbc97be16830ab7c1fd1d2f",
+      "translationSha256": "1e35dcc31b026230b652abe77272a1e12d1088148c8d29c07db3cf8ed8d4c22b",
+      "stats": {
+        "translatedStrings": 30,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "id",
+      "websiteLocale": "id",
+      "crowdinLocale": "id-ID",
+      "crowdinPath": "/StringCn_zh-Hans.textmap.json",
+      "source": "data/source/StringCn_zh-Hans.textmap.json",
+      "translation": "data/crowdin/id-ID/data/source/StringCn_zh-Hans.textmap.json",
+      "sourceSha256": "917b8a021a8de696d8d601b337ca663364df331b4c9f2debca015db96fecd0a2",
+      "translationSha256": "2c47f683081ca5e47ddb65a7bf1594e1277c886a445a75c65dc9504435f2322e",
+      "stats": {
+        "translatedStrings": 10396,
+        "missingKeys": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "id",
+      "websiteLocale": "id",
+      "crowdinLocale": "id-ID",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "translation": "data/crowdin/id-ID/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "sourceSha256": "5c217dee7282d3ef9b2092018639dc0337cb5bd3c8cc08d30d5bb71f13e6c2b5",
+      "translationSha256": "d54e2916e4245cb97a7005027d0eb7a84114c80970737801d0c3dabaa86b9319",
+      "stats": {
+        "translatedStrings": 141,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "id",
+      "websiteLocale": "id",
+      "crowdinLocale": "id-ID",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "translation": "data/crowdin/id-ID/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "sourceSha256": "1d7e17ab294ef37b53ebfc93b19a9056a81715fd88996bfab8ebb5d98364f259",
+      "translationSha256": "1d7e17ab294ef37b53ebfc93b19a9056a81715fd88996bfab8ebb5d98364f259",
+      "stats": {
+        "translatedStrings": 380,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "id",
+      "websiteLocale": "id",
+      "crowdinLocale": "id-ID",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "translation": "data/crowdin/id-ID/data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "sourceSha256": "ffc1dd30b364ea3ff25303de8c084ebf042f1e9b35e9d05fc6824bdafffdf2ac",
+      "translationSha256": "f0cae64f6d4d089edfb592f3b9977684f0302d1ee9dc7d90bb9c122115749723",
+      "stats": {
+        "translatedStrings": 50,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "id",
+      "websiteLocale": "id",
+      "crowdinLocale": "id-ID",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "translation": "data/crowdin/id-ID/data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "sourceSha256": "2b01d5beee845f4af72ea284b9983e733dfcbc8dd2b74eeb7cc90d6f9089b6db",
+      "translationSha256": "e964301277c2d9bd0573518d3705aa4eb8536a212714983776fa31c73765e197",
+      "stats": {
+        "translatedStrings": 113,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "id",
+      "websiteLocale": "id",
+      "crowdinLocale": "id-ID",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "translation": "data/crowdin/id-ID/data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "sourceSha256": "76804e8da2fc3aae1a9338d803c715988ba6b3300dbc97be16830ab7c1fd1d2f",
+      "translationSha256": "1e35dcc31b026230b652abe77272a1e12d1088148c8d29c07db3cf8ed8d4c22b",
+      "stats": {
+        "translatedStrings": 30,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "it",
+      "websiteLocale": "it",
+      "crowdinLocale": "it-IT",
+      "crowdinPath": "/StringCn_zh-Hans.textmap.json",
+      "source": "data/source/StringCn_zh-Hans.textmap.json",
+      "translation": "data/crowdin/it-IT/data/source/StringCn_zh-Hans.textmap.json",
+      "sourceSha256": "917b8a021a8de696d8d601b337ca663364df331b4c9f2debca015db96fecd0a2",
+      "translationSha256": "4dfbbf11260a51fe6a2b87a97f162538e9d2e08e2302d3bcf26559c6856d425b",
+      "stats": {
+        "translatedStrings": 10396,
+        "missingKeys": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "it",
+      "websiteLocale": "it",
+      "crowdinLocale": "it-IT",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "translation": "data/crowdin/it-IT/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "sourceSha256": "5c217dee7282d3ef9b2092018639dc0337cb5bd3c8cc08d30d5bb71f13e6c2b5",
+      "translationSha256": "d54e2916e4245cb97a7005027d0eb7a84114c80970737801d0c3dabaa86b9319",
+      "stats": {
+        "translatedStrings": 141,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "it",
+      "websiteLocale": "it",
+      "crowdinLocale": "it-IT",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "translation": "data/crowdin/it-IT/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "sourceSha256": "1d7e17ab294ef37b53ebfc93b19a9056a81715fd88996bfab8ebb5d98364f259",
+      "translationSha256": "1d7e17ab294ef37b53ebfc93b19a9056a81715fd88996bfab8ebb5d98364f259",
+      "stats": {
+        "translatedStrings": 380,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "it",
+      "websiteLocale": "it",
+      "crowdinLocale": "it-IT",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "translation": "data/crowdin/it-IT/data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "sourceSha256": "ffc1dd30b364ea3ff25303de8c084ebf042f1e9b35e9d05fc6824bdafffdf2ac",
+      "translationSha256": "f0cae64f6d4d089edfb592f3b9977684f0302d1ee9dc7d90bb9c122115749723",
+      "stats": {
+        "translatedStrings": 50,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "it",
+      "websiteLocale": "it",
+      "crowdinLocale": "it-IT",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "translation": "data/crowdin/it-IT/data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "sourceSha256": "2b01d5beee845f4af72ea284b9983e733dfcbc8dd2b74eeb7cc90d6f9089b6db",
+      "translationSha256": "e964301277c2d9bd0573518d3705aa4eb8536a212714983776fa31c73765e197",
+      "stats": {
+        "translatedStrings": 113,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "it",
+      "websiteLocale": "it",
+      "crowdinLocale": "it-IT",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "translation": "data/crowdin/it-IT/data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "sourceSha256": "76804e8da2fc3aae1a9338d803c715988ba6b3300dbc97be16830ab7c1fd1d2f",
+      "translationSha256": "1e35dcc31b026230b652abe77272a1e12d1088148c8d29c07db3cf8ed8d4c22b",
+      "stats": {
+        "translatedStrings": 30,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "ja",
+      "websiteLocale": "ja",
+      "crowdinLocale": "ja-JP",
+      "crowdinPath": "/StringCn_zh-Hans.textmap.json",
+      "source": "data/source/StringCn_zh-Hans.textmap.json",
+      "translation": "data/crowdin/ja-JP/data/source/StringCn_zh-Hans.textmap.json",
+      "sourceSha256": "917b8a021a8de696d8d601b337ca663364df331b4c9f2debca015db96fecd0a2",
+      "translationSha256": "39df6a5d64531abf9660b2349db8441185352f3a415705ebae944735a290224a",
+      "stats": {
+        "translatedStrings": 10396,
+        "missingKeys": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "ja",
+      "websiteLocale": "ja",
+      "crowdinLocale": "ja-JP",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "translation": "data/crowdin/ja-JP/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "sourceSha256": "5c217dee7282d3ef9b2092018639dc0337cb5bd3c8cc08d30d5bb71f13e6c2b5",
+      "translationSha256": "d54e2916e4245cb97a7005027d0eb7a84114c80970737801d0c3dabaa86b9319",
+      "stats": {
+        "translatedStrings": 141,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "ja",
+      "websiteLocale": "ja",
+      "crowdinLocale": "ja-JP",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "translation": "data/crowdin/ja-JP/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "sourceSha256": "1d7e17ab294ef37b53ebfc93b19a9056a81715fd88996bfab8ebb5d98364f259",
+      "translationSha256": "1d7e17ab294ef37b53ebfc93b19a9056a81715fd88996bfab8ebb5d98364f259",
+      "stats": {
+        "translatedStrings": 380,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "ja",
+      "websiteLocale": "ja",
+      "crowdinLocale": "ja-JP",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "translation": "data/crowdin/ja-JP/data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "sourceSha256": "ffc1dd30b364ea3ff25303de8c084ebf042f1e9b35e9d05fc6824bdafffdf2ac",
+      "translationSha256": "f0cae64f6d4d089edfb592f3b9977684f0302d1ee9dc7d90bb9c122115749723",
+      "stats": {
+        "translatedStrings": 50,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "ja",
+      "websiteLocale": "ja",
+      "crowdinLocale": "ja-JP",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "translation": "data/crowdin/ja-JP/data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "sourceSha256": "2b01d5beee845f4af72ea284b9983e733dfcbc8dd2b74eeb7cc90d6f9089b6db",
+      "translationSha256": "e964301277c2d9bd0573518d3705aa4eb8536a212714983776fa31c73765e197",
+      "stats": {
+        "translatedStrings": 113,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "ja",
+      "websiteLocale": "ja",
+      "crowdinLocale": "ja-JP",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "translation": "data/crowdin/ja-JP/data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "sourceSha256": "76804e8da2fc3aae1a9338d803c715988ba6b3300dbc97be16830ab7c1fd1d2f",
+      "translationSha256": "1e35dcc31b026230b652abe77272a1e12d1088148c8d29c07db3cf8ed8d4c22b",
+      "stats": {
+        "translatedStrings": 30,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "ko",
+      "websiteLocale": "ko",
+      "crowdinLocale": "ko-KR",
+      "crowdinPath": "/StringCn_zh-Hans.textmap.json",
+      "source": "data/source/StringCn_zh-Hans.textmap.json",
+      "translation": "data/crowdin/ko-KR/data/source/StringCn_zh-Hans.textmap.json",
+      "sourceSha256": "917b8a021a8de696d8d601b337ca663364df331b4c9f2debca015db96fecd0a2",
+      "translationSha256": "652f21fa83fc4e60736d950d0d8319fd3e56eca25b637034c3fba52cf7871a1c",
+      "stats": {
+        "translatedStrings": 10396,
+        "missingKeys": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "ko",
+      "websiteLocale": "ko",
+      "crowdinLocale": "ko-KR",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "translation": "data/crowdin/ko-KR/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "sourceSha256": "5c217dee7282d3ef9b2092018639dc0337cb5bd3c8cc08d30d5bb71f13e6c2b5",
+      "translationSha256": "d54e2916e4245cb97a7005027d0eb7a84114c80970737801d0c3dabaa86b9319",
+      "stats": {
+        "translatedStrings": 141,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "ko",
+      "websiteLocale": "ko",
+      "crowdinLocale": "ko-KR",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "translation": "data/crowdin/ko-KR/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "sourceSha256": "1d7e17ab294ef37b53ebfc93b19a9056a81715fd88996bfab8ebb5d98364f259",
+      "translationSha256": "1d7e17ab294ef37b53ebfc93b19a9056a81715fd88996bfab8ebb5d98364f259",
+      "stats": {
+        "translatedStrings": 380,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "ko",
+      "websiteLocale": "ko",
+      "crowdinLocale": "ko-KR",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "translation": "data/crowdin/ko-KR/data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "sourceSha256": "ffc1dd30b364ea3ff25303de8c084ebf042f1e9b35e9d05fc6824bdafffdf2ac",
+      "translationSha256": "f0cae64f6d4d089edfb592f3b9977684f0302d1ee9dc7d90bb9c122115749723",
+      "stats": {
+        "translatedStrings": 50,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "ko",
+      "websiteLocale": "ko",
+      "crowdinLocale": "ko-KR",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "translation": "data/crowdin/ko-KR/data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "sourceSha256": "2b01d5beee845f4af72ea284b9983e733dfcbc8dd2b74eeb7cc90d6f9089b6db",
+      "translationSha256": "e964301277c2d9bd0573518d3705aa4eb8536a212714983776fa31c73765e197",
+      "stats": {
+        "translatedStrings": 113,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "ko",
+      "websiteLocale": "ko",
+      "crowdinLocale": "ko-KR",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "translation": "data/crowdin/ko-KR/data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "sourceSha256": "76804e8da2fc3aae1a9338d803c715988ba6b3300dbc97be16830ab7c1fd1d2f",
+      "translationSha256": "1e35dcc31b026230b652abe77272a1e12d1088148c8d29c07db3cf8ed8d4c22b",
+      "stats": {
+        "translatedStrings": 30,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "pt-PT",
+      "websiteLocale": "pt-PT",
+      "crowdinLocale": "pt-PT",
+      "crowdinPath": "/StringCn_zh-Hans.textmap.json",
+      "source": "data/source/StringCn_zh-Hans.textmap.json",
+      "translation": "data/crowdin/pt-PT/data/source/StringCn_zh-Hans.textmap.json",
+      "sourceSha256": "917b8a021a8de696d8d601b337ca663364df331b4c9f2debca015db96fecd0a2",
+      "translationSha256": "42722bdd91ea809a4c6bf781769ffb364cc7a4c12bb92767556c297b31dede3e",
+      "stats": {
+        "translatedStrings": 10396,
+        "missingKeys": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "pt-PT",
+      "websiteLocale": "pt-PT",
+      "crowdinLocale": "pt-PT",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "translation": "data/crowdin/pt-PT/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "sourceSha256": "5c217dee7282d3ef9b2092018639dc0337cb5bd3c8cc08d30d5bb71f13e6c2b5",
+      "translationSha256": "d54e2916e4245cb97a7005027d0eb7a84114c80970737801d0c3dabaa86b9319",
+      "stats": {
+        "translatedStrings": 141,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "pt-PT",
+      "websiteLocale": "pt-PT",
+      "crowdinLocale": "pt-PT",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "translation": "data/crowdin/pt-PT/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "sourceSha256": "1d7e17ab294ef37b53ebfc93b19a9056a81715fd88996bfab8ebb5d98364f259",
+      "translationSha256": "1d7e17ab294ef37b53ebfc93b19a9056a81715fd88996bfab8ebb5d98364f259",
+      "stats": {
+        "translatedStrings": 380,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "pt-PT",
+      "websiteLocale": "pt-PT",
+      "crowdinLocale": "pt-PT",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "translation": "data/crowdin/pt-PT/data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "sourceSha256": "ffc1dd30b364ea3ff25303de8c084ebf042f1e9b35e9d05fc6824bdafffdf2ac",
+      "translationSha256": "f0cae64f6d4d089edfb592f3b9977684f0302d1ee9dc7d90bb9c122115749723",
+      "stats": {
+        "translatedStrings": 50,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "pt-PT",
+      "websiteLocale": "pt-PT",
+      "crowdinLocale": "pt-PT",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "translation": "data/crowdin/pt-PT/data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "sourceSha256": "2b01d5beee845f4af72ea284b9983e733dfcbc8dd2b74eeb7cc90d6f9089b6db",
+      "translationSha256": "e964301277c2d9bd0573518d3705aa4eb8536a212714983776fa31c73765e197",
+      "stats": {
+        "translatedStrings": 113,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "pt-PT",
+      "websiteLocale": "pt-PT",
+      "crowdinLocale": "pt-PT",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "translation": "data/crowdin/pt-PT/data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "sourceSha256": "76804e8da2fc3aae1a9338d803c715988ba6b3300dbc97be16830ab7c1fd1d2f",
+      "translationSha256": "1e35dcc31b026230b652abe77272a1e12d1088148c8d29c07db3cf8ed8d4c22b",
+      "stats": {
+        "translatedStrings": 30,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "ru",
+      "websiteLocale": "ru",
+      "crowdinLocale": "ru-RU",
+      "crowdinPath": "/StringCn_zh-Hans.textmap.json",
+      "source": "data/source/StringCn_zh-Hans.textmap.json",
+      "translation": "data/crowdin/ru-RU/data/source/StringCn_zh-Hans.textmap.json",
+      "sourceSha256": "917b8a021a8de696d8d601b337ca663364df331b4c9f2debca015db96fecd0a2",
+      "translationSha256": "f7f086f33ddd61c9009975fb8bd23be5c2109769d38e18738401b0dd5a20603e",
+      "stats": {
+        "translatedStrings": 10396,
+        "missingKeys": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "ru",
+      "websiteLocale": "ru",
+      "crowdinLocale": "ru-RU",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "translation": "data/crowdin/ru-RU/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "sourceSha256": "5c217dee7282d3ef9b2092018639dc0337cb5bd3c8cc08d30d5bb71f13e6c2b5",
+      "translationSha256": "5fdd6526086773bc8336f6486f3dfcc73209b101ea9480bb6a645408f9d7adff",
+      "stats": {
+        "translatedStrings": 141,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "ru",
+      "websiteLocale": "ru",
+      "crowdinLocale": "ru-RU",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "translation": "data/crowdin/ru-RU/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "sourceSha256": "1d7e17ab294ef37b53ebfc93b19a9056a81715fd88996bfab8ebb5d98364f259",
+      "translationSha256": "1d7e17ab294ef37b53ebfc93b19a9056a81715fd88996bfab8ebb5d98364f259",
+      "stats": {
+        "translatedStrings": 380,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "ru",
+      "websiteLocale": "ru",
+      "crowdinLocale": "ru-RU",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "translation": "data/crowdin/ru-RU/data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "sourceSha256": "ffc1dd30b364ea3ff25303de8c084ebf042f1e9b35e9d05fc6824bdafffdf2ac",
+      "translationSha256": "ffc1dd30b364ea3ff25303de8c084ebf042f1e9b35e9d05fc6824bdafffdf2ac",
+      "stats": {
+        "translatedStrings": 50,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "ru",
+      "websiteLocale": "ru",
+      "crowdinLocale": "ru-RU",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "translation": "data/crowdin/ru-RU/data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "sourceSha256": "2b01d5beee845f4af72ea284b9983e733dfcbc8dd2b74eeb7cc90d6f9089b6db",
+      "translationSha256": "2b01d5beee845f4af72ea284b9983e733dfcbc8dd2b74eeb7cc90d6f9089b6db",
+      "stats": {
+        "translatedStrings": 113,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "ru",
+      "websiteLocale": "ru",
+      "crowdinLocale": "ru-RU",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "translation": "data/crowdin/ru-RU/data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "sourceSha256": "76804e8da2fc3aae1a9338d803c715988ba6b3300dbc97be16830ab7c1fd1d2f",
+      "translationSha256": "76804e8da2fc3aae1a9338d803c715988ba6b3300dbc97be16830ab7c1fd1d2f",
+      "stats": {
+        "translatedStrings": 30,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "th",
+      "websiteLocale": "th",
+      "crowdinLocale": "th-TH",
+      "crowdinPath": "/StringCn_zh-Hans.textmap.json",
+      "source": "data/source/StringCn_zh-Hans.textmap.json",
+      "translation": "data/crowdin/th-TH/data/source/StringCn_zh-Hans.textmap.json",
+      "sourceSha256": "917b8a021a8de696d8d601b337ca663364df331b4c9f2debca015db96fecd0a2",
+      "translationSha256": "c3f4fe6b55dbd4a495697b5d0910cbdc0b0402274b5fdd5aabf43e7fd4c3738c",
+      "stats": {
+        "translatedStrings": 10396,
+        "missingKeys": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "th",
+      "websiteLocale": "th",
+      "crowdinLocale": "th-TH",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "translation": "data/crowdin/th-TH/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "sourceSha256": "5c217dee7282d3ef9b2092018639dc0337cb5bd3c8cc08d30d5bb71f13e6c2b5",
+      "translationSha256": "5fdd6526086773bc8336f6486f3dfcc73209b101ea9480bb6a645408f9d7adff",
+      "stats": {
+        "translatedStrings": 141,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "th",
+      "websiteLocale": "th",
+      "crowdinLocale": "th-TH",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "translation": "data/crowdin/th-TH/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "sourceSha256": "1d7e17ab294ef37b53ebfc93b19a9056a81715fd88996bfab8ebb5d98364f259",
+      "translationSha256": "1d7e17ab294ef37b53ebfc93b19a9056a81715fd88996bfab8ebb5d98364f259",
+      "stats": {
+        "translatedStrings": 380,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "th",
+      "websiteLocale": "th",
+      "crowdinLocale": "th-TH",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "translation": "data/crowdin/th-TH/data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "sourceSha256": "ffc1dd30b364ea3ff25303de8c084ebf042f1e9b35e9d05fc6824bdafffdf2ac",
+      "translationSha256": "ffc1dd30b364ea3ff25303de8c084ebf042f1e9b35e9d05fc6824bdafffdf2ac",
+      "stats": {
+        "translatedStrings": 50,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "th",
+      "websiteLocale": "th",
+      "crowdinLocale": "th-TH",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "translation": "data/crowdin/th-TH/data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "sourceSha256": "2b01d5beee845f4af72ea284b9983e733dfcbc8dd2b74eeb7cc90d6f9089b6db",
+      "translationSha256": "2b01d5beee845f4af72ea284b9983e733dfcbc8dd2b74eeb7cc90d6f9089b6db",
+      "stats": {
+        "translatedStrings": 113,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "th",
+      "websiteLocale": "th",
+      "crowdinLocale": "th-TH",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "translation": "data/crowdin/th-TH/data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "sourceSha256": "76804e8da2fc3aae1a9338d803c715988ba6b3300dbc97be16830ab7c1fd1d2f",
+      "translationSha256": "76804e8da2fc3aae1a9338d803c715988ba6b3300dbc97be16830ab7c1fd1d2f",
+      "stats": {
+        "translatedStrings": 30,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "vi",
+      "websiteLocale": "vi",
+      "crowdinLocale": "vi-VN",
+      "crowdinPath": "/StringCn_zh-Hans.textmap.json",
+      "source": "data/source/StringCn_zh-Hans.textmap.json",
+      "translation": "data/crowdin/vi-VN/data/source/StringCn_zh-Hans.textmap.json",
+      "sourceSha256": "917b8a021a8de696d8d601b337ca663364df331b4c9f2debca015db96fecd0a2",
+      "translationSha256": "87a04c41ee9a273e2382458300c4256652bbd1d2dd711d3d5479ba1957cf8019",
+      "stats": {
+        "translatedStrings": 10396,
+        "missingKeys": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "vi",
+      "websiteLocale": "vi",
+      "crowdinLocale": "vi-VN",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "translation": "data/crowdin/vi-VN/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SdUnit.json",
+      "sourceSha256": "5c217dee7282d3ef9b2092018639dc0337cb5bd3c8cc08d30d5bb71f13e6c2b5",
+      "translationSha256": "f10d90b5e290c58adb1e7e0a04421fc27c59c52722b6044d5b5c9ee0e22c93bb",
+      "stats": {
+        "translatedStrings": 141,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "vi",
+      "websiteLocale": "vi",
+      "crowdinLocale": "vi-VN",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "translation": "data/crowdin/vi-VN/data/source/game-tables/ScarletTide-ZeroEra-GameTables/SubCard.json",
+      "sourceSha256": "1d7e17ab294ef37b53ebfc93b19a9056a81715fd88996bfab8ebb5d98364f259",
+      "translationSha256": "65d5bfd52f549adab4c8388496d1ebc53cc2edf4134e8aee0973b8bf1d482680",
+      "stats": {
+        "translatedStrings": 380,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "vi",
+      "websiteLocale": "vi",
+      "crowdinLocale": "vi-VN",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "translation": "data/crowdin/vi-VN/data/source/game-tables/ScarletTide-ZeroEra-GameTables/Buff.json",
+      "sourceSha256": "ffc1dd30b364ea3ff25303de8c084ebf042f1e9b35e9d05fc6824bdafffdf2ac",
+      "translationSha256": "55a1953c1ca788d7a721e99213960220f2a0ada6ea8716513ca8e98a081f8757",
+      "stats": {
+        "translatedStrings": 50,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "vi",
+      "websiteLocale": "vi",
+      "crowdinLocale": "vi-VN",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "translation": "data/crowdin/vi-VN/data/source/game-tables/ScarletTide-ZeroEra-GameTables/ShipCabinSpot.json",
+      "sourceSha256": "2b01d5beee845f4af72ea284b9983e733dfcbc8dd2b74eeb7cc90d6f9089b6db",
+      "translationSha256": "22914398edbd54641f927e4336dde00889a76c1b90c4d45f676f772f806b1c3a",
+      "stats": {
+        "translatedStrings": 113,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    },
+    {
+      "locale": "vi",
+      "websiteLocale": "vi",
+      "crowdinLocale": "vi-VN",
+      "crowdinPath": "/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "source": "data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "translation": "data/crowdin/vi-VN/data/source/game-tables/ScarletTide-ZeroEra-GameTables/LetterTemplate.json",
+      "sourceSha256": "76804e8da2fc3aae1a9338d803c715988ba6b3300dbc97be16830ab7c1fd1d2f",
+      "translationSha256": "1793db7292795100baef654bee62e93ba7eb753fd4c90500cd3044b43a89b0ab",
+      "stats": {
+        "translatedStrings": 30,
+        "missingKeys": 0,
+        "missingRecords": 0
+      },
+      "issues": [],
+      "status": "valid"
+    }
+  ]
+}

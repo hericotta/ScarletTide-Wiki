@@ -54,6 +54,7 @@
     {mobileOpen}
     tableCount={data.meta.counts.tables}
     recordCount={data.meta.counts.tableRecords}
+    dataUpdatedAt={data.meta.generatedAt}
     ontoggle={toggleSidebar}
     onclose={() => (mobileOpen = false)}
   />

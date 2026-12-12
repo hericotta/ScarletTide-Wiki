@@ -4,15 +4,22 @@ import test from 'node:test';
 
 register('./ts-extension-hook.mjs', import.meta.url);
 
-const { formatBirthday, formatNumber, formatPermilleAsPercent, formatTypedValue } = await import(
+const { formatBirthday, formatNumber, formatPermilleAsPercent, formatTimestamp, formatTypedValue, rarityLabel } = await import(
   '../src/lib/format.ts'
 );
+const { activeBreak, breakBonusStats } = await import('../src/lib/ascension.ts');
 const { attributeForField, attributeForType, formatAttributeField, formatAttributeType } = await import(
   '../src/lib/attribute-registry.ts'
 );
-const { enemyElementLabel, equipmentPositionLabel, itemTypeLabel, skillTypeLabel } = await import(
-  '../src/lib/enum-display.ts'
-);
+const {
+  enemyElementLabel,
+  equipmentPositionLabel,
+  itemTypeLabel,
+  localizeEnumTokens,
+  localizeSearchSubtitle,
+  skillTypeLabel
+} = await import('../src/lib/enum-display.ts');
+const { t } = await import('../src/lib/i18n.ts');
 
 test('permille converts to percent by /10 with trimmed zeros', () => {
   assert.equal(formatPermilleAsPercent(25, 'en'), '2.5%');
@@ -36,19 +43,24 @@ test('numbers respect the display locale grouping', () => {
 });
 
 test('birthdays format month/day per locale without inventing a year', () => {
-  assert.equal(formatBirthday('12.7', 'en'), '12/7');
-  assert.equal(formatBirthday('12.7', 'vi'), '7/12');
-  assert.equal(formatBirthday('2.10', 'en'), '2/10');
-  assert.equal(formatBirthday('2.10', 'vi'), '10/2');
+  assert.equal(formatBirthday('12.7', 'en'), 'December 7');
+  assert.equal(formatBirthday('12.7', 'vi'), '7 tháng 12');
+  assert.equal(formatBirthday('2.10', 'en'), 'February 10');
+  assert.equal(formatBirthday('2.10', 'vi'), '10 tháng 2');
   assert.equal(formatBirthday('13.40', 'en'), '—');
   assert.equal(formatBirthday(null, 'en'), '—');
   assert.equal(formatBirthday('2', 'en'), '—');
 });
 
 test('attribute fields resolve names and permille units', () => {
-  assert.deepEqual(attributeForField('AttrTypeHp'), { key: 'attr.hp', unit: 'flat' });
-  assert.deepEqual(attributeForField('AttrTypeCriDmgMil'), { key: 'attr.criDmg', unit: 'permille' });
-  assert.deepEqual(attributeForField('criMil'), { key: 'attr.cri', unit: 'permille' });
+  assert.deepEqual(attributeForField('AttrTypeHp'), { key: 'attr.hp', unit: 'flat', category: 'core', verified: true });
+  assert.deepEqual(attributeForField('AttrTypeCriDmgMil'), {
+    key: 'attr.criDmg',
+    unit: 'permille',
+    category: 'rate',
+    verified: true
+  });
+  assert.deepEqual(attributeForField('criMil'), { key: 'attr.cri', unit: 'permille', category: 'rate', verified: true });
   assert.equal(attributeForField('AttrTypeSomethingElse'), null);
 
   const criDmg = formatAttributeField('AttrTypeCriDmgMil', 400, 'en');
@@ -62,9 +74,9 @@ test('attribute fields resolve names and permille units', () => {
 });
 
 test('numeric attribute types 1-13 resolve; unknown ids fall back without conversion', () => {
-  assert.deepEqual(attributeForType(1), { key: 'attr.atk', unit: 'flat' });
-  assert.deepEqual(attributeForType(10), { key: 'attr.criDmg', unit: 'permille' });
-  assert.deepEqual(attributeForType(13), { key: 'attr.pierceStr', unit: 'permille' });
+  assert.deepEqual(attributeForType(1), { key: 'attr.atk', unit: 'flat', category: 'core', verified: true });
+  assert.deepEqual(attributeForType(10), { key: 'attr.criDmg', unit: 'permille', category: 'rate', verified: true });
+  assert.deepEqual(attributeForType(13), { key: 'attr.pierceStr', unit: 'permille', category: 'rate', verified: true });
   assert.equal(attributeForType(16), null);
   assert.equal(attributeForType(5001), null);
 
@@ -97,7 +109,67 @@ test('skill and item type labels localize known tokens and fall back honestly', 
   assert.equal(itemTypeLabel('en', null), 'Unverified item type');
 });
 
+test('timestamps format per locale and invalid values hide (UX-013)', () => {
+  const en = formatTimestamp('2026-12-09T15:56:10.615Z', 'en');
+  assert.ok(en && en.includes('2026'));
+  const vi = formatTimestamp('2026-12-09T15:56:10.615Z', 'vi');
+  assert.ok(vi && vi.includes('2026'));
+  assert.notEqual(en, vi);
+  assert.equal(formatTimestamp(null, 'en'), null);
+  assert.equal(formatTimestamp('', 'en'), null);
+  assert.equal(formatTimestamp('not-a-date', 'en'), null);
+});
+
+test('missing translation keys never render the raw key (UX-021 F-01)', () => {
+  assert.equal(t('en', 'attr.doesNotExist'), 'Unverified');
+  assert.equal(t('vi', 'attr.doesNotExist'), 'Chưa xác minh');
+  assert.equal(t('zh', 'attr.doesNotExist'), '未验证');
+  assert.equal(t('fr', 'attr.doesNotExist'), '—');
+  assert.equal(t('en', 'attr.hp'), 'HP');
+});
+
+test('search subtitles localize known type tokens only (UX-021 F-04)', () => {
+  assert.equal(localizeSearchSubtitle('en', 'SkillTypeAttack · Rydon_Attack_1'), 'Attack skill · Rydon_Attack_1');
+  assert.equal(localizeSearchSubtitle('vi', 'SkillTypeHeal · X'), 'Kỹ năng hồi phục · X');
+  assert.equal(localizeSearchSubtitle('en', 'Hero · Rydon_Data'), 'Hero · Rydon_Data');
+  assert.equal(localizeSearchSubtitle('en', null), '');
+  assert.equal(localizeSearchSubtitle('en', ''), '');
+});
+
+test('enum token replacement localizes prose excerpts without touching other text', () => {
+  assert.equal(localizeEnumTokens('en', 'Staff SkillTypeAttack deals damage'), 'Staff Attack skill deals damage');
+  assert.equal(localizeEnumTokens('vi', '木杖 SkillTypeHeal'), '木杖 Kỹ năng hồi phục');
+  assert.equal(localizeEnumTokens('en', 'plain text'), 'plain text');
+  assert.equal(localizeEnumTokens('en', null), '');
+});
+
 test('unverified enemy elements never invent a name', () => {
   assert.equal(enemyElementLabel('en', 1), 'Unverified element');
   assert.equal(enemyElementLabel('vi', 3), 'Nguyên tố chưa xác minh');
+});
+
+test('rarity renders repeated stars without a numeric prefix (global rule)', () => {
+  assert.equal(rarityLabel(1), '★');
+  assert.equal(rarityLabel(3), '★★★');
+  assert.equal(rarityLabel(5), '★★★★★');
+  assert.equal(rarityLabel(6), '★★★★★★');
+  assert.equal(rarityLabel(null), '—');
+});
+
+test('ascension bonuses follow the active break milestone without interpolation', () => {
+  const breaks = [
+    { BreakLevel: 1, HeroLevelUpLimit: 30, AttrTypeHp: 0, AttrTypeAtt: 0 },
+    { BreakLevel: 2, HeroLevelUpLimit: 40, AttrTypeHp: 262, AttrTypeAtt: 17 },
+    { BreakLevel: 3, HeroLevelUpLimit: 50, AttrTypeHp: 524, AttrTypeAtt: 34 }
+  ];
+  assert.equal(activeBreak(breaks, 25)?.BreakLevel, 1);
+  assert.equal(activeBreak(breaks, 31)?.BreakLevel, 2);
+  assert.equal(activeBreak(breaks, 45)?.BreakLevel, 3);
+  assert.equal(activeBreak(breaks, 50)?.BreakLevel, 3);
+  assert.equal(activeBreak(breaks, 99)?.BreakLevel, 3);
+  assert.deepEqual(breakBonusStats(breaks, 25, 'en'), []);
+  const at31 = breakBonusStats(breaks, 31, 'en');
+  assert.ok(at31.some((s) => s.label === 'HP' && s.value === '+262'));
+  assert.ok(at31.some((s) => s.label === 'ATK' && s.value === '+17'));
+  assert.deepEqual(breakBonusStats(breaks, 39, 'en'), at31, 'no interpolation between milestones');
 });

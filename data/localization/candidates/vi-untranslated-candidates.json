@@ -1,0 +1,1796 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T19:27:42.137Z",
+  "targetLanguage": "vi",
+  "description": "Snapshot candidates whose XLIFF target state is needs-translation. Candidate status must be verified against the live API before translation or upload.",
+  "caveat": "These are snapshot-derived suggestions, not approved work and not a claim that the string is still untranslated. Some strings may have been translated or approved after the export. The untranslated XLIFF target echoes Chinese source text, so state, not target emptiness, is used here.",
+  "selection": {
+    "sourceFile": "/StringCn_zh-Hans.textmap.json",
+    "rule": "XLIFF target state needs-translation; source contains Han characters; source length 2-120; excludes internal fields (Comment, ID, Icon, DataName, Effect, Cond, RereLevel) and debug/test/tmp/dummy/placeholder keys; 200 selected across short-label, medium, long and placeholder buckets by key; max 50 per bucket. Pilot-ready subset: placeholder-free, source length 8-60.",
+    "eligibleBeforeLimit": 8664,
+    "selected": 200,
+    "buckets": {
+      "short-label": 50,
+      "medium": 50,
+      "long": 50,
+      "placeholder": 50
+    },
+    "pilotReady": 20,
+    "excluded": {
+      "units": 10396,
+      "notNeedsTranslation": 1213,
+      "internalField": 1,
+      "debugOrPlaceholderKey": 64,
+      "invalidKey": 0,
+      "length": 197,
+      "multiline": 80,
+      "noHanSource": 177,
+      "invalidId": 0,
+      "duplicateKey": 0
+    }
+  },
+  "pilotCandidates": [
+    {
+      "stringId": 1085,
+      "key": "ClickAnywhereContinue",
+      "source": "点击任意位置继续",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "pilot-ready"
+    },
+    {
+      "stringId": 1089,
+      "key": "CoinCountHor",
+      "source": "每小时提供贝里数",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "pilot-ready"
+    },
+    {
+      "stringId": 1933,
+      "key": "Dialog.Sawmillfull2",
+      "source": "不要忘记收木头哦",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "pilot-ready"
+    },
+    {
+      "stringId": 2557,
+      "key": "Expitem.400005",
+      "source": "强化石·诡月双形",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "pilot-ready"
+    },
+    {
+      "stringId": 2559,
+      "key": "Expitem.400006",
+      "source": "强化石·诡月双形",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "pilot-ready"
+    },
+    {
+      "stringId": 2561,
+      "key": "Expitem.400007",
+      "source": "强化石·烈音回响",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "pilot-ready"
+    },
+    {
+      "stringId": 2567,
+      "key": "Expitem.400010",
+      "source": "强化石·远野手记",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "pilot-ready"
+    },
+    {
+      "stringId": 2571,
+      "key": "Expitem.400014",
+      "source": "强化石·奇迹权能",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "pilot-ready"
+    },
+    {
+      "stringId": 2579,
+      "key": "Expitem.400018",
+      "source": "强化石·时律权杖",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "pilot-ready"
+    },
+    {
+      "stringId": 2581,
+      "key": "Expitem.400019",
+      "source": "强化石·狂毒蝎尾",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "pilot-ready"
+    },
+    {
+      "stringId": 2583,
+      "key": "Expitem.400020",
+      "source": "强化石·闪靛战斧",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "pilot-ready"
+    },
+    {
+      "stringId": 2853,
+      "key": "Gacha.note2",
+      "source": "以下伙伴概率提升",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "pilot-ready"
+    },
+    {
+      "stringId": 2875,
+      "key": "GatherDispatch",
+      "source": "当前采集派遣人数",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "pilot-ready"
+    },
+    {
+      "stringId": 2883,
+      "key": "Guide.Tip.2001.1",
+      "source": "那么，我们开始吧",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "pilot-ready"
+    },
+    {
+      "stringId": 2973,
+      "key": "Guide.Tip.4010.3",
+      "source": "请在这里手写签名",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "pilot-ready"
+    },
+    {
+      "stringId": 3005,
+      "key": "HallLocked",
+      "source": "请先修复城镇大厅",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "pilot-ready"
+    },
+    {
+      "stringId": 3135,
+      "key": "HeadString_300202",
+      "source": "伊格那·玩闹逃逸",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "pilot-ready"
+    },
+    {
+      "stringId": 3139,
+      "key": "HeadString_300602",
+      "source": "安多尼·有求必应",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "pilot-ready"
+    },
+    {
+      "stringId": 3145,
+      "key": "HeadString_400102",
+      "source": "瑟瓦尔·悠扬午后",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "pilot-ready"
+    },
+    {
+      "stringId": 3153,
+      "key": "HeadString_400602",
+      "source": "约书亚·深度思考",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "pilot-ready"
+    }
+  ],
+  "candidates": [
+    {
+      "stringId": 1565,
+      "key": "DesAndoni_Attack_1",
+      "source": "从包里掏出匕首，掷向8码内最近的敌人，造成攻击力70%的物理伤害；命中获得1枚「佣金」，最多5枚，冷却2秒",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1569,
+      "key": "DesAndoni_Ultimate",
+      "source": "向指定区域扔出冰霜手雷，对半径4码内敌人造成攻击力80%的物理伤害，并冻结1.5秒；同时给全体友方加护盾，护盾量等于攻击力70%，持续5秒。会花掉全部佣金，每枚让伤害和护盾各提高5%",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1571,
+      "key": "DesAndoni_Ultimate_1",
+      "source": "向指定区域扔出冰霜手雷，对半径4码内敌人造成攻击力100%的物理伤害，并冻结1.5秒；同时给全体友方加护盾，护盾量等于攻击力80%，持续5秒。会花掉全部佣金，每枚让伤害和护盾各提高5%",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1573,
+      "key": "DesAndoni_Ultimate_2",
+      "source": "向指定区域扔出冰霜手雷，对半径4码内敌人造成攻击力100%的物理伤害，并冻结2.5秒；同时给全体友方加护盾，护盾量等于攻击力80%，持续5秒。会花掉全部佣金，每枚让伤害和护盾各提高5%",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1575,
+      "key": "DesAndoni_Ultimate_3",
+      "source": "向指定区域扔出冰霜手雷，对半径4码内敌人造成攻击力120%的物理伤害，并冻结2.5秒；同时给全体友方加护盾，护盾量等于攻击力90%，持续5秒。会花掉全部佣金，每枚让伤害和护盾各提高5%",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1577,
+      "key": "DesAndoni_Ultimate_4",
+      "source": "向指定区域扔出冰霜手雷，对半径4码内敌人造成攻击力120%的物理伤害，并冻结2.5秒；同时给全体友方加护盾，护盾量等于攻击力90%，持续5秒。会花掉全部佣金，每枚让伤害和护盾各提高5%。大招结束后返还2枚佣金，并立即重置万能包的冷却",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1579,
+      "key": "DesAndoni_Ultimate_5",
+      "source": "向指定区域扔出冰霜手雷，对半径4码内敌人造成攻击力140%的物理伤害，并冻结2.5秒；同时给全体友方加护盾，护盾量等于攻击力100%，持续5秒。会花掉全部佣金，每枚让伤害和护盾各提高5%。大招结束后返还2枚佣金，并立即重置万能包的冷却",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1581,
+      "key": "DesCoviello_Attack_1",
+      "source": "向10码内最近的敌人扔出银色杂耍球，击中后弹回手里；去和回各对路径上的敌人造成攻击力45%的物理伤害，冷却2秒",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1585,
+      "key": "DesCoviello_Ultimate_1",
+      "source": "跳起扔出一把银色杂耍球，砸向当前目标，对半径3码内敌人造成攻击力250%的伤害；接着「谢幕」，引爆场上所有召唤物，每个对周围2码造成120%，爆弹人偶的引爆伤害翻倍",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1587,
+      "key": "DesCoviello_Ultimate_2",
+      "source": "跳起扔出一把银色杂耍球，砸向当前目标，对半径3码内敌人造成攻击力250%的伤害；接着「谢幕」，引爆场上所有召唤物，每个对周围2码造成120%，爆弹人偶的引爆伤害翻倍；谢幕后，每引爆2名团员，就重新召出1名杂技团员",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1589,
+      "key": "DesCoviello_Ultimate_3",
+      "source": "跳起扔出一把银色杂耍球，砸向当前目标，对半径3码内敌人造成攻击力275%的伤害；接着「谢幕」，引爆场上所有召唤物，每个对周围2码造成135%，爆弹人偶的引爆伤害翻倍；谢幕后，每引爆2名团员，就重新召出1名杂技团员",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1647,
+      "key": "DesJoshua_Attack_1",
+      "source": "向10码内最近的敌人弹出一颗玻璃珠，落点碎裂，对半径2码内的敌人造成攻击力50%的法术伤害，并附加1层「备忘」（最多3层，持续8秒），冷却1.5秒",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1649,
+      "key": "DesJoshua_Attack_2",
+      "source": "在敌人最密集处埋下3颗玻璃珠，1秒后依次爆炸，每颗对半径2.5码内的敌人造成攻击力50%的法术伤害，并附加1层「备忘」。冷却8秒",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1651,
+      "key": "DesJoshua_Ultimate",
+      "source": "外套的黑影吞没8码内所有敌人，造成攻击力80%的法术伤害，并引爆他们身上全部「备忘」：每层额外造成攻击力20%的伤害，并对周围2码内的其他敌人造成这部分伤害50%的溅射",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1653,
+      "key": "DesJoshua_Ultimate_1",
+      "source": "外套的黑影吞没8码内所有敌人，造成攻击力100%的法术伤害，并引爆他们身上全部「备忘」：每层额外造成攻击力25%的伤害，并对周围2码内的其他敌人造成这部分伤害50%的溅射",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1655,
+      "key": "DesJoshua_Ultimate_2",
+      "source": "外套的黑影吞没8码内所有敌人，造成攻击力100%的法术伤害，并引爆他们身上全部「备忘」：每层额外造成攻击力25%的伤害，并对周围2码内的其他敌人造成这部分伤害50%的溅射；被引爆的敌人重新获得1层「备忘」",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1657,
+      "key": "DesJoshua_Ultimate_3",
+      "source": "外套的黑影吞没8码内所有敌人，造成攻击力120%的法术伤害，并引爆他们身上全部「备忘」：每层额外造成攻击力30%的伤害，并对周围2码内的其他敌人造成这部分伤害50%的溅射；被引爆的敌人重新获得1层「备忘」",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1667,
+      "key": "DesKPW-3_Ultimate",
+      "source": "发出警报，嘲讽3码内所有敌人，持续2秒，被嘲讽的敌人只能攻击防卫3号，获得等于自身最大生命5%的护盾",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1669,
+      "key": "DesKPW-3_Ultimate_1",
+      "source": "发出警报，嘲讽3码内所有敌人，持续2秒，被嘲讽的敌人只能攻击防卫3号，获得等于自身最大生命7%的护盾",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1671,
+      "key": "DesKPW-3_Ultimate_2",
+      "source": "发出警报，嘲讽3码内所有敌人，持续4秒，被嘲讽的敌人只能攻击防卫3号，获得等于自身最大生命7%的护盾",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1673,
+      "key": "DesKPW-3_Ultimate_3",
+      "source": "发出警报，嘲讽3码内所有敌人，持续4秒，被嘲讽的敌人只能攻击防卫3号，获得等于自身最大生命9%的护盾",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1675,
+      "key": "DesKPW-3_Ultimate_4",
+      "source": "发出警报，嘲讽5码内所有敌人，持续4秒，被嘲讽的敌人只能攻击防卫3号，获得等于自身最大生命9%的护盾",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1677,
+      "key": "DesKPW-3_Ultimate_5",
+      "source": "发出警报，嘲讽5码内所有敌人，持续4秒，被嘲讽的敌人只能攻击防卫3号，获得等于自身最大生命12%的护盾",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1727,
+      "key": "DesOday_Attack_1",
+      "source": "分针魔法棒射出一道指针光，攻击15码内最近的敌人，造成攻击力75%的法术伤害，冷却2秒",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1729,
+      "key": "DesOday_Attack_2",
+      "source": "选小技能剩余冷却最长的一名友方（不含自己），让他的小技能冷却立即减少1.5秒，并回复5点能量。冷却9秒",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1735,
+      "key": "DesOday_Ultimate_2",
+      "source": "夜空亮起极光：全体友方立即回复20点能量、小技能冷却减少3秒，并进入「超频」6秒，技能冷却速度提高30%",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1737,
+      "key": "DesOday_Ultimate_3",
+      "source": "夜空亮起极光：全体友方立即回复25点能量、小技能冷却减少3.5秒，并进入「超频」6秒，技能冷却速度提高30%",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1739,
+      "key": "DesOday_Ultimate_4",
+      "source": "夜空亮起极光：全体友方立即回复25点能量、小技能冷却减少3.5秒，并进入「超频」6秒，技能冷却速度提高30%，超频期间，友方每放1次小技能，咏昼回复5点能量",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1741,
+      "key": "DesOday_Ultimate_5",
+      "source": "夜空亮起极光：全体友方立即回复30点能量、小技能冷却减少4秒，并进入「超频」6秒，技能冷却速度提高30%，超频期间，友方每放1次小技能，咏昼回复5点能量",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1893,
+      "key": "DesZero_Attack_1",
+      "source": "朝最近的目标发出精神力波动，攻击距离10码，造成75%攻击力的魔法伤害，并对周围2码内的其他敌人造成25%攻击力的魔法伤害",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1895,
+      "key": "DesZero_Attack_2",
+      "source": "掏出武器，自身静止，对距离10码内最近的敌人攻击3次，每次对目标和周围2.5码内的敌人造成55%攻击力的魔法伤害",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 1897,
+      "key": "DesZero_Ultimate",
+      "source": "召唤半径7.5码的法阵，持续3.5秒，对法阵中的敌人造成4次伤害，每次造成50%攻击力的魔法伤害，并禁锢法阵内的敌人；施法期间零不能移动，可以被打断",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 2751,
+      "key": "FoodDes.700001",
+      "source": "香甜酥脆的口感广受孩子们的喜爱，又因方便携带，成了诺瓦帝国随处可见的特色零食之一。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 2755,
+      "key": "FoodDes.700005",
+      "source": "维多利亚特色小吃，香肠焦香酥脆，面皮蓬松柔软，经常出现在维多利亚家庭的周末餐桌上。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 2891,
+      "key": "Guide.Tip.2005.1",
+      "source": "我们要优先集中火力消灭喷火者，请拖拽集火按钮到敌人身上号令全体伙伴集中火力打掉敌人",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 2897,
+      "key": "Guide.Tip.2005.4",
+      "source": "在敌人攻击准备时，可以拖拽我方角色以躲避攻击，不过拖拽15秒才可以使用一次，要慎用哦",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 2903,
+      "key": "Guide.Tip.3011.2",
+      "source": "首先我们先制造一个料理台，它可以供我们制造食物回复饥饿状态，也可以作为送给伙伴的礼物",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 2905,
+      "key": "Guide.Tip.3015.1",
+      "source": "下面，我们来制造一个医疗站，西西弗斯号的海边还会有怪物出没，医疗站会帮助在作战中受伤的伙伴回复",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 2937,
+      "key": "Guide.Tip.3055.6",
+      "source": "制造时领航者会消耗金币，给予委派工作的伙伴，现在我们开始制造伙伴们需要的医疗用品吧",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 2939,
+      "key": "Guide.Tip.3065.0",
+      "source": "我们派遣战斗的伙伴会通过击杀怪物获得资源，现在我们来看一下如何从他们身上收取资源吧",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 2955,
+      "key": "Guide.Tip.4004.1",
+      "source": "我们可以从商店购买道具，也可以为商人的每日订单提供道具换取贝里，还可以通过原料出售把冗余原料卖给商人",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 2959,
+      "key": "Guide.Tip.4005.1",
+      "source": "汐痕是每一个伙伴的另一面，每一个汐痕都有自己的故事。汐痕可以装配在伙伴身上提供加成，现在我们把汐痕装配在伙伴身上吧",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 2965,
+      "key": "Guide.Tip.4005.9",
+      "source": "汐痕除了有强度和天赋之外，还有自己的故事，点击我们可以预览，5星汐痕还可以用于聊天",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 2969,
+      "key": "Guide.Tip.4010.1",
+      "source": "选择“基础频段”，可以招募更多伙伴，选择“汐痕频段”，可以获取伙伴汐痕，现在让我们开始招募伙伴吧",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 2983,
+      "key": "Guide.Tip.4022.1",
+      "source": "选择作物，放入到地块内吧，每个作物有自己的价格和消耗的土壤肥力，当土壤肥力为零的时候，作物不能种植",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 3003,
+      "key": "Guide.Tip.5005.3",
+      "source": "请注意保持派遣伙伴在战斗状态，当我们召唤后，深海里的BOSS会从深海里出现，在限时内击败BOSS获取更好的奖励吧",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 3257,
+      "key": "HeroDes.3001",
+      "source": "阿特拉斯神殿大祭司门下学徒，被称作天才少年，努力且善良，但正因内向腼腆的性格而苦恼中。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 3259,
+      "key": "HeroDes.3002",
+      "source": "阿特拉斯神殿大祭司门下学徒，外人看来是个调皮捣蛋的问题儿童，其实私下非常刻苦努力，只是出于某些原因，不愿让人看到自己认真的一面。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 3261,
+      "key": "HeroDes.3003",
+      "source": "不知从何时起便生活在西西弗斯号上，也没人知晓它的主人或来历，仿佛它才是这艘方舟的主人一般。当西西弗斯号陷入缓慢的寂静中时，皮皮和它的移动纸箱堡垒便成为了最受欢迎的「移动安慰站」。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 3263,
+      "key": "HeroDes.3004",
+      "source": "任职于西西弗斯号的第五代医疗机械，陪伴西西弗斯号经历了漫长的岁月，虽然对此感到自豪，却不愿被人过多提起，因为一旦提及此事，便会有个绕不开的关于「年纪」的话题找上他。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "long"
+    },
+    {
+      "stringId": 953,
+      "key": "CabinLine.Text.5001010",
+      "source": "约好了就要准时！拉钩的事，我都记着呢~",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 955,
+      "key": "CabinLine.Text.5001011",
+      "source": "今天也多了新的回忆呢。领航者，明天也一起吧！",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 957,
+      "key": "CabinLine.Text.5001012",
+      "source": "领航者又忙了一整天吧？这次换我来照顾你！",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 959,
+      "key": "CabinLine.Text.5002001",
+      "source": "……在读书。风与土之歌，又读了一遍。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 961,
+      "key": "CabinLine.Text.5002002",
+      "source": "阳光，还是有点刺眼。不过……会习惯的。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 963,
+      "key": "CabinLine.Text.5002003",
+      "source": "这里背光，看书正好。你……要一起吗？",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 965,
+      "key": "CabinLine.Text.5002004",
+      "source": "弹痕，打得很好。……我是说，比上次好。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 967,
+      "key": "CabinLine.Text.5002005",
+      "source": "还不困。你先去睡吧，这里，我看着。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 969,
+      "key": "CabinLine.Text.5002006",
+      "source": "夜里，很安静。有动静的话，我会第一个知道。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 971,
+      "key": "CabinLine.Text.5002007",
+      "source": "橘子味的糖……要吗？分你一颗。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 973,
+      "key": "CabinLine.Text.5002008",
+      "source": "……我来早了。没关系，等人，我很擅长。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 975,
+      "key": "CabinLine.Text.5002009",
+      "source": "聊天的话，我还在学。你说，我听着。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 977,
+      "key": "CabinLine.Text.5002010",
+      "source": "以前觉得，牢笼外面什么都没有。现在，有你们。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 979,
+      "key": "CabinLine.Text.5002011",
+      "source": "和你一起晒太阳，好像……没那么讨厌了。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 981,
+      "key": "CabinLine.Text.5004001",
+      "source": "这张黑胶是兰卡斯特家的珍藏，你……可以坐下听。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 983,
+      "key": "CabinLine.Text.5004002",
+      "source": "窗帘别拉开！本少爷只是……不喜欢日晒而已。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 985,
+      "key": "CabinLine.Text.5004003",
+      "source": "区区街机，本少爷看一眼就会了……再、再来一局。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 987,
+      "key": "CabinLine.Text.5004004",
+      "source": "深夜喝杯热牛奶才睡得好。……咳，要分你一杯吗？",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 989,
+      "key": "CabinLine.Text.5004005",
+      "source": "夜晚的海，比白天顺眼多了。你也睡不着？",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 991,
+      "key": "CabinLine.Text.5004006",
+      "source": "夜里正是本少爷精神最好的时候，交给我。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 993,
+      "key": "CabinLine.Text.5004007",
+      "source": "迟到的人要受兰卡斯特家的……算了，这次放过你。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 995,
+      "key": "CabinLine.Text.5004008",
+      "source": "别盯着本少爷的身高看！……我是说，有事就说。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 997,
+      "key": "CabinLine.Text.5004009",
+      "source": "派·本·少·爷来干这个？……哼，做就做。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 999,
+      "key": "CabinLine.Text.5004010",
+      "source": "以前的夜晚很长……现在船上有你们，倒也不坏。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1001,
+      "key": "CabinLine.Text.5004011",
+      "source": "今天的事……咳，本少爷记下了。不是道谢，别多想。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1003,
+      "key": "CabinLine.Text.5007001",
+      "source": "看好了，本大爷这一棒能把球打到对面岛上去！",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1005,
+      "key": "CabinLine.Text.5007002",
+      "source": "又攒了一笔……喂，偷看别人数钱很没礼貌！",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1007,
+      "key": "CabinLine.Text.5007003",
+      "source": "最后一块水果派是本大爷的，谁也别想抢。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1009,
+      "key": "CabinLine.Text.5007004",
+      "source": "这根球棒跟了我好久，得好好擦擦。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1011,
+      "key": "CabinLine.Text.5007005",
+      "source": "来一局？输了的请水果派，敢不敢？",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1013,
+      "key": "CabinLine.Text.5007006",
+      "source": "嗷呜——……干嘛？唱歌不行吗！这叫狼嚎，帅吧！",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1015,
+      "key": "CabinLine.Text.5007007",
+      "source": "哈？谁摇尾巴了？那是风吹的！",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1017,
+      "key": "CabinLine.Text.5007008",
+      "source": "啧，值夜好无聊……喂，来得正好，陪本大爷聊两句。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1019,
+      "key": "CabinLine.Text.5007009",
+      "source": "喂，这边！……本大爷特意早到的，才不是怕你找不到。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1021,
+      "key": "CabinLine.Text.5007010",
+      "source": "上次欠你的人情，本大爷记着呢，迟早还你。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1023,
+      "key": "CabinLine.Text.5007011",
+      "source": "一个人吃饭没意思。坐下，这顿本大爷请。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1025,
+      "key": "CabinLine.Text.51",
+      "source": "今晚风平浪静，没什么情况。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1027,
+      "key": "CabinLine.Text.52",
+      "source": "值夜的时候有人来说说话，挺好的。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1029,
+      "key": "CabinLine.Text.53",
+      "source": "这里有我盯着，你快去睡吧。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1031,
+      "key": "CabinLine.Text.54",
+      "source": "雷达上只有几只海鸟，一切正常。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1033,
+      "key": "CabinLine.Text.55",
+      "source": "你来啦！我还以为你忘了呢。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1035,
+      "key": "CabinLine.Text.56",
+      "source": "约好的时间快到了，我先来占个好位置。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1037,
+      "key": "CabinLine.Text.57",
+      "source": "等你的时候，这里的风景我都看了好几遍了。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1039,
+      "key": "CabinLine.Text.58",
+      "source": "这么晚还记得来，说话算话嘛。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1043,
+      "key": "CabinLine.Text.6",
+      "source": "夜里的船好安静，连浪声都听得清。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1045,
+      "key": "CabinLine.Text.60",
+      "source": "夜里的风有点凉，我们快开始吧。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1047,
+      "key": "CabinLine.Text.7",
+      "source": "我还不想睡。你也是？那就再待一会儿。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1049,
+      "key": "CabinLine.Text.8",
+      "source": "海风好舒服，在甲板上待多久都不腻。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1051,
+      "key": "CabinLine.Text.9",
+      "source": "从这扇窗看出去，今晚的星星特别多。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1103,
+      "key": "ConformAccountDelete",
+      "source": "您确定要删除该账号在本机的登录记录吗？",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "medium"
+    },
+    {
+      "stringId": 1055,
+      "key": "CancelManagement",
+      "source": "取消管理{0}",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 1057,
+      "key": "CancelViceChairman",
+      "source": "取消副会长{0}",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 1073,
+      "key": "ChapterCleartoUnlock",
+      "source": "通关章节{0}以解锁本章",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 1075,
+      "key": "ChapterReviewUnlock",
+      "source": "完成关卡{0}之后解锁",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 1077,
+      "key": "ChapterUnlockedTip",
+      "source": "{0}已解锁",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 1081,
+      "key": "CityHall",
+      "source": "<size=94>城</size>镇大厅",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 1545,
+      "key": "DeleteInDays",
+      "source": "{0}天后删除",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 1953,
+      "key": "Energy.BuyTimes",
+      "source": "今日剩余次数 {0}/{1}",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 1957,
+      "key": "Energy.FullRecover",
+      "source": "全部恢复：{0}",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 1959,
+      "key": "Energy.NextRecover",
+      "source": "下次恢复：{0}",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 1961,
+      "key": "Energy.OverflowTip",
+      "source": "精神力最多拥有{0}点，溢出的部分将会丢失，您确定吗？",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 2119,
+      "key": "Enum.EventTypeBuildingLevel",
+      "source": "建筑{0}等级达到{1}级",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 2121,
+      "key": "Enum.EventTypeHeroLikability",
+      "source": "伙伴{0}的好感度达到{1}级",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 2123,
+      "key": "Enum.EventTypePlayerLevel",
+      "source": "玩家等级达到{0}级",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 2125,
+      "key": "Enum.EventTypePreStage",
+      "source": "通关关卡{0}",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 2127,
+      "key": "Enum.EventTypeRegisterDays",
+      "source": "注册满{0}天",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 2223,
+      "key": "Enum.TowerGoalTypeDeadMax",
+      "source": "阵亡伙伴不超过{0}人",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 2227,
+      "key": "Enum.TowerGoalTypeHpPercent",
+      "source": "通关时队伍剩余生命不低于{0}%",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 2229,
+      "key": "Enum.TowerGoalTypeTimeLimit",
+      "source": "{0}秒内通关",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 2699,
+      "key": "Favorability.MemberNumber",
+      "source": "伙伴数量  {0}",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 2847,
+      "key": "Gacha.main2",
+      "source": "结束时间：{0}天{1}时{2}分",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 2849,
+      "key": "Gacha.main3",
+      "source": "结束时间：{0}时{1}分{2}秒",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 2871,
+      "key": "GachaNumberInsufficient",
+      "source": "您的联络次数不足{0}，不能领取自选伙伴",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 3255,
+      "key": "Hero.GoldEmpty",
+      "source": "伙伴{0}金币不足，请派遣他去工作或战斗以获得金币",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4699,
+      "key": "Heroino.Voicelist ",
+      "source": "语音{0}",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4697,
+      "key": "Heroino.VoiceUnlock",
+      "source": "好感度达到lv.{0}解锁",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4183,
+      "key": "HeroTalentDes.3001104",
+      "source": "攻击力提升{0}。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4189,
+      "key": "HeroTalentDes.3002104",
+      "source": "攻击力提升{0}。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4195,
+      "key": "HeroTalentDes.3003102",
+      "source": "暴击提升{0}。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4197,
+      "key": "HeroTalentDes.3003104",
+      "source": "攻击力提升{0}。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4203,
+      "key": "HeroTalentDes.3004102",
+      "source": "最大生命提升{0}。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4205,
+      "key": "HeroTalentDes.3004104",
+      "source": "攻击力提升{0}。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4211,
+      "key": "HeroTalentDes.3005102",
+      "source": "最大生命提升{0}。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4213,
+      "key": "HeroTalentDes.3005104",
+      "source": "防御力提升{0}。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4219,
+      "key": "HeroTalentDes.3006104",
+      "source": "最大生命提升{0}。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4225,
+      "key": "HeroTalentDes.3007104",
+      "source": "最大生命提升{0}。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4231,
+      "key": "HeroTalentDes.4001104",
+      "source": "暴击提升{0}。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4237,
+      "key": "HeroTalentDes.4002104",
+      "source": "攻击力提升{0}。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4243,
+      "key": "HeroTalentDes.4003104",
+      "source": "攻击力提升{0}。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4249,
+      "key": "HeroTalentDes.4004104",
+      "source": "防御力提升{0}。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4255,
+      "key": "HeroTalentDes.4005104",
+      "source": "最大生命提升{0}。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4261,
+      "key": "HeroTalentDes.4006104",
+      "source": "防御力提升{0}。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4267,
+      "key": "HeroTalentDes.4007104",
+      "source": "攻击力提升{0}。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4269,
+      "key": "HeroTalentDes.4008104",
+      "source": "攻击力提升{0}。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4271,
+      "key": "HeroTalentDes.5001104",
+      "source": "攻击力提升{0}。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4277,
+      "key": "HeroTalentDes.5002104",
+      "source": "最大生命提升{0}。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4283,
+      "key": "HeroTalentDes.5003104",
+      "source": "攻击力提升{0}。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4289,
+      "key": "HeroTalentDes.5004104",
+      "source": "最大生命提升{0}。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4295,
+      "key": "HeroTalentDes.5005104",
+      "source": "暴击伤害提升{0}。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 4301,
+      "key": "HeroTalentDes.5006104",
+      "source": "攻击力提升{0}。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": true,
+      "bucket": "placeholder"
+    },
+    {
+      "stringId": 1041,
+      "key": "CabinLine.Text.59",
+      "source": "我就知道你会来。走吧？",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1053,
+      "key": "CancelCookingTip",
+      "source": "确认中止制造",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1071,
+      "key": "Chapter2Unlocked",
+      "source": "第二章已解锁。",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1079,
+      "key": "CharacterVolume",
+      "source": "角色语音",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1083,
+      "key": "ClaimRewards",
+      "source": "领取奖励",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1085,
+      "key": "ClickAnywhereContinue",
+      "source": "点击任意位置继续",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1087,
+      "key": "Clothes",
+      "source": "衣服",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1089,
+      "key": "CoinCountHor",
+      "source": "每小时提供贝里数",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1091,
+      "key": "Collection",
+      "source": "收取",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1097,
+      "key": "ConfigJSONGetError",
+      "source": "配置获取失败",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1099,
+      "key": "ConfigMD5GetError",
+      "source": "配置校验失败",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1101,
+      "key": "ConfirmDelete",
+      "source": "确认删除",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1105,
+      "key": "Congratulations",
+      "source": "恭喜获得",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1107,
+      "key": "ConsumableMaterial",
+      "source": "消耗材料",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1109,
+      "key": "Consumption",
+      "source": "消耗",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1111,
+      "key": "Continue",
+      "source": "继续",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1133,
+      "key": "Cookbench_NoHaveItem",
+      "source": "料理台：缺少可用食物",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1129,
+      "key": "CookbenchCount",
+      "source": "料理台摆放数量",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1125,
+      "key": "CookLevelUpgrade_Title",
+      "source": "烹饪升级",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1127,
+      "key": "CookLocked",
+      "source": "请先建造料理台",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1135,
+      "key": "CopyUID",
+      "source": "UID已复制至剪切板",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1137,
+      "key": "Cost",
+      "source": "成本",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1139,
+      "key": "Craft.390002",
+      "source": "积木计划·复活凭证",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1141,
+      "key": "Craft.390003",
+      "source": "积木计划·救场凭证",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1143,
+      "key": "Craft.810001",
+      "source": "炸鱼薯条",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1145,
+      "key": "Craft.810002",
+      "source": "面包",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1147,
+      "key": "Craft.810003",
+      "source": "玉米饼",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1149,
+      "key": "Craft.810004",
+      "source": "水煮小海鲜",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1151,
+      "key": "Craft.810005",
+      "source": "果酱派",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1153,
+      "key": "Craft.810006",
+      "source": "田园炖菜",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1155,
+      "key": "Craft.810007",
+      "source": "海鲜烩饭",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1157,
+      "key": "Craft.810008",
+      "source": "小麦汁",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1159,
+      "key": "Craft.810009",
+      "source": "果汁",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1161,
+      "key": "Craft.810010",
+      "source": "玉米浓汤",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1163,
+      "key": "Craft.810011",
+      "source": "海鲜蛋羹",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1165,
+      "key": "Craft.810012",
+      "source": "蛋糕",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1167,
+      "key": "Craft.810013",
+      "source": "仰望星空派",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1169,
+      "key": "Craft.810014",
+      "source": "奶汁鱼",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1171,
+      "key": "Craft.810015",
+      "source": "罐焖肉",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1173,
+      "key": "Craft.810016",
+      "source": "奶油蘑菇汤",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1175,
+      "key": "Craft.810017",
+      "source": "三明治",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1177,
+      "key": "Craft.810018",
+      "source": "玉米蔬菜沙拉",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1179,
+      "key": "Craft.810019",
+      "source": "海鲜煲",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1181,
+      "key": "Craft.810020",
+      "source": "水果奶冻",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1183,
+      "key": "Craft.810021",
+      "source": "鲑鱼籽酱",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1185,
+      "key": "Craft.810022",
+      "source": "刺身拼盘",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1189,
+      "key": "Craft.810024",
+      "source": "奶茶",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1191,
+      "key": "Craft.810025",
+      "source": "咖啡",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1193,
+      "key": "Craft.810026",
+      "source": "拿铁咖啡",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    },
+    {
+      "stringId": 1195,
+      "key": "Craft.810027",
+      "source": "精制小麦汁",
+      "snapshotState": "needs-translation",
+      "hasPlaceholders": false,
+      "bucket": "short-label"
+    }
+  ]
+}

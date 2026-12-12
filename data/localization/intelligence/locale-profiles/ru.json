@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "locale": "ru",
+  "origin": "authored-style-rules",
+  "verified": false,
+  "note": "Authored linguistic guidance, not data-derived statistics. Native-speaker review required before production approval.",
+  "languageName": "Russian",
+  "script": "Cyrillic",
+  "sentenceOrder": "Free but SVO default; case system must reflect role.",
+  "capitalization": "Sentence case; only first word of a title capitalized.",
+  "punctuation": "«Guillemets», em dash for asides.",
+  "numerals": "Space thousands separator, comma decimal (1 234,5); % with no space.",
+  "mechanicsStyle": "Perfective/imperfective verb choice matters: \"наносит\" (deals) vs \"наносит ... урон\" recurring; use gerunds sparingly.",
+  "register": "Neutral \"вы\" for UI; character voice may vary.",
+  "placeholders": "Preserve; FOUR plural categories (one/few/many/other) per API.",
+  "commonPitfalls": [
+    "Wrong plural form with counts",
+    "Translating placeholders"
+  ],
+  "terminologyPolicy": "Шанс крит. удара, Крит. урон, Восстановление энергии."
+}

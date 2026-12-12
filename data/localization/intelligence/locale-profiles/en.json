@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "locale": "en",
+  "origin": "authored-style-rules",
+  "verified": false,
+  "note": "Authored linguistic guidance, not data-derived statistics. Native-speaker review required before production approval.",
+  "languageName": "English",
+  "script": "Latin",
+  "sentenceOrder": "SVO",
+  "capitalization": "Sentence case for prose; Title Case for proper nouns and skill names.",
+  "punctuation": "Oxford comma in lists; straight quotes preferred; ellipsis as three dots.",
+  "numerals": "Comma thousands separator, period decimal (1,234.5); percentages with % and no space.",
+  "mechanicsStyle": "Imperative base verbs (\"Deal\", \"Gain\", \"Restore\"); conditionals with \"If ... then ...\" or \"When ...\".",
+  "register": "Neutral game voice; second person for player-facing text.",
+  "placeholders": "Preserve {0}, %s, and HTML tags exactly; never translate tag names.",
+  "commonPitfalls": [
+    "Over-literal Chinese word order",
+    "Dropping implicit subjects instead of supplying \"you\""
+  ],
+  "terminologyPolicy": "Use established HoYoverse-style EN terms when they match the mechanic (CRIT Rate, CRIT DMG, Energy Recharge)."
+}

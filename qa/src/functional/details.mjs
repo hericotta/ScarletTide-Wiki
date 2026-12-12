@@ -1,5 +1,5 @@
 import { assert, assertAtLeast, assertEqual, assertIncludes } from '../lib/assert.mjs';
-import { mainHeading, rangeChipText, setRange } from './helpers.mjs';
+import { mainHeading, rangeChipText, setRange, exerciseSplashToggle } from './helpers.mjs';
 
 async function rangeMax(page, selector) {
   const max = await page.locator(selector).getAttribute('max');
@@ -86,11 +86,33 @@ export const detailTests = [
 
       const splashToggle = ctx.page.locator('[data-splash-toggle]').first();
       if (await splashToggle.count()) {
-        const before = await splashToggle.getAttribute('aria-pressed');
+        const figure = ctx.page.locator('figure[data-splash-mode]').first();
+        const splashImage = figure.locator('img').first();
+        const round = (value) => Math.round(value ?? 0);
+        const before = {
+          pressed: await splashToggle.getAttribute('aria-pressed'),
+          mode: await figure.getAttribute('data-splash-mode'),
+          src: await splashImage.getAttribute('src'),
+          box: await splashImage.boundingBox()
+        };
         await splashToggle.click();
         await ctx.page.waitForTimeout(150);
-        const after = await splashToggle.getAttribute('aria-pressed');
-        assert(before !== after, 'Splash art mode toggle did not change state');
+        const after = {
+          pressed: await splashToggle.getAttribute('aria-pressed'),
+          mode: await figure.getAttribute('data-splash-mode'),
+          src: await splashImage.getAttribute('src'),
+          box: await splashImage.boundingBox()
+        };
+        assert(before.pressed !== after.pressed, 'Splash art mode toggle did not change state');
+        assert(before.mode !== after.mode, 'Splash art mode attribute did not change');
+        assert(before.src !== after.src, 'Splash art image source did not change');
+        assertEqual(round(after.box?.width), round(before.box?.width), 'Splash toggle changed the image width (layout shift)');
+        assertEqual(round(after.box?.height), round(before.box?.height), 'Splash toggle changed the image height (layout shift)');
+        assertEqual(
+          await ctx.page.evaluate(() => localStorage.getItem('st-splash-mode')),
+          after.mode,
+          'Splash mode preference was not persisted'
+        );
       }
 
       const text = await ctx.page.locator('#main-content').innerText();
@@ -209,32 +231,92 @@ export const detailTests = [
   },
   {
     id: 'DET-006',
-    name: 'Tidemark detail renders all three tier/level/break controls with updated chips',
+    name: 'Tidemark detail keeps equipment and level controls and has no ascension control',
     suite: 'details',
     tags: ['regression'],
     severity: 'P1',
     preconditions: 'A tidemark detail fixture exists.',
     steps: [
       'Open the first tidemark detail page.',
-      'Set equipment tier, character level and break level to max.',
-      'Assert each chip updates to the selected max.'
+      'Set equipment tier and character level to max and assert their chips update.',
+      'Assert #tide-break does not exist and exactly two range controls remain.'
     ],
-    expected: 'Tidemark controls update equip tier, level and break values without errors.',
+    expected: 'Tidemark controls update equip tier and level, while the ascension slider is gone.',
     async run(ctx) {
       const tidemark = ctx.fixtures.tidemark;
       assert(tidemark, 'No tidemark fixture available');
       await ctx.goto(tidemark.path);
       const heading = await mainHeading(ctx.page);
       assert(heading.length > 0, 'Tidemark detail H1 is empty');
-      for (const selector of ['#equip-tier', '#tide-level', '#tide-break']) {
+      for (const selector of ['#equip-tier', '#tide-level']) {
         await visibleRangeControl(ctx.page, selector);
         const max = await rangeMax(ctx.page, selector);
         await setRange(ctx.page, selector, max);
         assertEqual(await rangeChipText(ctx.page, selector), max, `${selector} chip did not update to max ${max}`);
       }
-      const heroLinks = await ctx.page.locator('main a[href^="/characters/"]').count();
-      ctx.note('Hero links', String(heroLinks));
-      ctx.setActual(`Tidemark ${heading} updated equip tier, level and break to their max values.`);
+      assertEqual(await ctx.page.locator('#tide-break').count(), 0, 'Ascension slider still rendered');
+      assertEqual(await ctx.page.locator('main input[type="range"]').count(), 2, 'Expected only equipment and level range controls');
+      const stats = ctx.page.locator('[data-tide-stats]');
+      assert(!/Đột phá|Breakthrough|Ascension/i.test(await stats.innerText()), 'Character breakthrough data still rendered in Tidemark stats');
+      await setRange(ctx.page, '#tide-level', 1);
+      const percentsAt1 = (await stats.innerText()).match(/[\d.,]+%/g) ?? [];
+      const max = await rangeMax(ctx.page, '#tide-level');
+      await setRange(ctx.page, '#tide-level', max);
+      const percentsAtMax = (await stats.innerText()).match(/[\d.,]+%/g) ?? [];
+      assert(percentsAt1.length > 0, 'Expected percentage stats at level 1 for this Tidemark');
+      assert(percentsAtMax.length > 0, 'Expected percentage stats at max level');
+      assert(
+        JSON.stringify(percentsAt1) !== JSON.stringify(percentsAtMax),
+        `Percentage stats did not update with level: ${percentsAt1.join(',')} vs ${percentsAtMax.join(',')}`
+      );
+      ctx.setActual(`Tidemark ${heading}: percent stats ${percentsAt1.join(',')} at L1 -> ${percentsAtMax.join(',')} at L${max}; no breakthrough data.`);
+    }
+  },
+  {
+    id: 'DET-014',
+    // Visits all 20 entries; the default 90s per-test budget is too small.
+    timeoutMs: 240000,
+    name: 'Every Tidemark detail page shares the refactored profile contract',
+    suite: 'details',
+    tags: ['regression', 'completeness'],
+    severity: 'P1',
+    preconditions: 'The tidemark list and all tidemark detail entries are available.',
+    steps: [
+      'Open /tide-scars and collect every tidemark detail link.',
+      'Visit each detail page.',
+      'Assert linked-character link, closed story accordion, unified stat panel and profile section.',
+      'Assert no talent/ascension sliders and no level/talent count badges.'
+    ],
+    expected: 'All Tidemark detail entries inherit the same shared layout with story collapsed by default.',
+    async run(ctx) {
+      await ctx.goto('/tide-scars');
+      const hrefs = await ctx.page
+        .locator('main a[href^="/tide-scars/"]')
+        .evaluateAll((links) => [...new Set(links.map((link) => link.getAttribute('href')))]);
+      const expected = ctx.fixtures.dataPresent.tidemarks;
+      assertEqual(hrefs.length, expected, `Expected ${expected} tidemark detail links, found ${hrefs.length}`);
+      let storyCount = 0;
+      for (const href of hrefs) {
+        await ctx.goto(href);
+        const heading = await mainHeading(ctx.page);
+        assert(heading.length > 0, `${href} has an empty H1`);
+        assertEqual(await ctx.page.locator('[data-tide-hero]').count(), 1, `${href} lost the linked-character link`);
+        assertEqual(await ctx.page.locator('[data-tide-stats]').count(), 1, `${href} lacks the unified stat panel`);
+        assertEqual(await ctx.page.locator('[data-tide-profile]').count(), 1, `${href} lacks the profile section`);
+        assertEqual(await ctx.page.locator('#tide-break').count(), 0, `${href} still renders the ascension slider`);
+        assertEqual(await ctx.page.locator('main input[type="range"]').count(), 2, `${href} should keep exactly equip + level sliders`);
+        const statsText = await ctx.page.locator('[data-tide-stats]').innerText();
+        assert(!/Đột phá|Breakthrough|Ascension/i.test(statsText), `${href} still renders character breakthrough data`);
+        const story = ctx.page.locator('[data-tide-story]');
+        if (await story.count()) {
+          storyCount += 1;
+          assertEqual(await story.getAttribute('open'), null, `${href} story is expanded by default`);
+        }
+        const headerText = await ctx.page.locator('section.panel > div').first().innerText();
+        assert(!/\d+\s+(levels|talents)/i.test(headerText), `${href} still shows level/talent count badges`);
+      }
+      assertEqual(storyCount, expected, `Expected story accordions on all ${expected} entries, found ${storyCount}`);
+      ctx.setActual(`Checked all ${hrefs.length} tidemark detail pages: shared layout, closed story, no talent/ascension UI.`);
     }
   },
   {
@@ -354,7 +436,7 @@ export const detailTests = [
       await ctx.goto(character.path);
       const tablist = ctx.page.locator('[data-section-tabs]');
       await tablist.waitFor({ state: 'visible', timeout: 15000 });
-      assertEqual(await tablist.locator('[role="tab"]').count(), 5, 'Expected five character detail tabs');
+      assertEqual(await tablist.locator('[role="tab"]').count(), 3, 'Expected three character detail tabs');
       assertEqual(await tablist.locator('[role="tab"][aria-selected="true"]').count(), 1, 'Expected exactly one selected tab');
 
       const first = tablist.locator('[role="tab"]').first();
@@ -363,11 +445,11 @@ export const detailTests = [
       await ctx.page.waitForTimeout(150);
       const selected = tablist.locator('[role="tab"][aria-selected="true"]');
       assertEqual(await selected.count(), 1, 'Keyboard navigation left zero or multiple selected tabs');
-      assert((await selected.getAttribute('id')) !== 'tab-overview', 'ArrowRight did not move tab selection');
+      assert((await selected.getAttribute('id')) !== 'tab-skills', 'ArrowRight did not move tab selection');
       const panelId = await selected.getAttribute('aria-controls');
       assert(panelId, 'Selected tab has no aria-controls target');
       assert(await ctx.page.locator(`#${panelId}`).isVisible(), 'Selected tab panel is not visible');
-      assert(!(await ctx.page.locator('#panel-overview').isVisible()), 'Inactive overview panel remains visible');
+      assert(!(await ctx.page.locator('#panel-skills').isVisible()), 'Inactive skills panel remains visible');
       ctx.setActual(`Tablist moved to ${await selected.getAttribute('id')} with ${panelId} visible.`);
     }
   },
@@ -459,6 +541,36 @@ export const detailTests = [
       const text = await ctx.page.locator('#main-content').innerText();
       assertIncludes(text, '404', 'Invalid detail page does not display 404');
       ctx.setActual(`Invalid character ID returned HTTP 404 with H1 "${heading}".`);
+    }
+  },
+  {
+    id: 'DET-015',
+    name: 'Splash art toggle switches, persists and keeps layout stable',
+    suite: 'details',
+    tags: ['regression', 'assets'],
+    severity: 'P2',
+    preconditions: 'AXE (character 5006) and Tidemark 500601 have both animated and still splash art; /tide-scars/300301 has only a still.',
+    steps: [
+      'Open /characters/5006 and assert the splash mode toggle exists.',
+      'Switch mode and back, checking src, data-splash-mode, localStorage and the image bounding box.',
+      'Repeat on /tide-scars/500601.',
+      'Open /tide-scars/300301 and assert no dead toggle is rendered.'
+    ],
+    expected: 'The toggle only appears when both forms exist, switches instantly without layout shift and persists the preference.',
+    async run(ctx) {
+      await ctx.goto('/characters/5006');
+      const character = await exerciseSplashToggle(ctx.page);
+      await ctx.goto('/tide-scars/500601');
+      const tidemark = await exerciseSplashToggle(ctx.page);
+      await ctx.goto('/tide-scars/300301');
+      assertEqual(
+        await ctx.page.locator('[data-splash-toggle]').count(),
+        0,
+        'Still-only Tidemark page shows a dead toggle'
+      );
+      ctx.setActual(
+        `Character switched ${character.initial} -> ${character.toggled}; Tidemark switched ${tidemark.initial} -> ${tidemark.toggled}; still-only page had no toggle.`
+      );
     }
   }
 ];

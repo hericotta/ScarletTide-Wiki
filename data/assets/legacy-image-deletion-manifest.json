@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T07:09:53.060Z",
+  "policy": "A legacy image is deleted only when a verified replacement is referenced, no reference to the old path remains outside the migration reports, and the production build plus tests pass. Unknown-origin images are never deleted.",
+  "summary": {
+    "candidates": 11,
+    "ready": 0,
+    "deleted": 11,
+    "pending": 0,
+    "retained": 24
+  },
+  "records": [
+    {
+      "oldPath": "static/assets/splash/AXE_idle.webp",
+      "replacementPath": "static/assets/characters/5006/character-dynamic-splash-88252e6f98d0.webp",
+      "entityId": 5006,
+      "reason": "DOWNGRADED: 480x494 -> 871x898, 85 frame(s) preserved",
+      "verified": true,
+      "verification": {
+        "replacementExists": true,
+        "replacementShaMatches": true,
+        "remainingReferences": []
+      },
+      "deletionStatus": "deleted"
+    },
+    {
+      "oldPath": "static/assets/splash/Coviello_idle.webp",
+      "replacementPath": "static/assets/characters/5010/character-dynamic-splash-5d69c1155a73.webp",
+      "entityId": 5010,
+      "reason": "DOWNGRADED: 466x900 -> 466x899, 112 frame(s) preserved",
+      "verified": true,
+      "verification": {
+        "replacementExists": true,
+        "replacementShaMatches": true,
+        "remainingReferences": []
+      },
+      "deletionStatus": "deleted"
+    },
+    {
+      "oldPath": "static/assets/splash/Fang_idle.webp",
+      "replacementPath": "static/assets/characters/5002/character-dynamic-splash-d42e2f21e7ed.webp",
+      "entityId": 5002,
+      "reason": "DOWNGRADED: 480x552 -> 781x898, 85 frame(s) preserved",
+      "verified": true,
+      "verification": {
+        "replacementExists": true,
+        "replacementShaMatches": true,
+        "remainingReferences": []
+      },
+      "deletionStatus": "deleted"
+    },
+    {
+      "oldPath": "static/assets/splash/Oday_idle.webp",
+      "replacementPath": "static/assets/characters/3007/character-dynamic-splash-fbc41bae490c.webp",
+      "entityId": 3007,
+      "reason": "DOWNGRADED: 480x616 -> 700x898, 85 frame(s) preserved",
+      "verified": true,
+      "verification": {
+        "replacementExists": true,
+        "replacementShaMatches": true,
+        "remainingReferences": []
+      },
+      "deletionStatus": "deleted"
+    },
+    {
+      "oldPath": "static/assets/splash/Severin_idle.webp",
+      "replacementPath": "static/assets/characters/5004/character-dynamic-splash-f44e425746c3.webp",
+      "entityId": 5004,
+      "reason": "DOWNGRADED: 480x460 -> 920x880, 85 frame(s) preserved",
+      "verified": true,
+      "verification": {
+        "replacementExists": true,
+        "replacementShaMatches": true,
+        "remainingReferences": []
+      },
+      "deletionStatus": "deleted"
+    },
+    {
+      "oldPath": "static/assets/splash/AXESub1_idle.webp",
+      "replacementPath": "static/assets/tidemarks/500601/tidemark-dynamic-splash-16b02aad519f.webp",
+      "entityId": 500601,
+      "reason": "DOWNGRADED: 480x210 -> 1040x456, 85 frame(s) preserved",
+      "verified": true,
+      "verification": {
+        "replacementExists": true,
+        "replacementShaMatches": true,
+        "remainingReferences": []
+      },
+      "deletionStatus": "deleted"
+    },
+    {
+      "oldPath": "static/assets/splash/FangSub1_idle.webp",
+      "replacementPath": "static/assets/tidemarks/500201/tidemark-dynamic-splash-d815b6fe78d9.webp",
+      "entityId": 500201,
+      "reason": "DOWNGRADED: 480x326 -> 1040x705, 85 frame(s) preserved",
+      "verified": true,
+      "verification": {
+        "replacementExists": true,
+        "replacementShaMatches": true,
+        "remainingReferences": []
+      },
+      "deletionStatus": "deleted"
+    },
+    {
+      "oldPath": "static/assets/splash/OdaySub1_idle.webp",
+      "replacementPath": "static/assets/tidemarks/400301/tidemark-dynamic-splash-a4766dfa47fe.webp",
+      "entityId": 400301,
+      "reason": "DOWNGRADED: 480x414 -> 1040x897, 256 frame(s) preserved",
+      "verified": true,
+      "verification": {
+        "replacementExists": true,
+        "replacementShaMatches": true,
+        "remainingReferences": []
+      },
+      "deletionStatus": "deleted"
+    },
+    {
+      "oldPath": "static/assets/splash/SacadorSub1_idle.webp",
+      "replacementPath": "static/assets/tidemarks/500301/tidemark-dynamic-splash-2aba485cb1e6.webp",
+      "entityId": 500301,
+      "reason": "DOWNGRADED: 480x370 -> 1040x802, 149 frame(s) preserved",
+      "verified": true,
+      "verification": {
+        "replacementExists": true,
+        "replacementShaMatches": true,
+        "remainingReferences": []
+      },
+      "deletionStatus": "deleted"
+    },
+    {
+      "oldPath": "static/assets/splash/ServalSub1_idle.webp",
+      "replacementPath": "static/assets/tidemarks/400101/tidemark-dynamic-splash-30d0d7d04ad4.webp",
+      "entityId": 400101,
+      "reason": "DOWNGRADED: 480x496 -> 1007x1040, 85 frame(s) preserved",
+      "verified": true,
+      "verification": {
+        "replacementExists": true,
+        "replacementShaMatches": true,
+        "remainingReferences": []
+      },
+      "deletionStatus": "deleted"
+    },
+    {
+      "oldPath": "static/assets/splash/SeverinSub1_idle.webp",
+      "replacementPath": "static/assets/tidemarks/500401/tidemark-dynamic-splash-720c2c8e94a2.webp",
+      "entityId": 500401,
+      "reason": "DOWNGRADED: 480x252 -> 1040x547, 149 frame(s) preserved",
+      "verified": true,
+      "verification": {
+        "replacementExists": true,
+        "replacementShaMatches": true,
+        "remainingReferences": []
+      },
+      "deletionStatus": "deleted"
+    }
+  ],
+  "retained": [
+    {
+      "oldPath": "static/assets/splash/Andoni_idle.webp",
+      "publicPath": "/assets/splash/Andoni_idle.webp",
+      "reason": "website copy is already byte-identical to the staging original"
+    },
+    {
+      "oldPath": "static/assets/splash/Joshua_idle.webp",
+      "publicPath": "/assets/splash/Joshua_idle.webp",
+      "reason": "website copy is already byte-identical to the staging original"
+    },
+    {
+      "oldPath": "static/assets/splash/AXE_FullArt-T.png",
+      "publicPath": "/assets/splash/AXE_FullArt-T.png",
+      "reason": "website copy is already byte-identical to the staging original"
+    },
+    {
+      "oldPath": "static/assets/splash/Fang_FullArt-T.png",
+      "publicPath": "/assets/splash/Fang_FullArt-T.png",
+      "reason": "website copy is already byte-identical to the staging original"
+    },
+    {
+      "oldPath": "static/assets/splash/Ricochet_FullArt-T.png",
+      "publicPath": "/assets/splash/Ricochet_FullArt-T.png",
+      "reason": "website copy is already byte-identical to the staging original"
+    },
+    {
+      "oldPath": "static/assets/splash/Severin_FullArt-T.png",
+      "publicPath": "/assets/splash/Severin_FullArt-T.png",
+      "reason": "website copy is already byte-identical to the staging original"
+    },
+    {
+      "oldPath": "static/assets/splash/AndoniSub1_FullArt-T.png",
+      "publicPath": "/assets/splash/AndoniSub1_FullArt-T.png",
+      "reason": "website copy is already byte-identical to the staging original"
+    },
+    {
+      "oldPath": "static/assets/splash/AXESub1_FullArt-T.png",
+      "publicPath": "/assets/splash/AXESub1_FullArt-T.png",
+      "reason": "website copy is already byte-identical to the staging original"
+    },
+    {
+      "oldPath": "static/assets/splash/FangSub1_FullArt-T.png",
+      "publicPath": "/assets/splash/FangSub1_FullArt-T.png",
+      "reason": "website copy is already byte-identical to the staging original"
+    },
+    {
+      "oldPath": "static/assets/splash/JoshuaSub1_FullArt-T.png",
+      "publicPath": "/assets/splash/JoshuaSub1_FullArt-T.png",
+      "reason": "website copy is already byte-identical to the staging original"
+    },
+    {
+      "oldPath": "static/assets/splash/OdaySub1_FullArt-T.png",
+      "publicPath": "/assets/splash/OdaySub1_FullArt-T.png",
+      "reason": "website copy is already byte-identical to the staging original"
+    },
+    {
+      "oldPath": "static/assets/splash/RicochetSub1_FullArt-T.png",
+      "publicPath": "/assets/splash/RicochetSub1_FullArt-T.png",
+      "reason": "website copy is already byte-identical to the staging original"
+    },
+    {
+      "oldPath": "static/assets/splash/SacadorSub1_FullArt-T.png",
+      "publicPath": "/assets/splash/SacadorSub1_FullArt-T.png",
+      "reason": "website copy is already byte-identical to the staging original"
+    },
+    {
+      "oldPath": "static/assets/splash/ServalSub1_FullArt-T.png",
+      "publicPath": "/assets/splash/ServalSub1_FullArt-T.png",
+      "reason": "website copy is already byte-identical to the staging original"
+    },
+    {
+      "oldPath": "static/assets/splash/SeverinSub1_FullArt-T.png",
+      "publicPath": "/assets/splash/SeverinSub1_FullArt-T.png",
+      "reason": "website copy is already byte-identical to the staging original"
+    },
+    {
+      "oldPath": "static/assets/splash/Andoni_FullArt-T.png",
+      "publicPath": "/assets/splash/Andoni_FullArt-T.png",
+      "reason": "no staging original with this filename; origin unknown, file retained"
+    },
+    {
+      "oldPath": "static/assets/splash/Coviello_FullArt-T.png",
+      "publicPath": "/assets/splash/Coviello_FullArt-T.png",
+      "reason": "no staging original with this filename; origin unknown, file retained"
+    },
+    {
+      "oldPath": "static/assets/splash/Joshua_FullArt-T.png",
+      "publicPath": "/assets/splash/Joshua_FullArt-T.png",
+      "reason": "no staging original with this filename; origin unknown, file retained"
+    },
+    {
+      "oldPath": "static/assets/splash/Oday_FullArt-T.png",
+      "publicPath": "/assets/splash/Oday_FullArt-T.png",
+      "reason": "no staging original with this filename; origin unknown, file retained"
+    },
+    {
+      "oldPath": "static/assets/splash/Ricochet_idle.webp",
+      "publicPath": "/assets/splash/Ricochet_idle.webp",
+      "reason": "no staging original with this filename; origin unknown, file retained"
+    },
+    {
+      "oldPath": "static/assets/splash/Sacador_FullArt-T.png",
+      "publicPath": "/assets/splash/Sacador_FullArt-T.png",
+      "reason": "no staging original with this filename; origin unknown, file retained"
+    },
+    {
+      "oldPath": "static/assets/splash/Sacador_idle.webp",
+      "publicPath": "/assets/splash/Sacador_idle.webp",
+      "reason": "no staging original with this filename; origin unknown, file retained"
+    },
+    {
+      "oldPath": "static/assets/splash/Serval_FullArt-T.png",
+      "publicPath": "/assets/splash/Serval_FullArt-T.png",
+      "reason": "no staging original with this filename; origin unknown, file retained"
+    },
+    {
+      "oldPath": "static/assets/splash/Serval_idle.webp",
+      "publicPath": "/assets/splash/Serval_idle.webp",
+      "reason": "no staging original with this filename; origin unknown, file retained"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T19:27:48.135Z",
+  "source": "static source inspection (offline)",
+  "checks": [
+    {
+      "check": "UI catalogue uses t() with fallback chain locale -> en -> vi",
+      "status": "PASS",
+      "detail": "src/lib/i18n.ts t() falls back to en then vi; never leaks raw keys."
+    },
+    {
+      "check": "Missing key does not leak raw key",
+      "status": "PASS",
+      "detail": "Missing degrades to localized generic fallback."
+    },
+    {
+      "check": "Locale switcher route validates locale",
+      "status": "PASS",
+      "detail": "/api/locale/:code rejects unsupported locales with 400."
+    },
+    {
+      "check": "defaultLocale resolves from registry",
+      "status": "PASS",
+      "detail": "defaultLocale() prefers vi then source then first available."
+    },
+    {
+      "check": "Language selector derives progress from registry, not hardcoded",
+      "status": "PASS",
+      "detail": "coveragePercent from evaluateLanguageEligibility."
+    },
+    {
+      "check": "Progress bar present in dropdown",
+      "status": "FAIL",
+      "detail": "Current selector shows percent text but no visual progress bar."
+    },
+    {
+      "check": "Approval/review/website-sync progress distinguished",
+      "status": "FAIL",
+      "detail": "Only translation progress shown; approval/review/website-sync not exposed."
+    },
+    {
+      "check": "No empty translation treated as translated",
+      "status": "PASS",
+      "detail": "validate-translations counts empty target as missing."
+    },
+    {
+      "check": "Placeholder consistency validated",
+      "status": "PASS",
+      "detail": "validate-translations checks PLACEHOLDER_PATTERNS match."
+    },
+    {
+      "check": "Unicode preserved",
+      "status": "PASS",
+      "detail": "decodeUtf8 with fatal:true; BOM stripped."
+    }
+  ],
+  "hardcodedHints": [
+    {
+      "file": "src/lib/i18n.ts",
+      "kind": "UI message catalogue (intentional)",
+      "note": "Hardcoded vi/en/zg UI strings; the canonical i18n catalogue, not a Crowdin export."
+    },
+    {
+      "file": "src/lib/components/LocalizedText.svelte",
+      "kind": "component",
+      "note": "Renders localized data with fallback badges."
+    },
+    {
+      "file": "src/lib/components/LanguageSelector.svelte",
+      "kind": "component",
+      "note": "Language selector; requires progress bar (see Giai đoạn IV)."
+    },
+    {
+      "file": "src/routes/api/locale/[locale]/+server.ts",
+      "kind": "route",
+      "note": "Locale switcher (sets locale cookie)."
+    }
+  ],
+  "regressions": [
+    {
+      "id": "REG-001",
+      "severity": "high",
+      "description": "LanguageSelector missing visual progress bar",
+      "location": "src/lib/components/LanguageSelector.svelte"
+    },
+    {
+      "id": "REG-002",
+      "severity": "medium",
+      "description": "Approval/review/website-sync progress not exposed to dropdown",
+      "location": "src/lib/components/LanguageSelector.svelte + src/lib/languages.ts"
+    }
+  ]
+}

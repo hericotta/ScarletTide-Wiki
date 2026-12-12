@@ -1,6 +1,7 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
   import { typeLabel, typeTone } from '#lib/format';
+  import { localizeEnumTokens, localizeSearchSubtitle } from '#lib/enum-display';
   import PageHeader from '#lib/components/PageHeader.svelte';
   import Pagination from '#lib/components/Pagination.svelte';
   import EmptyState from '#lib/components/EmptyState.svelte';
@@ -50,14 +51,14 @@
       <a href={doc.path} class="panel-flat block p-3 transition hover:border-gold-500/40">
         <div class="flex flex-wrap items-center gap-2">
           <span class="chip {typeTone(doc.type)}">{typeLabel(locale, doc.type)}</span>
-          <span class="font-mono text-[10px] text-ink-500">{doc.subtitle}</span>
+          <span class="font-mono text-[10px] text-ink-500">{localizeSearchSubtitle(locale, doc.subtitle)}</span>
         </div>
         <div class="mt-1.5 flex flex-wrap items-baseline gap-2">
           <p class="text-[14px] font-medium text-ink-100">{doc.title ?? doc.key}</p>
           {#if doc.titleVi && doc.titleVi !== doc.title}<span class="text-[12px] text-jade-400">{doc.titleVi}</span>{/if}
           {#if doc.titleEn && doc.titleEn !== doc.title && doc.titleEn !== doc.titleVi}<span class="text-[12px] text-gold-300">{doc.titleEn}</span>{/if}
         </div>
-        <p class="mt-1 line-clamp-2 text-[11px] leading-5 text-ink-400">{doc.text}</p>
+        <p class="mt-1 line-clamp-2 text-[11px] leading-5 text-ink-400">{localizeEnumTokens(locale, doc.text)}</p>
       </a>
     {/each}
   </div>

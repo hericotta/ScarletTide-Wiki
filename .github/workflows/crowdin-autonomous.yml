@@ -1,0 +1,153 @@
+name: Crowdin Autonomous Translation Agent
+
+# Single-run translation pipeline for the ZeroERA Crowdin project.
+# READ → UPLOAD → VERIFY → EDIT → VERIFY → LQA → APPROVE → FINAL READ
+#
+# Security properties:
+# - workflow_dispatch only; never pull_request or pull_request_target;
+# - the job runs only from refs/heads/main;
+# - the Crowdin PAT is referenced only through secrets.CROWDIN_PERSONAL_TOKEN;
+# - the token is never written to a log, artifact, command line or summary;
+# - write operations require confirm=I_UNDERSTAND (no default);
+# - production project 950551 additionally requires the repository variable
+#   CROWDIN_PRODUCTION_WRITES_ENABLED=true, checked before the script runs;
+# - approval uses POST /projects/{projectId}/approvals;
+# - blocking LQA checks run before approval and stop it on failure;
+# - concurrency never cancels an in-flight write.
+
+on:
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: Pipeline step to execute
+        required: true
+        type: choice
+        options:
+          - read
+          - upload
+          - verify
+          - edit
+          - verify-after-edit
+          - lqa
+          - approve
+          - final-read
+          - full-pipeline
+      project_id:
+        description: Crowdin project id (production 950551 or an allow-listed test project)
+        required: true
+        default: '950551'
+        type: string
+      language_id:
+        description: Target Crowdin language id (for example en, vi, fr)
+        required: false
+        type: string
+      string_id:
+        description: Crowdin source string id
+        required: false
+        type: string
+      translation_id:
+        description: Crowdin translation id (edit, verify, lqa, approve, final-read)
+        required: false
+        type: string
+      plural_category:
+        description: Plural category for plural source strings
+        required: false
+        type: choice
+        options:
+          - none
+          - zero
+          - one
+          - two
+          - few
+          - many
+          - other
+        default: none
+      text:
+        description: Draft translation text (upload / full-pipeline). Never paste a secret.
+        required: false
+        type: string
+      final_text:
+        description: Final translation text used by the edit step (defaults to text)
+        required: false
+        type: string
+      confirm:
+        description: Type I_UNDERSTAND to authorize upload/edit/approve/full-pipeline
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  autonomous-pipeline:
+    name: Autonomous Crowdin Pipeline
+    if: ${{ github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      # Shares the write group with the crowdin-agent workflow so two
+      # translation writers can never overlap. Never cancel in-flight writes.
+      group: crowdin-agent-write
+      cancel-in-progress: false
+    steps:
+      - name: Checkout trusted main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+
+      - name: Refuse non-main refs
+        if: ${{ github.ref != 'refs/heads/main' }}
+        run: |
+          echo "::error::Crowdin autonomous agent jobs may only run from refs/heads/main."
+          exit 1
+
+      - name: Fail-closed write gate
+        env:
+          OPERATION: ${{ github.event.inputs.operation }}
+          PROJECT_ID: ${{ github.event.inputs.project_id }}
+          CONFIRM: ${{ github.event.inputs.confirm }}
+          PRODUCTION_GATE: ${{ vars.CROWDIN_PRODUCTION_WRITES_ENABLED }}
+        run: |
+          set -euo pipefail
+          case "$OPERATION" in
+            upload|edit|approve|full-pipeline) ;;
+            *)
+              echo "Read-only operation '$OPERATION': write gate not required."
+              exit 0
+              ;;
+          esac
+          if [ "$CONFIRM" != "I_UNDERSTAND" ]; then
+            echo "::error::Operation '$OPERATION' requires confirm=I_UNDERSTAND."
+            exit 1
+          fi
+          if [ "$PROJECT_ID" = "950551" ] && [ "$PRODUCTION_GATE" != "true" ]; then
+            echo "::error::Production project 950551 requires repository variable CROWDIN_PRODUCTION_WRITES_ENABLED=true."
+            exit 1
+          fi
+          echo "Write gate passed for operation '$OPERATION' on project '$PROJECT_ID'."
+
+      - name: Run autonomous pipeline
+        env:
+          CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
+          CROWDIN_AGENT_OPERATION: ${{ github.event.inputs.operation }}
+          CROWDIN_AGENT_PROJECT_ID: ${{ github.event.inputs.project_id }}
+          CROWDIN_AGENT_LANGUAGE_ID: ${{ github.event.inputs.language_id }}
+          CROWDIN_AGENT_STRING_ID: ${{ github.event.inputs.string_id }}
+          CROWDIN_AGENT_TRANSLATION_ID: ${{ github.event.inputs.translation_id }}
+          CROWDIN_AGENT_PLURAL_CATEGORY: ${{ github.event.inputs.plural_category }}
+          CROWDIN_AGENT_TEXT: ${{ github.event.inputs.text }}
+          CROWDIN_AGENT_FINAL_TEXT: ${{ github.event.inputs.final_text }}
+          CROWDIN_AGENT_CONFIRM: ${{ github.event.inputs.confirm }}
+          CROWDIN_PRODUCTION_WRITES_ENABLED: ${{ vars.CROWDIN_PRODUCTION_WRITES_ENABLED }}
+          CROWDIN_WRITE_TEST_PROJECT_IDS: ${{ vars.CROWDIN_WRITE_TEST_PROJECT_IDS }}
+        run: |
+          set -euo pipefail
+          echo '```json' >> "$GITHUB_STEP_SUMMARY"
+          node scripts/crowdin/autonomous-pipeline.mjs | tee -a "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"

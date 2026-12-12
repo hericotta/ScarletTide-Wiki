@@ -1,6 +1,6 @@
 <script lang="ts">
   import { t, type Locale } from '#lib/i18n';
-  import { displayName } from '#lib/format';
+  import { display, displayName } from '#lib/format';
   import { skillTypeLabel } from '#lib/enum-display';
   import PageHeader from '#lib/components/PageHeader.svelte';
   import Pagination from '#lib/components/Pagination.svelte';
@@ -25,7 +25,7 @@
     <select class="select" name="type">
       <option value="">{t(locale, 'common.all')}</option>
       {#each data.facets.types as type}
-        <option value={type} selected={type === data.filters.type}>{type}</option>
+        <option value={type} selected={type === data.filters.type}>{skillTypeLabel(locale, type)}</option>
       {/each}
     </select>
   </label>
@@ -58,7 +58,7 @@
         href={skill.path}
         title={name.text ?? t(locale, 'skills.title')}
         subtitle={[skill.type ? skillTypeLabel(locale, skill.type) : null, skill.cd ? `CD ${skill.cd}` : null].filter(Boolean).join(' · ') || t(locale, 'skills.title')}
-        summary={skill.description ?? t(locale, 'common.noData')}
+        summary={display(skill.description, locale).text ?? t(locale, 'common.noData')}
         category="skill"
         badge={skill.isUltimate ? t(locale, 'skills.ultimate') : ''}
         meta={[
